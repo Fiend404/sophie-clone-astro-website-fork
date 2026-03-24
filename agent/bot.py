@@ -201,7 +201,7 @@ def create_app(bot_token: str) -> App:
         updated_blocks.append({"type": "divider"})
         updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": f":memo: <@{user_id}> requested changes."}})
         try:
-            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks)
+            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks, text="Changes requested")
         except Exception:
             pass
 
