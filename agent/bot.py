@@ -165,41 +165,102 @@ def create_app(bot_token: str) -> App:
     def handle_askq_multi_select(ack):
         ack()
 
-    def _handle_plan_action(body, client, action: str):
+    def _edit_plan_message(body, client, status_text: str):
+        """Edit plan message: remove divider + actions, append status."""
+        channel = body["channel"]["id"]
+        message = body["message"]
+        updated_blocks = [b for b in message.get("blocks", []) if b["type"] not in ("divider", "actions")]
+        updated_blocks.append({"type": "divider"})
+        updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": status_text}})
+        try:
+            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks, text=status_text)
+        except Exception:
+            pass
+
+    @app.action("plan_proceed")
+    def handle_plan_proceed(ack, body, client):
+        ack()
         channel = body["channel"]["id"]
         message = body["message"]
         thread_ts = message.get("thread_ts", message["ts"])
         user_id = body["user"]["id"]
 
-        # Edit plan message: remove divider + actions, show outcome
-        updated_blocks = [b for b in message.get("blocks", []) if b["type"] not in ("divider", "actions")]
-        updated_blocks.append({"type": "divider"})
-        if action == "proceed":
-            updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": f":white_check_mark: <@{user_id}> approved this plan."}})
-        else:
-            updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": f":memo: <@{user_id}> requested changes."}})
-        try:
-            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks, text=f"Plan {action}")
-        except Exception:
-            pass
+        _edit_plan_message(body, client, f":white_check_mark: <@{user_id}> approved this plan.")
 
-        # Post marker for MCP tool to poll and delete
-        result = {"user": user_id, "action": action}
-        client.chat_postMessage(
-            channel=channel,
-            thread_ts=thread_ts,
-            text=f"plan_response:{json.dumps(result)}",
-        )
-
-    @app.action("plan_proceed")
-    def handle_plan_proceed(ack, body, client):
-        ack()
-        _handle_plan_action(body, client, "proceed")
+        result = {"user": user_id, "action": "proceed"}
+        client.chat_postMessage(channel=channel, thread_ts=thread_ts, text=f"plan_response:{json.dumps(result)}")
 
     @app.action("plan_revise")
     def handle_plan_revise(ack, body, client):
         ack()
-        _handle_plan_action(body, client, "revise")
+        channel = body["channel"]["id"]
+        message = body["message"]
+        thread_ts = message.get("thread_ts", message["ts"])
+        user_id = body["user"]["id"]
+
+        _edit_plan_message(body, client, f":memo: <@{user_id}> requested changes.")
+
+        # Post text input form for revision notes
+        client.chat_postMessage(
+            channel=channel,
+            thread_ts=thread_ts,
+            text="Describe your changes",
+            blocks=[
+                {
+                    "type": "input",
+                    "block_id": "plan_revise_input",
+                    "element": {
+                        "type": "plain_text_input",
+                        "multiline": True,
+                        "action_id": "plan_revise_text",
+                    },
+                    "label": {"type": "plain_text", "text": "Describe your changes", "emoji": True},
+                    "optional": False,
+                },
+                {
+                    "type": "actions",
+                    "elements": [{
+                        "type": "button",
+                        "text": {"type": "plain_text", "text": "Submit", "emoji": True},
+                        "value": "plan_revise_submit",
+                        "action_id": "plan_revise_submit",
+                        "style": "primary",
+                    }],
+                },
+            ],
+        )
+
+    @app.action("plan_revise_text")
+    def handle_plan_revise_text(ack):
+        ack()
+
+    @app.action("plan_revise_submit")
+    def handle_plan_revise_submit(ack, body, client):
+        ack()
+        channel = body["channel"]["id"]
+        message = body["message"]
+        thread_ts = message.get("thread_ts", message["ts"])
+        user_id = body["user"]["id"]
+
+        # Extract text from input
+        revision_text = ""
+        for block_data in body.get("state", {}).get("values", {}).values():
+            for element in block_data.values():
+                if element.get("type") == "plain_text_input":
+                    revision_text = element.get("value", "")
+
+        # Edit the form message to show submitted text
+        answered_blocks = [
+            {"type": "section", "text": {"type": "mrkdwn", "text": f":memo: <@{user_id}>:\n>{revision_text}"}},
+        ]
+        try:
+            client.chat_update(channel=channel, ts=message["ts"], blocks=answered_blocks, text=revision_text)
+        except Exception:
+            pass
+
+        # Post marker for MCP tool to poll and delete
+        result = {"user": user_id, "action": "revise", "text": revision_text}
+        client.chat_postMessage(channel=channel, thread_ts=thread_ts, text=f"plan_response:{json.dumps(result)}")
 
     @app.action("view_website")
     def handle_view_website(ack):
