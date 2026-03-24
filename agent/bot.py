@@ -334,8 +334,85 @@ def create_app(bot_token: str) -> App:
         ack()
 
     @app.action("result_proceed")
-    def handle_result_proceed(ack):
+    def handle_result_proceed(ack, body, client):
         ack()
+        channel = body["channel"]["id"]
+        message = body["message"]
+        thread_ts = message.get("thread_ts", message["ts"])
+        user_id = body["user"]["id"]
+
+        # Extract selections from state values
+        state_values = body.get("state", {}).get("values", {})
+        labels = []
+        free_text = ""
+
+        for block_id, block_data in state_values.items():
+            for action_id, element in block_data.items():
+                etype = element.get("type", "")
+                if etype == "checkboxes" and element.get("selected_options"):
+                    for opt in element["selected_options"]:
+                        labels.append(opt["text"]["text"])
+                elif etype == "plain_text_input":
+                    free_text = (element.get("value") or "").strip()
+
+        # Nothing selected and no text — do nothing
+        if not labels and not free_text:
+            return
+
+        # Build prompt for continued conversation
+        parts = []
+        if labels:
+            parts.append("User selected these refinements via Proceed:")
+            for label in labels:
+                parts.append(f"- {label}")
+        if free_text:
+            parts.append(f'\nFree text: "{free_text}"')
+        parts.append("\nExecute these refinements now.")
+        prompt = "\n".join(parts)
+
+        # Edit original message — keep section/image blocks, replace interactive elements with summary
+        original_blocks = message.get("blocks", [])
+        updated_blocks = [b for b in original_blocks if b.get("type") in ("section", "image")]
+
+        summary_parts = []
+        if labels:
+            summary_parts.append("<@{}> selected: {}".format(user_id, ", ".join(f"*{l}*" for l in labels)))
+        if free_text:
+            summary_parts.append(f'<@{user_id}>: "{free_text}"')
+        if summary_parts:
+            updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": "\n".join(summary_parts)}})
+
+        try:
+            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks)
+        except Exception:
+            pass
+
+        # Post status message with stop button
+        active_threads[thread_ts] = True
+        status_text = ":robot_face: Continuing..."
+        client.chat_postMessage(
+            channel=channel,
+            thread_ts=thread_ts,
+            text=status_text,
+            blocks=[
+                {"type": "section", "text": {"type": "mrkdwn", "text": status_text}},
+                {"type": "actions", "elements": [{
+                    "type": "button",
+                    "text": {"type": "plain_text", "text": "Stop", "emoji": True},
+                    "value": "stop_agent",
+                    "action_id": "stop_agent",
+                    "style": "danger",
+                }]},
+            ],
+        )
+
+        # Spawn Claude continuation in background thread
+        threading.Thread(
+            target=handle_claude,
+            args=(prompt, channel, thread_ts, user_id, bot_token),
+            kwargs={"continue_conv": True},
+            daemon=True,
+        ).start()
 
     @app.action("checkboxes-action")
     def handle_checkboxes(ack):
