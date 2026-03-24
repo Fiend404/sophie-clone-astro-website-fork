@@ -39,7 +39,7 @@ def slack_env(bot_token, channel, thread_ts):
     return env
 
 
-def run_claude(prompt, env, continue_conv=False):
+def run_claude(prompt, env, continue_conv=False, thread_ts=None):
     cmd = ["claude", "--dangerously-skip-permissions", "--print"]
     if continue_conv:
         cmd.append("-c")
@@ -53,6 +53,8 @@ def run_claude(prompt, env, continue_conv=False):
         text=True,
         preexec_fn=os.setsid,
     )
+    if thread_ts:
+        active_procs[thread_ts] = proc
     try:
         stdout, _ = proc.communicate(timeout=CLAUDE_TIMEOUT)
         return stdout.strip()
@@ -60,6 +62,7 @@ def run_claude(prompt, env, continue_conv=False):
         os.killpg(os.getpgid(proc.pid), signal.SIGTERM)
         return None
     finally:
+        active_procs.pop(thread_ts, None)
         try:
             os.killpg(os.getpgid(proc.pid), signal.SIGTERM)
         except ProcessLookupError:
