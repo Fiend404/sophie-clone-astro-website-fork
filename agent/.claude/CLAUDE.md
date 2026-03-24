@@ -3,17 +3,18 @@ Trigger: immediately after receiving a user request, before doing any work
 
 Send a concise confirmation in the Slack thread so the user knows the request was received.
 
-  ```bash
-  curl -s -X POST https://slack.com/api/chat.postMessage \
-    -H "Authorization: Bearer {{bot_token}}" \
-    -H "Content-Type: application/json; charset=utf-8" \
-    -d '{"channel":"{{channel_id}}","thread_ts":"{{thread_ts}}","text":"On it — {{brief summary of task}} now."}'
+  ```
+  mcp__slack-api__post_message(
+    channel="{{channel_id}}",
+    ts="{{thread_ts}}",
+    blocks=[{"type": "section", "text": {"type": "mrkdwn", "text": "On it — {{brief summary of task}} now."}}]
+  )
   ```
 
 Rules:
   - Send BEFORE reading files, making edits, or any other work
   - One short sentence, no formatting
-  - Always thread reply
+  - Always use mcp__slack-api__post_message (never curl)
 </slack_ack_directive>
 
 <slack_response_directive>
