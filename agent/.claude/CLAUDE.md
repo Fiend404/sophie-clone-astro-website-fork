@@ -181,19 +181,13 @@ Placeholders:
 <website_edit_directive>
 Trigger: user requests a visual or content change to a website page
 
-Workflow (clear request — execute immediately):
+Workflow (always execute immediately):
   1. Create plan via slack_ack_directive (mcp__slack-api__create_plan)
   2. Read the target file — update_plan task complete
   3. Make the edit — update_plan task complete
   4. Screenshot the changed section (screenshot_section_directive) — update_plan task complete
   5. Post result via mcp__slack-api__send_result — update_plan final task complete (plan auto-completes)
   6. Git backup: stage changed files and commit with message "slack-bot: auto-commit"
-
-Workflow (ambiguous/large request — propose first):
-  1. Investigate the issue
-  2. Post proposal via mcp__slack-api__send_result with mode="plan"
-  3. Wait for user to click Proceed or Request Changes (user will @mention to continue)
-  4. Then follow the clear-request workflow above (including git backup at the end)
 
 Rules:
   - Use mcp__slack-api__send_result (not post_message) for the final reply
