@@ -436,28 +436,7 @@ def send_result(
         if image_url:
             blocks.append({"type": "image", "image_url": image_url, "alt_text": image_alt or "Screenshot"})
 
-        if mode == "plan":
-            # ── Plan mode: approve/revise actions ──
-            blocks.append({"type": "divider"})
-            blocks.append({
-                "type": "actions",
-                "elements": [
-                    {
-                        "type": "button",
-                        "text": {"type": "plain_text", "text": "Proceed", "emoji": True},
-                        "value": "plan_proceed",
-                        "action_id": "plan_proceed",
-                        "style": "primary",
-                    },
-                    {
-                        "type": "button",
-                        "text": {"type": "plain_text", "text": "Request Changes", "emoji": True},
-                        "value": "plan_revise",
-                        "action_id": "plan_revise",
-                    },
-                ],
-            })
-        else:
+        if mode != "plan":
             # ── Result mode: optional interactive elements ──
             if show_website:
                 blocks.append({
