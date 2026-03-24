@@ -285,11 +285,13 @@ def ask_question(
             if float(msg["ts"]) <= float(question_ts):
                 continue
             text = msg.get("text", "")
-            if text.startswith("askquestion_response:"):
-                json_str = text[len("askquestion_response:"):]
+            marker = "askquestion_response:"
+            idx = text.find(marker)
+            if idx != -1:
+                json_str = text[idx + len(marker):]
                 try:
                     result = json.loads(json_str)
-                    # Clean up the response message
+                    # Delete only the response message, keep the question form
                     try:
                         httpx.post(
                             f"{SLACK_API}/chat.delete",
