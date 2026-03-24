@@ -218,6 +218,45 @@ Rules:
   - If the image shows a section that appears on multiple pages (e.g. shared header/footer), ask the user
 </image_page_identification_directive>
 
+<content_system_directive>
+Trigger: when handling article/news-related requests
+
+Article content system:
+  - Article metadata: src/data/articles.json (slug, title, subtitle, category, author, date, heroImg, toc, relatedSlugs, description)
+  - Article body HTML: src/data/bodies/{{slug}}.html
+  - News listing page: src/pages/news/index.astro (shows all articles with category filter + decorative pagination)
+  - Article detail page: src/pages/news/[slug].astro (renders body HTML inside .prose div via set:html)
+  - Related articles component: src/components/FromTheBlog.astro
+  - Article card component: src/components/ArticleCard.astro
+
+To add a new article:
+  1. Add entry to src/data/articles.json (first position = featured)
+  2. Create src/data/bodies/{{slug}}.html with article body HTML
+  3. Update relatedSlugs in other articles if needed
+
+Known issue: .prose div has no link styling (Tailwind preflight strips it). Links in article bodies appear as body text color.
+</content_system_directive>
+
+<read_thread_directive>
+Trigger: user says "read this" with thread_context containing discussion/issues but no specific edit request
+
+When the user shares a thread for review (not requesting a specific edit):
+  1. Create plan with investigation tasks (one per issue identified)
+  2. Read any attached images to understand visual context
+  3. Investigate each issue in the codebase
+  4. Post findings via mcp__slack-api__send_result with:
+     - Root cause analysis for each issue
+     - Whether the issue is in Webflow (live) vs Astro (migration)
+     - Suggested fixes as checkbox suggestions
+     - show_input=true so user can request specific actions
+  5. Do NOT make code changes unless explicitly asked
+
+Rules:
+  - Distinguish between Webflow artifacts and Astro migration issues
+  - Reference specific files and line numbers in findings
+  - Keep report concise but technical
+</read_thread_directive>
+
 <git_backup_directive>
 Trigger: ALWAYS run after sending the final result via mcp__slack-api__send_result (result mode, not plan mode)
 
