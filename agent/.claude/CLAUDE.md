@@ -27,7 +27,7 @@ Send Reply:
   curl -s -X POST https://slack.com/api/chat.postMessage \
     -H "Authorization: Bearer {{bot_token}}" \
     -H "Content-Type: application/json; charset=utf-8" \
-    -d '{"channel":"{{channel_id}}","thread_ts":"{{thread_ts}}","text":"<@{{user_id}}> Done — {{summary}}.\n\n• *{{element}}* — {{change}}: `{{value}}`"}'
+    -d '{"channel":"{{channel_id}}","thread_ts":"{{thread_ts}}","text":"<@{{user_id}}> Done — {{summary}}.\n\n• *{{element}}* — {{change}}: {{hex_value}}"}'
   ```
 
 Example:
