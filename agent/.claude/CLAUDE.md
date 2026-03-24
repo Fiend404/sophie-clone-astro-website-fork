@@ -39,3 +39,66 @@ Example:
     -d '{"channel":"C0AL2JVC4FJ","thread_ts":"1774321226.889049","text":"<@U0AJST20W95> Done — hero buttons updated to red.\n\n• *Get Started* — border + text: #dc2626\n• *Chat to Sophiie* — bg: #dc2626, hover: #b91c1c"}'
   ```
 </slack_response_directive>
+
+<screenshot_section_directive>
+Trigger: after completing a visual edit, screenshot the changed section and upload to CDN
+
+URL: http://localhost:4321/{{page_path}}
+Storage: sophiie-screenshots (Bunny CDN)
+CDN: https://sophiie-screenshots.b-cdn.net/{{filename}}
+
+```python
+cd /tmp && uv run --with playwright --with curl_cffi python3 << 'EOF'
+import asyncio, os
+from playwright.async_api import async_playwright
+from curl_cffi import requests
+
+API = "https://api.bunny.net"
+STORAGE = "sophiie-screenshots"
+CDN = f"https://{STORAGE}.b-cdn.net"
+FILE = "{{filename}}.png"
+PATH = f"/tmp/{FILE}"
+URL = "http://localhost:4321/{{page_path}}"
+SELECTOR = "{{css_selector}}"
+
+def token():
+    with open(os.path.expanduser("~/.env")) as f:
+        for line in f:
+            if line.startswith("BUNNY_AUTH_TOKEN="):
+                return line.strip().split("=", 1)[1]
+
+def headers(t):
+    return {"accept": "application/json", "authorization": t,
+            "origin": "https://dash.bunny.net", "referer": "https://dash.bunny.net/"}
+
+def storage_password(t):
+    zones = requests.get(f"{API}/storagezone", headers=headers(t), impersonate="chrome").json()
+    return next(z["Password"] for z in zones if z["Name"] == STORAGE)
+
+async def main():
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(headless=True)
+        page = await browser.new_page(viewport={"width": 1440, "height": 900})
+        await page.goto(URL)
+        await page.wait_for_load_state("networkidle")
+        await page.locator(SELECTOR).first.screenshot(path=PATH)
+        await browser.close()
+    print(f"Screenshot saved: {PATH}")
+
+    t = token()
+    pw = storage_password(t)
+    with open(PATH, "rb") as f:
+        requests.put(f"https://storage.bunnycdn.com/{STORAGE}/{FILE}",
+                     headers={"AccessKey": pw, "Content-Type": "image/png"},
+                     data=f.read(), impersonate="chrome")
+    print(f"Image URL: {CDN}/{FILE}")
+
+asyncio.run(main())
+EOF
+```
+
+Placeholders:
+  {{filename}}: descriptive name (e.g., hero-buttons, pricing-section)
+  {{page_path}}: page route (e.g., / for homepage, /about-us)
+  {{css_selector}}: CSS selector for the section (e.g., section, .hero, section:nth-of-type(2))
+</screenshot_section_directive>
