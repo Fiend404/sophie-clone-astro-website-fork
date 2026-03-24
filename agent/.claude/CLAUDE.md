@@ -114,12 +114,14 @@ Usage:
 All parameters except channel, ts, and report are optional.
 Suggestions: Generate 2-4 relevant follow-up refinements based on the completed task.
 
-Proceed behavior:
-  - send_result blocks until the user clicks Proceed
-  - Returns the user's selected suggestion checkboxes and/or free-text input
-  - After receiving the response, execute the selected suggestions as new tasks
-  - If no suggestions selected and no free text, the task is complete — proceed to git backup
-  - If suggestions were selected, create a new plan for the follow-up work, execute it, then git backup after all work is done
+Proceed continuation:
+  - send_result is non-blocking — post it, then git backup, then the current conversation ends
+  - When the user clicks Proceed in Slack, the infrastructure spawns a new conversation:
+    ```bash
+    claude --dangerously-skip-permissions -c "{{prompt with channel, thread_ts, user_id, selected suggestions, and free-text input}}"
+    ```
+  - The new conversation picks up the selected suggestions and executes them as fresh tasks
+  - This means every send_result with suggestions must include enough context (channel, thread_ts, user_id) for the follow-up conversation to operate independently
 </slack_response_directive>
 
 <screenshot_section_directive>
