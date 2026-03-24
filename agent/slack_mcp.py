@@ -313,5 +313,79 @@ def ask_question(
     return TextContent(type="text", text=json.dumps({"ok": False, "error": "timeout", "timeout": timeout}))
 
 
+@mcp.tool()
+def send_result(
+    channel: str,
+    ts: str,
+    report: str,
+    suggestions: list[str],
+    image_url: str = "",
+    image_alt: str = "",
+):
+    """Post a final summary to a Slack thread with optional screenshot, suggested refinements, and a free-text input.
+
+    Assembles the full blocks template internally — the caller only provides the dynamic content.
+
+    Args:
+        channel: Slack channel ID
+        ts: Thread timestamp to reply to
+        report: mrkdwn formatted summary (e.g. "<@U123> Done — changed X.\\n\\n• *Element* — change: value")
+        suggestions: List of 2-4 checkbox labels for suggested follow-up refinements
+        image_url: Optional CDN screenshot URL. Omit or pass empty string for no image.
+        image_alt: Optional alt text for the screenshot image.
+    """
+    blocks: list[dict] = [
+        {"type": "section", "text": {"type": "mrkdwn", "text": report}},
+    ]
+
+    if image_url:
+        blocks.append({"type": "image", "image_url": image_url, "alt_text": image_alt or "Screenshot"})
+
+    blocks.append({
+        "type": "actions",
+        "elements": [{
+            "type": "button",
+            "text": {"type": "plain_text", "text": "View Website", "emoji": True},
+            "value": "click_me_123",
+            "action_id": "actionId-0",
+        }],
+    })
+
+    checkbox_options = [
+        {"text": {"type": "plain_text", "text": label, "emoji": True}, "value": f"value-{i}"}
+        for i, label in enumerate(suggestions)
+    ]
+    blocks.append({
+        "type": "input",
+        "element": {"type": "checkboxes", "options": checkbox_options, "action_id": "checkboxes-action"},
+        "label": {"type": "plain_text", "text": "Suggested Refinements", "emoji": True},
+        "optional": False,
+    })
+
+    blocks.append({
+        "type": "input",
+        "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"},
+        "label": {"type": "plain_text", "text": "Or describe a specific change", "emoji": True},
+        "optional": False,
+    })
+
+    blocks.append({
+        "type": "actions",
+        "elements": [{
+            "type": "button",
+            "text": {"type": "plain_text", "text": "Submit", "emoji": True},
+            "value": "click_me_123",
+            "action_id": "actionId-1",
+        }],
+    })
+
+    resp = httpx.post(
+        f"{SLACK_API}/chat.postMessage",
+        headers=_headers(),
+        json={"channel": channel, "thread_ts": ts, "blocks": blocks},
+    )
+    return TextContent(type="text", text=json.dumps(resp.json(), indent=2))
+
+
 if __name__ == "__main__":
     mcp.run()
