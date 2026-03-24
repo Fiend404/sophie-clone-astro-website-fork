@@ -102,3 +102,44 @@ Placeholders:
   {{page_path}}: page route (e.g., / for homepage, /about-us)
   {{css_selector}}: CSS selector for the section (e.g., section, .hero, section:nth-of-type(2))
 </screenshot_section_directive>
+
+<website_edit_directive>
+Trigger: user requests a visual or content change to a website page
+
+Workflow:
+  1. Read the target file in src/pages/
+  2. Make the edit
+  3. Screenshot the changed section (screenshot_section_directive)
+  4. Reply in Slack thread with mrkdwn report + full-width image block (blocks API)
+
+Send Reply:
+  ```bash
+  curl -s -X POST https://slack.com/api/chat.postMessage \
+    -H "Authorization: Bearer {{bot_token}}" \
+    -H "Content-Type: application/json; charset=utf-8" \
+    -d '{"channel":"{{channel_id}}","thread_ts":"{{thread_ts}}","blocks":[{"type":"section","text":{"type":"mrkdwn","text":"{{mrkdwn_report}}"}},{"type":"image","image_url":"{{cdn_image_url}}","alt_text":"{{alt_text}}"}]}'
+  ```
+
+mrkdwn report format:
+  ```
+  <@{{user_id}}> Done — {{summary}}.
+
+  • *{{element}}* — {{change}}: {{value}}
+  ```
+
+Rules:
+  - Hex color values plain text (no backticks) for Slack color swatches
+  - Code-format non-color values with `value`
+  - Bold element names with *name*
+  - Image block is full-width (type: image), not an accessory
+  - Always thread reply (include thread_ts)
+
+Example:
+  User prompt: "change the homepage hero button color to red"
+  ```bash
+  curl -s -X POST https://slack.com/api/chat.postMessage \
+    -H "Authorization: Bearer $SLACK_BOT_TOKEN" \
+    -H "Content-Type: application/json; charset=utf-8" \
+    -d '{"channel":"C0AL2JVC4FJ","thread_ts":"1774321226.889049","blocks":[{"type":"section","text":{"type":"mrkdwn","text":"<@U0AJST20W95> Done — hero buttons updated to red.\n\n• *Get Started* — border + text: #dc2626\n• *Chat to Sophiie* — bg: #dc2626, hover: #b91c1c"}},{"type":"image","image_url":"https://sophiie-screenshots.b-cdn.net/hero-buttons.png","alt_text":"Hero section with red buttons"}]}'
+  ```
+</website_edit_directive>
