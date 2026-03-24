@@ -172,6 +172,10 @@ def update_plan(channel: str, plan_ts: str, task_id: str, status: str, output: s
     if found_idx is None:
         return TextContent(type="text", text=json.dumps({"ok": False, "error": "task not found"}))
 
+    # Update plan title if provided
+    if title:
+        plan["title"] = title
+
     # Auto-advance next pending task
     if status == "complete":
         for task in plan["tasks"][found_idx + 1:]:
