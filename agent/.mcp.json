@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "slack-api": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/Users/jasper/Desktop/sophie/webflow-migration/website/agent",
+        "python3",
+        "slack_mcp.py"
+      ],
+      "env": {
+        "SLACK_BOT_TOKEN": "xoxb-10650943080773-10638939992039-aR6MqC4Be90moZsYV6FPVETX"
+      }
+    }
+  }
+}

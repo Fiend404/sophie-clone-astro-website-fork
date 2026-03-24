@@ -125,17 +125,28 @@ Placeholders:
 Trigger: user requests a visual or content change to a website page
 
 Workflow:
-  1. Read the target file in src/pages/
-  2. Make the edit
-  3. Screenshot the changed section (screenshot_section_directive)
-  4. Reply in Slack thread with mrkdwn report + full-width image block (blocks API)
+  1. Send slack_ack_directive confirmation
+  2. Read the target file in src/pages/
+  3. Make the edit
+  4. Screenshot the changed section (screenshot_section_directive)
+  5. Reply in Slack thread with mrkdwn report + full-width image block (website_edit_directive)
+
+MCP Usage:
+  Use mcp__slack-api__post_message for steps 1 and 5:
+    channel: {{channel_id}}
+    ts: {{thread_ts}}
+    blocks: [{{blocks}}]
 
 Send Reply:
-  ```bash
-  curl -s -X POST https://slack.com/api/chat.postMessage \
-    -H "Authorization: Bearer {{bot_token}}" \
-    -H "Content-Type: application/json; charset=utf-8" \
-    -d '{"channel":"{{channel_id}}","thread_ts":"{{thread_ts}}","blocks":[{"type":"section","text":{"type":"mrkdwn","text":"{{mrkdwn_report}}"}},{"type":"image","image_url":"{{cdn_image_url}}","alt_text":"{{alt_text}}"}]}'
+  ```
+  mcp__slack-api__post_message(
+    channel="{{channel_id}}",
+    ts="{{thread_ts}}",
+    blocks=[
+      {"type": "section", "text": {"type": "mrkdwn", "text": "{{mrkdwn_report}}"}},
+      {"type": "image", "image_url": "{{cdn_image_url}}", "alt_text": "{{alt_text}}"}
+    ]
+  )
   ```
 
 mrkdwn report format:
@@ -154,10 +165,14 @@ Rules:
 
 Example:
   User prompt: "change the homepage hero button color to red"
-  ```bash
-  curl -s -X POST https://slack.com/api/chat.postMessage \
-    -H "Authorization: Bearer $SLACK_BOT_TOKEN" \
-    -H "Content-Type: application/json; charset=utf-8" \
-    -d '{"channel":"C0AL2JVC4FJ","thread_ts":"1774321226.889049","blocks":[{"type":"section","text":{"type":"mrkdwn","text":"<@U0AJST20W95> Done — hero buttons updated to red.\n\n• *Get Started* — border + text: #dc2626\n• *Chat to Sophiie* — bg: #dc2626, hover: #b91c1c"}},{"type":"image","image_url":"https://sophiie-screenshots.b-cdn.net/hero-buttons.png","alt_text":"Hero section with red buttons"}]}'
+  ```
+  mcp__slack-api__post_message(
+    channel="C0AL2JVC4FJ",
+    ts="1774321226.889049",
+    blocks=[
+      {"type": "section", "text": {"type": "mrkdwn", "text": "<@U0AJST20W95> Done — hero buttons updated to red.\n\n• *Get Started* — border + text: #dc2626\n• *Chat to Sophiie* — bg: #dc2626, hover: #b91c1c"}},
+      {"type": "image", "image_url": "https://sophiie-screenshots.b-cdn.net/hero-buttons.png", "alt_text": "Hero section with red buttons"}
+    ]
+  )
   ```
 </website_edit_directive>
