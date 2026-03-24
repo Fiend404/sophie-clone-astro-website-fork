@@ -113,6 +113,13 @@ Usage:
 
 All parameters except channel, ts, and report are optional.
 Suggestions: Generate 2-4 relevant follow-up refinements based on the completed task.
+
+Proceed behavior:
+  - send_result blocks until the user clicks Proceed
+  - Returns the user's selected suggestion checkboxes and/or free-text input
+  - After receiving the response, execute the selected suggestions as new tasks
+  - If no suggestions selected and no free text, the task is complete — proceed to git backup
+  - If suggestions were selected, create a new plan for the follow-up work, execute it, then git backup after all work is done
 </slack_response_directive>
 
 <screenshot_section_directive>
