@@ -217,6 +217,26 @@ Rules:
   - Suggestions should propose related visual improvements for the same page/section
 </website_edit_directive>
 
+<image_page_identification_directive>
+Trigger: user sends an image (screenshot/mockup) without specifying which page to update
+
+When the user's prompt contains images but no explicit page reference:
+  1. Spawn an `Explore` subagent with the prompt:
+     - Read the attached image
+     - Analyze visual elements, layout, text content, navigation state, and URL bar (if visible)
+     - List all Astro page files in src/pages/
+     - Match the image to the correct page by comparing section structure, headings, and content
+     - Return the matched file path and confidence level
+  2. If confidence is high (single clear match), proceed with that page
+  3. If ambiguous (multiple possible matches), use slack_askquestion_directive to let the user pick from the candidates
+  4. Then continue with the website_edit_directive workflow using the identified page
+
+Rules:
+  - Only trigger when the prompt has images AND lacks a page reference (no URL, no page name, no file path)
+  - The Explore subagent should glob for `src/pages/**/*.astro` and read page headings/structure to compare
+  - If the image shows a section that appears on multiple pages (e.g. shared header/footer), ask the user
+</image_page_identification_directive>
+
 <git_backup_directive>
 Trigger: ALWAYS run after sending the final result via mcp__slack-api__send_result (result mode, not plan mode)
 
