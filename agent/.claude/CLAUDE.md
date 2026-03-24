@@ -102,11 +102,9 @@ Blocks template (no screenshot):
   [
     {"type": "section", "text": {"type": "mrkdwn", "text": "{{mrkdwn_report}}"}},
     {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "View Website", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
-    {"type": "context_actions", "elements": [{"type": "feedback_buttons", "action_id": "feedback", "positive_button": {"text": {"type": "plain_text", "text": "Good Response"}, "value": "positive"}, "negative_button": {"text": {"type": "plain_text", "text": "Bad Response"}, "value": "negative"}}, {"type": "icon_button", "action_id": "remove", "icon": "trash", "text": {"type": "plain_text", "text": "Remove"}}]},
-    {"type": "divider"},
     {"type": "input", "element": {"type": "checkboxes", "options": [{"text": {"type": "plain_text", "text": "{{option_0}}", "emoji": true}, "value": "value-0"}, {"text": {"type": "plain_text", "text": "{{option_1}}", "emoji": true}, "value": "value-1"}, {"text": {"type": "plain_text", "text": "{{option_2}}", "emoji": true}, "value": "value-2"}], "action_id": "checkboxes-action"}, "label": {"type": "plain_text", "text": "What Other Changes To Be Made", "emoji": true}, "optional": false},
-    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Submit", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
-    {"type": "rich_text", "elements": [{"type": "rich_text_section", "elements": [{"type": "text", "text": "Reply to make specific changes"}]}]}
+    {"type": "input", "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"}, "label": {"type": "plain_text", "text": "Label", "emoji": true}, "optional": false},
+    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Submit", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]}
   ]
   ```
 
@@ -116,11 +114,9 @@ Blocks template (with screenshot):
     {"type": "section", "text": {"type": "mrkdwn", "text": "{{mrkdwn_report}}"}},
     {"type": "image", "image_url": "{{cdn_image_url}}", "alt_text": "{{alt_text}}"},
     {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "View Website", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
-    {"type": "context_actions", "elements": [{"type": "feedback_buttons", "action_id": "feedback", "positive_button": {"text": {"type": "plain_text", "text": "Good Response"}, "value": "positive"}, "negative_button": {"text": {"type": "plain_text", "text": "Bad Response"}, "value": "negative"}}, {"type": "icon_button", "action_id": "remove", "icon": "trash", "text": {"type": "plain_text", "text": "Remove"}}]},
-    {"type": "divider"},
     {"type": "input", "element": {"type": "checkboxes", "options": [{"text": {"type": "plain_text", "text": "{{option_0}}", "emoji": true}, "value": "value-0"}, {"text": {"type": "plain_text", "text": "{{option_1}}", "emoji": true}, "value": "value-1"}, {"text": {"type": "plain_text", "text": "{{option_2}}", "emoji": true}, "value": "value-2"}], "action_id": "checkboxes-action"}, "label": {"type": "plain_text", "text": "What Other Changes To Be Made", "emoji": true}, "optional": false},
-    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Submit", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
-    {"type": "rich_text", "elements": [{"type": "rich_text_section", "elements": [{"type": "text", "text": "Reply to make specific changes"}]}]}
+    {"type": "input", "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"}, "label": {"type": "plain_text", "text": "Label", "emoji": true}, "optional": false},
+    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Submit", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]}
   ]
   ```
 
