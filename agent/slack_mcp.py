@@ -86,5 +86,114 @@ def get_replies(channel: str, ts: str):
     return TextContent(type="text", text=json.dumps(resp.json(), indent=2))
 
 
+# --- Plan state (in-memory per session) ---
+_plans: dict[str, dict] = {}  # keyed by plan_ts
+
+
+def _rich_text(text: str) -> dict:
+    return {
+        "type": "rich_text",
+        "elements": [{"type": "rich_text_section", "elements": [{"type": "text", "text": text}]}],
+    }
+
+
+def _build_plan_blocks(plan: dict) -> list[dict]:
+    return [{"type": "plan", "plan_id": plan["plan_id"], "title": plan["title"], "tasks": plan["tasks"]}]
+
+
+@mcp.tool()
+def create_plan(channel: str, ts: str, title: str, tasks: list[str]):
+    """Create a plan block with tasks and post to a Slack thread.
+
+    First task is set to in_progress, rest to pending. Returns plan_ts and task_ids.
+
+    Args:
+        channel: Slack channel ID
+        ts: Thread timestamp to reply to
+        title: Plan title
+        tasks: List of task title strings
+    """
+    plan_id = f"plan_{ts.replace('.', '_')}"
+    task_list = []
+    for i, task_title in enumerate(tasks):
+        task_list.append({
+            "task_id": f"task_{i + 1}",
+            "title": task_title,
+            "status": "in_progress" if i == 0 else "pending",
+            "details": _rich_text(task_title),
+        })
+
+    plan = {"plan_id": plan_id, "title": title, "tasks": task_list}
+    blocks = _build_plan_blocks(plan)
+
+    resp = httpx.post(
+        f"{SLACK_API}/chat.postMessage",
+        headers=_headers(),
+        json={"channel": channel, "thread_ts": ts, "blocks": blocks},
+    )
+    data = resp.json()
+    plan_ts = data.get("ts", "")
+
+    # Store plan state
+    _plans[plan_ts] = {"plan_id": plan_id, "title": title, "tasks": task_list, "channel": channel}
+
+    result = {
+        "ok": data.get("ok"),
+        "plan_ts": plan_ts,
+        "task_ids": [t["task_id"] for t in task_list],
+    }
+    return TextContent(type="text", text=json.dumps(result, indent=2))
+
+
+@mcp.tool()
+def update_plan(channel: str, plan_ts: str, task_id: str, status: str, output: str = ""):
+    """Update a task in a plan block. Auto-advances next task to in_progress when completing.
+
+    Args:
+        channel: Slack channel ID
+        plan_ts: Timestamp of the plan message (returned by create_plan)
+        task_id: Task ID to update (e.g. task_1)
+        status: New status (complete or in_progress)
+        output: Output text describing what was done
+    """
+    plan = _plans.get(plan_ts)
+    if not plan:
+        return TextContent(type="text", text=json.dumps({"ok": False, "error": "plan not found"}))
+
+    found_idx = None
+    for i, task in enumerate(plan["tasks"]):
+        if task["task_id"] == task_id:
+            task["status"] = status
+            if output:
+                task["output"] = _rich_text(output)
+            found_idx = i
+            break
+
+    if found_idx is None:
+        return TextContent(type="text", text=json.dumps({"ok": False, "error": "task not found"}))
+
+    # Auto-advance next pending task
+    if status == "complete":
+        for task in plan["tasks"][found_idx + 1:]:
+            if task["status"] == "pending":
+                task["status"] = "in_progress"
+                break
+
+    blocks = _build_plan_blocks(plan)
+    resp = httpx.post(
+        f"{SLACK_API}/chat.update",
+        headers=_headers(),
+        json={"channel": channel, "ts": plan_ts, "blocks": blocks},
+    )
+    data = resp.json()
+
+    result = {
+        "ok": data.get("ok"),
+        "plan_ts": plan_ts,
+        "tasks": [{"id": t["task_id"], "status": t["status"]} for t in plan["tasks"]],
+    }
+    return TextContent(type="text", text=json.dumps(result, indent=2))
+
+
 if __name__ == "__main__":
     mcp.run()
