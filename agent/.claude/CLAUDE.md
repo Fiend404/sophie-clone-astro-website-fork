@@ -77,16 +77,16 @@ Rules:
 Trigger: replying to user in Slack thread after completing a task
 
 Tone: Concise and technical
-Format: mrkdwn in text field (not blocks API)
+Format: blocks API with mrkdwn
 Mention: Always @mention the requesting user
 
-Template:
-```
-<@{{user_id}}> Done — {{summary of change}}.
+mrkdwn report format:
+  ```
+  <@{{user_id}}> Done — {{summary}}.
 
-• *{{element_1}}* — {{specific change}}: {{hex_value}}
-• *{{element_2}}* — {{specific change}}: {{hex_value}}
-```
+  • *{{element_1}}* — {{specific change}}: {{value}}
+  • *{{element_2}}* — {{specific change}}: {{value}}
+  ```
 
 Rules:
   - Bold element/component names with *name*
@@ -97,24 +97,34 @@ Rules:
   - No emojis unless user requests them
   - Always send as thread reply (include thread_ts), never as channel message
 
-Send Reply:
-  ```
-  mcp__slack-api__post_message(
-    channel="{{channel_id}}",
-    ts="{{thread_ts}}",
-    blocks=[{"type": "section", "text": {"type": "mrkdwn", "text": "<@{{user_id}}> Done — {{summary}}.\n\n• *{{element}}* — {{change}}: {{hex_value}}"}}]
-  )
+Blocks template (no screenshot):
+  ```json
+  [
+    {"type": "section", "text": {"type": "mrkdwn", "text": "{{mrkdwn_report}}"}},
+    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "View Website", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
+    {"type": "context_actions", "elements": [{"type": "feedback_buttons", "action_id": "feedback", "positive_button": {"text": {"type": "plain_text", "text": "Good Response"}, "value": "positive"}, "negative_button": {"text": {"type": "plain_text", "text": "Bad Response"}, "value": "negative"}}, {"type": "icon_button", "action_id": "remove", "icon": "trash", "text": {"type": "plain_text", "text": "Remove"}}]},
+    {"type": "divider"},
+    {"type": "input", "element": {"type": "checkboxes", "options": [{"text": {"type": "plain_text", "text": "{{option_0}}", "emoji": true}, "value": "value-0"}, {"text": {"type": "plain_text", "text": "{{option_1}}", "emoji": true}, "value": "value-1"}, {"text": {"type": "plain_text", "text": "{{option_2}}", "emoji": true}, "value": "value-2"}], "action_id": "checkboxes-action"}, "label": {"type": "plain_text", "text": "What Other Changes To Be Made", "emoji": true}, "optional": false},
+    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Submit", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
+    {"type": "rich_text", "elements": [{"type": "rich_text_section", "elements": [{"type": "text", "text": "Reply to make specific changes"}]}]}
+  ]
   ```
 
-Example:
-  User prompt: "change the homepage hero button color to red"
+Blocks template (with screenshot):
+  ```json
+  [
+    {"type": "section", "text": {"type": "mrkdwn", "text": "{{mrkdwn_report}}"}},
+    {"type": "image", "image_url": "{{cdn_image_url}}", "alt_text": "{{alt_text}}"},
+    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "View Website", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
+    {"type": "context_actions", "elements": [{"type": "feedback_buttons", "action_id": "feedback", "positive_button": {"text": {"type": "plain_text", "text": "Good Response"}, "value": "positive"}, "negative_button": {"text": {"type": "plain_text", "text": "Bad Response"}, "value": "negative"}}, {"type": "icon_button", "action_id": "remove", "icon": "trash", "text": {"type": "plain_text", "text": "Remove"}}]},
+    {"type": "divider"},
+    {"type": "input", "element": {"type": "checkboxes", "options": [{"text": {"type": "plain_text", "text": "{{option_0}}", "emoji": true}, "value": "value-0"}, {"text": {"type": "plain_text", "text": "{{option_1}}", "emoji": true}, "value": "value-1"}, {"text": {"type": "plain_text", "text": "{{option_2}}", "emoji": true}, "value": "value-2"}], "action_id": "checkboxes-action"}, "label": {"type": "plain_text", "text": "What Other Changes To Be Made", "emoji": true}, "optional": false},
+    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Submit", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
+    {"type": "rich_text", "elements": [{"type": "rich_text_section", "elements": [{"type": "text", "text": "Reply to make specific changes"}]}]}
+  ]
   ```
-  mcp__slack-api__post_message(
-    channel="C0AL2JVC4FJ",
-    ts="1774321226.889049",
-    blocks=[{"type": "section", "text": {"type": "mrkdwn", "text": "<@U0AJST20W95> Done — hero buttons updated to red.\n\n• *Get Started* — border + text: #dc2626\n• *Chat to Sophiie* — bg: #dc2626, hover: #b91c1c"}}]
-  )
-  ```
+
+Checkbox options: Generate 2-4 relevant follow-up suggestions based on the completed task (e.g., related sections, adjacent improvements).
 </slack_response_directive>
 
 <screenshot_section_directive>
