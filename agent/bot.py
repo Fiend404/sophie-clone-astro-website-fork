@@ -84,6 +84,8 @@ def fetch_thread_context(bot_token, channel, thread_ts, exclude_ts=None):
             continue
         if user == BOT_USER_ID and text.startswith("askquestion_response:"):
             continue
+        if user == BOT_USER_ID and text.startswith("plan_response:"):
+            continue
 
         name = "bot" if user == BOT_USER_ID else f"<@{user}>"
         parts = [text] if text else []
