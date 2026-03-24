@@ -335,21 +335,29 @@ def send_result(
     channel: str,
     ts: str,
     report: str,
-    suggestions: list[str],
+    mode: str = "result",
+    suggestions: list[str] | None = None,
     image_url: str = "",
     image_alt: str = "",
+    show_website: bool = False,
+    show_input: bool = False,
 ):
-    """Post a final summary to a Slack thread with optional screenshot, suggested refinements, and a free-text input.
+    """Post a summary or proposed plan to a Slack thread.
 
-    Assembles the full blocks template internally — the caller only provides the dynamic content.
+    Two modes:
+    - "result": Final summary with optional suggestions, screenshot, website link, and free-text input.
+    - "plan": Proposed approach with Proceed / Request Changes actions for approval before execution.
 
     Args:
         channel: Slack channel ID
         ts: Thread timestamp to reply to
-        report: mrkdwn formatted summary (e.g. "<@U123> Done — changed X.\\n\\n• *Element* — change: value")
-        suggestions: List of 2-4 checkbox labels for suggested follow-up refinements
-        image_url: Optional CDN screenshot URL. Omit or pass empty string for no image.
-        image_alt: Optional alt text for the screenshot image.
+        report: mrkdwn formatted content (summary or plan description)
+        mode: "result" (default) or "plan"
+        suggestions: Optional list of 2-4 checkbox labels for suggested refinements (result mode)
+        image_url: Optional CDN screenshot URL
+        image_alt: Optional alt text for the screenshot image
+        show_website: Show "View Website" button (default False)
+        show_input: Show free-text input field (default False)
     """
     blocks: list[dict] = [
         {"type": "section", "text": {"type": "mrkdwn", "text": report}},
@@ -358,43 +366,70 @@ def send_result(
     if image_url:
         blocks.append({"type": "image", "image_url": image_url, "alt_text": image_alt or "Screenshot"})
 
-    blocks.append({
-        "type": "actions",
-        "elements": [{
-            "type": "button",
-            "text": {"type": "plain_text", "text": "View Website", "emoji": True},
-            "value": "click_me_123",
-            "action_id": "actionId-0",
-        }],
-    })
+    if mode == "plan":
+        # ── Plan mode: approve/revise actions ──
+        blocks.append({"type": "divider"})
+        blocks.append({
+            "type": "actions",
+            "elements": [
+                {
+                    "type": "button",
+                    "text": {"type": "plain_text", "text": "Proceed", "emoji": True},
+                    "value": "plan_proceed",
+                    "action_id": "plan_proceed",
+                    "style": "primary",
+                },
+                {
+                    "type": "button",
+                    "text": {"type": "plain_text", "text": "Request Changes", "emoji": True},
+                    "value": "plan_revise",
+                    "action_id": "plan_revise",
+                },
+            ],
+        })
+    else:
+        # ── Result mode: optional interactive elements ──
+        if show_website:
+            blocks.append({
+                "type": "actions",
+                "elements": [{
+                    "type": "button",
+                    "text": {"type": "plain_text", "text": "View Website", "emoji": True},
+                    "value": "view_website",
+                    "action_id": "view_website",
+                }],
+            })
 
-    checkbox_options = [
-        {"text": {"type": "plain_text", "text": label, "emoji": True}, "value": f"value-{i}"}
-        for i, label in enumerate(suggestions)
-    ]
-    blocks.append({
-        "type": "input",
-        "element": {"type": "checkboxes", "options": checkbox_options, "action_id": "checkboxes-action"},
-        "label": {"type": "plain_text", "text": "Suggested Refinements", "emoji": True},
-        "optional": False,
-    })
+        if suggestions:
+            checkbox_options = [
+                {"text": {"type": "plain_text", "text": label, "emoji": True}, "value": f"value-{i}"}
+                for i, label in enumerate(suggestions)
+            ]
+            blocks.append({
+                "type": "input",
+                "element": {"type": "checkboxes", "options": checkbox_options, "action_id": "checkboxes-action"},
+                "label": {"type": "plain_text", "text": "Suggested Refinements", "emoji": True},
+                "optional": False,
+            })
 
-    blocks.append({
-        "type": "input",
-        "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"},
-        "label": {"type": "plain_text", "text": "Or describe a specific change", "emoji": True},
-        "optional": False,
-    })
+        if show_input:
+            blocks.append({
+                "type": "input",
+                "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"},
+                "label": {"type": "plain_text", "text": "Or describe a specific change", "emoji": True},
+                "optional": False,
+            })
 
-    blocks.append({
-        "type": "actions",
-        "elements": [{
-            "type": "button",
-            "text": {"type": "plain_text", "text": "Submit", "emoji": True},
-            "value": "click_me_123",
-            "action_id": "actionId-1",
-        }],
-    })
+        if suggestions or show_input:
+            blocks.append({
+                "type": "actions",
+                "elements": [{
+                    "type": "button",
+                    "text": {"type": "plain_text", "text": "Proceed", "emoji": True},
+                    "value": "proceed",
+                    "action_id": "result_proceed",
+                }],
+            })
 
     resp = httpx.post(
         f"{SLACK_API}/chat.postMessage",
