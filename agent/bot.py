@@ -163,54 +163,41 @@ def create_app(bot_token: str) -> App:
     def handle_askq_multi_select(ack):
         ack()
 
-    @app.action("plan_proceed")
-    def handle_plan_proceed(ack, body, client):
-        ack()
+    def _handle_plan_action(body, client, action: str):
         channel = body["channel"]["id"]
         message = body["message"]
         thread_ts = message.get("thread_ts", message["ts"])
         user_id = body["user"]["id"]
 
-        # Edit plan message: remove divider + actions, show approval
+        # Edit plan message: remove divider + actions, show outcome
         updated_blocks = [b for b in message.get("blocks", []) if b["type"] not in ("divider", "actions")]
         updated_blocks.append({"type": "divider"})
-        updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": f":white_check_mark: <@{user_id}> approved this plan."}})
+        if action == "proceed":
+            updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": f":white_check_mark: <@{user_id}> approved this plan."}})
+        else:
+            updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": f":memo: <@{user_id}> requested changes."}})
         try:
-            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks, text="Plan approved")
+            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks, text=f"Plan {action}")
         except Exception:
             pass
 
-        active_threads[thread_ts] = True
-        client.chat_postMessage(channel=channel, thread_ts=thread_ts, text=":robot_face: Proceeding...")
-        threading.Thread(
-            target=handle_claude,
-            args=("User approved the plan. Proceed with execution.", channel, thread_ts, user_id, bot_token, True),
-            daemon=True,
-        ).start()
+        # Post marker for MCP tool to poll and delete
+        result = {"user": user_id, "action": action}
+        client.chat_postMessage(
+            channel=channel,
+            thread_ts=thread_ts,
+            text=f"plan_response:{json.dumps(result)}",
+        )
+
+    @app.action("plan_proceed")
+    def handle_plan_proceed(ack, body, client):
+        ack()
+        _handle_plan_action(body, client, "proceed")
 
     @app.action("plan_revise")
     def handle_plan_revise(ack, body, client):
         ack()
-        channel = body["channel"]["id"]
-        message = body["message"]
-        thread_ts = message.get("thread_ts", message["ts"])
-        user_id = body["user"]["id"]
-
-        # Edit plan message: remove divider + actions, show changes requested
-        updated_blocks = [b for b in message.get("blocks", []) if b["type"] not in ("divider", "actions")]
-        updated_blocks.append({"type": "divider"})
-        updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": f":memo: <@{user_id}> requested changes."}})
-        try:
-            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks, text="Changes requested")
-        except Exception:
-            pass
-
-        active_threads[thread_ts] = True
-        client.chat_postMessage(
-            channel=channel,
-            thread_ts=thread_ts,
-            text=f"<@{user_id}> Describe the changes you'd like and tag me to continue.",
-        )
+        _handle_plan_action(body, client, "revise")
 
     @app.action("view_website")
     def handle_view_website(ack):
