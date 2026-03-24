@@ -198,44 +198,14 @@ Workflow:
   2. Read the target file — update_plan task complete
   3. Make the edit — update_plan task complete
   4. Screenshot the changed section (screenshot_section_directive) — update_plan task complete
-  5. Reply in Slack thread with mrkdwn report + full-width image block — update_plan final task complete (plan auto-completes)
-
-Send Reply:
-  ```
-  mcp__slack-api__post_message(
-    channel="{{channel_id}}",
-    ts="{{thread_ts}}",
-    blocks=[
-      {"type": "section", "text": {"type": "mrkdwn", "text": "{{mrkdwn_report}}"}},
-      {"type": "image", "image_url": "{{cdn_image_url}}", "alt_text": "{{alt_text}}"}
-    ]
-  )
-  ```
-
-mrkdwn report format:
-  ```
-  <@{{user_id}}> Done — {{summary}}.
-
-  • *{{element}}* — {{change}}: {{value}}
-  ```
+  5. Reply in Slack thread using "with screenshot" blocks template from slack_response_directive — update_plan final task complete (plan auto-completes)
 
 Rules:
+  - Use the "with screenshot" blocks template from slack_response_directive
   - Hex color values plain text (no backticks) for Slack color swatches
   - Code-format non-color values with `value`
   - Bold element names with *name*
   - Image block is full-width (type: image), not an accessory
   - Always thread reply (include thread_ts)
-
-Example:
-  User prompt: "change the homepage hero button color to red"
-  ```
-  mcp__slack-api__post_message(
-    channel="C0AL2JVC4FJ",
-    ts="1774321226.889049",
-    blocks=[
-      {"type": "section", "text": {"type": "mrkdwn", "text": "<@U0AJST20W95> Done — hero buttons updated to red.\n\n• *Get Started* — border + text: #dc2626\n• *Chat to Sophiie* — bg: #dc2626, hover: #b91c1c"}},
-      {"type": "image", "image_url": "https://sophiie-screenshots.b-cdn.net/hero-buttons.png", "alt_text": "Hero section with red buttons"}
-    ]
-  )
-  ```
+  - Checkbox options should suggest related visual improvements for the same page/section
 </website_edit_directive>
