@@ -62,6 +62,37 @@ def run_claude(prompt, env, continue_conv=False):
             pass
 
 
+BOT_USER_ID = "U0AJSTMV615"
+
+
+def fetch_thread_context(bot_token, channel, thread_ts, exclude_ts=None):
+    """Fetch thread messages and format as context block."""
+    from slack_sdk import WebClient
+    client = WebClient(token=bot_token)
+    resp = client.conversations_replies(channel=channel, ts=thread_ts)
+    messages = resp.get("messages", [])
+
+    lines = []
+    for msg in messages:
+        # Skip the current mention message
+        if exclude_ts and msg["ts"] == exclude_ts:
+            continue
+        # Skip bot transient messages
+        user = msg.get("user", "")
+        text = msg.get("text", "")
+        if user == BOT_USER_ID and text.startswith(":robot_face:"):
+            continue
+        if user == BOT_USER_ID and text.startswith("askquestion_response:"):
+            continue
+
+        name = "bot" if user == BOT_USER_ID else f"<@{user}>"
+        lines.append(f"[{name}] {text}")
+
+    if not lines:
+        return ""
+    return "<thread_context>\n" + "\n\n".join(lines) + "\n</thread_context>"
+
+
 def post_reply(bot_token, channel, thread_ts, text):
     from slack_sdk import WebClient
     client = WebClient(token=bot_token)
