@@ -6,6 +6,7 @@ import signal
 import subprocess
 import tempfile
 import threading
+import time
 from urllib.request import Request, urlopen
 
 from slack_bolt import App
@@ -15,6 +16,9 @@ BOT_CHANNEL = "C0AL2JVC4FJ"  # #new-channel
 CLAUDE_CWD = "/Users/jasper/Desktop/sophie/webflow-migration/website"
 CLAUDE_TIMEOUT = 300  # 5 minutes
 DEBUG_MODE = False
+
+SESSIONS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sessions")
+os.makedirs(SESSIONS_DIR, exist_ok=True)
 
 # Track active threads: {thread_ts: True} — first message uses -p, replies use -c
 active_threads = {}
@@ -36,10 +40,12 @@ def slack_env(bot_token, channel, thread_ts):
     env["SLACK_BOT_TOKEN"] = bot_token
     env["SLACK_CHANNEL"] = channel
     env["SLACK_THREAD_TS"] = thread_ts
+    env["SESSION_LOG_FILE"] = f"/tmp/mcp_session_{thread_ts}.jsonl"
     return env
 
 
 def run_claude(prompt, env, continue_conv=False, thread_ts=None):
+    """Run claude CLI. Returns (stdout, exit_code, timed_out)."""
     cmd = ["claude", "--dangerously-skip-permissions", "--print"]
     if continue_conv:
         cmd.append("-c")
@@ -57,10 +63,10 @@ def run_claude(prompt, env, continue_conv=False, thread_ts=None):
         active_procs[thread_ts] = proc
     try:
         stdout, _ = proc.communicate(timeout=CLAUDE_TIMEOUT)
-        return stdout.strip()
+        return stdout.strip(), proc.returncode, False
     except subprocess.TimeoutExpired:
         os.killpg(os.getpgid(proc.pid), signal.SIGTERM)
-        return None
+        return None, None, True
     finally:
         active_procs.pop(thread_ts, None)
         try:
@@ -136,7 +142,106 @@ def post_reply(bot_token, channel, thread_ts, text):
     client.chat_postMessage(channel=channel, thread_ts=thread_ts, text=text)
 
 
-def handle_claude(prompt, channel, thread_ts, user_id, bot_token, continue_conv=False):
+# --- Session tracking ---
+
+
+def _read_mcp_log(log_file):
+    """Read JSONL tool log, return list of dicts."""
+    entries = []
+    try:
+        with open(log_file) as f:
+            for line in f:
+                line = line.strip()
+                if line:
+                    entries.append(json.loads(line))
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
+    return entries
+
+
+def _build_session(
+    thread_ts, channel, user_id, prompt_raw, prompt_full,
+    images, is_continue, is_in_thread,
+    start_ts, end_ts, timed_out,
+    stdout, exit_code, killed_by_user,
+    mcp_tools,
+):
+    """Build session JSON dict."""
+    duration_s = round(end_ts - start_ts, 3)
+
+    if killed_by_user:
+        status = "killed"
+    elif timed_out:
+        status = "timeout"
+    elif exit_code is not None and exit_code != 0:
+        status = "error"
+    else:
+        status = "success"
+
+    stdout_str = stdout or ""
+    truncated = len(stdout_str) > 10000
+    stdout_stored = stdout_str[:10000] if truncated else stdout_str
+
+    tools_called = list(dict.fromkeys(t["tool"] for t in mcp_tools))
+    plan_creates = sum(1 for t in mcp_tools if t["tool"] == "create_plan")
+    plan_updates = sum(1 for t in mcp_tools if t["tool"] == "update_plan")
+    plan_completes = sum(
+        1 for t in mcp_tools
+        if t["tool"] == "update_plan" and t.get("params", {}).get("status") == "complete"
+    )
+
+    return {
+        "session_id": f"{int(start_ts)}_{thread_ts}",
+        "input": {
+            "user_id": user_id,
+            "channel": channel,
+            "thread_ts": thread_ts,
+            "prompt_raw": prompt_raw,
+            "prompt_full": prompt_full,
+            "images": images,
+            "is_continue": is_continue,
+            "is_in_thread": is_in_thread,
+        },
+        "timing": {
+            "start_ts": start_ts,
+            "end_ts": end_ts,
+            "duration_s": duration_s,
+            "timed_out": timed_out,
+        },
+        "output": {
+            "exit_code": exit_code,
+            "stdout": stdout_stored,
+            "stdout_length": len(stdout_str),
+            "truncated": truncated,
+        },
+        "mcp_tools": mcp_tools,
+        "outcome": {
+            "status": status,
+            "killed_by_user": killed_by_user,
+            "plan_creates": plan_creates,
+            "plan_updates": plan_updates,
+            "plan_completes": plan_completes,
+            "tools_called": tools_called,
+        },
+    }
+
+
+def _save_session(session):
+    """Write session JSON to sessions/ directory."""
+    try:
+        filename = f"{session['session_id']}.json"
+        path = os.path.join(SESSIONS_DIR, filename)
+        with open(path, "w") as f:
+            json.dump(session, f, indent=2)
+    except Exception:
+        pass
+
+
+def handle_claude(prompt, channel, thread_ts, user_id, bot_token,
+                  continue_conv=False, images=None, is_in_thread=False):
+    if images is None:
+        images = []
+
     if DEBUG_MODE:
         payload = {
             "channel": channel,
@@ -151,17 +256,38 @@ def handle_claude(prompt, channel, thread_ts, user_id, bot_token, continue_conv=
     ctx = SLACK_CONTEXT.format(bot_token=bot_token, channel=channel, thread_ts=thread_ts, user_id=user_id)
     full_prompt = f"{ctx}\n\n{prompt}"
     env = slack_env(bot_token, channel, thread_ts)
-    output = run_claude(full_prompt, env, continue_conv=continue_conv, thread_ts=thread_ts)
+    log_file = env["SESSION_LOG_FILE"]
 
-    # Suppress response if user killed the agent
-    if thread_ts in killed_threads:
+    start_ts = time.time()
+    stdout, exit_code, timed_out = run_claude(full_prompt, env, continue_conv=continue_conv, thread_ts=thread_ts)
+    end_ts = time.time()
+
+    killed = thread_ts in killed_threads
+
+    mcp_tools = _read_mcp_log(log_file)
+    try:
+        os.unlink(log_file)
+    except OSError:
+        pass
+
+    session = _build_session(
+        thread_ts=thread_ts, channel=channel, user_id=user_id,
+        prompt_raw=prompt, prompt_full=full_prompt,
+        images=images, is_continue=continue_conv, is_in_thread=is_in_thread,
+        start_ts=start_ts, end_ts=end_ts, timed_out=timed_out,
+        stdout=stdout, exit_code=exit_code, killed_by_user=killed,
+        mcp_tools=mcp_tools,
+    )
+    _save_session(session)
+
+    if killed:
         killed_threads.discard(thread_ts)
         return
 
-    if output is None:
+    if timed_out:
         post_reply(bot_token, channel, thread_ts, ":warning: Claude timed out after 5 minutes.")
-    elif output:
-        post_reply(bot_token, channel, thread_ts, output)
+    elif stdout:
+        post_reply(bot_token, channel, thread_ts, stdout)
     else:
         post_reply(bot_token, channel, thread_ts, ":white_check_mark: Done.")
 
@@ -402,6 +528,7 @@ def create_app(bot_token: str) -> App:
                 text = f"{thread_ctx}\n\n{text}"
 
         # Download any attached images and append paths to prompt
+        image_paths = []
         for f in event.get("files", []):
             if not f.get("mimetype", "").startswith("image/"):
                 continue
@@ -417,6 +544,7 @@ def create_app(bot_token: str) -> App:
                 with open(path, "wb") as out:
                     out.write(img_bytes)
                 text += f"\n\n{path}"
+                image_paths.append(path)
             except Exception:
                 pass
 
@@ -444,6 +572,7 @@ def create_app(bot_token: str) -> App:
         threading.Thread(
             target=handle_claude,
             args=(text, channel, thread_ts, user_id, bot_token, is_continue),
+            kwargs={"images": image_paths, "is_in_thread": is_in_thread},
             daemon=True,
         ).start()
 
