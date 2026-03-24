@@ -9,8 +9,8 @@ Template:
 ```
 <@{{user_id}}> Done — {{summary of change}}.
 
-• *{{element_1}}* — {{specific change}}: `{{value}}`
-• *{{element_2}}* — {{specific change}}: `{{value}}`
+• *{{element_1}}* — {{specific change}}: {{hex_value}}
+• *{{element_2}}* — {{specific change}}: {{hex_value}}
 ```
 
 Rules:
