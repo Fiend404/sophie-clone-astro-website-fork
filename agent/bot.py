@@ -163,6 +163,26 @@ def create_app(bot_token: str) -> App:
     def handle_askq_multi_select(ack):
         ack()
 
+    @app.action("plan_proceed")
+    def handle_plan_proceed(ack):
+        ack()
+
+    @app.action("plan_revise")
+    def handle_plan_revise(ack):
+        ack()
+
+    @app.action("view_website")
+    def handle_view_website(ack):
+        ack()
+
+    @app.action("result_proceed")
+    def handle_result_proceed(ack):
+        ack()
+
+    @app.action("checkboxes-action")
+    def handle_checkboxes(ack):
+        ack()
+
     @app.event("message")
     def handle_message(event):
         pass
