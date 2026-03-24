@@ -151,7 +151,12 @@ def handle_claude(prompt, channel, thread_ts, user_id, bot_token, continue_conv=
     ctx = SLACK_CONTEXT.format(bot_token=bot_token, channel=channel, thread_ts=thread_ts, user_id=user_id)
     full_prompt = f"{ctx}\n\n{prompt}"
     env = slack_env(bot_token, channel, thread_ts)
-    output = run_claude(full_prompt, env, continue_conv=continue_conv)
+    output = run_claude(full_prompt, env, continue_conv=continue_conv, thread_ts=thread_ts)
+
+    # Suppress response if user killed the agent
+    if thread_ts in killed_threads:
+        killed_threads.discard(thread_ts)
+        return
 
     if output is None:
         post_reply(bot_token, channel, thread_ts, ":warning: Claude timed out after 5 minutes.")
