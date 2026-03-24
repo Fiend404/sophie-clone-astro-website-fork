@@ -84,31 +84,17 @@ def handle_claude(prompt, channel, thread_ts, user_id, bot_token, continue_conv=
 def create_app(bot_token: str) -> App:
     app = App(token=bot_token)
 
-    @app.action("single_choice_action")
-    def handle_single_choice(ack):
-        ack()
-
-    @app.action("multi_choice_action")
-    def handle_multi_choice(ack):
+    @app.action("askq_single")
+    def handle_askq_single_select(ack):
         ack()
 
     @app.action("askq_multi")
-    def handle_askq_multi(ack):
+    def handle_askq_multi_select(ack):
         ack()
 
     @app.event("message")
     def handle_message(event):
         pass
-
-    @app.action("submit_single_choice")
-    def handle_submit_single(ack, body, client):
-        ack()
-        _handle_askq(body, client)
-
-    @app.action("submit_multi_choice")
-    def handle_submit_multi(ack, body, client):
-        ack()
-        _handle_askq(body, client)
 
     def _handle_askq(body, client):
         channel = body["channel"]["id"]
