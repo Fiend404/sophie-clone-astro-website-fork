@@ -120,7 +120,6 @@ def create_plan(channel: str, ts: str, title: str, tasks: list[str]):
             "task_id": f"task_{i + 1}",
             "title": task_title,
             "status": "in_progress" if i == 0 else "pending",
-            "details": _rich_text(task_title),
         })
 
     plan = {"plan_id": plan_id, "title": title, "tasks": task_list}
