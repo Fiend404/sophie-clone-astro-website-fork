@@ -200,6 +200,7 @@ Workflow (clear request — execute immediately):
   3. Make the edit — update_plan task complete
   4. Screenshot the changed section (screenshot_section_directive) — update_plan task complete
   5. Post result via mcp__slack-api__send_result — update_plan final task complete (plan auto-completes)
+  6. Git backup: stage changed files and commit with message "slack-bot: auto-commit"
 
 Workflow (ambiguous/large request — propose first):
   1. Investigate the issue
