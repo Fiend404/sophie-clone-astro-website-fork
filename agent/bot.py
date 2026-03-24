@@ -20,8 +20,6 @@ bot_token: {bot_token}
 channel: {channel}
 thread_ts: {thread_ts}
 user: <@{user_id}>
-reply: curl -s -X POST https://slack.com/api/chat.postMessage -H "Authorization: Bearer {bot_token}" -H "Content-Type: application/json; charset=utf-8" -d '{{"channel":"{channel}","thread_ts":"{thread_ts}","text":"your message"}}'
-scope: Edit only src/pages/ and src/data/. Run npx astro build after edits.
 </slack_context>"""
 
 
