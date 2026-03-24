@@ -486,56 +486,7 @@ def send_result(
             json={"channel": channel, "thread_ts": ts, "blocks": blocks},
         )
         data = resp.json()
-
-        if mode != "plan" or not data.get("ok"):
-            return TextContent(type="text", text=json.dumps(data, indent=2))
-
-        # ── Plan mode: poll for plan_response: marker from bot ──
-        plan_ts = data["ts"]
-        deadline = time.time() + 120
-        poll_interval = 3
-        while time.time() < deadline:
-            time.sleep(poll_interval)
-            replies_resp = httpx.get(
-                f"{SLACK_API}/conversations.replies",
-                headers=_headers(),
-                params={"channel": channel, "ts": ts, "oldest": plan_ts},
-            )
-            replies = replies_resp.json()
-            if not replies.get("ok"):
-                continue
-
-            for msg in replies.get("messages", []):
-                if float(msg["ts"]) <= float(plan_ts):
-                    continue
-                text = msg.get("text", "")
-                marker = "plan_response:"
-                idx = text.find(marker)
-                if idx != -1:
-                    json_str = text[idx + len(marker):]
-                    try:
-                        result = json.loads(json_str)
-                        # Delete the marker message
-                        try:
-                            httpx.post(
-                                f"{SLACK_API}/chat.delete",
-                                headers=_headers(),
-                                json={"channel": channel, "ts": msg["ts"]},
-                            )
-                        except Exception:
-                            pass
-                        response = {
-                            "ok": True,
-                            "action": result.get("action"),
-                            "user": result.get("user"),
-                        }
-                        if result.get("text"):
-                            response["text"] = result["text"]
-                        return TextContent(type="text", text=json.dumps(response))
-                    except json.JSONDecodeError:
-                        continue
-
-        return TextContent(type="text", text=json.dumps({"ok": False, "error": "timeout"}))
+        return TextContent(type="text", text=json.dumps(data, indent=2))
     except Exception:
         _ok = False
         raise
