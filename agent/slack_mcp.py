@@ -98,8 +98,25 @@ def _rich_text(text: str) -> dict:
     }
 
 
+def _current_step(tasks: list[dict]) -> int:
+    """Return 1-based index of the current in-progress task, or total if all complete."""
+    for i, t in enumerate(tasks):
+        if t["status"] == "in_progress":
+            return i + 1
+    if all(t["status"] == "complete" for t in tasks):
+        return len(tasks)
+    return 1
+
+
+def _titled(plan: dict) -> str:
+    """Build title with progress counter: 'My Plan — 2/5'."""
+    step = _current_step(plan["tasks"])
+    total = len(plan["tasks"])
+    return f"{plan['title']} — {step}/{total}"
+
+
 def _build_plan_blocks(plan: dict) -> list[dict]:
-    block = {"type": "plan", "plan_id": plan["plan_id"], "title": plan["title"], "tasks": plan["tasks"]}
+    block = {"type": "plan", "plan_id": plan["plan_id"], "title": _titled(plan), "tasks": plan["tasks"]}
     if all(t["status"] == "complete" for t in plan["tasks"]):
         block["status"] = "complete"
     return [block]
