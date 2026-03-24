@@ -383,7 +383,7 @@ def create_app(bot_token: str) -> App:
             updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": "\n".join(summary_parts)}})
 
         try:
-            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks)
+            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks, text="Result with selections")
         except Exception:
             pass
 
