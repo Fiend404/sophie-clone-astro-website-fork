@@ -274,6 +274,34 @@ def create_app(bot_token: str) -> App:
         result = {"user": user_id, "action": "revise", "text": revision_text}
         client.chat_postMessage(channel=channel, thread_ts=thread_ts, text=f"plan_response:{json.dumps(result)}")
 
+    @app.action("stop_agent")
+    def handle_stop_agent(ack, body, client):
+        ack()
+        channel = body["channel"]["id"]
+        message = body["message"]
+        thread_ts = message.get("thread_ts", message["ts"])
+        user_id = body["user"]["id"]
+
+        # Kill the Claude process for this thread
+        proc = active_procs.pop(thread_ts, None)
+        if proc:
+            killed_threads.add(thread_ts)
+            try:
+                os.killpg(os.getpgid(proc.pid), signal.SIGTERM)
+            except ProcessLookupError:
+                pass
+
+        # Edit the status message to show stopped
+        try:
+            client.chat_update(
+                channel=channel,
+                ts=message["ts"],
+                blocks=[{"type": "section", "text": {"type": "mrkdwn", "text": f":octagonal_sign: Stopped by <@{user_id}>"}}],
+                text=f"Stopped by <@{user_id}>",
+            )
+        except Exception:
+            pass
+
     @app.action("view_website")
     def handle_view_website(ack):
         ack()
