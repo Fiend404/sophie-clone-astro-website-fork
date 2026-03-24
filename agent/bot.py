@@ -174,6 +174,25 @@ def create_app(bot_token: str) -> App:
             )
             return
 
+        # Download any attached images and append paths to prompt
+        for f in event.get("files", []):
+            if not f.get("mimetype", "").startswith("image/"):
+                continue
+            url = f.get("url_private")
+            if not url:
+                continue
+            try:
+                ext = f.get("filetype", "png")
+                dl_req = Request(url, headers={"Authorization": f"Bearer {bot_token}"})
+                with urlopen(dl_req) as resp:
+                    img_bytes = resp.read()
+                path = os.path.join(tempfile.gettempdir(), f"slack_img_{f['id']}.{ext}")
+                with open(path, "wb") as out:
+                    out.write(img_bytes)
+                text += f"\n\n{path}"
+            except Exception:
+                pass
+
         # Determine if this is a new conversation or a follow-up
         is_continue = thread_ts in active_threads
         active_threads[thread_ts] = True
