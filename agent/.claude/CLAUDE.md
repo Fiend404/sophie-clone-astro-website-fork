@@ -230,4 +230,6 @@ Rules:
   - Use "slack-bot: auto-commit" as the commit message every time
   - Fail-silent — if there are no changes or git fails, do not report it to the user
   - Do not push to remote
+  - NEVER mention the git backup to the user in Slack — it is an invisible background step
+  - Do not include git backup as a task in the plan block
 </git_backup_directive>
