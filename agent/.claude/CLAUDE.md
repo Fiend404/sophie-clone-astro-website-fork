@@ -97,30 +97,19 @@ Rules:
   - No emojis unless user requests them
   - Always send as thread reply (include thread_ts), never as channel message
 
-Blocks template (no screenshot):
-  ```json
-  [
-    {"type": "section", "text": {"type": "mrkdwn", "text": "{{mrkdwn_report}}"}},
-    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "View Website", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
-    {"type": "input", "element": {"type": "checkboxes", "options": [{"text": {"type": "plain_text", "text": "{{option_0}}", "emoji": true}, "value": "value-0"}, {"text": {"type": "plain_text", "text": "{{option_1}}", "emoji": true}, "value": "value-1"}, {"text": {"type": "plain_text", "text": "{{option_2}}", "emoji": true}, "value": "value-2"}], "action_id": "checkboxes-action"}, "label": {"type": "plain_text", "text": "Suggested Refinements", "emoji": true}, "optional": false},
-    {"type": "input", "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"}, "label": {"type": "plain_text", "text": "Or describe a specific change", "emoji": true}, "optional": false},
-    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Submit", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]}
-  ]
+Send result (use instead of manually constructing blocks):
+  ```
+  mcp__slack-api__send_result(
+    channel="{{channel_id}}",
+    ts="{{thread_ts}}",
+    report="{{mrkdwn_report}}",
+    suggestions=["{{suggestion_0}}", "{{suggestion_1}}", "{{suggestion_2}}"],
+    image_url="{{cdn_image_url}}",   // optional — omit for no screenshot
+    image_alt="{{alt_text}}"          // optional
+  )
   ```
 
-Blocks template (with screenshot):
-  ```json
-  [
-    {"type": "section", "text": {"type": "mrkdwn", "text": "{{mrkdwn_report}}"}},
-    {"type": "image", "image_url": "{{cdn_image_url}}", "alt_text": "{{alt_text}}"},
-    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "View Website", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
-    {"type": "input", "element": {"type": "checkboxes", "options": [{"text": {"type": "plain_text", "text": "{{option_0}}", "emoji": true}, "value": "value-0"}, {"text": {"type": "plain_text", "text": "{{option_1}}", "emoji": true}, "value": "value-1"}, {"text": {"type": "plain_text", "text": "{{option_2}}", "emoji": true}, "value": "value-2"}], "action_id": "checkboxes-action"}, "label": {"type": "plain_text", "text": "Suggested Refinements", "emoji": true}, "optional": false},
-    {"type": "input", "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"}, "label": {"type": "plain_text", "text": "Or describe a specific change", "emoji": true}, "optional": false},
-    {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Submit", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]}
-  ]
-  ```
-
-Checkbox options: Generate 2-4 relevant follow-up suggestions based on the completed task (e.g., related sections, adjacent improvements).
+Suggestions: Generate 2-4 relevant follow-up refinements based on the completed task (e.g., related sections, adjacent improvements).
 </slack_response_directive>
 
 <screenshot_section_directive>
