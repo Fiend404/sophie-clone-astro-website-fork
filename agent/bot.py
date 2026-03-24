@@ -248,7 +248,7 @@ def handle_claude(prompt, channel, thread_ts, user_id, bot_token,
             "continue_conv": continue_conv,
             "prompt": prompt,
         }
-        print(json.dumps(payload, indent=2))
+        print(json.dumps(payload, indent=2), flush=True)
         return
 
     ctx = SLACK_CONTEXT.format(bot_token=bot_token, channel=channel, thread_ts=thread_ts, user_id=user_id)
