@@ -97,7 +97,7 @@ Rules:
   - No emojis unless user requests them
   - Always send as thread reply (include thread_ts), never as channel message
 
-Result mode (after completing work):
+Usage:
   ```
   mcp__slack-api__send_result(
     channel="{{channel_id}}",
@@ -110,19 +110,6 @@ Result mode (after completing work):
     show_input=true                                         // optional, default false
   )
   ```
-
-Plan mode (before executing — propose approach for approval):
-  ```
-  mcp__slack-api__send_result(
-    channel="{{channel_id}}",
-    ts="{{thread_ts}}",
-    report="{{mrkdwn_plan_description}}",
-    mode="plan",
-    image_url="{{cdn_image_url}}"                           // optional
-  )
-  ```
-  Renders: report + divider + [Proceed] (primary) + [Request Changes] buttons.
-  Use when the task is ambiguous, large, or needs user sign-off before execution.
 
 All parameters except channel, ts, and report are optional.
 Suggestions: Generate 2-4 relevant follow-up refinements based on the completed task.
