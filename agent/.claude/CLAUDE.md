@@ -132,17 +132,11 @@ Placeholders:
 Trigger: user requests a visual or content change to a website page
 
 Workflow:
-  1. Send slack_ack_directive confirmation
-  2. Read the target file in src/pages/
-  3. Make the edit
-  4. Screenshot the changed section (screenshot_section_directive)
-  5. Reply in Slack thread with mrkdwn report + full-width image block (website_edit_directive)
-
-MCP Usage:
-  Use mcp__slack-api__post_message for steps 1 and 5:
-    channel: {{channel_id}}
-    ts: {{thread_ts}}
-    blocks: [{{blocks}}]
+  1. Create plan via slack_ack_directive (mcp__slack-api__create_plan)
+  2. Read the target file — update_plan task complete
+  3. Make the edit — update_plan task complete
+  4. Screenshot the changed section (screenshot_section_directive) — update_plan task complete
+  5. Reply in Slack thread with mrkdwn report + full-width image block — update_plan final task complete (plan auto-completes)
 
 Send Reply:
   ```
