@@ -18,6 +18,10 @@ DEBUG_MODE = False
 
 # Track active threads: {thread_ts: True} — first message uses -p, replies use -c
 active_threads = {}
+# Track running Claude processes: {thread_ts: subprocess.Popen}
+active_procs = {}
+# Threads killed by user — suppress post-kill responses
+killed_threads = set()
 
 SLACK_CONTEXT = """<slack_context>
 bot_token: {bot_token}
