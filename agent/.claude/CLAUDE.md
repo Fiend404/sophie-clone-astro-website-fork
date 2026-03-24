@@ -42,20 +42,22 @@ Rules:
   - Always send as thread reply (include thread_ts), never as channel message
 
 Send Reply:
-  ```bash
-  curl -s -X POST https://slack.com/api/chat.postMessage \
-    -H "Authorization: Bearer {{bot_token}}" \
-    -H "Content-Type: application/json; charset=utf-8" \
-    -d '{"channel":"{{channel_id}}","thread_ts":"{{thread_ts}}","text":"<@{{user_id}}> Done — {{summary}}.\n\n• *{{element}}* — {{change}}: {{hex_value}}"}'
+  ```
+  mcp__slack-api__post_message(
+    channel="{{channel_id}}",
+    ts="{{thread_ts}}",
+    blocks=[{"type": "section", "text": {"type": "mrkdwn", "text": "<@{{user_id}}> Done — {{summary}}.\n\n• *{{element}}* — {{change}}: {{hex_value}}"}}]
+  )
   ```
 
 Example:
   User prompt: "change the homepage hero button color to red"
-  ```bash
-  curl -s -X POST https://slack.com/api/chat.postMessage \
-    -H "Authorization: Bearer $SLACK_BOT_TOKEN" \
-    -H "Content-Type: application/json; charset=utf-8" \
-    -d '{"channel":"C0AL2JVC4FJ","thread_ts":"1774321226.889049","text":"<@U0AJST20W95> Done — hero buttons updated to red.\n\n• *Get Started* — border + text: #dc2626\n• *Chat to Sophiie* — bg: #dc2626, hover: #b91c1c"}'
+  ```
+  mcp__slack-api__post_message(
+    channel="C0AL2JVC4FJ",
+    ts="1774321226.889049",
+    blocks=[{"type": "section", "text": {"type": "mrkdwn", "text": "<@U0AJST20W95> Done — hero buttons updated to red.\n\n• *Get Started* — border + text: #dc2626\n• *Chat to Sophiie* — bg: #dc2626, hover: #b91c1c"}}]
+  )
   ```
 </slack_response_directive>
 
