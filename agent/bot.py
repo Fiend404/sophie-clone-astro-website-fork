@@ -86,7 +86,21 @@ def fetch_thread_context(bot_token, channel, thread_ts, exclude_ts=None):
             continue
 
         name = "bot" if user == BOT_USER_ID else f"<@{user}>"
-        lines.append(f"[{name}] {text}")
+        parts = [text] if text else []
+
+        # Include file attachments (images, docs, etc.)
+        for f in msg.get("files", []):
+            mime = f.get("mimetype", "")
+            fname = f.get("name", "unknown")
+            url = f.get("url_private", "")
+            if mime.startswith("image/"):
+                parts.append(f"[image: {fname}] {url}")
+            elif url:
+                parts.append(f"[file: {fname}] {url}")
+
+        if not parts:
+            continue
+        lines.append(f"[{name}] {' '.join(parts)}")
 
     if not lines:
         return ""
