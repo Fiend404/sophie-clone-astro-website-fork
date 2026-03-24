@@ -36,6 +36,6 @@ Example:
   curl -s -X POST https://slack.com/api/chat.postMessage \
     -H "Authorization: Bearer $SLACK_BOT_TOKEN" \
     -H "Content-Type: application/json; charset=utf-8" \
-    -d '{"channel":"C0AL2JVC4FJ","thread_ts":"1774321226.889049","text":"<@U0AJST20W95> Done — hero buttons updated to red.\n\n• *Get Started* — border + text: `#dc2626`\n• *Chat to Sophiie* — bg: `#dc2626`, hover: `#b91c1c`"}'
+    -d '{"channel":"C0AL2JVC4FJ","thread_ts":"1774321226.889049","text":"<@U0AJST20W95> Done — hero buttons updated to red.\n\n• *Get Started* — border + text: #dc2626\n• *Chat to Sophiie* — bg: #dc2626, hover: #b91c1c"}'
   ```
 </slack_response_directive>
