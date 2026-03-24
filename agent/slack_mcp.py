@@ -145,7 +145,7 @@ def create_plan(channel: str, ts: str, title: str, tasks: list[str]):
 
 
 @mcp.tool()
-def update_plan(channel: str, plan_ts: str, task_id: str, status: str, output: str = ""):
+def update_plan(channel: str, plan_ts: str, task_id: str, status: str, output: str = "", title: str = ""):
     """Update a task in a plan block. Auto-advances next task to in_progress when completing.
 
     Args:
@@ -154,6 +154,7 @@ def update_plan(channel: str, plan_ts: str, task_id: str, status: str, output: s
         task_id: Task ID to update (e.g. task_1)
         status: New status (complete or in_progress)
         output: Output text describing what was done
+        title: Optional new plan title (updates the plan heading)
     """
     plan = _plans.get(plan_ts)
     if not plan:
