@@ -97,19 +97,35 @@ Rules:
   - No emojis unless user requests them
   - Always send as thread reply (include thread_ts), never as channel message
 
-Send result (use instead of manually constructing blocks):
+Result mode (after completing work):
   ```
   mcp__slack-api__send_result(
     channel="{{channel_id}}",
     ts="{{thread_ts}}",
     report="{{mrkdwn_report}}",
-    suggestions=["{{suggestion_0}}", "{{suggestion_1}}", "{{suggestion_2}}"],
-    image_url="{{cdn_image_url}}",   // optional — omit for no screenshot
-    image_alt="{{alt_text}}"          // optional
+    suggestions=["{{suggestion_0}}", "{{suggestion_1}}"],  // optional
+    image_url="{{cdn_image_url}}",                          // optional
+    image_alt="{{alt_text}}",                               // optional
+    show_website=true,                                      // optional, default false
+    show_input=true                                         // optional, default false
   )
   ```
 
-Suggestions: Generate 2-4 relevant follow-up refinements based on the completed task (e.g., related sections, adjacent improvements).
+Plan mode (before executing — propose approach for approval):
+  ```
+  mcp__slack-api__send_result(
+    channel="{{channel_id}}",
+    ts="{{thread_ts}}",
+    report="{{mrkdwn_plan_description}}",
+    mode="plan",
+    image_url="{{cdn_image_url}}"                           // optional
+  )
+  ```
+  Renders: report + divider + [Proceed] (primary) + [Request Changes] buttons.
+  Use when the task is ambiguous, large, or needs user sign-off before execution.
+
+All parameters except channel, ts, and report are optional.
+Suggestions: Generate 2-4 relevant follow-up refinements based on the completed task.
 </slack_response_directive>
 
 <screenshot_section_directive>
