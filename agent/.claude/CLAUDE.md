@@ -103,7 +103,7 @@ Blocks template (no screenshot):
     {"type": "section", "text": {"type": "mrkdwn", "text": "{{mrkdwn_report}}"}},
     {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "View Website", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
     {"type": "input", "element": {"type": "checkboxes", "options": [{"text": {"type": "plain_text", "text": "{{option_0}}", "emoji": true}, "value": "value-0"}, {"text": {"type": "plain_text", "text": "{{option_1}}", "emoji": true}, "value": "value-1"}, {"text": {"type": "plain_text", "text": "{{option_2}}", "emoji": true}, "value": "value-2"}], "action_id": "checkboxes-action"}, "label": {"type": "plain_text", "text": "Suggested Refinements", "emoji": true}, "optional": false},
-    {"type": "input", "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"}, "label": {"type": "plain_text", "text": "Label", "emoji": true}, "optional": false},
+    {"type": "input", "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"}, "label": {"type": "plain_text", "text": "Or describe a specific change", "emoji": true}, "optional": false},
     {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Submit", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]}
   ]
   ```
@@ -115,7 +115,7 @@ Blocks template (with screenshot):
     {"type": "image", "image_url": "{{cdn_image_url}}", "alt_text": "{{alt_text}}"},
     {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "View Website", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]},
     {"type": "input", "element": {"type": "checkboxes", "options": [{"text": {"type": "plain_text", "text": "{{option_0}}", "emoji": true}, "value": "value-0"}, {"text": {"type": "plain_text", "text": "{{option_1}}", "emoji": true}, "value": "value-1"}, {"text": {"type": "plain_text", "text": "{{option_2}}", "emoji": true}, "value": "value-2"}], "action_id": "checkboxes-action"}, "label": {"type": "plain_text", "text": "Suggested Refinements", "emoji": true}, "optional": false},
-    {"type": "input", "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"}, "label": {"type": "plain_text", "text": "Label", "emoji": true}, "optional": false},
+    {"type": "input", "element": {"type": "plain_text_input", "action_id": "plain_text_input-action"}, "label": {"type": "plain_text", "text": "Or describe a specific change", "emoji": true}, "optional": false},
     {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Submit", "emoji": true}, "value": "click_me_123", "action_id": "actionId-0"}]}
   ]
   ```
