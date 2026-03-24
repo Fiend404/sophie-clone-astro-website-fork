@@ -84,15 +84,25 @@ def handle_claude(prompt, channel, thread_ts, user_id, bot_token, continue_conv=
 def create_app(bot_token: str) -> App:
     app = App(token=bot_token)
 
-    @app.action("askq_submit")
-    def handle_askq_submit(ack, body, client):
-        """Handle askquestion Submit button clicks.
-
-        Extracts radio/checkbox selections from state.values and posts
-        a structured reply so the MCP tool can pick it up via polling.
-        """
+    @app.action("single_choice_action")
+    def handle_single_choice(ack):
         ack()
 
+    @app.action("multi_choice_action")
+    def handle_multi_choice(ack):
+        ack()
+
+    @app.action("submit_single_choice")
+    def handle_submit_single(ack, body, client):
+        ack()
+        _handle_askq(body, client)
+
+    @app.action("submit_multi_choice")
+    def handle_submit_multi(ack, body, client):
+        ack()
+        _handle_askq(body, client)
+
+    def _handle_askq(body, client):
         channel = body["channel"]["id"]
         message = body["message"]
         thread_ts = message.get("thread_ts", message["ts"])
@@ -113,17 +123,25 @@ def create_app(bot_token: str) -> App:
                         labels.append(opt["text"]["text"])
 
         result = {"user": user_id, "values": values, "labels": labels}
+
+        # Build natural language confirmation
+        if len(labels) == 1:
+            selection_text = f"*{labels[0]}*"
+        elif len(labels) == 2:
+            selection_text = f"*{labels[0]}* and *{labels[1]}*"
+        else:
+            selection_text = ", ".join(f"*{l}*" for l in labels[:-1]) + f", and *{labels[-1]}*"
+
         client.chat_postMessage(
             channel=channel,
             thread_ts=thread_ts,
-            text=f"askquestion_response:{json.dumps(result)}",
+            text=f"<@{user_id}> selected {selection_text}\naskquestion_response:{json.dumps(result)}",
         )
 
-        # Delete the question message to clean up
-        try:
-            client.chat_delete(channel=channel, ts=message["ts"])
-        except Exception:
-            pass
+    @app.action("askq_submit")
+    def handle_askq_submit(ack, body, client):
+        ack()
+        _handle_askq(body, client)
 
     @app.event("app_mention")
     def handle_mention(event, client):
