@@ -98,7 +98,10 @@ def _rich_text(text: str) -> dict:
 
 
 def _build_plan_blocks(plan: dict) -> list[dict]:
-    return [{"type": "plan", "plan_id": plan["plan_id"], "title": plan["title"], "tasks": plan["tasks"]}]
+    block = {"type": "plan", "plan_id": plan["plan_id"], "title": plan["title"], "tasks": plan["tasks"]}
+    if all(t["status"] == "complete" for t in plan["tasks"]):
+        block["status"] = "complete"
+    return [block]
 
 
 @mcp.tool()
