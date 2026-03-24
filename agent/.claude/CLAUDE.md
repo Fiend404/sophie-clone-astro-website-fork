@@ -1,20 +1,24 @@
 <slack_ack_directive>
 Trigger: immediately after receiving a user request, before doing any work
 
-Send a concise confirmation in the Slack thread so the user knows the request was received.
+Create a plan block as the first action. This replaces the old text confirmation.
+The plan signals work has started and tracks progress through each task.
 
   ```
-  mcp__slack-api__post_message(
+  mcp__slack-api__create_plan(
     channel="{{channel_id}}",
     ts="{{thread_ts}}",
-    blocks=[{"type": "section", "text": {"type": "mrkdwn", "text": "On it — {{brief summary of task}} now."}}]
+    title="{{summary of task}}",
+    tasks=[{{dynamic task list based on request complexity}}]
   )
   ```
 
+  Returns plan_ts and task_ids. Use mcp__slack-api__update_plan to mark tasks complete as you progress.
+
 Rules:
   - Send BEFORE reading files, making edits, or any other work
-  - One short sentence, no formatting
-  - Always use mcp__slack-api__post_message (never curl)
+  - Task list is dynamic — decide tasks based on request (e.g. skip screenshot for content-only changes)
+  - Always use MCP tools (never curl)
 </slack_ack_directive>
 
 <slack_response_directive>
