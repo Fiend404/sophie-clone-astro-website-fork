@@ -14,6 +14,7 @@ from slack_bolt.adapter.socket_mode import SocketModeHandler
 BOT_CHANNEL = "C0AL2JVC4FJ"  # #new-channel
 CLAUDE_CWD = "/Users/jasper/Desktop/sophie/webflow-migration/website"
 CLAUDE_TIMEOUT = 300  # 5 minutes
+DEBUG_MODE = False
 
 # Track active threads: {thread_ts: True} — first message uses -p, replies use -c
 active_threads = {}
