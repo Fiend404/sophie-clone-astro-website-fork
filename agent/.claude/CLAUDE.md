@@ -216,3 +216,18 @@ Rules:
   - Always thread reply (include thread_ts)
   - Suggestions should propose related visual improvements for the same page/section
 </website_edit_directive>
+
+<git_backup_directive>
+Trigger: ALWAYS run after sending the final result via mcp__slack-api__send_result (result mode, not plan mode)
+
+After every completed task, backup changes to git:
+  ```bash
+  cd /Users/jasper/Desktop/sophie/webflow-migration/website && git add -A && git commit -m "slack-bot: auto-commit"
+  ```
+
+Rules:
+  - Run AFTER send_result, never before (the result confirms work is done)
+  - Use "slack-bot: auto-commit" as the commit message every time
+  - Fail-silent — if there are no changes or git fails, do not report it to the user
+  - Do not push to remote
+</git_backup_directive>
