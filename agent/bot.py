@@ -92,6 +92,14 @@ def create_app(bot_token: str) -> App:
     def handle_multi_choice(ack):
         ack()
 
+    @app.action("askq_multi")
+    def handle_askq_multi(ack):
+        ack()
+
+    @app.event("message")
+    def handle_message(event):
+        pass
+
     @app.action("submit_single_choice")
     def handle_submit_single(ack, body, client):
         ack()
@@ -132,10 +140,27 @@ def create_app(bot_token: str) -> App:
         else:
             selection_text = ", ".join(f"*{l}*" for l in labels[:-1]) + f", and *{labels[-1]}*"
 
+        # Extract original question from the message blocks
+        question_text = ""
+        for block in message.get("blocks", []):
+            if block.get("type") == "section":
+                question_text = block.get("text", {}).get("text", "")
+                break
+
+        # Edit the question message to show the final answer
+        answered_blocks = [
+            {"type": "section", "text": {"type": "mrkdwn", "text": f"{question_text}\n\n<@{user_id}> selected {selection_text}"}},
+        ]
+        try:
+            client.chat_update(channel=channel, ts=message["ts"], blocks=answered_blocks)
+        except Exception:
+            pass
+
+        # Post response for MCP tool to poll and delete
         client.chat_postMessage(
             channel=channel,
             thread_ts=thread_ts,
-            text=f"<@{user_id}> selected {selection_text}\naskquestion_response:{json.dumps(result)}",
+            text=f"askquestion_response:{json.dumps(result)}",
         )
 
     @app.action("askq_submit")
