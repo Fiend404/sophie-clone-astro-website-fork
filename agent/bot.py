@@ -225,17 +225,20 @@ def create_app(bot_token: str) -> App:
 
 
 def main():
+    global DEBUG_MODE
     parser = argparse.ArgumentParser(description="Sophie Site Bot")
     parser.add_argument("--bot-token", default=os.environ.get("SLACK_BOT_TOKEN"))
     parser.add_argument("--app-token", default=os.environ.get("SLACK_APP_TOKEN"))
+    parser.add_argument("--debug", action="store_true", help="Print events as JSON instead of spawning Claude")
     args = parser.parse_args()
 
     if not args.bot_token or not args.app_token:
         parser.print_help()
         raise SystemExit(1)
 
+    DEBUG_MODE = args.debug
     app = create_app(args.bot_token)
-    print("Sophie bot is running!")
+    print(f"Sophie bot is running!{' (DEBUG MODE)' if DEBUG_MODE else ''}")
     SocketModeHandler(app, args.app_token).start()
 
 
