@@ -176,7 +176,7 @@ def create_app(bot_token: str) -> App:
         updated_blocks.append({"type": "divider"})
         updated_blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": f":white_check_mark: <@{user_id}> approved this plan."}})
         try:
-            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks)
+            client.chat_update(channel=channel, ts=message["ts"], blocks=updated_blocks, text="Plan approved")
         except Exception:
             pass
 
