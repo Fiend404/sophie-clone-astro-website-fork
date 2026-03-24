@@ -217,6 +217,13 @@ def create_app(bot_token: str) -> App:
             )
             return
 
+        # Fetch thread context if mentioned inside a thread
+        is_in_thread = "thread_ts" in event
+        if is_in_thread:
+            thread_ctx = fetch_thread_context(bot_token, channel, thread_ts, exclude_ts=event["ts"])
+            if thread_ctx:
+                text = f"{thread_ctx}\n\n{text}"
+
         # Download any attached images and append paths to prompt
         for f in event.get("files", []):
             if not f.get("mimetype", "").startswith("image/"):
