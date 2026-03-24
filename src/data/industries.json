@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "trades",
+    "gridTitle": "AI Office Manager for Your Trade",
+    "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+    "gridTrades": [
+      { "title": "AI Tools for Landscaping", "desc": "AI solutions that help landscapers secure more bookings, manage scheduling, and respond faster to client inquiries year-round.", "href": "/trade/landscaping", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg" },
+      { "title": "AI Tools & Solutions for Carpenters", "desc": "AI solutions designed to help carpenters automate calls, manage bookings, and stay organised while taking on more high-value jobs.", "href": "/trade/carpenters", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692562bad17a7cc08013b320_image%20-%202025-11-25T133258.910.jpg" },
+      { "title": "AI for Cleaning Business", "desc": "AI tools that help cleaning businesses secure more bookings, automate inquiries, and stay organised with faster job scheduling.", "href": "/trade/cleaners", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925676781684d98b04b9155_image%20-%202025-11-25T135256.583.jpg" },
+      { "title": "AI Tools for Fire Service Ops", "desc": "AI tools that support fire service contractors with instant call answering, job scheduling, and improved compliance workflows.", "href": "/trade/fire-services", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925773f4abf5eccfa8847d9_image%20-%202025-11-25T150034.599.jpg" },
+      { "title": "AI Tools for Flooring Specialists", "desc": "AI that helps flooring specialists manage client inquiries, book jobs faster, and streamline operations from quote to installation.", "href": "/trade/flooring", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257a3d7078bc023ebebbab_image%20-%202025-11-25T151316.373.jpg" },
+      { "title": "AI for Painters", "desc": "AI-powered solutions that help painters manage calls, schedule jobs faster, and stay fully booked with less admin.", "href": "/trade/professional-painters", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258bd0c7a06d185eb6ad19_image%20-%202025-11-25T162819.191.jpg" },
+      { "title": "AI Receptionist for Handyman Services", "desc": "AI tools for handymen and property maintenance pros to automate calls, capture more jobs, and simplify day-to-day scheduling.", "href": "/trade/handyman-property-maintenance", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257df26e511284e6f82313_image%20-%202025-11-25T152908.832.jpg" },
+      { "title": "AI tools for Plasterers", "desc": "AI tools for plasterers to handle calls, manage bookings, and keep jobs running smoothly without admin delays.", "href": "/trade/plastering", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258504e86301a387ba48f6_image%20-%202025-11-25T155918.380.jpg" },
+      { "title": "AI Tools for Pool Cleaners", "desc": "AI tools that help pool maintenance specialists automate client communication, streamline bookings, and manage recurring jobs with ease.", "href": "/trade/pool-maintenance", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258905e5e2a020c6b73d46_image%20-%202025-11-25T161623.803.jpg" },
+      { "title": "AI Tools for Fencing Contractors", "desc": "AI-powered tools that help fencing contractors handle inquiries faster, streamline quotes, and keep projects on schedule.", "href": "/trade/fencing", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925744f7078bc023ebc9f07_image%20-%202025-11-25T144758.679.jpg" },
+      { "title": "AI Tools for Concrete Specialists", "desc": "AI for concreters that automates calls, manages schedules, and helps you secure more jobs without the admin overload.", "href": "/trade/concreting", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69256f29d72ae105a9d65797_image%20-%202025-11-25T142602.642.jpg" },
+      { "title": "AI Tools for Roofing Companies", "desc": "AI tools that help roofing contractors capture urgent calls, book inspections faster, and streamline job management from start to finish.", "href": "/trade/roofing", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692571b841fadfa837a80726_image%20-%202025-11-25T143658.887.jpg" },
+      { "title": "AI for Bricklaying Contractors", "desc": "Boost your bricklaying business with AI that handles calls, scheduling, quotes, and job management to keep projects moving smoothly.", "href": "/trade/bricklaying", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255ae4c797f749c232061f_image%20-%202025-11-25T125933.237.jpg" },
+      { "title": "AI Tools & Solutions for Arborists", "desc": "AI tools that help arborists manage bookings, answer calls instantly, and schedule tree work faster for safer, more efficient operations.", "href": "/trade/arborist", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925539e8029f84e594d70ad_image%20(91).jpg" },
+      { "title": "AI for Builders", "desc": "AI-powered tools that help builders streamline calls, manage job schedules, and stay responsive to clients throughout every project stage.", "href": "/trade/builders-job", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255e14f449e04a623a42c4_image%20-%202025-11-25T131242.057.jpg" }
+    ]
+  },
+  {
+    "slug": "automotive",
+    "gridTitle": "AI Solutions for Automotive Services",
+    "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+    "gridTrades": []
+  },
+  {
+    "slug": "financial",
+    "gridTitle": "AI Solutions for Financial Services",
+    "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+    "gridTrades": []
+  },
+  {
+    "slug": "health",
+    "gridTitle": "AI Solutions for Health and Wellness",
+    "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+    "gridTrades": []
+  },
+  {
+    "slug": "legal",
+    "gridTitle": "AI Solutions for Legal Services",
+    "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+    "gridTrades": []
+  },
+  {
+    "slug": "medical",
+    "gridTitle": "AI Solutions for Medical and Healthcare",
+    "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+    "gridTrades": []
+  },
+  {
+    "slug": "professional-services",
+    "gridTitle": "AI Solutions for Professional Services",
+    "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+    "gridTrades": []
+  },
+  {
+    "slug": "technology",
+    "gridTitle": "AI Solutions for Technology and IT",
+    "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+    "gridTrades": []
+  },
+  {
+    "slug": "tourism",
+    "gridTitle": "AI Solutions for Tourism",
+    "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+    "gridTrades": []
+  }
+]

@@ -1,0 +1,317 @@
+---
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import IndustryCard from '../../components/IndustryCard.astro';
+
+const features = [
+    { title: '24/7 AI Calls Answering for HVAC', desc: 'Sophiie operates 24/7, distinguishing between urgent repairs, installations, and routine maintenance. She books directly into your connected calendar and prioritises emergencies for on-call teams purpose-built for a market where business owners face rising call screening, app-based customer habits, and growing caution due to phone scams.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg' },
+    { title: 'Smart AI Scheduling for HVAC', desc: 'Automatically balance your team\'s calendars with smart AI scheduling. Sophiie\'s automated SMS reminders help reduce client no-shows — evidence-based studies report ~32% fewer missed appointments in controlled NSW healthcare programs.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg' },
+    { title: 'Easy Manage Your Jobs', desc: 'From the first enquiry to the final invoice, every task, note, photo and job status is stored in one central timeline. This organised record-keeping supports smooth team handovers and follows Australian guidance on maintaining complete, secure business records that strengthen compliance and cash-flow oversight.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg' },
+    { title: 'AI Messaging for HVAC', desc: 'Unify customer comms in one inbox: quotes, confirmations and "on-the-way" alerts send via SMS/email, and replies thread back to the job. This meets how Australians communicate today (growing use of internet-enabled calling and messaging), and public health services commonly use SMS reminders as a standard operational nudge.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg' },
+    { title: 'Set AI Chatbot for your Website', desc: 'Turn visitors into customers with Sophiie, your always-on AI receptionist chatbot. It connects seamlessly with your website to answer questions, capture enquiries, and book jobs instantly, giving your service business professional, 24/7 online support.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg' },
+    { title: 'Customise Sophiie: Your AI, Your Way', desc: 'Imagine an AI receptionist that truly grasps your business\'s nuances. With our unique Train Sophiie feature, you can effortlessly tailor its responses to reflect your brand\'s specific needs, tone, and operational style.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg' },
+];
+
+const steps = [
+    { num: '01', title: 'Customise Your AI Assistant', desc: 'Upload your proprietary business data (services, rates, geographical focus) to tailor the AI\'s response and expertise.', lottie: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json' },
+    { num: '02', title: 'Integrate with Existing Business Systems', desc: 'Achieve seamless integration by linking your calendars (Google/Outlook), accounting software like Xero, and other platforms via Zapier or our open API.', lottie: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json' },
+    { num: '03', title: 'Activate 24/7 Lead Capture', desc: 'Delegate phone and online inquiries to Sophiie by forwarding your business number and embedding the AI chat widget for round-the-clock service.', lottie: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json' },
+    { num: '04', title: 'Unlock End-to-End Automation', desc: 'Achieve maximum operational efficiency. Watch as calls, jobs, bookings, and follow-up reminders are automated and executed seamlessly across your business.', lottie: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json' },
+];
+
+const faqs = [
+    { q: 'Can we keep using our existing CRM?', a: 'Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency.' },
+    { q: 'How does pricing work for HVAC businesses?', a: 'We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo HVAC technicians, growing air conditioning companies, and multi-crew contractors only pay for what they need.' },
+    { q: 'What is the process to integrate Sophiie into my HVAC business?', a: 'Sign up, connect your existing calendar and Xero, add your HVAC services and rates, import client contacts, and then switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup.' },
+    { q: 'Will it work with our current calendar?', a: 'Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your HVAC scheduling accurate, and Zapier integration can support other data synchronisation.' },
+    { q: 'Is 24/7 after-hours support included?', a: 'Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance.' },
+    { q: 'Can Sophiie book appointments directly into our calendar?', a: 'Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and HVAC jobs can be assigned directly to the right technician.' },
+];
+
+const otherTrades = [
+    { href: '/trade/bricklaying', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255ae4c797f749c232061f_image%20-%202025-11-25T125933.237.jpg', alt: 'Bricklaying', title: 'AI for Bricklaying Contractors', description: 'Boost your bricklaying business with AI that handles calls, scheduling, quotes, and job management to keep projects moving smoothly.' },
+    { href: '/trade/arborist', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925539e8029f84e594d70ad_image%20(91).jpg', alt: 'Arborists', title: 'AI Tools & Solutions for Arborists', description: 'AI tools that help arborists manage bookings, answer calls instantly, and schedule tree work faster for safer, more efficient operations.' },
+    { href: '/trade/builders-job', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255e14f449e04a623a42c4_image%20-%202025-11-25T131242.057.jpg', alt: 'Builders', title: 'AI for Builders', description: 'AI-powered tools that help builders streamline calls, manage job schedules, and stay responsive to clients throughout every project stage.' },
+    { href: '/trade/electricians', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924501205a9a3c71accb77a_electri-img.jpg', alt: 'Electricians', title: 'AI Tools for Electricians', description: 'AI solutions that help electricians respond instantly to urgent fault calls, automate scheduling, and capture more high-value jobs.' },
+    { href: '/trade/plumber', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69254715b77c21d1739f3e5e_image%20(82).jpg', alt: 'Plumbers', title: 'AI for Plumbers', description: 'AI for plumbers that captures emergency calls instantly, automates job scheduling, and helps you secure more high-value plumbing work.' },
+    { href: '/trade/landscaping', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg', alt: 'Landscaping', title: 'AI Tools for Landscaping', description: 'AI solutions that help landscapers secure more bookings, manage scheduling, and respond faster to client inquiries year-round.' },
+    { href: '/trade/carpenters', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692562bad17a7cc08013b320_image%20-%202025-11-25T133258.910.jpg', alt: 'Carpenters', title: 'AI Tools & Solutions for Carpenters', description: 'AI solutions designed to help carpenters automate calls, manage bookings, and stay organised while taking on more high-value jobs.' },
+    { href: '/trade/cleaners', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925676781684d98b04b9155_image%20-%202025-11-25T135256.583.jpg', alt: 'Cleaners', title: 'AI for Cleaning Business', description: 'AI tools that help cleaning businesses secure more bookings, automate inquiries, and stay organised with faster job scheduling.' },
+    { href: '/trade/fire-services', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925773f4abf5eccfa8847d9_image%20-%202025-11-25T150034.599.jpg', alt: 'Fire Services', title: 'AI Tools for Fire Service Ops', description: 'AI tools that support fire service contractors with instant call answering, job scheduling, and improved compliance workflows.' },
+    { href: '/trade/flooring', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257a3d7078bc023ebebbab_image%20-%202025-11-25T151316.373.jpg', alt: 'Flooring', title: 'AI Tools for Flooring Specialists', description: 'AI that helps flooring specialists manage client inquiries, book jobs faster, and streamline operations from quote to installation.' },
+    { href: '/trade/professional-painters', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258bd0c7a06d185eb6ad19_image%20-%202025-11-25T162819.191.jpg', alt: 'Painters', title: 'AI for Painters', description: 'AI-powered solutions that help painters manage calls, schedule jobs faster, and stay fully booked with less admin.' },
+    { href: '/trade/handyman-property-maintenance', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257df26e511284e6f82313_image%20-%202025-11-25T152908.832.jpg', alt: 'Handyman', title: 'AI Receptionist for Handyman Services', description: 'AI tools for handymen and property maintenance pros to automate calls, capture more jobs, and simplify day-to-day scheduling.' },
+    { href: '/trade/plastering', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258504e86301a387ba48f6_image%20-%202025-11-25T155918.380.jpg', alt: 'Plasterers', title: 'AI tools for Plasterers', description: 'AI tools for plasterers to handle calls, manage bookings, and keep jobs running smoothly without admin delays.' },
+    { href: '/trade/pool-maintenance', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258905e5e2a020c6b73d46_image%20-%202025-11-25T161623.803.jpg', alt: 'Pool Cleaners', title: 'AI Tools for Pool Cleaners', description: 'AI tools that help pool maintenance specialists automate client communication, streamline bookings, and manage recurring jobs with ease.' },
+    { href: '/trade/fencing', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925744f7078bc023ebc9f07_image%20-%202025-11-25T144758.679.jpg', alt: 'Fencing', title: 'AI Tools for Fencing Contractors', description: 'AI-powered tools that help fencing contractors handle inquiries faster, streamline quotes, and keep projects on schedule.' },
+    { href: '/trade/concreting', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69256f29d72ae105a9d65797_image%20-%202025-11-25T142602.642.jpg', alt: 'Concreting', title: 'AI Tools for Concrete Specialists', description: 'AI for concreters that automates calls, manages schedules, and helps you secure more jobs without the admin overload.' },
+    { href: '/trade/roofing', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692571b841fadfa837a80726_image%20-%202025-11-25T143658.887.jpg', alt: 'Roofing', title: 'AI Tools for Roofing Companies', description: 'AI tools that help roofing contractors capture urgent calls, book inspections faster, and streamline job management from start to finish.' },
+];
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>AI for HVAC Business</title>
+    <meta name="description" content="Run your HVAC business on autopilot. Sophiie answers calls and enquiries, qualifies jobs, schedules technicians, and keeps every customer message in one place."/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Geist', 'Inter', 'sans-serif'] },
+                    colors: {
+                        brand: { 50: '#eef8ff', 100: '#d9efff', light: '#9adcff', DEFAULT: '#36a5e1', dark: '#2b84b4', navy: '#081245' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <script is:inline src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+
+    <style is:global>
+        [x-cloak] { display: none !important; }
+        .nav-dropdown { position: static; }
+        .nav-dropdown .nav-dropdown-menu { display: block; opacity: 0; visibility: hidden; pointer-events: none; transition: 0.3s; position: absolute; top: 100%; left: 0; right: 0; padding-top: 30px; }
+        .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
+        .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
+        .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .industry-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 50%; background: linear-gradient(transparent 0%, rgba(0,0,0,0.6) 100%); pointer-events: none; }
+    </style>
+</head>
+<body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false, activeFaq: null }" @scroll.window="scrolled = (window.scrollY > 20)">
+
+<Header />
+
+<!-- ============ HERO ============ -->
+<section class="relative overflow-hidden" style="padding: 120px 0 0 70px;">
+    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692414d9dd1accbfa1411b52_trade-img-abs.png" alt="" class="absolute inset-0 w-full h-auto object-cover" style="z-index: 0;"/>
+    <div class="relative" style="z-index: 1; padding-left: 12px;">
+        <div class="flex flex-col lg:flex-row items-center" style="max-width: 1198px;">
+            <!-- Left: Text -->
+            <div style="width: 503px; flex-shrink: 0;">
+                <div class="mb-0">
+                    <h1 class="text-[60px] font-semibold text-[#182230] leading-[72px] mb-4">AI for HVAC Business</h1>
+                    <h2 class="text-[32px] font-bold text-[#475467] leading-[36px] mb-2.5">24/7 AI Office Manager for HVAC Tradies</h2>
+                    <p class="text-lg text-[#1f2937] leading-[27px]">Run your HVAC business on autopilot. Sophiie answers calls and enquiries, qualifies jobs, schedules technicians, and keeps every customer message in one place. Fewer admin hours. More billable jobs. Happier customers.</p>
+                </div>
+                <div class="flex items-center gap-11 mt-6 mb-6">
+                    <a href="https://app.sophiie.ai/onboarding" class="inline-flex items-center px-5 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Get Started Free</a>
+                    <a href="/about-us" class="text-base font-semibold text-[#206387] hover:text-brand transition-colors">Learn more</a>
+                </div>
+                <!-- Google Review -->
+                <div class="rounded-2xl p-6" style="background: rgba(255,255,255,0.3);">
+                    <div class="flex items-center gap-6 mb-4">
+                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692413d6c7b7410f04e6bcef_google-star.svg" alt="Google Stars" style="width: 152px; height: 28px;"/>
+                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6924141d7a971921abe4bdbf_google-review.svg" alt="Google Reviews" style="width: 143px; height: 28px;"/>
+                    </div>
+                    <p class="text-[20px] text-[#1f2937] leading-[30px]">"I have been nothing if not super impressed with everything about this. The product itself is amazing and really easy to set up, and the support is fantastic as well. Very much loving Sophiie at the moment!"</p>
+                </div>
+            </div>
+            <!-- Right: Image -->
+            <div style="width: 695px; flex-shrink: 0;">
+                <img src="https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692466fdbd96a55f92128222_air-bnr.jpg" alt="HVAC Technician" style="width: 635px; height: 754px; object-fit: cover;"/>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ RECEIVE A PHONE CALL ============ -->
+<section style="padding: 80px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-center">
+            <!-- Left: Form Card -->
+            <div class="lg:w-1/2 pr-0 lg:pr-4">
+                <div class="rounded-[28px] p-[10px]" style="background-color: #57ace5;">
+                <div class="bg-white rounded-[28px] p-8">
+                    <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[39.6px] mb-6">Receive a phone call from <span class="text-brand">Sophiie</span></h2>
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-base font-normal text-[#182230] mb-1.5">First Name<span class="text-red-500">*</span></label>
+                                <input type="text" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                            </div>
+                            <div>
+                                <label class="block text-base font-normal text-[#182230] mb-1.5">Last Name<span class="text-red-500">*</span></label>
+                                <input type="text" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-base font-normal text-[#182230] mb-1.5">Email<span class="text-red-500">*</span></label>
+                                <input type="email" placeholder="Enter your email" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                            </div>
+                            <div>
+                                <label class="block text-base font-normal text-[#182230] mb-1.5">Phone Number<span class="text-red-500">*</span></label>
+                                <input type="tel" placeholder="+61" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-base font-normal text-[#182230] mb-1.5">Business Name<span class="text-red-500">*</span></label>
+                            <input type="text" placeholder="Enter your business name" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none"/>
+                        </div>
+                        <div>
+                            <label class="block text-base font-normal text-[#182230] mb-1.5">Industry<span class="text-red-500">*</span></label>
+                            <select class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required>
+                                <option value="">Select your business industry</option>
+                                <option>HVAC / Air Conditioning</option>
+                                <option>Construction &amp; Trades</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full py-[14.4px] px-5 bg-[#2b84b4] text-white text-sm font-semibold rounded-lg hover:bg-brand-dark transition-all">Get Sophiie to Call Me</button>
+                        <p class="text-xs text-center text-gray-400">No credit card required. No obligation. Just results.</p>
+                    </form>
+                </div>
+                </div>
+            </div>
+            <!-- Right: Image -->
+            <div class="lg:w-1/2 flex justify-center">
+                <img src="https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246755936f3d7d22f8857f_air-form.jpg" alt="HVAC technician at work" class="w-[538px] h-auto object-contain rounded-2xl"/>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CORE AI FEATURES ============ -->
+<section style="padding: 96px 0 120px;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-16">
+            <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[60px]">Core AI Features for HVAC Technicians</h2>
+        </div>
+
+        <div class="space-y-20">
+            {features.map((feature, idx) => (
+                <div class={`flex flex-col lg:flex-row items-center gap-12 ${idx % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
+                    <div class="lg:w-1/2">
+                        <img src={feature.img} alt={feature.title} class="w-full h-auto rounded-[40px]"/>
+                    </div>
+                    <div class="lg:w-1/2">
+                        <h3 class="text-[36px] font-semibold text-[#1f2937] leading-[43.2px] mb-4">{feature.title}</h3>
+                        <p class="text-base text-[#4b5563] leading-6">{feature.desc}</p>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
+
+<!-- ============ GET STARTED IN 4 STEPS ============ -->
+<section style="padding: 96px 0 120px;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-16">
+            <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[60px]">Get Started in 4 Steps</h2>
+        </div>
+
+        <div class="space-y-12">
+            {steps.map((step, idx) => (
+                <div class="flex flex-col lg:flex-row items-center" style="height: 286px;">
+                    <div class="flex-shrink-0" style="width: 499px;">
+                        <div class="rounded-[20px] overflow-hidden" style="width: 499px; height: 286px;" id={`step-lottie-${idx}`} data-lottie-path={step.lottie}></div>
+                    </div>
+                    <div style="width: 617px;">
+                        <h3 class="text-[36px] font-semibold text-[#1f2937] leading-[43.2px] mb-5">{step.title}</h3>
+                        <p class="text-base text-[#4b5563] leading-6">{step.desc}</p>
+                    </div>
+                </div>
+            ))}
+        </div>
+        <script is:inline>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('[data-lottie-path]').forEach(function(el) {
+                lottie.loadAnimation({
+                    container: el,
+                    renderer: 'svg',
+                    loop: true,
+                    autoplay: true,
+                    path: el.getAttribute('data-lottie-path')
+                });
+            });
+        });
+        </script>
+    </div>
+</section>
+
+<!-- ============ OTHER BUSINESSES ============ -->
+<section style="padding: 96px 0;" x-data="{ scrollTrade(dir) { var el = $refs.tradeSlider; el.scrollBy({ left: dir * 383, behavior: 'smooth' }); } }">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex items-center justify-between mb-16">
+            <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[52.8px]">Other Businesses We Serve</h2>
+            <div class="flex gap-5 flex-shrink-0">
+                <button @click="scrollTrade(-1)" class="w-14 h-14 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-50 transition">
+                    <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                </button>
+                <button @click="scrollTrade(1)" class="w-14 h-14 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-50 transition">
+                    <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+        </div>
+        <div class="overflow-hidden">
+            <div x-ref="tradeSlider" class="flex gap-8 overflow-x-auto hide-scrollbar" style="scroll-snap-type: x mandatory;">
+                {otherTrades.map(trade => (
+                    <IndustryCard href={trade.href} img={trade.img} alt={trade.alt} title={trade.title} description={trade.description} />
+                ))}
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section style="padding: 80px 0;" x-data="{ activeFaq: null }">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row gap-0">
+            <div style="width: 603px; flex-shrink: 0;">
+                <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[60px] mb-4">Your Questions, Answered</h2>
+                <p class="text-base text-[#4b5563] leading-6">Get clarity on how Sophiie AI integrates with your HVAC business for taking the calls, bookings, and client messaging.</p>
+            </div>
+            <div style="width: 513px; flex-shrink: 0;" class="space-y-3">
+                {faqs.map((faq, idx) => (
+                    <div class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden">
+                        <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} class="w-full flex justify-between items-center p-5 text-left">
+                            <span class="font-medium text-[#111827] text-lg leading-[28px] pr-4">{faq.q}</span>
+                            <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="px-5 pb-5 text-gray-500 text-sm leading-relaxed">
+                            {faq.a}
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ WORK SMARTER CTA ============ -->
+<section class="relative overflow-hidden" style="padding: 120px 0 88px; background: linear-gradient(to right, #36a5e1 0%, transparent 100%);">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="bg-white rounded-2xl" style="padding: 0 30px; height: 442px; overflow: visible;">
+            <div class="flex flex-col lg:flex-row items-center" style="height: 100%;">
+                <div style="width: 634px; flex-shrink: 0; padding: 20px 20px 20px 0;">
+                    <h2 class="text-[36px] font-semibold text-brand leading-[39.6px] mb-4">Work Smarter, Not Harder with Sophiie</h2>
+                    <p class="text-base text-[#182230] leading-6 mb-6">Sophiie is built to support the trades industry, giving you the freedom to focus on your craft while she handles the admin. From the first customer call to the final job summary, Sophiie ensures your business runs like a well-oiled machine.</p>
+                    <a href="/free-demo-alt" class="inline-flex items-center px-6 py-[14px] bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Chat to Sophiie</a>
+                </div>
+                <div style="width: 422px; flex-shrink: 0;" class="flex justify-center">
+                    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp" alt="Sophiie on phone" style="width: 347px; height: 725px; object-fit: contain;"/>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<Footer />
+
+</body>
+</html>
