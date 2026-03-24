@@ -71,6 +71,17 @@ def post_reply(bot_token, channel, thread_ts, text):
 
 
 def handle_claude(prompt, channel, thread_ts, user_id, bot_token, continue_conv=False):
+    if DEBUG_MODE:
+        payload = {
+            "channel": channel,
+            "thread_ts": thread_ts,
+            "user_id": user_id,
+            "continue_conv": continue_conv,
+            "prompt": prompt,
+        }
+        print(json.dumps(payload, indent=2))
+        return
+
     ctx = SLACK_CONTEXT.format(bot_token=bot_token, channel=channel, thread_ts=thread_ts, user_id=user_id)
     full_prompt = f"{ctx}\n\n{prompt}"
     env = slack_env(bot_token, channel, thread_ts)
