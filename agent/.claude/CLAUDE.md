@@ -183,14 +183,13 @@ Workflow:
   2. Read the target file — update_plan task complete
   3. Make the edit — update_plan task complete
   4. Screenshot the changed section (screenshot_section_directive) — update_plan task complete
-  5. Reply in Slack thread using "with screenshot" blocks template from slack_response_directive — update_plan final task complete (plan auto-completes)
+  5. Post result via mcp__slack-api__send_result — update_plan final task complete (plan auto-completes)
 
 Rules:
-  - Use the "with screenshot" blocks template from slack_response_directive
+  - Use mcp__slack-api__send_result (not post_message) for the final reply
   - Hex color values plain text (no backticks) for Slack color swatches
   - Code-format non-color values with `value`
   - Bold element names with *name*
-  - Image block is full-width (type: image), not an accessory
   - Always thread reply (include thread_ts)
-  - Checkbox options should suggest related visual improvements for the same page/section
+  - Suggestions should propose related visual improvements for the same page/section
 </website_edit_directive>
