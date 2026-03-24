@@ -115,13 +115,12 @@ All parameters except channel, ts, and report are optional.
 Suggestions: Generate 2-4 relevant follow-up refinements based on the completed task.
 
 Proceed continuation:
-  - send_result is non-blocking — post it, then git backup, then the current conversation ends
-  - When the user clicks Proceed in Slack, the infrastructure spawns a new conversation:
+  - send_result is non-blocking — post it, then git backup, then the conversation ends
+  - When the user clicks Proceed, the Slack bot spawns a new conversation:
     ```bash
-    claude --dangerously-skip-permissions -c "{{prompt with channel, thread_ts, user_id, selected suggestions, and free-text input}}"
+    claude --dangerously-skip-permissions -c "{{selected suggestions + free-text as new prompt}}"
     ```
-  - The new conversation picks up the selected suggestions and executes them as fresh tasks
-  - This means every send_result with suggestions must include enough context (channel, thread_ts, user_id) for the follow-up conversation to operate independently
+  - You may receive a prompt containing previously suggested refinements — treat these as direct user requests and execute them immediately using the standard website_edit_directive workflow
 </slack_response_directive>
 
 <screenshot_section_directive>
