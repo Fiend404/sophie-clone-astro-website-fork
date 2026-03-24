@@ -300,7 +300,13 @@ def ask_question(
                         )
                     except Exception:
                         pass
-                    return TextContent(type="text", text=json.dumps({"ok": True, **result}))
+                    response = {
+                        "ok": True,
+                        "question": question,
+                        "options": options,
+                        "picked_value": result.get("labels", []),
+                    }
+                    return TextContent(type="text", text=json.dumps(response))
                 except json.JSONDecodeError:
                     continue
 
