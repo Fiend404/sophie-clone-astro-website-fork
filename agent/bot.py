@@ -83,6 +83,47 @@ def handle_claude(prompt, channel, thread_ts, user_id, bot_token, continue_conv=
 def create_app(bot_token: str) -> App:
     app = App(token=bot_token)
 
+    @app.action("askq_submit")
+    def handle_askq_submit(ack, body, client):
+        """Handle askquestion Submit button clicks.
+
+        Extracts radio/checkbox selections from state.values and posts
+        a structured reply so the MCP tool can pick it up via polling.
+        """
+        ack()
+
+        channel = body["channel"]["id"]
+        message = body["message"]
+        thread_ts = message.get("thread_ts", message["ts"])
+        user_id = body["user"]["id"]
+        state_values = body.get("state", {}).get("values", {})
+
+        values = []
+        labels = []
+        for block_id, block_data in state_values.items():
+            for action_id, element in block_data.items():
+                etype = element.get("type", "")
+                if etype == "radio_buttons" and element.get("selected_option"):
+                    values.append(element["selected_option"]["value"])
+                    labels.append(element["selected_option"]["text"]["text"])
+                elif etype == "checkboxes" and element.get("selected_options"):
+                    for opt in element["selected_options"]:
+                        values.append(opt["value"])
+                        labels.append(opt["text"]["text"])
+
+        result = {"user": user_id, "values": values, "labels": labels}
+        client.chat_postMessage(
+            channel=channel,
+            thread_ts=thread_ts,
+            text=f"askquestion_response:{json.dumps(result)}",
+        )
+
+        # Delete the question message to clean up
+        try:
+            client.chat_delete(channel=channel, ts=message["ts"])
+        except Exception:
+            pass
+
     @app.event("app_mention")
     def handle_mention(event, client):
         channel = event["channel"]
