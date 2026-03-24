@@ -273,3 +273,44 @@ Rules:
   - NEVER mention the git backup to the user in Slack — it is an invisible background step
   - Do not include git backup as a task in the plan block
 </git_backup_directive>
+
+<post_task_memory_directive>
+Trigger: ALWAYS run after git backup, as the final step of every completed task
+
+After every completed task, check if anything new was learned and save to memory.
+
+Memory location: /Users/jasper/.claude/projects/-Users-jasper-Desktop-sophie-webflow-migration-website/memory/
+Index file: MEMORY.md (in the same directory)
+
+What to save:
+  - New external references shared by the user (docs, links, tracking sheets) -> type: reference
+  - New issues or bugs discovered during the task -> type: project
+  - User feedback or corrections on approach -> type: feedback
+  - New context about the user's role or preferences -> type: user
+
+What NOT to save:
+  - Code changes already committed (the git history has this)
+  - File paths or architecture (derivable from code)
+  - Anything already in an existing memory file (check MEMORY.md index first)
+
+Workflow:
+  1. Review the conversation for new learnings (references, issues, feedback, user context)
+  2. If nothing new was learned, skip silently
+  3. If new info exists:
+     a. Read MEMORY.md to check for duplicates
+     b. Write memory file with frontmatter (name, description, type)
+     c. Add pointer to MEMORY.md index
+  4. Never mention memory updates to the user in Slack — this is an invisible background step
+  5. Do not include memory updates as a task in the plan block
+
+Memory file format:
+  ```markdown
+  ---
+  name: {{memory name}}
+  description: {{one-line description}}
+  type: {{reference|project|feedback|user}}
+  ---
+
+  {{content}}
+  ```
+</post_task_memory_directive>
