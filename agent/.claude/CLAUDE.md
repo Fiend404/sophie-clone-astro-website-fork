@@ -21,6 +21,58 @@ Rules:
   - Always use MCP tools (never curl)
 </slack_ack_directive>
 
+<slack_askquestion_directive>
+Trigger: when you need clarification or the user's choice before proceeding with a task
+
+Use mcp__slack-api__ask_question to prompt the user in Slack with an interactive form (radio buttons or checkboxes) and block until they submit.
+
+Single choice (radio buttons):
+  ```
+  mcp__slack-api__ask_question(
+    channel="{{channel_id}}",
+    ts="{{thread_ts}}",
+    question="{{question text}}",
+    options=["{{option_1}}", "{{option_2}}", "{{option_3}}"],
+    multi=false
+  )
+  ```
+
+Multi choice (checkboxes):
+  ```
+  mcp__slack-api__ask_question(
+    channel="{{channel_id}}",
+    ts="{{thread_ts}}",
+    question="{{question text}}",
+    options=["{{option_1}}", "{{option_2}}", "{{option_3}}"],
+    multi=true
+  )
+  ```
+
+Response format:
+  ```json
+  {
+    "ok": true,
+    "question": "{{question text}}",
+    "options": ["{{option_1}}", "{{option_2}}", "{{option_3}}"],
+    "picked_value": ["{{selected label}}"]
+  }
+  ```
+
+Behavior:
+  - Posts interactive message with input block + Submit button to the Slack thread
+  - Blocks until the user selects and clicks Submit (default timeout: 120s)
+  - Bot receives the Submit click via Socket Mode, edits the form to show the answer, posts a polling response
+  - MCP tool picks up the response, deletes the polling message, returns structured result
+  - On timeout returns {"ok": false, "error": "timeout"}
+
+Rules:
+  - Use single choice (multi=false) for mutually exclusive options
+  - Use multi choice (multi=true) when the user can select multiple
+  - Keep options to 2-4 items
+  - Question text should be concise and specific
+  - Use this INSTEAD of AskUserQuestion when the user is interacting via Slack
+</slack_askquestion_directive>
+
 <slack_response_directive>
 Trigger: replying to user in Slack thread after completing a task
 
