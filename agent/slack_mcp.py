@@ -475,11 +475,14 @@ def send_result(
                         )
                     except Exception:
                         pass
-                    return TextContent(type="text", text=json.dumps({
+                    response = {
                         "ok": True,
                         "action": result.get("action"),
                         "user": result.get("user"),
-                    }))
+                    }
+                    if result.get("text"):
+                        response["text"] = result["text"]
+                    return TextContent(type="text", text=json.dumps(response))
                 except json.JSONDecodeError:
                     continue
 
