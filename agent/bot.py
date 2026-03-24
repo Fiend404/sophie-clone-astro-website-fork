@@ -88,14 +88,26 @@ def fetch_thread_context(bot_token, channel, thread_ts, exclude_ts=None):
         name = "bot" if user == BOT_USER_ID else f"<@{user}>"
         parts = [text] if text else []
 
-        # Include file attachments (images, docs, etc.)
+        # Download file attachments (images saved to /tmp)
         for f in msg.get("files", []):
             mime = f.get("mimetype", "")
             fname = f.get("name", "unknown")
             url = f.get("url_private", "")
+            if not url:
+                continue
             if mime.startswith("image/"):
-                parts.append(f"[image: {fname}] {url}")
-            elif url:
+                try:
+                    ext = f.get("filetype", "png")
+                    dl_req = Request(url, headers={"Authorization": f"Bearer {bot_token}"})
+                    with urlopen(dl_req) as resp:
+                        img_bytes = resp.read()
+                    path = os.path.join(tempfile.gettempdir(), f"slack_thread_{f['id']}.{ext}")
+                    with open(path, "wb") as out:
+                        out.write(img_bytes)
+                    parts.append(f"[image: {fname}] {path}")
+                except Exception:
+                    parts.append(f"[image: {fname}] {url}")
+            else:
                 parts.append(f"[file: {fname}] {url}")
 
         if not parts:
