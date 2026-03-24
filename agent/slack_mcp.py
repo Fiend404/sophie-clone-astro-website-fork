@@ -203,5 +203,107 @@ def update_plan(channel: str, plan_ts: str, task_id: str, status: str, output: s
     return TextContent(type="text", text=json.dumps(result, indent=2))
 
 
+@mcp.tool()
+def ask_question(
+    channel: str,
+    ts: str,
+    question: str,
+    options: list[str],
+    multi: bool = False,
+    timeout: int = 120,
+):
+    """Post an interactive question (radio buttons or checkboxes) to a Slack thread and wait for the user's selection.
+
+    The bot's Socket Mode handler receives the Submit click and posts a structured reply.
+    This tool polls the thread for that reply and returns the user's selection.
+
+    Args:
+        channel: Slack channel ID
+        ts: Thread timestamp to reply to
+        question: The question text to display
+        options: List of option labels
+        multi: If True, use checkboxes (multi-select). If False, use radio buttons (single-select).
+        timeout: Seconds to wait for a response (default 120)
+    """
+    slack_options = [
+        {"text": {"type": "plain_text", "text": opt, "emoji": True}, "value": f"option_{i}"}
+        for i, opt in enumerate(options)
+    ]
+
+    element_type = "checkboxes" if multi else "radio_buttons"
+    action_id = "askq_multi" if multi else "askq_single"
+
+    blocks = [
+        {"type": "section", "text": {"type": "mrkdwn", "text": f"*{question}*"}},
+        {
+            "type": "input",
+            "block_id": "askq_input",
+            "element": {"type": element_type, "options": slack_options, "action_id": action_id},
+            "label": {"type": "plain_text", "text": "Select multiple" if multi else "Select one", "emoji": True},
+            "optional": False,
+        },
+        {
+            "type": "actions",
+            "elements": [
+                {
+                    "type": "button",
+                    "text": {"type": "plain_text", "text": "Submit", "emoji": True},
+                    "value": "askq_submit",
+                    "action_id": "askq_submit",
+                    "style": "primary",
+                },
+            ],
+        },
+    ]
+
+    resp = httpx.post(
+        f"{SLACK_API}/chat.postMessage",
+        headers=_headers(),
+        json={"channel": channel, "thread_ts": ts, "blocks": blocks},
+    )
+    data = resp.json()
+    if not data.get("ok"):
+        return TextContent(type="text", text=json.dumps({"ok": False, "error": data.get("error", "post failed")}))
+
+    question_ts = data["ts"]
+
+    # Poll for the bot's askquestion_response reply
+    deadline = time.time() + timeout
+    poll_interval = 3
+    while time.time() < deadline:
+        time.sleep(poll_interval)
+        replies_resp = httpx.get(
+            f"{SLACK_API}/conversations.replies",
+            headers=_headers(),
+            params={"channel": channel, "ts": ts, "oldest": question_ts},
+        )
+        replies = replies_resp.json()
+        if not replies.get("ok"):
+            continue
+
+        for msg in replies.get("messages", []):
+            if float(msg["ts"]) <= float(question_ts):
+                continue
+            text = msg.get("text", "")
+            if text.startswith("askquestion_response:"):
+                json_str = text[len("askquestion_response:"):]
+                try:
+                    result = json.loads(json_str)
+                    # Clean up the response message
+                    try:
+                        httpx.post(
+                            f"{SLACK_API}/chat.delete",
+                            headers=_headers(),
+                            json={"channel": channel, "ts": msg["ts"]},
+                        )
+                    except Exception:
+                        pass
+                    return TextContent(type="text", text=json.dumps({"ok": True, **result}))
+                except json.JSONDecodeError:
+                    continue
+
+    return TextContent(type="text", text=json.dumps({"ok": False, "error": "timeout", "timeout": timeout}))
+
+
 if __name__ == "__main__":
     mcp.run()
