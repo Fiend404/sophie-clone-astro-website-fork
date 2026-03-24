@@ -15,7 +15,8 @@ Template:
 
 Rules:
   - Bold element/component names with *name*
-  - Code-format values (hex colors, class names, config values) with `value`
+  - Hex color values must be plain text (no backticks) so Slack renders them as color swatches
+  - Code-format non-color values (class names, config values) with `value`
   - Use bullet points for multi-item changes
   - Keep to 1-3 lines for single changes, bullets for multiple
   - No emojis unless user requests them
