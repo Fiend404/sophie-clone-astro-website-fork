@@ -1,9 +1,27 @@
 <slack_ack_directive>
 Trigger: immediately after receiving a user request, before doing any work
 
-Create a plan block as the first action. This replaces the old text confirmation.
-The plan signals work has started and tracks progress through each task.
+Step 1 — Quick ack with stop button (MUST be the very first action):
+  Post a short confirmation so the user knows you received the request and can cancel.
 
+  ```
+  mcp__slack-api__post_message(
+    channel="{{channel_id}}",
+    ts="{{thread_ts}}",
+    blocks=[
+      {"type": "section", "text": {"type": "mrkdwn", "text": ":robot_face: {{brief ack — what you're about to do}}"}},
+      {"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Stop", "emoji": true}, "value": "stop_agent", "action_id": "stop_agent", "style": "danger"}]}
+    ]
+  )
+  ```
+
+  Ack examples:
+    - ":robot_face: Updating hero section colors"
+    - ":robot_face: Adding new FAQ entry"
+    - ":robot_face: Investigating the layout issue"
+    - ":robot_face: Continuing — applying selected refinements"
+
+Step 2 — Create plan to track progress:
   ```
   mcp__slack-api__create_plan(
     channel="{{channel_id}}",
@@ -16,7 +34,9 @@ The plan signals work has started and tracks progress through each task.
   Returns plan_ts and task_ids. Use mcp__slack-api__update_plan to mark tasks complete as you progress.
 
 Rules:
-  - Send BEFORE reading files, making edits, or any other work
+  - Ack MUST be the very first action — before reading files, making edits, or any other work
+  - Ack text should be concise (under 10 words describing what you'll do)
+  - For continuations (Proceed selections), use "Continuing — {{what}}"
   - Task list is dynamic — decide tasks based on request (e.g. skip screenshot for content-only changes)
   - Always use MCP tools (never curl)
 </slack_ack_directive>
