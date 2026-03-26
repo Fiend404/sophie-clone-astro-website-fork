@@ -1,0 +1,204 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const brandAssets = [
+    {
+        title: 'Primary Logo',
+        subtitle: 'Main Sophiie logo for light backgrounds',
+        img: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/691d17f52c7096a2fcfbf4f6_sophiie-primary-logo.svg',
+        alt: 'blue logo',
+        upperBg: 'rgb(255, 255, 255)',
+        svg: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/691d17f52c7096a2fcfbf4f6_sophiie-primary-logo.svg',
+        png: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/691d17f531116fd247b97da9_sophiie-primary-logo.png',
+    },
+    {
+        title: 'White Logo',
+        subtitle: 'Sophiie logo for dark backgrounds',
+        img: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/691d17f5e5e19023a699c9fe_sophiie-white-logo.svg',
+        alt: 'white logo',
+        upperBg: 'rgb(16, 24, 40)',
+        svg: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/691d17f5e5e19023a699c9fe_sophiie-white-logo.svg',
+        png: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/691d17f5b2c0bc82b46ce96e_sophiie-white-logo.png',
+    },
+    {
+        title: 'Favicon',
+        subtitle: 'Sophiie favicon for websites',
+        img: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ecc413cd15130f0c6ca87b_fav-icon.svg',
+        alt: 'fav icon',
+        upperBg: 'rgb(255, 255, 255)',
+        svg: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ecdfeaa278270e7fb47872_favicon.svg',
+        png: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ecdfebab47ab4bbb5a7f89_sophiie-favicon.png',
+    },
+];
+
+const brandColors = [
+    { name: 'Primary Blue', hex: '#2b84b4', rgb: '43, 132, 180', desc: 'Primary brand color, buttons, links', bg: 'rgb(43, 132, 180)' },
+    { name: 'Secondary Blue', hex: '#206387', rgb: '32, 99, 135', desc: 'Secondary elements, hover states', bg: 'rgb(32, 99, 135)' },
+    { name: 'Gray 900', hex: '#111827', rgb: '17, 24, 39', desc: 'Primary text, dark backgrounds', bg: 'rgb(17, 24, 39)' },
+    { name: 'Gray 600', hex: '#475569', rgb: '71, 85, 105', desc: 'Secondary text, descriptions', bg: 'rgb(71, 85, 105)' },
+    { name: 'White', hex: '#ffffff', rgb: '255, 255, 255', desc: 'Light backgrounds, reversed text', bg: 'rgb(255, 255, 255)' },
+];
+
+const guidelines = [
+    'Use the logo on appropriate backgrounds for optimal contrast',
+    'Maintain adequate spacing around the logo',
+    'Do not modify, stretch, or alter the logo proportions',
+    'Use official colors and maintain brand consistency',
+];
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Brand Kit | Sophiie AI Logo Brand Assets</title>
+    <meta name="description" content="Download official Sophiie AI brand assets including logos, colors, and brand guidelines."/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Geist', 'Inter', 'sans-serif'] },
+                    colors: {
+                        brand: { 50: '#eef8ff', 100: '#d9efff', light: '#9adcff', DEFAULT: '#36a5e1', dark: '#2b84b4', navy: '#081245' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style is:global>
+        .nav-dropdown { position: static; }
+        .nav-dropdown .nav-dropdown-menu { display: block; opacity: 0; visibility: hidden; pointer-events: none; transition: 0.3s; position: absolute; top: 100%; left: 0; right: 0; padding-top: 30px; }
+        .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
+        .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
+        .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
+    </style>
+</head>
+<body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false }" @scroll.window="scrolled = (window.scrollY > 20)">
+
+<Header />
+
+<div class="relative">
+    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e4bb3b79d1daf24cb8e700_bg-hero.svg" alt="" class="absolute top-0 right-0 -z-10" style="width: 1280px;"/>
+
+    <!-- Hero Banner -->
+    <section style="padding: 127px 0 54px;">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <div class="text-center">
+                <h1 style="font-size: 55px; font-weight: 700; color: rgb(24, 34, 48); line-height: 63.25px;">Brand Kit</h1>
+                <p style="font-size: 16px; color: rgb(71, 84, 103); margin-top: 8px;">Download official Sophiie logo and brand assets.</p>
+            </div>
+
+            <!-- Brand Kit Download Card -->
+            <div style="background: rgb(30, 41, 57); border-radius: 16px; padding: 48px; margin-top: 40px;">
+                <div class="flex flex-col lg:flex-row gap-8">
+                    <!-- Left: Text + Download -->
+                    <div style="width: 530px; flex-shrink: 0;">
+                        <h2 style="font-size: 30px; font-weight: 700; color: #fff; line-height: 33px; margin-bottom: 12px;">Brand kit</h2>
+                        <div style="font-size: 20px; color: rgb(243, 244, 246); line-height: 30px; margin-bottom: 12px;">Contains Sophiie logos in multiple formats and brand guidelines. SVG, PNG, and ICO formats available.</div>
+                        <p style="font-size: 14px; color: rgb(229, 231, 235); margin-bottom: 20px;">All Sophiie trademarks are subject to Sophiie's Terms of Use and Marks Usage Agreement.</p>
+                        <a href="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e8f349f3bb80acf537a88b_b4b9e34b5d871dbf3232cfa2586c6926_sophiie-brand-kit.zip" download="sophiie-brand-kit.zip" class="inline-flex items-center gap-2" style="background: rgb(21, 93, 252); color: #fff; border-radius: 8px; padding: 12px 24px; font-size: 16px; font-weight: 600;">
+                            <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ecc26b70eead06594ad24d_download-icon.svg" alt="download" width="16" height="20"/>
+                            Download ZIP
+                        </a>
+                    </div>
+                    <!-- Right: Logo Previews -->
+                    <div class="flex-1 flex items-center">
+                        <div class="flex flex-row flex-wrap gap-3">
+                            <div style="background: rgb(255, 255, 255); border-radius: 8px; height: 64px; width: 150px;" class="flex items-center justify-center">
+                                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/691d17f52c7096a2fcfbf4f6_sophiie-primary-logo.svg" alt="black logo" style="height: 32px;"/>
+                            </div>
+                            <div style="background: rgb(16, 24, 40); border-radius: 8px; height: 64px; width: 150px;" class="flex items-center justify-center">
+                                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/691d17f5e5e19023a699c9fe_sophiie-white-logo.svg" alt="white logo" style="height: 32px;"/>
+                            </div>
+                            <div style="background: rgb(255, 255, 255); border-radius: 8px; height: 64px; width: 150px;" class="flex items-center justify-center">
+                                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ecc413cd15130f0c6ca87b_fav-icon.svg" alt="fav icon" style="height: 22px;"/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Assets -->
+    <section style="padding: 0 0 55px;">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <h2 style="font-size: 24px; font-weight: 700; color: rgb(24, 34, 48); line-height: 26.4px; margin-bottom: 25px;">Brand Assets</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {brandAssets.map(asset => (
+                    <div style="background: rgb(30, 41, 57); border-radius: 12px; overflow: hidden; padding: 24px;">
+                        <!-- Logo Preview -->
+                        <div style={`background: ${asset.upperBg}; border-radius: 8px; height: 128px;`} class="flex items-center justify-center">
+                            <img src={asset.img} alt={asset.alt} style="max-height: 32px;"/>
+                        </div>
+                        <!-- Info -->
+                        <div style="padding-top: 23px;">
+                            <h3 style="font-size: 18px; font-weight: 600; color: #fff; line-height: 21.6px; margin-bottom: 4px;">{asset.title}</h3>
+                            <p style="font-size: 12px; color: rgb(229, 231, 235); margin-bottom: 8px;">{asset.subtitle}</p>
+                            <div class="flex gap-4">
+                                <a href={asset.svg} download style="font-size: 14px; color: rgb(81, 162, 255);">SVG</a>
+                                <a href={asset.png} download style="font-size: 14px; color: rgb(81, 162, 255);">PNG</a>
+                            </div>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Colors -->
+    <section style="padding: 0 0 50px;">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <h2 style="font-size: 24px; font-weight: 700; color: rgb(24, 34, 48); line-height: 26.4px; margin-bottom: 8px;">Brand Colors</h2>
+            <p style="font-size: 14px; color: rgb(71, 84, 103); margin-bottom: 25px;">Official Sophiie color palette for consistent branding</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                {brandColors.map(color => (
+                    <div style="background: rgb(30, 41, 57); border-radius: 12px; overflow: hidden; padding: 24px;">
+                        <!-- Color Swatch -->
+                        <div style={`background: ${color.bg}; border-radius: 8px; height: 80px; width: 100%;`}></div>
+                        <!-- Info -->
+                        <div style="padding-top: 24px;">
+                            <h3 style="font-size: 18px; font-weight: 600; color: #fff; line-height: 21.6px; margin-bottom: 6px;">{color.name}</h3>
+                            <div style="font-size: 20px; color: rgb(229, 231, 235); margin-bottom: 4px;">{color.hex}</div>
+                            <div style="font-size: 12px; color: rgb(229, 231, 235); margin-bottom: 4px;">RGB: {color.rgb}</div>
+                            <p style="font-size: 12px; color: rgb(229, 231, 235); margin-bottom: 12px;">{color.desc}</p>
+                            <button onclick={`navigator.clipboard.writeText('${color.hex}')`} style="font-size: 14px; font-weight: 500; color: rgb(81, 162, 255); background: none; border: none; cursor: pointer; padding: 0;">Copy HEX</button>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Guidelines -->
+    <section style="padding: 0 0 65px;">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <div style="background: rgb(30, 41, 57); border-radius: 12px; padding: 32px;">
+                <h2 style="font-size: 24px; font-weight: 700; color: #fff; line-height: 26.4px; margin-bottom: 20px;">Brand Guidelines</h2>
+                <ul class="space-y-3">
+                    {guidelines.map(item => (
+                        <li style="font-size: 16px; color: rgb(243, 244, 246); line-height: 24px; padding-left: 30px; position: relative;">
+                            <span style="position: absolute; left: 0; top: 0;">•</span>
+                            {item}
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        </div>
+    </section>
+</div>
+
+<Footer />
+
+</body>
+</html>

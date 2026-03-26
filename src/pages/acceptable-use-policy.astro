@@ -1,0 +1,210 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Acceptable Use Policy | Sophiie AI</title>
+    <meta name="description" content="Our Acceptable Use Policy outlines guidelines for responsible use of Sophiie AI's virtual receptionist platform, including data handling, security requirements, and prohibited activities."/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Geist', 'Inter', 'sans-serif'] },
+                    colors: {
+                        brand: { 50: '#eef8ff', 100: '#d9efff', light: '#9adcff', DEFAULT: '#36a5e1', dark: '#2b84b4', navy: '#081245' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style is:global>
+        .nav-dropdown { position: static; }
+        .nav-dropdown .nav-dropdown-menu { display: block; opacity: 0; visibility: hidden; pointer-events: none; transition: 0.3s; position: absolute; top: 100%; left: 0; right: 0; padding-top: 30px; }
+        .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
+        .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
+        .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
+
+        .policy-content h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: rgb(16, 24, 40);
+            line-height: 43.2px;
+            margin-top: 40px;
+            margin-bottom: 15px;
+        }
+        .policy-content h3 {
+            font-size: 30px;
+            font-weight: 700;
+            color: rgb(16, 24, 40);
+            line-height: 36px;
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+        .policy-content p {
+            font-size: 20px;
+            line-height: 32px;
+            color: rgb(54, 65, 83);
+            margin-bottom: 15px;
+        }
+        .policy-content ul, .policy-content ol {
+            font-size: 20px;
+            line-height: 32px;
+            color: rgb(54, 65, 83);
+            margin-bottom: 15px;
+            padding-left: 24px;
+        }
+        .policy-content ul { list-style-type: disc; }
+        .policy-content ol { list-style-type: decimal; }
+        .policy-content li { margin-bottom: 6px; }
+        .policy-content a {
+            color: rgb(16, 24, 40);
+            text-decoration: none;
+        }
+        .policy-content a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false }" @scroll.window="scrolled = (window.scrollY > 20)">
+
+<Header />
+
+<!-- Background SVG -->
+<div class="relative">
+    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e4bb3b79d1daf24cb8e700_bg-hero.svg" alt="" class="absolute top-0 right-0 -z-10" style="width: 1280px;"/>
+
+    <div style="padding: 130px 0 30px;">
+        <div class="max-w-[1140px] mx-auto px-3">
+
+            <!-- Title Section -->
+            <div style="margin-bottom: 80px;">
+                <h1 style="font-size: 55px; font-weight: 800; color: rgb(31, 41, 55); line-height: 63.25px; margin-bottom: 25px;">ACCEPTABLE USE POLICY</h1>
+                <p style="font-size: 20px; color: rgb(16, 24, 40);">Last updated October 1st, 2025</p>
+            </div>
+
+            <!-- Policy Content -->
+            <div class="policy-content">
+                <h2>1. Purpose and relationship to other terms</h2>
+                <p>This Acceptable Use Policy (AUP) sets the rules for using Sophiie's products, websites, AI systems, APIs, phone numbers, integrations and related services (the <strong>Services</strong>). It forms part of your agreement with us (the <strong>Agreement</strong>), which includes our <a href="/terms-of-service"><strong>Master Terms/Service Agreement</strong></a> and <a href="/privacy-policy"><strong>Privacy Policy</strong></a>. If there is a conflict, the Agreement prevails, except that this AUP governs how the Services may be used.</p>
+
+                <h2>2. Who this applies to</h2>
+                <p>This AUP applies to:</p>
+                <ul>
+                    <li><strong>Customers</strong> (the entity that contracted with Sophiie),</li>
+                    <li>their personnel, contractors and representatives, and</li>
+                    <li><strong>End Users</strong> who interact with the Customer via the Services (e.g., calls, emails, SMS, forms or chat handled by Sophiie).</li>
+                </ul>
+                <p>Customers are responsible for their users' and End Users' compliance with this AUP.</p>
+
+                <h2>3. Key definitions</h2>
+                <ul>
+                    <li><strong>Customer Data</strong>: data you or your users provide to or through the Services (e.g., contacts, recordings, transcripts, CRM data, content).</li>
+                    <li><strong>Service Data</strong>: telemetry, logs, diagnostics, quality metrics and derived analytics generated by the Services.</li>
+                    <li><strong>Input</strong>: prompts, instructions, documents, audio and other material you submit.</li>
+                    <li><strong>Output</strong>: content generated by the Services in response to Input.</li>
+                    <li><strong>Feedback</strong>: suggestions, ideas or comments about the Services.</li>
+                    <li><strong>Relevant Laws</strong>: includes the Privacy Act 1988 (Cth) and Australian Privacy Principles, Spam Act 2003 (Cth), Do Not Call Register Act 2006 (Cth), Telecommunications (Interception and Access) Act 1979 (Cth), state/territory surveillance &amp; listening devices laws, the Australian Consumer Law, and any equivalent laws where you or your End Users are located.</li>
+                </ul>
+
+                <h2>4. Your responsibilities</h2>
+                <p>You must:</p>
+                <ol>
+                    <li>use the Services <strong>lawfully</strong> and in compliance with this AUP, Relevant Laws, and applicable industry codes/regulator guidance;</li>
+                    <li>provide all <strong>required notices and obtain consents</strong> from End Users (including for call recording and use of AI, where required);</li>
+                    <li>maintain appropriate <strong>security</strong> (unique named accounts, strong passwords, MFA where offered, least-privilege access, timely off-boarding);</li>
+                    <li>ensure Customer Data is <strong>accurate</strong>, free of malware and that you have all necessary rights/permissions to use it with Sophiie;</li>
+                    <li>promptly <strong>co-operate</strong> with Sophiie on abuse, security or privacy investigations and remedial steps.</li>
+                </ol>
+
+                <h2>5. Prohibited conduct</h2>
+
+                <h3>5.1 Unlawful, harmful or abusive activities</h3>
+                <p>You must not use the Services to: violate law; harass, threaten, defame, discriminate or incite violence; disseminate hateful or extremist content; share sexually exploitative content; or distribute child sexual abuse material.</p>
+
+                <h3>5.2 Privacy, recording and AI transparency</h3>
+                <ul>
+                    <li>Do not record or monitor communications <strong>without required notices/consents</strong> under applicable surveillance/listening devices laws (requirements vary by jurisdiction).</li>
+                    <li>You must <strong>not engage in misleading or deceptive conduct</strong> or make false or misleading representations, including by omission, in connection with your use of the Services.</li>
+                    <li>Do not upload or process <strong>Personal Information</strong> without a lawful basis or in ways that breach the Privacy Act or our <a href="/privacy-policy"><strong>Privacy Policy</strong></a>.</li>
+                </ul>
+
+                <h3>5.3 Messaging, calling and outreach</h3>
+                <ul>
+                    <li>Comply with the <strong>Spam Act</strong> (consent, sender identification, functional unsubscribe) and <strong>Do Not Call</strong> rules; honour opt-outs and suppression lists.</li>
+                    <li>No number spoofing, identity misrepresentation or deceptive practices.</li>
+                    <li>No robocalling/auto-dialling at scale without lawful basis and appropriate consents.</li>
+                </ul>
+
+                <h3>5.4 Sensitive and regulated data</h3>
+                <p>Unless (A) you have a lawful basis and (B) Sophiie has given <strong>prior written approval</strong> (or the Service expressly enables an approved capture flow), you must <strong>not input, upload, transmit, store, record, or otherwise process</strong> with or through the Services—<strong>or provide to Sophiie or our subprocessors</strong>—any of the following: full payment card <strong>PAN</strong> or <strong>CVV</strong>, <strong>Tax File Numbers (TFNs)</strong>, <strong>Medicare numbers</strong>, <strong>passport/driver licence numbers</strong>, <strong>health/biometric data</strong>, or other special-category/sensitive data. This prohibition applies to all channels, including calls/recordings, voicemail, messaging, email, chat, file uploads, APIs/webhooks, CRM syncs, and support requests.</p>
+                <p>Where Sophiie has expressly approved a compliant capture flow, you remain responsible for meeting all applicable standards (e.g., <strong>PCI DSS</strong> for card data), using tokenisation/DTMF masking/redaction where applicable, minimising data collected, and obtaining all required notices/consents. Sophiie may automatically <strong>filter, redact, delete or block</strong> Restricted Data and is not obliged to store, process, recover, or restore it.</p>
+
+                <h3>5.5 Synthetic media and voice</h3>
+                <p>No <strong>voice cloning, synthetic voices or deepfakes</strong> depicting a real person <strong>without informed, provable consent</strong> or in a manner that deceives or harms others.</p>
+
+                <h3>5.6 Security and network integrity</h3>
+                <p>No probing, scanning, vulnerability testing, reverse engineering, scraping at scale, bypassing access controls or rate limits, DDoS, flooding or introducing malware.<br/><strong>Security research exception:</strong> only under a Sophiie-approved <strong>Vulnerability Disclosure Program (VDP)</strong> with prior written authorisation.</p>
+
+                <h3>5.7 Intellectual property, model and competitive misuse</h3>
+                <p>Do not upload content you lack rights to use. Do not remove proprietary notices, rebrand, resell or sublicense the Services or Outputs.<br/>Do not use the Services to <strong>train or fine-tune</strong> competing models, attempt <strong>model extraction</strong>, or run deceptive or harmful <strong>benchmarks</strong>.</p>
+
+                <h3>5.8 High-risk and regulated uses</h3>
+                <p>Do not rely on Outputs for decisions that are <strong>life-critical or safety-critical</strong> without human review. For legal, medical, financial or other <strong>regulated advice</strong>, ensure appropriate professional oversight and clear disclaimers.</p>
+
+                <h3>5.9 Numbers, carriers and third-party platforms</h3>
+                <p>Comply with carrier/platform terms (e.g., telephony/CPaaS, email/SMS providers). We may act on carrier abuse notices (rate-limit, block traffic, suspend features) to preserve network integrity and compliance.</p>
+
+                <h3>5.10 Sanctions and export controls</h3>
+                <p>Comply with the <strong>Australian Sanctions Regime</strong> (DFAT) and any applicable foreign export/sanctions controls relevant to the Services or underlying providers. Do not use the Services for sanctioned parties or prohibited jurisdictions.</p>
+
+                <h2>6. Fair use, throttling and plan alignment</h2>
+                <p>To protect service quality, we may apply <strong>concurrency/rate limits, fair-use thresholds and storage caps</strong> across calls, messages, API requests and recordings. Where usage materially exceeds reasonable business patterns or risks service stability/cost, we may (acting reasonably) throttle, require plan changes or add-on fees, or suspend abusive workloads after notice where practicable.</p>
+
+                <h2>7. Emergency services</h2>
+                <p>The Services are <strong>not a substitute for emergency services (000/112)</strong> and must not be relied upon to contact or route emergency calls.</p>
+
+                <h2>8. Data handling and roles</h2>
+                <p>You remain the controller of <strong>Customer Data</strong> you introduce. We process it to provide, secure and improve the Services as described in our <strong>Privacy Policy</strong>. You must honour applicable data subject rights (access, correction, deletion) that apply to you. Both parties must comply with <strong>Notifiable Data Breaches</strong> obligations where applicable.</p>
+
+                <h2>9. Monitoring, investigations and enforcement</h2>
+                <p>We may monitor (automated and manual) to operate, secure and improve the Services and to investigate suspected AUP breaches. We may <strong>remove content, block traffic, disable credentials, limit features or suspend accounts</strong> immediately where necessary to protect users, data or networks, to comply with law/regulator/carrier requirements, or to address urgent risk. For other issues, we will act reasonably and may provide steps and timeframes to remediate.</p>
+
+                <h2>10. Notice, takedown and appeal</h2>
+                <p>If we take action under this AUP, we will (where lawful and practicable) notify the Customer with a brief reason and remediation steps. You may appeal by emailing <a href="mailto:support@sophiie.ai"><strong>support@sophiie.ai</strong></a> with context and supporting material. We will review good-faith appeals promptly.</p>
+
+                <h2>11. Requests from authorities</h2>
+                <p>We respond to valid legal process and regulator requests. If you receive a notice that may affect the Services or Customer Data held by Sophiie, <strong>promptly notify us</strong> (unless legally restricted) so we can assess and respond appropriately.</p>
+
+                <h2>12. Changes to this AUP</h2>
+                <p>We may update this AUP from time to time. <strong>Material changes</strong> will be notified at least <strong>30 days</strong> before taking effect (or sooner if required by law or to address urgent risk). Continued use after the effective date constitutes acceptance.</p>
+
+                <h2>13. Governing law</h2>
+                <p>This AUP is governed by the laws of <strong>Queensland, Australia</strong>, and the parties submit to the exclusive jurisdiction of its courts and appellate courts (without prejudice to mandatory consumer protections where applicable).</p>
+
+                <h2>14. Contact</h2>
+                <ul>
+                    <li>General &amp; privacy: <a href="mailto:support@sophiie.ai"><strong>support@sophiie.ai</strong></a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<Footer />
+
+</body>
+</html>

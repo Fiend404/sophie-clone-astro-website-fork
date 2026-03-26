@@ -1,0 +1,267 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const checklist = [
+    'See Sophiie in action, live',
+    'Get personalised recommendations',
+    'Ask any questions in real-time',
+];
+
+const industries = [
+    'Select your business industry',
+    'Automotive Services',
+    'Construction & Trades',
+    'Financial Services',
+    'Health & Wellness',
+    'Legal',
+    'Medical & Healthcare',
+    'Professional Services',
+    'Technology & IT',
+    'Tourism & Hospitality',
+    'Other',
+];
+
+const testimonials = [
+    {
+        quote: "I've been using Sophiie AI since January 2025, and I am beyond impressed with its capabilities. The call quality, the intelligence, and the way Sophiie understands and responds are simply top-notch. It has significantly streamlined my workflow, handling calls with precision and professionalism.",
+        name: 'Tracey Franco',
+        img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f0e493101b0407cf1a716c_68d6857aef3f46c0a87919e7_finance.png',
+    },
+    {
+        quote: "Sophiie has been an absolute game-changer for our pest control business! For the past month, this digital assistant has seamlessly integrated into our call handling process, ensuring we never miss a potential customer. Before Sophiie, we struggled to keep up with incoming calls during peak hours.",
+        name: 'Moira Scott',
+        img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f0e4c61cb9944ec2ebcf2e_68d6857abf8c0e239b7d9b28_pest-contr.png',
+    },
+    {
+        quote: "Great product, super handy if you're a busy small business owner like me, not only are calls answered but the clients name and needs are listed so when you finish your task you can contact the client back with everything they need to progress forward.",
+        name: 'Chris Keast',
+        img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f0e4fa8c3d167cb56c715c_68d6857aef3f46c0a8791a11_keast.png',
+    },
+];
+
+const actionCards = [
+    { title: 'See Sophiie in Action', desc: 'Watch how Sophiie handles real-world tasks like enquiries, scheduling, and reminders.', icon: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0a3bf8bb0dd79abf5e91f_action-icon1.svg' },
+    { title: 'Tailored to Your Business', desc: "We'll personalise the demo based on your industry and needs.", icon: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0a3bf7bb9fa6e6bcd3c5e_action-icon2.svg' },
+    { title: 'Hands-Free Efficiency', desc: 'Discover how Sophiie automates time-consuming tasks so you can focus on what matters.', icon: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0a3bfd52c9674495ee818_action-icon3.svg' },
+    { title: 'Seamless Communication', desc: 'Learn how Sophiie interacts with customers via text, calls, and emails.', icon: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0a3bf4d4db67205ca8828_action-icon4.svg' },
+];
+
+const faqs = [
+    { q: 'How does Sophiie handle incoming calls?', a: "Sophiie can either ring your phone first and answer only if you miss the call, or pick up instantly, depending on what works best for your business. This ensures every caller receives a prompt, professional response, whether you're available or not." },
+    { q: 'Does Sophiie work after hours and on weekends?', a: "Absolutely! Sophiie is available 24/7, so your business stays open even when you're off the clock. She never takes a sick day, never goes on holiday, and always answers calls: day or night, rain, hail, or shine!" },
+    { q: "What happens if Sophiie can't answer a customer's question?", a: "If Sophiie doesn't have an answer, she records the enquiry and sends it to you for review. You can then add the response to her knowledge base, so next time a customer asks the same question, Sophiie will know exactly how to answer." },
+    { q: 'How does Sophiie know what to say to my customers?', a: "Sophiie is trained with a knowledge base (effectively her brain) and follows pre-set responses based on your business needs. You can customise her answers anytime to ensure she provides accurate information. Once trained, she never forgets and delivers consistent responses every time." },
+    { q: 'Can Sophiie handle different types of businesses?', a: "Yes! Sophiie is designed for any service-based industry, including trades, medical, legal, finance, automotive, health & wellness, and more. She adapts to your business needs with custom responses tailored to your services." },
+    { q: 'Can Sophiie handle multiple calls at once?', a: "Yes! Sophiie can handle up to 10,000 calls simultaneously, ensuring no customer is ever left waiting. Whether it's one call or a thousand, Sophiie answers instantly, so your business never misses an opportunity." },
+];
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>AI Office Manager - Sophiie AI</title>
+    <meta name="description" content="Book more work without lifting a finger. Discover how Sophiie can handle your admin, calls and scheduling, so you can focus on the work that matters."/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Geist', 'Inter', 'sans-serif'] },
+                    colors: {
+                        brand: { 50: '#eef8ff', 100: '#d9efff', light: '#9adcff', DEFAULT: '#36a5e1', dark: '#2b84b4', navy: '#081245' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style is:global>
+        .nav-dropdown { position: static; }
+        .nav-dropdown .nav-dropdown-menu { display: block; opacity: 0; visibility: hidden; pointer-events: none; transition: 0.3s; position: absolute; top: 100%; left: 0; right: 0; padding-top: 30px; }
+        .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
+        .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
+        .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
+    </style>
+</head>
+<body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false, activeFaq: 0 }" @scroll.window="scrolled = (window.scrollY > 20)">
+
+<Header />
+
+<!-- ============ HERO BANNER ============ -->
+<section class="relative" style="padding: 140px 0 50px;">
+    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f098d12941a586683bdcfb_hero-bg-desktop.webp" alt="" class="absolute inset-0 w-full h-full object-cover -z-10"/>
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-start gap-10">
+            <!-- Left: Text -->
+            <div class="lg:w-1/2" id="sales-form">
+                <h1 style="font-size: 55px; font-weight: 600; color: #fff; line-height: 63.25px; margin-bottom: 16px;">Book More Work Without Lifting a Finger<br/>Try It for Free!</h1>
+                <p style="font-size: 16px; color: rgba(255,255,255,0.85); line-height: 24px; margin-bottom: 24px;">Discover how Sophiie can handle your admin, calls and scheduling, so you can focus on the work that matters!</p>
+                <ul class="space-y-3 mb-0">
+                    {checklist.map(item => (
+                        <li class="flex items-center gap-3">
+                            <div class="w-[22px] h-[22px] flex-shrink-0">
+                                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f098d13cf5b73bc5850af8_demo-bnr-thik-icon.svg" alt="" width="22" height="22"/>
+                            </div>
+                            <span style="font-size: 16px; color: #fff;">{item}</span>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+            <!-- Right: Form -->
+            <div class="lg:w-1/2">
+                <div style="background: #fff; border-radius: 12px; padding: 32px;">
+                    <h2 style="font-size: 24px; font-weight: 600; color: rgb(24, 34, 48); line-height: 26.4px; margin-bottom: 20px;">Get a Call From Sophiie!</h2>
+                    <form action="#" class="space-y-4">
+                        <input type="text" name="name" placeholder="Enter your name" style="width: 100%; height: 44px; border-radius: 8px; border: 1px solid rgb(209, 213, 219); padding: 0 12px; font-size: 14px;"/>
+                        <input type="email" name="Email" placeholder="Enter your email" style="width: 100%; height: 44px; border-radius: 8px; border: 1px solid rgb(209, 213, 219); padding: 0 12px; font-size: 14px;"/>
+                        <input type="tel" name="Phone" placeholder="What's your phone number" style="width: 100%; height: 44px; border-radius: 8px; border: 1px solid rgb(209, 213, 219); padding: 0 12px; font-size: 14px;"/>
+                        <input type="text" name="Business-Name" placeholder="Enter your business name" style="width: 100%; height: 44px; border-radius: 8px; border: 1px solid rgb(209, 213, 219); padding: 0 12px; font-size: 14px;"/>
+                        <select name="Industry" style="width: 100%; height: 44px; border-radius: 8px; border: 1px solid rgb(209, 213, 219); padding: 0 12px; font-size: 14px; color: #6b7280;">
+                            {industries.map(opt => (
+                                <option>{opt}</option>
+                            ))}
+                        </select>
+                        <input type="submit" value="Get Sophiie to Call Me" style="width: 100%; background: rgb(43, 132, 180); color: #fff; border-radius: 8px; border: none; padding: 12px; font-size: 16px; font-weight: 600; cursor: pointer;"/>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section style="padding: 80px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-center gap-10">
+            <!-- Left: Testimonial Cards -->
+            <div class="lg:w-1/2" x-data="{ current: 0 }">
+                <div class="relative overflow-hidden">
+                    {testimonials.map((t, i) => (
+                        <div x-show={`current === ${i}`} x-transition class="bg-white">
+                            <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d5397a17e3ca3571f7f958_five-star.svg" alt={t.name} width="114" height="20" class="mb-4"/>
+                            <p style="font-size: 16px; color: rgb(71, 84, 103); line-height: 24px; margin-bottom: 24px;">{t.quote}</p>
+                            <div class="flex items-center gap-3">
+                                <img src={t.img} alt={t.name} width="54" height="54" class="rounded-full" style="width: 54px; height: 54px; object-fit: cover;"/>
+                                <div style="font-size: 16px; font-weight: 600; color: rgb(16, 24, 40);">{t.name}</div>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+                <div class="flex gap-3 mt-6">
+                    <button @click="current = current > 0 ? current - 1 : 0" class="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-50">
+                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d51ce0354fc6199413e3e4_sldr-arr-lft.svg" alt="prev" width="16" height="16"/>
+                    </button>
+                    <button @click={`current = current < ${testimonials.length - 1} ? current + 1 : ${testimonials.length - 1}`} class="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-50">
+                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d51ce0cb4cfb15c58ffbc9_sldr-arr-rgt.svg" alt="next" width="16" height="16"/>
+                    </button>
+                </div>
+            </div>
+            <!-- Right: Image -->
+            <div class="lg:w-1/2 flex justify-end">
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d5397af9266dfacc8d0d70_testimonials-rgt-img.webp" alt="testimonials" style="width: 544px; height: 496px; object-fit: contain;"/>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ EXPERIENCE SOPHIIE IN ACTION ============ -->
+<section style="padding: 0 0 100px;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-12">
+            <h2 style="font-size: 36px; font-weight: 600; color: rgb(31, 41, 55); line-height: 39.6px; margin-bottom: 12px;">Experience Sophiie in Action</h2>
+            <p style="font-size: 16px; color: rgb(71, 84, 103); line-height: 24px; max-width: 700px; margin: 0 auto;">Discover how Sophiie can streamline your workflow, handle customer interactions, and boost efficiency—so you can focus on what matters most</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {actionCards.map(card => (
+                <div class="text-center">
+                    <div class="flex justify-center mb-4">
+                        <div class="w-12 h-12">
+                            <img src={card.icon} alt={card.title} width="48" height="48"/>
+                        </div>
+                    </div>
+                    <h3 style="font-size: 24px; font-weight: 600; color: rgb(16, 24, 40); line-height: 28.8px; margin-bottom: 8px;">{card.title}</h3>
+                    <p style="font-size: 16px; color: rgb(71, 84, 103); line-height: 24px;">{card.desc}</p>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
+
+<!-- ============ GET A DEMO (Image CTA) ============ -->
+<section class="relative" style="padding: 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="relative">
+            <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0ab202f8e76c9feb310e6_demo-sec-img.webp" alt="demo" class="w-full rounded-xl"/>
+            <a href="#sales-form" class="absolute inset-0 flex items-center justify-center">
+                <div style="font-size: 16px; color: rgb(31, 41, 55);">Get a demo</div>
+            </a>
+        </div>
+    </div>
+    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0ab865c4b233237e62f41_cta-bg-desktop.webp" alt="" class="absolute bottom-0 left-0 w-full -z-10" style="height: 297px; object-fit: cover;"/>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section style="padding: 80px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row gap-12">
+            <!-- Left: Title -->
+            <div class="lg:w-2/5">
+                <h2 style="font-size: 36px; font-weight: 600; color: rgb(24, 34, 48); line-height: 39.6px; margin-bottom: 12px;">Frequently asked questions</h2>
+                <p style="font-size: 16px; color: rgb(71, 84, 103); line-height: 24px;">Find quick answers to common questions about how Sophiie AI works</p>
+            </div>
+            <!-- Right: Accordion -->
+            <div class="lg:w-3/5">
+                {faqs.map((faq, i) => (
+                    <div class="border-b border-gray-200">
+                        <button @click={`activeFaq = activeFaq === ${i} ? -1 : ${i}`} class="w-full flex items-center justify-between py-5 text-left">
+                            <h3 style="font-size: 18px; font-weight: 500; color: rgb(17, 24, 39); line-height: 28.08px;">{faq.q}</h3>
+                            <div class="flex-shrink-0 ml-4">
+                                <img x-show={`activeFaq !== ${i}`} src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d62a4d9688cbf79ac04222_faq-plus.svg" alt="expand" width="22" height="22"/>
+                                <img x-show={`activeFaq === ${i}`} src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d62a4d68c15c57749c7dc8_faq-minus.svg" alt="collapse" width="22" height="22"/>
+                            </div>
+                        </button>
+                        <div x-show={`activeFaq === ${i}`} x-collapse style="padding-bottom: 20px;">
+                            <p style="font-size: 16px; color: rgb(71, 84, 103); line-height: 24px;">{faq.a}</p>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ READY TO TRANSFORM ============ -->
+<section class="relative" style="padding: 80px 0 20px;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="relative flex flex-col lg:flex-row items-center">
+            <!-- Background -->
+            <div class="absolute inset-0 -z-10 overflow-hidden rounded-2xl">
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d6342b16ae75d4c5b989b1_ready-trans-bg.webp" alt="" class="w-full h-full object-cover"/>
+            </div>
+            <!-- Left: Text -->
+            <div class="lg:w-1/2 py-12 px-8">
+                <h2 style="font-size: 36px; font-weight: 600; color: rgb(31, 41, 55); line-height: 39.6px; margin-bottom: 16px;">Ready to Transform Your Business with Sophiie?</h2>
+                <p style="font-size: 16px; color: rgb(71, 84, 103); line-height: 24px; margin-bottom: 24px;">Let Sophiie handle your calls and schedules with professionalism and care. Focus on your customers while Sophiie takes care of the admin.</p>
+                <a href="/free-demo-alt" class="inline-flex items-center px-6 py-3 bg-white text-black font-semibold rounded-[10px] hover:bg-gray-100 transition-all" style="font-size: 16px;">Learn More</a>
+            </div>
+            <!-- Right: Image -->
+            <div class="lg:w-1/2 flex justify-end">
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d6357e74fb14ff18fa8ed8_readyto-img.webp" alt="ready to transform" style="width: 496px; height: 485px; object-fit: contain;"/>
+            </div>
+        </div>
+    </div>
+</section>
+
+<Footer />
+
+</body>
+</html>

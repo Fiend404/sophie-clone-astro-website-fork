@@ -41,12 +41,188 @@
   },
   {
     "slug": "legal",
+    "type": "industry",
+    "title": "AI Solutions in Legal Industry",
+    "metaDesc": "Sophiie AI supports legal firms with AI receptionists, automated call management, and improved client communication.",
+    "heroH1": "AI Solutions for Legal Industry",
+    "heroH2": "AI Tools That Support Case Management, Client Communication, and Document Work",
+    "heroSubtitle": "Sophiie AI handles client calls, appointment bookings, and follow-ups, keeping law firms efficient and responsive",
+    "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68edfdaf43cb85fead981dea_le-hero.png",
+    "aboutTitle": "Sophiie Tailored for Legal Practices",
+    "aboutText": "The legal industry is built on trust, attention to detail, and timely communication. Sophiie, your AI Receptionist, is designed to meet the unique needs of law firms and legal professionals. From managing sensitive client calls to ensuring every enquiry is handled professionally, Sophiie is here to help your practice thrive.",
+    "aboutImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68edfdb20deae2deb8ba63b6_le-img0.png",
+    "enhancesTitle": "How Sophiie Enhances Legal Practices",
+    "enhancesSubtitle": "Sophiie goes beyond basic call handling to deliver tailored support for the legal field",
+    "features": [
+      {
+        "title": "Legal-Specific Call Handling",
+        "desc": "Sophiie greets every caller with professionalism, gathers key details, and knows how to prioritise urgent matters.",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68edffc5671572975a7dc256_le-img1.png"
+      },
+      {
+        "title": "Customised Intake Forms",
+        "desc": "Collect essential client information, such as case types, preferred contact methods, and deadlines, directly through Sophiie.",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00105d6d7391b0619a2a_le-img2.png"
+      },
+      {
+        "title": "Secure and Compliant Systems",
+        "desc": "Designed to meet the highest standards of confidentiality, Sophiie ensures all data is logged securely and only accessible to your team.",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00475d6d7391b061a5f6_le-img3.png"
+      },
+      {
+        "title": "Effortless Appointment Management",
+        "desc": "Sophiie schedules consultations, follow-ups, or case discussions without double-booking or errors.",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee006afc7282ac95cb0716_le-img4.png"
+      }
+    ],
+    "darkCta": {
+      "title": "Let Sophiie Work Behind the Scenes for You",
+      "text": "By managing calls, schedules, and sensitive client details, Sophiie empowers your legal practice to focus on delivering exceptional legal support without distractions."
+    },
+    "benefitsTitle": "Legal-Specific Benefits of Sophiie",
+    "benefitsSubtitle": "Sophiie is built to address the specific challenges faced by legal professionals",
+    "benefits": [
+      { "title": "Time-Saving Efficiency", "desc": "Sophiie manages routine tasks, so your team can focus on case preparation and client advocacy.", "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79aa773738dbf60514d23_icon1.png" },
+      { "title": "Immediate Support for Clients", "desc": "Sophiie ensures no client call goes unanswered, providing reassurance during sensitive legal matters.", "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79b0fa3e8223f653b4298_icon2.png" },
+      { "title": "Custom Priority Handling", "desc": "Mark certain call types, such as urgent legal queries or court-related matters, for immediate escalation.", "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79b901e47728ba6920334_icon3.png" },
+      { "title": "Tailored Messaging", "desc": "Sophiie adapts her tone and responses to match the professionalism and confidentiality your firm demands.", "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79bc392e925654fb3e5f7_icon4.png" }
+    ],
+    "areasTitle": "Designed for Every Area of Law",
+    "areas": [
+      { "title": "Criminal Lawyers", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00aa9ba504417cb007d8_le-img6.png" },
+      { "title": "Corporate Legal Teams", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00d52e1ce91491b6ed41_le-img7.png" },
+      { "title": "Specialist Practices", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00f77450b16bbe10d5d1_le-img8.png" },
+      { "title": "Family Law Firms", "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee011a1304b56d3d2b7bfc_le-img5.png" }
+    ],
+    "faqs": [
+      { "q": "What if a client has a complex legal enquiry?", "a": "Sophiie can collect key details and escalate complex enquiries to the appropriate legal professional immediately, ensuring nothing falls through the cracks." },
+      { "q": "How can Sophiie help law firms and legal professionals?", "a": "Sophiie acts as your AI Receptionist, handling client calls, scheduling appointments, collecting intake information, and managing follow-ups so your team can focus on legal work." },
+      { "q": "Does Sophiie work after hours?", "a": "Yes. Sophiie is available 24/7, ensuring your firm never misses a client call, even outside business hours or during holidays." },
+      { "q": "Does Sophiie provide information about legal services?", "a": "Sophiie can share details about your firm's practice areas, consultation process, and contact information based on what you configure." },
+      { "q": "Can Sophiie take messages for my firm?", "a": "Absolutely. Sophiie captures caller details, the nature of the enquiry, and any urgency level, then delivers the message to the right team member." },
+      { "q": "Can Sophiie handle multiple office locations or lawyers?", "a": "Yes. Sophiie can route calls and manage schedules across multiple offices and individual lawyers within your firm." }
+    ],
+    "bottomCta": {
+      "title": "Ready to Let Sophiie Support Your Practice?",
+      "text": "Transform your law firm with Sophiie, the AI Receptionist that combines professionalism, efficiency, and confidentiality."
+    },
     "gridTitle": "AI Solutions for Legal Services",
     "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
     "gridTrades": []
   },
   {
-    "slug": "medical",
+    "slug": "medical-and-healthcare",
+    "type": "industry",
+    "title": "AI Solutions in Medical & Healthcare Industry",
+    "metaDesc": "Transform patient care with Sophiie AI's AI receptionist and automation solutions for healthcare and medical providers.",
+    "heroH1": "AI Solutions for Medical & Healthcare Industry",
+    "heroH2": "AI Automation Designed to Support Patient Care, Admin Tasks, and Clinic Operations",
+    "heroSubtitle": "Sophiie AI streamlines patient calls, bookings, and follow-ups, keeping medical practices running smoothly.",
+    "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee03d5e02dd50f14ec8226_me-img1.png",
+    "aboutTitle": "Sophiie Understands Medical and Healthcare Needs",
+    "aboutText": "Managing a medical or healthcare practice means juggling patient calls, appointment schedules, and urgent requests\u2014all while providing exceptional care. Sophiie, your AI Receptionist, ensures your front desk runs smoothly, handling patient interactions professionally and compassionately.",
+    "aboutImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee0203afba99d873ad95a8_me-img0.png",
+    "enhancesTitle": "How Sophiie Supports Medical and Healthcare Practices",
+    "enhancesSubtitle": "Sophiie goes beyond basic call handling to deliver tailored support for medical practices",
+    "features": [
+      {
+        "title": "Answering Patient Calls",
+        "desc": "Sophiie answers calls promptly, providing a warm and professional experience. She collects patient information, answers FAQs, and directs urgent matters appropriately.",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee03d5e02dd50f14ec8226_me-img1.png"
+      },
+      {
+        "title": "Appointment Scheduling",
+        "desc": "Patients can easily book, reschedule, or cancel appointments through Sophiie\u2019s Smart Scheduling feature, keeping your calendar organised and up-to-date.",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee03fc8c7e8b21a54f13a3_me-img2.png"
+      },
+      {
+        "title": "Handling FAQs",
+        "desc": "Whether it\u2019s clinic hours, services offered, or insurance policies, Sophiie provides quick and accurate answers to patient enquiries.",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee0430f05450824a94e5ef_me-img3.png"
+      },
+      {
+        "title": "Secure Data Management",
+        "desc": "All patient interactions are securely logged in your dashboard, ensuring compliance with privacy standards.",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee044c29ef9cd689b8a2a0_me-img4.png"
+      }
+    ],
+    "darkCta": {
+      "title": "Build Trust and Efficiency with Sophiie",
+      "text": "In medical and healthcare settings, clear and compassionate communication is critical. Sophiie ensures your patients feel heard and supported while keeping your practice running like clockwork."
+    },
+    "benefitsTitle": "Benefits of Sophiie for Medical and Healthcare Practices",
+    "benefitsSubtitle": "Sophiie is designed to address the unique challenges faced by medical professionals",
+    "benefits": [
+      {
+        "title": "Never Miss a Call",
+        "desc": "Sophiie ensures every patient's enquiry is handled, even during peak hours.",
+        "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79aa773738dbf60514d23_icon1.png"
+      },
+      {
+        "title": "Save Time",
+        "desc": "Automate routine tasks like appointment scheduling and FAQs, freeing your staff to focus on care.",
+        "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79b0fa3e8223f653b4298_icon2.png"
+      },
+      {
+        "title": "Enhance Professionalism",
+        "desc": "Provide a consistent, high-quality experience for every patient interaction.",
+        "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79b901e47728ba6920334_icon3.png"
+      },
+      {
+        "title": "Stay Organised",
+        "desc": "Centralise patient details, call summaries, and schedules in one easy-to-use system.",
+        "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79bc392e925654fb3e5f7_icon4.png"
+      }
+    ],
+    "areasTitle": "Why Medical Practices Love Sophiie",
+    "areas": [
+      {
+        "title": "General Practitioners",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00aa9ba504417cb007d8_le-img6.png"
+      },
+      {
+        "title": "Specialists",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00d52e1ce91491b6ed41_le-img7.png"
+      },
+      {
+        "title": "Dental Clinics",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00f77450b16bbe10d5d1_le-img8.png"
+      },
+      {
+        "title": "Allied Health Services",
+        "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee011a1304b56d3d2b7bfc_le-img5.png"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What if a patient has an urgent medical enquiry?",
+        "a": "Sophiie follows set guidelines and can direct urgent cases appropriately."
+      },
+      {
+        "q": "How can Sophiie help medical practices?",
+        "a": "Sophiie answers calls, books appointments, and handles patient enquiries professionally."
+      },
+      {
+        "q": "Does Sophiie work after hours?",
+        "a": "Yes, Sophiie is available 24/7 to assist patients and handle enquiries."
+      },
+      {
+        "q": "Does Sophiie provide information about services?",
+        "a": "Yes, Sophiie answers FAQs about treatments, opening hours, and procedures."
+      },
+      {
+        "q": "Can Sophiie schedule patient appointments?",
+        "a": "Yes, Sophiie checks availability and books appointments based on your schedule."
+      },
+      {
+        "q": "Can Sophiie handle patient follow-ups?",
+        "a": "Yes, Sophiie can send appointment reminders and follow-up messages."
+      }
+    ],
+    "bottomCta": {
+      "title": "Ready to Transform Your Practice with Sophiie?",
+      "text": "Let Sophiie handle your calls and schedules with professionalism and care. Focus on your patients while Sophiie takes care of the admin."
+    },
     "gridTitle": "AI Solutions for Medical and Healthcare",
     "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
     "gridTrades": []

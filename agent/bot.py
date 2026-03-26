@@ -530,23 +530,6 @@ def create_app(bot_token: str) -> App:
         is_continue = thread_ts in active_threads
         active_threads[thread_ts] = True
 
-        status_text = ":robot_face: Working on it..." if not is_continue else ":robot_face: Continuing..."
-        client.chat_postMessage(
-            channel=channel,
-            thread_ts=thread_ts,
-            text=status_text,
-            blocks=[
-                {"type": "section", "text": {"type": "mrkdwn", "text": status_text}},
-                {"type": "actions", "elements": [{
-                    "type": "button",
-                    "text": {"type": "plain_text", "text": "Stop", "emoji": True},
-                    "value": "stop_agent",
-                    "action_id": "stop_agent",
-                    "style": "danger",
-                }]},
-            ],
-        )
-
         threading.Thread(
             target=handle_claude,
             args=(text, channel, thread_ts, user_id, bot_token, is_continue),
