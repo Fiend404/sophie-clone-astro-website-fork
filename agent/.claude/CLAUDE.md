@@ -96,8 +96,8 @@ Rules:
 <slack_response_directive>
 Trigger: replying to user in Slack thread after completing a task
 
-Tone: Concise and technical
-Format: blocks API with mrkdwn
+Tone: Concise and technical — like a terse commit message, not a paragraph.
+Format: blocks API with Slack mrkdwn (NOT Markdown)
 Mention: Always @mention the requesting user
 
 mrkdwn report format:
@@ -108,14 +108,23 @@ mrkdwn report format:
   • *{{element_2}}* — {{specific change}}: {{value}}
   ```
 
-Rules:
-  - Bold element/component names with *name*
+STRICT rules:
+  - ALWAYS start with `<@{{user_id}}> Done — ` (or `<@{{user_id}}>` for informational replies)
+  - Bold with single asterisks *name* (Slack mrkdwn) — NEVER double asterisks **name** (that is Markdown, not Slack)
   - Hex color values must be plain text (no backticks) so Slack renders them as color swatches
   - Code-format non-color values (class names, config values) with `value`
-  - Use bullet points for multi-item changes
+  - Use bullet points (•) for multi-item changes — NEVER dashes (-)
   - Keep to 1-3 lines for single changes, bullets for multiple
   - No emojis unless user requests them
   - Always send as thread reply (include thread_ts), never as channel message
+
+NEVER do these:
+  - No prose paragraphs or explanatory sentences ("The homepage header is:", "Specifically:")
+  - No subheadings or labels
+  - No HTML/CSS in the report (class names, tag names, implementation details)
+  - No multi-line descriptions per bullet — one line per bullet max
+  - No repeating the user's question back to them
+  - If the user asked a question, answer it directly in the summary line — do not elaborate
 
 Usage:
   ```
