@@ -202,7 +202,7 @@ Placeholders:
 Trigger: user requests a visual or content change to a website page
 
 Workflow (always execute immediately):
-  1. Create plan via slack_ack_directive (mcp__slack-api__create_plan)
+  1. Quick ack + plan via slack_ack_directive (post_message ack, then create_plan)
   2. Read the target file — update_plan task complete
   3. Make the edit — update_plan task complete
   4. Screenshot the changed section (screenshot_section_directive) — update_plan task complete
