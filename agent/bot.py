@@ -387,24 +387,7 @@ def create_app(bot_token: str) -> App:
         except Exception:
             pass
 
-        # Post status message with stop button
         active_threads[thread_ts] = True
-        status_text = ":robot_face: Continuing..."
-        client.chat_postMessage(
-            channel=channel,
-            thread_ts=thread_ts,
-            text=status_text,
-            blocks=[
-                {"type": "section", "text": {"type": "mrkdwn", "text": status_text}},
-                {"type": "actions", "elements": [{
-                    "type": "button",
-                    "text": {"type": "plain_text", "text": "Stop", "emoji": True},
-                    "value": "stop_agent",
-                    "action_id": "stop_agent",
-                    "style": "danger",
-                }]},
-            ],
-        )
 
         # Spawn Claude continuation in background thread
         threading.Thread(
