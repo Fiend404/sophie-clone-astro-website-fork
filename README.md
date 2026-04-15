@@ -12,7 +12,13 @@ website/
 ├── README.md, CLAUDE.md, tsconfig.json
 ├── vite-plugin-cms.mjs, vite-plugin-optimize.mjs
 ├── cms/                      __init__.py, api.py, index.html, link-graph-cache.json
-├── scripts/                  generate_articles_with_kimi.py, generate_images.py
+├── scripts/
+│   ├── generate_articles_with_kimi.py     long-form articles via Kimi K2.5 on OpenRouter
+│   ├── generate_images.py                 article images via Gemini 3 Flash Image
+│   ├── generate_industry_images.py        7-image industry packs + Bunny CDN upload
+│   ├── run_moonshot_write_page.py         trade-page JSON via Moonshot API
+│   ├── run_moonshot_write_industry_page.py industry landing JSON via Moonshot API
+│   └── run_internal_linking.py            inserts otherTrades + inline links across trades
 ├── src/
 │   ├── components/           ArticleCard, Footer, FromTheBlog, Header, IndustryCard
 │   ├── data/
@@ -44,7 +50,16 @@ Key folders
 - `src/data/trades/` — 421 long-tail SEO landing pages (one JSON per page).
 - `src/data/bodies/` — Reusable HTML/MD body content fragments.
 - `cms/` — Lightweight Python CMS (`api.py`) with link-graph cache for internal linking.
-- `scripts/` — Article and image generation scripts powered by Kimi.
+- `scripts/` — Page, article, and image generation pipelines (Moonshot Kimi K2.5, OpenRouter Gemini 3) plus the internal-linking pass that mutates trade JSONs in place.
+
+Generation pipeline
+
+1. `run_moonshot_write_page.py` / `run_moonshot_write_industry_page.py` — produce validated `TradePage` / `IndustryLanding` JSON in `src/data/trades/` and `src/data/industry-landing/`. Pydantic enforces field counts (5 features, 4 steps, 4 faqs, etc.) with auto-retry on validation failure.
+2. `run_internal_linking.py` — reads every trade JSON, builds same-industry + cross-industry candidate pools, asks Kimi for `otherTrades` cards and inline anchor links, and writes the linked output to a target dir.
+3. `generate_articles_with_kimi.py` — turns SEO briefs into long-form HTML articles in `generated-articles/`.
+4. `generate_images.py` / `generate_industry_images.py` — render hero/feature images via OpenRouter and (for industry packs) push them to a Bunny storage zone.
+
+Required environment variables: `MOONSHOT_API_KEY`, `OPENROUTER_API_KEY`, `BUNNY_AUTH_TOKEN` (or email/password fallback).
 
 Notes
 
