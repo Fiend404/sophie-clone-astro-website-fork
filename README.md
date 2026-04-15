@@ -1,43 +1,33 @@
-# Astro Starter Kit: Minimal
-
-```sh
-npm create astro@latest -- --template minimal
-```
-
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
+website/
+├── astro.config.mjs
+├── bunny-deploy-integration.mjs
+├── package.json, package-lock.json, pyproject.toml, uv.lock
+├── README.md, readme.txt, CLAUDE.md, tsconfig.json
+├── vite-plugin-cms.mjs, vite-plugin-optimize.mjs
+├── cms/                     (__init__.py, api.py, index.html, link-graph-cache.json)
+├── scripts/                 generate_articles_with_kimi.py, generate_images.py
 ├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+│   ├── components/          ArticleCard, Footer, FromTheBlog, Header, IndustryCard
+│   ├── data/
+│   │   ├── articles/        1 json
+│   │   ├── authors/         1 json (jacob-banks)
+│   │   ├── bodies/          ai-invoice-follow-up, ai-invoice-sendout, ai-receptionist, general
+│   │   ├── industries/      9 industry jsons (automotive, financial, health, legal, ...)
+│   │   ├── industry-landing/ 23 trade jsons (electrical, plumbing, hvac, ...)
+│   │   ├── services/        7 jsons (ai-chatbot, ai-phone-answering, ...)
+│   │   ├── trades/          421 jsons + trades.json (long-tail SEO pages)
+│   │   └── trades.json
+│   ├── pages/
+│   │   ├── [slug].astro, about-us, acceptable-use-policy, brand-kit, contact-us,
+│   │   │   free-demo-alt, index, privacy-policy, terms-of-service
+│   │   ├── author/[slug].astro
+│   │   ├── industries/[slug].astro, index.astro
+│   │   ├── industries-why-sophiies/[slug].astro
+│   │   ├── industry/[slug].astro
+│   │   ├── news/[slug].astro, index.astro
+│   │   ├── services/[...slug].astro, [slug].astro, _archive/
+│   │   └── trade/[...slug].astro, _archive/
+│   └── styles/tailwind.css
+└── (excluded: node_modules, dist, generated-articles, src-bk, public)
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Note: 15th-april/ moved one level up to sophie/15th-april/.
