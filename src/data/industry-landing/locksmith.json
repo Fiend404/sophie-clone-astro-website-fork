@@ -1,0 +1,107 @@
+{
+  "slug": "locksmith",
+  "industryLabel": "Locksmith",
+  "pageTitle": "AI Office Manager for Locksmith Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for locksmith companies — answer calls 24/7, dispatch emergency lockouts, send quotes and invoices, and manage your calendar.",
+  "heroTitle": "AI Office Manager for Locksmith Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and billing for locksmiths",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+  "introHeading": "Why locksmith businesses run on Sophiie",
+  "introBody": "Locksmiths lose jobs every time a call rings out during a late-night lockout. Sophiie answers every call 24/7, qualifies emergency lockouts from rekeying requests, and dispatches your nearest technician before the customer hangs up. From solo operators to multi-van fleets, she handles the phones, scheduling and paperwork while your locksmiths are on the road.",
+  "painPoints": [
+    {
+      "title": "Missed emergency calls",
+      "desc": "Late-night lockouts and car key emergencies don't wait for business hours. Every unanswered call is a customer calling the next locksmith on Google.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Emergency vs routine triage",
+      "desc": "A broken key in a front door needs immediate response. A scheduled rekey can wait until morning. Front-line staff don't always know the difference.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Dispatch confusion",
+      "desc": "Without knowing technician locations in real time, sending the closest van to an emergency lockout becomes a guessing game that wastes fuel and time.",
+      "icon": "map-pin"
+    },
+    {
+      "title": "Quote delays",
+      "desc": "Customers locked out of their homes want pricing upfront before they commit. Manual quote preparation means delayed callbacks that frustrated callers often ignore.",
+      "icon": "calculator"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Capture every emergency",
+      "desc": "Lockout calls get immediate dispatch to your nearest available technician, day or night.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Smart job routing",
+      "desc": "Sophiie knows your van locations and sends the closest locksmith to urgent calls automatically.",
+      "icon": "map-pin"
+    },
+    {
+      "title": "Instant quotes",
+      "desc": "Generate accurate pricing for lockouts, rekeys and installations while the customer is still on the line.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Complete job records",
+      "desc": "Every key code, security clearance and customer note stored against the job for compliance.",
+      "icon": "archive"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "more emergency jobs captured with 24/7 answering"
+    },
+    {
+      "value": "<2 min",
+      "label": "average time to dispatch nearest locksmith"
+    },
+    {
+      "value": "100%",
+      "label": "of key codes and security notes digitised"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with ServiceM8 and Xero?",
+      "a": "Yes. Two-way sync with ServiceM8, AroFlo, Tradify, Simpro and Xero keeps jobs, invoices and customer records in step with your existing stack."
+    },
+    {
+      "q": "Can Sophiie tell an emergency lockout from a standard rekey?",
+      "a": "Sophiie is trained on your intake script and triages calls — home lockouts, car key emergencies and security breaches are escalated immediately; standard rekeys and safe installations are scheduled during business hours."
+    },
+    {
+      "q": "What happens if a customer demands a human?",
+      "a": "Sophiie transfers to a nominated technician or logs a priority callback request with full call context, so nothing is lost in handover."
+    },
+    {
+      "q": "Can Sophiie dispatch the nearest technician to an emergency?",
+      "a": "Yes. Sophiie integrates with your technician calendars and GPS tracking to identify the nearest available van and dispatch emergency lockout calls automatically."
+    },
+    {
+      "q": "How fast can we be live?",
+      "a": "Most locksmith businesses go live within 48 hours — we import your services, pricing and service regions, connect your calendar, and port your number or forward the existing line."
+    },
+    {
+      "q": "Is my data safe?",
+      "a": "Calls, transcripts and customer records are encrypted at rest and in transit. Data residency can be pinned to AU."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing locksmith jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, dispatching your nearest technician and closing the loop on every customer — book a free demo and see her handle a live locksmith call.",
+  "featuredSubServices": [
+    "locksmith-answering-service",
+    "locksmith-dispatch-software",
+    "locksmith-crm",
+    "after-hours-locksmith",
+    "locksmith-quotes",
+    "locksmith-leads",
+    "locksmith-business-software",
+    "locksmith-software"
+  ]
+}

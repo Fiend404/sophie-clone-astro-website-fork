@@ -1,0 +1,82 @@
+{
+  "slug": "electrician-dispatch-software",
+  "pageTitle": "Electrician Dispatch Software | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Streamline your electrical business with AI dispatch software. Sophiie answers calls 24/7, schedules jobs, dispatches technicians, and keeps your workflow organised.",
+  "heroTitle": "Electrician Dispatch Software",
+  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
+  "featuresHeading": "Why choose electrician dispatch software?",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
+  "features": [
+    {
+      "title": "AI Phone Answering for Electrical Dispatch",
+      "desc": "Sophiie answers 24/7, qualifies emergencies vs routine jobs, captures site details, and logs everything for your dispatch board. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
+    },
+    {
+      "title": "Smart Dispatch & Scheduling Software",
+      "desc": "Sophiie checks technician availability, location, licensing (Level 2 ASP, solar, etc.) and travel time to dispatch the right electrician to each job. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
+    },
+    {
+      "title": "Field Management Software for Electricians",
+      "desc": "Track job status from dispatch to completion with site notes, compliance photos, and digital sign-offs in one timeline. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
+    },
+    {
+      "title": "AI Messaging for Electrical Contractors",
+      "desc": "Centralise SMS and email so dispatches, ETAs, and job updates auto-send while replies thread back to the job card. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
+    },
+    {
+      "title": "AI Website Chatbot for Electrician Companies",
+      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it captures leads, qualifies electrical jobs, and books appointments directly into your dispatch schedule.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your services (residential, commercial, Level 2 ASP, solar, emergency), technician skills, and service regions so she understands your dispatch requirements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync calendars, Xero, ServiceM8, simPRO, AroFlo or other electrician software via Zapier or API.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Your Workflow",
+      "desc": "Incoming calls are qualified, technicians dispatched, and job cards updated automatically without manual data entry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will this dispatch software integrate with our existing job management system?",
+      "a": "Yes. Sophiie connects via Zapier or API to ServiceM8, simPRO, AroFlo, Xero and other electrician software to keep your dispatch board live."
+    },
+    {
+      "q": "Can we use this if we only have a small team of electricians?",
+      "a": "Yes. Sophiie scales to any size — whether you're a sole trader or managing multiple crews, the AI dispatch system works without minimum team requirements."
+    },
+    {
+      "q": "How does the software handle after-hours electrical emergencies?",
+      "a": "Sophiie runs 24/7 to capture emergency calls, qualifies urgency (power outages, safety hazards), and can dispatch your on-call technician immediately."
+    },
+    {
+      "q": "Can Sophiie dispatch jobs directly to our electricians' calendars?",
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and field service apps, checking technician skills and location to assign jobs efficiently."
+    }
+  ],
+  "otherTrades": []
+}

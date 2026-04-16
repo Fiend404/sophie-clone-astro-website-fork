@@ -1,0 +1,108 @@
+{
+  "slug": "junk-removal",
+  "industryLabel": "Junk Removal",
+  "pageTitle": "AI Office Manager for Junk Removal Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for junk removal companies — answer calls 24/7, schedule pickups, calculate volume estimates, and invoice automatically while you haul.",
+  "heroTitle": "AI Office Manager for Junk Removal Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and billing for junk removal companies",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
+  "introHeading": "Why junk removal businesses run on Sophiie",
+  "introBody": "Junk removal crews lose jobs every time a call goes to voicemail while they are hauling a load. Sophiie answers every enquiry 24/7, calculates rough volume estimates over the phone, and books jobs directly into your route before the customer hangs up. From single-truck haulers to multi-vehicle fleets, she keeps the phones, scheduling and billing moving while your teams are on the road.",
+  "painPoints": [
+    {
+      "title": "Missed calls while hauling",
+      "desc": "When your team is at a job site or driving between pickups, calls go unanswered. Every missed call is a customer booking with your competitor instead of waiting for a callback that may never come.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Inaccurate volume estimates",
+      "desc": "Guessing cubic yards over the phone leads to under-quoted jobs or trucks sent for half-loads. Dispatchers struggle to size jobs properly without photos or detailed customer descriptions.",
+      "icon": "scale"
+    },
+    {
+      "title": "Route chaos and fuel waste",
+      "desc": "Last-minute bookings scramble your daily route, sending trucks zigzagging across town instead of following an optimized path. Poor scheduling burns fuel and cuts the number of jobs completed per day.",
+      "icon": "route"
+    },
+    {
+      "title": "Invoicing delays kill cash flow",
+      "desc": "Job notes pile up in truck cabs, invoices wait until late evenings, and payment collection slips through the cracks. Chasing paper checks and forgotten card details wastes hours every week.",
+      "icon": "document"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Book jobs while you haul",
+      "desc": "Sophiie answers calls 24/7 and schedules pickups directly into your calendar based on real-time truck availability and service zones.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Instant volume estimates",
+      "desc": "She qualifies load size using your pricing tiers, ensuring crews arrive with right-sized trucks and accurate expectations for labor and disposal fees.",
+      "icon": "calculator"
+    },
+    {
+      "title": "Optimized routing",
+      "desc": "New bookings are intelligently slotted into efficient daily routes, minimizing drive time and fuel costs across your entire fleet.",
+      "icon": "map"
+    },
+    {
+      "title": "Same-day invoicing",
+      "desc": "Quotes convert to branded invoices automatically, sent the moment the truck tips the load, with integrated payment links for immediate collection.",
+      "icon": "receipt"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "fewer missed bookings with 24/7 call answering"
+    },
+    {
+      "value": "3x",
+      "label": "faster invoice delivery with automated billing"
+    },
+    {
+      "value": "25%",
+      "label": "reduction in fuel costs via route optimization"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie estimate how much junk a customer has?",
+      "a": "Yes. She guides callers through your volume-based pricing tiers (quarter load, half load, full load) and flags photos or on-site assessments for oversized items like pianos, hot tubs or safes that require special handling."
+    },
+    {
+      "q": "Does it work for multi-truck fleets?",
+      "a": "Absolutely. Sophiie checks real-time truck availability, assigns the nearest crew based on location, and dispatches jobs without manual coordination or radio chatter between office and drivers."
+    },
+    {
+      "q": "Can customers book same-day pickups?",
+      "a": "Sophiie offers available slots based on your current route density, booking urgent jobs when gaps exist and scheduling standard pickups for the next available window without overbooking your crews."
+    },
+    {
+      "q": "What about heavy items or special disposals?",
+      "a": "She flags items requiring extra labor or special disposal permits (appliances, tires, paint, mattresses) and schedules appropriate crews and transfer station appointments so nothing gets left on the curb."
+    },
+    {
+      "q": "How does invoicing work for cash and card jobs?",
+      "a": "Sophiie generates estimates instantly, converts them to invoices upon job completion, sends payment links for card payments, and logs cash transactions for your records with automatic sync to your accounting software."
+    },
+    {
+      "q": "Can Sophiie handle donation runs or recycling requests?",
+      "a": "She categorizes jobs by disposal type (landfill, donation center, recycling facility), schedules drop-offs at appropriate locations, and generates the documentation needed for tax-deductible donation receipts."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing junk removal jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, estimating loads, scheduling your trucks and closing the loop on every customer — book a free demo and see her handle a live junk removal call.",
+  "featuredSubServices": [
+    "junk-removal-phone",
+    "junk-removal-scheduling-software",
+    "junk-removal-estimates",
+    "junk-removal-invoicing-software",
+    "junk-removal-crm",
+    "junk-removal-dispatch-software",
+    "junk-removal-route-software",
+    "junk-removal-calculator",
+    "junk-removal-software"
+  ]
+}

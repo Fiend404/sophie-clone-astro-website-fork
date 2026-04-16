@@ -1,0 +1,82 @@
+{
+  "slug": "lawn-care-estimating-software",
+  "pageTitle": "Lawn Care Estimating Software | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Automate your lawn care quotes and estimates with Sophiie. AI phone answering captures estimate requests, calculates pricing based on lawn size and services, sends professional quotes, and converts approvals to scheduled jobs.",
+  "heroTitle": "Lawn Care Estimating Software",
+  "heroSubtitle": "24/7 AI Office Manager for Lawn Care Companies",
+  "featuresHeading": "Why choose lawn care estimating software?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
+  "features": [
+    {
+      "title": "AI Phone Answering for Estimate Requests",
+      "desc": "Sophiie answers 24/7, qualifies estimate enquiries (lawn size, services required, frequency), captures property details and stores transcripts for follow-up. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg"
+    },
+    {
+      "title": "Automated Lawn Care Quoting Software",
+      "desc": "Sophiie calculates estimates instantly based on square metres, service type (mowing, fertilisation, weed control), travel time and property complexity, then sends branded professional quotes via SMS or email. Behaviourally framed follow-ups have shown improved conversion rates in field service businesses.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg"
+    },
+    {
+      "title": "Field Management for Site Assessments",
+      "desc": "Schedule on-site estimate visits, capture property measurements, terrain notes and photos in one timeline, then convert approved estimates to booked jobs instantly. Centralised digital records support smoother hand-offs between estimators and crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg"
+    },
+    {
+      "title": "AI Messaging for Estimate Follow-ups",
+      "desc": "Centralise SMS and email so quotes, estimate reminders, approval notifications and scheduling confirmations auto-send while replies thread back to the prospect. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg"
+    },
+    {
+      "title": "AI Website Chatbot for Instant Estimates",
+      "desc": "Give your website visitors immediate quotes using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it qualifies visitors, collects property details and provides rough estimates, turning casual browsing into booked assessment appointments.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your services (mowing, fertilisation, weed control), pricing structure (per square metre or hourly), service regions and estimate qualification questions so she understands your quoting process.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other lawn care estimating software via Zapier or API to push approved quotes straight to your job board.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat or estimate request forms on your site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Your Workflow",
+      "desc": "Estimate requests, on-site assessments, quote delivery, approval follow-ups and job conversion all run seamlessly in sync.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will this lawn care estimating software work with our current accounting system?",
+      "a": "Yes. Two-way sync with Xero and other accounting tools ensures approved estimates convert to invoices automatically, keeping your books accurate."
+    },
+    {
+      "q": "Can we customize estimate templates and pricing formulas?",
+      "a": "Yes. Sophiie uses your specific pricing structure—whether per square metre, per hour, or flat rates—and sends branded quotes that match your business identity."
+    },
+    {
+      "q": "Does the software handle on-site measurements and assessments?",
+      "a": "Yes. Sophiie schedules estimate appointments, captures site photos and measurements via mobile, and factors observed complexity into final quotes."
+    },
+    {
+      "q": "Can Sophiie convert approved estimates directly into scheduled jobs?",
+      "a": "Yes. Once a customer approves an estimate via SMS or email, Sophiie automatically creates the job, assigns it to your crew and syncs it to your calendar without manual data entry."
+    }
+  ],
+  "otherTrades": []
+}

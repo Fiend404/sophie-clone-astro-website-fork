@@ -1,0 +1,1266 @@
+{
+  "arborists": {
+    "sec-image": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all aspects of the brief, depicting an arborist with appropriate gear and setting."
+    },
+    "trade-banner": {
+      "attempt": 1,
+      "score": 88,
+      "trade_identity": 90,
+      "activity_match": 85,
+      "setting_correct": 90,
+      "ppe_correct": 90,
+      "composition": 85,
+      "overall": 88,
+      "notes": "The image successfully captures an arborist in a eucalyptus tree, but the framing could be tighter to exclude some background."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 78,
+      "trade_identity": 100,
+      "activity_match": 0,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 78,
+      "notes": "The primary activity in the image is using a tablet, not a chainsaw mid-cut."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 75,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 80,
+      "ppe_correct": 95,
+      "composition": 70,
+      "overall": 75,
+      "notes": "The worker is looking at a smartphone instead of using a chainsaw mid-cut, and the left side is a soft blur rather than a plain wall/color-wash."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 96,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 95,
+      "composition": 100,
+      "overall": 96,
+      "notes": "The image perfectly matches the brief with excellent composition; however, a minor detail is the throw line is not clearly visible as a separate tool."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 96,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 96,
+      "notes": "The left 60% contains a chat bubble, which while intended for the brief, is not a 'plain, completely out-of-focus soft wall, empty colour-wash or bokeh backdrop' as strictly requested for the base image."
+    }
+  },
+  "carpenters": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all aspects of the brief."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 79,
+      "trade_identity": 90,
+      "activity_match": 20,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 79,
+      "notes": "The carpenter is using a circular saw to cut timber, not a framing nail gun to nail framing timber."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 81,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 90,
+      "overall": 81,
+      "notes": "The activity does not completely match; the carpenter is looking at a phone, not actively nailing timber."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 82,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 100,
+      "ppe_correct": 90,
+      "composition": 90,
+      "overall": 82,
+      "notes": "The carpenter is using a rugged tablet, but not performing the specified activity of nailing framing timber."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 88,
+      "trade_identity": 90,
+      "activity_match": 85,
+      "setting_correct": 95,
+      "ppe_correct": 80,
+      "composition": 90,
+      "overall": 88,
+      "notes": "The image accurately depicts a carpenter in a residential new-build, but he is not wearing a tool belt."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 94,
+      "notes": "The left 60% of the image, while largely empty, contains a visible window frame at the top right of the empty space, which violates the 'nothing on the left' rule."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all critical facts and criteria outlined in the brief."
+    }
+  },
+  "carpet-cleaners": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 94,
+      "notes": "The hose is visible but the 'van-mounted unit' is not visible."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all aspects of the brief, depicting a carpet cleaning technician in action within a residential setting."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 86,
+      "trade_identity": 100,
+      "activity_match": 60,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 86,
+      "notes": "The activity does not perfectly match as the technician is not actively pulling the wand, but looking at his phone. The left side, though blurred, shows a partial architectural detail."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 89,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 90,
+      "overall": 89,
+      "notes": "The technician is holding a tablet but not actively cleaning the carpet, and the clean stripe is not visible."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches the brief."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    }
+  },
+  "concreting": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 92,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 75,
+      "overall": 92,
+      "notes": "The framing could be tighter on the worker and screed bar, and a concrete rake is present but no bull float."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 95,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 95,
+      "notes": "The image clearly shows a concreter screeding concrete, but the specific mention of a bull float and concrete rake as visible tools was not fully met."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 82,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 80,
+      "ppe_correct": 90,
+      "composition": 90,
+      "overall": 82,
+      "notes": "The activity is not explicitly screeding, but rather observing the smartphone while standing on the concrete. The gumboots are not softly blurred."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 83,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 70,
+      "overall": 83,
+      "notes": "The activity involves tapping a tablet rather than screeding concrete."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 92,
+      "trade_identity": 90,
+      "activity_match": 85,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 92,
+      "notes": "The bull float is present but not clearly visible or in use within the main frame."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 95,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 95,
+      "notes": "The subject appears to be mid-call and gesturing, but it's not explicitly clear if she is asking a question; there's a faint curtain visible in the upper right, slightly violating the 'nothing on left' brief."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    }
+  },
+  "fencing": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 95,
+      "trade_identity": 98,
+      "activity_match": 95,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 95,
+      "notes": "The image accurately depicts a fencing contractor installing a Colorbond fence in a suburban backyard with appropriate PPE and tools, though it lacks a post-hole digger in the tight framing."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 84,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 85,
+      "overall": 84,
+      "notes": "Worker is leaning on the fence, not actively fitting a panel. A spirit level is not clearly visible and no post-hole digger is visible. The scene is consistent with a fencing contractor in a suburban backyard."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 91,
+      "trade_identity": 90,
+      "activity_match": 85,
+      "setting_correct": 90,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 91,
+      "notes": "Worker is wearing an Australian hat which was not in the prompt but is fitting with the rest of the setting."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 80,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 94,
+      "notes": "The activity shows digging a hole for a post, rather than fitting Colorbond panels directly. However, fitting Colorbond is often part of a larger project, so it is still a closely related activity for a Fencing Contractor. Therefore, this partially matches the brief. Also, the brief asks for a cordless impact driver, but a cordless drill is depicted."
+    },
+    "content-3": {
+      "attempt": 2,
+      "score": 78,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 70,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 78,
+      "notes": "The activity is not clearly fitting a fence panel and the background is slightly less empty than requested."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 91,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 91,
+      "notes": "The left side has some subtle bokeh from background lights, which isn't completely plain, and the table on the right extends slightly into the middle third."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    }
+  },
+  "flooring": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 93,
+      "trade_identity": 90,
+      "activity_match": 100,
+      "setting_correct": 90,
+      "ppe_correct": 90,
+      "composition": 95,
+      "overall": 93,
+      "notes": "The image successfully captures the intended trade, activity, setting, PPE, and composition, with minor deviations."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 88,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 90,
+      "ppe_correct": 90,
+      "composition": 90,
+      "overall": 88,
+      "notes": "The activity shown is consistent with flooring installation, though the specific 'clicking' action is not distinctly visible, and the flooring appears to be laid directly on concrete without a clear underlay."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 82,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 80,
+      "ppe_correct": 90,
+      "composition": 70,
+      "overall": 82,
+      "notes": "There is a window frame visible in the background, and the left side of the image isn't as softly blurred or plain as requested, with a hard vertical edge separating the foreground and background."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 96,
+      "trade_identity": 100,
+      "activity_match": 80,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 96,
+      "notes": "The activity shows the installer checking a tablet rather than actively clicking engineered timber floorboards into place, although tools are present."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 92,
+      "trade_identity": 90,
+      "activity_match": 95,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 90,
+      "overall": 92,
+      "notes": "The image accurately depicts a flooring installer with appropriate PPE, tools, and setting while laying engineered timber flooring."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all criteria, including the customer on the right third and the empty left 60% for a chat bubble."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all aspects of the brief."
+    }
+  },
+  "handyman": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 98,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 98,
+      "notes": "The image almost perfectly matches all criteria, with only a minor deviation in the visible tools regarding the stud finder not being clearly visible."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 86,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 95,
+      "composition": 90,
+      "overall": 86,
+      "notes": "The activity involves drilling into cabinetry or trim, not specifically mounting a TV bracket to a stud, and a level or stud finder are not visible."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 87,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 87,
+      "notes": "The activity is not explicitly mounting a TV bracket, but the implied tools suggest general handyman work. The left side is a soft wall, but not completely out of focus everywhere."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 88,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 88,
+      "notes": "The activity is not explicitly mounting a TV bracket, but rather just holding and tapping a tablet."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 98,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 98,
+      "notes": "The image shows a handyman installing a shelf rather than a TV mount, but all other elements align with the brief."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 96,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 96,
+      "notes": "The left 60% of the image is mostly clear, but there is a faint architectural detail (window or doorway) visible in the upper left corner."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all critical criteria in the brief."
+    }
+  },
+  "hvac": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 98,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 98,
+      "notes": "The image includes a vacuum pump but does not feature 'refrigerant hoses' explicitly, although manifold hoses are present."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 80,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 94,
+      "notes": "The image features a technician servicing a split-system AC, but the specific tool 'digital manifold gauge' is not clearly visible."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 90,
+      "trade_identity": 100,
+      "activity_match": 80,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 90,
+      "notes": "The technician is looking down at a smartphone, but not actively servicing the unit. The background tools are not softly blurred, and there's a door frame visible in the blurred background on the right, and the left side has some bokeh spots interrupting the plain background."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 90,
+      "trade_identity": 95,
+      "activity_match": 85,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 85,
+      "overall": 90,
+      "notes": "The technician is using a rugged tablet but not clearly tapping the screen, and the tools are visible but not soft-focused in the background as requested."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 94,
+      "notes": "The left 60% of the image that should be empty has some subtle bokeh that suggests architectural details or light interference."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "Excellent match, all critical criteria are met."
+    },
+    "improve-customer": {
+      "attempt": "recheck",
+      "score": 78,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 20,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 78,
+      "notes": "The technician is servicing an outdoor unit, not an indoor unit on a step ladder, and the setting is outdoors. No step ladder or split-system head unit visible."
+    }
+  },
+  "locksmiths": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 95,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 95,
+      "notes": "The image clearly shows a residential locksmith actively rekeying a deadbolt with appropriate tools, although the camera is less tight than requested."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 79,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 95,
+      "ppe_correct": 80,
+      "composition": 90,
+      "overall": 79,
+      "notes": "The activity shown is likely drilling, not rekeying, and specific locksmith tools like a pin kit or key cutters are not clearly visible despite tools being present."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 82,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 75,
+      "overall": 82,
+      "notes": "The activity is slightly off as the locksmith is not explicitly rekeying a deadbolt, but using a tablet while in the correct setting with tools nearby."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 86,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 90,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 86,
+      "notes": "The activity is not explicitly rekeying a deadbolt, but rather looking at a smartphone while also having tools out."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 79,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 95,
+      "ppe_correct": 80,
+      "composition": 90,
+      "overall": 79,
+      "notes": "The locksmith is working outside on a table, not rekeying a deadbolt at a front door."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 95,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 95,
+      "notes": "The customer is friendly and clearly on a call, indoors, in natural light. The empty space on the left is good, but the bright vertical panel on the right edge is a little distracting from the main subject."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    }
+  },
+  "mold-remediation": {
+    "sec-image": {
+      "attempt": 1,
+      "score": 88,
+      "trade_identity": 100,
+      "activity_match": 60,
+      "setting_correct": 100,
+      "ppe_correct": 80,
+      "composition": 100,
+      "overall": 88,
+      "notes": "The activity is brushing, not HEPA vacuuming the mould, and the requested tools are not visible."
+    },
+    "trade-banner": {
+      "attempt": 1,
+      "score": 98,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 98,
+      "notes": "The biocide spray bottle is clearly visible, but the air scrubber and moisture meter are only partially visible due to tight framing."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 88,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 95,
+      "overall": 88,
+      "notes": "The activity is not explicitly HEPA vacuuming the wall, but rather looking at a phone, although the tools are present."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 91,
+      "trade_identity": 95,
+      "activity_match": 80,
+      "setting_correct": 95,
+      "ppe_correct": 95,
+      "composition": 90,
+      "overall": 91,
+      "notes": "The activity shows the specialist tapping a tablet, not clearly vacuuming, but remediation tools are in the background."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 78,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 50,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 78,
+      "notes": "The setting appears to be a living room or bedroom, not specifically a bathroom, and no mould is visible."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 94,
+      "notes": "The left 60% of the image is not completely plain; a window and window frame are visible on the far right of the empty space."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all aspects of the brief."
+    }
+  },
+  "outdoor-lighting": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 92,
+      "trade_identity": 90,
+      "activity_match": 85,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 92,
+      "notes": "The image shows a lack of a visible spade and the lighting condition isn't natural daylight but rather dusk/night with artificial light."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 81,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 70,
+      "overall": 81,
+      "notes": "The activity is not clearly installing a light, but rather looking at a phone. The left half has a wall detail."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 85,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 70,
+      "overall": 85,
+      "notes": "The activity is more about using a tablet than actively installing, and the image is not bright daylight."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all criteria, including the customer being on the right third and the left 60% being empty negative space for the chat bubble."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 92,
+      "trade_identity": 100,
+      "activity_match": 80,
+      "setting_correct": 90,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 92,
+      "notes": "The image is not set at dusk and no warm path lights are glowing, and the activity is installing a path light, not a garden path light into a mulched garden bed."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 96,
+      "trade_identity": 90,
+      "activity_match": 100,
+      "setting_correct": 90,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 96,
+      "notes": "The subject appears to be young, smiling, and holding both a smartphone and a coffee cup in an outdoor, modern setting, consistent with the brief. It's difficult to verify Australian ethnicity from the image alone, and the specific type of modern building (glass-fronted) is suggested but not explicitly clear throughout."
+    }
+  },
+  "paving-contractors": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 92,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 90,
+      "ppe_correct": 100,
+      "composition": 80,
+      "overall": 92,
+      "notes": "The strings line is not clearly visible in the image, and the framing could be tighter on the specified tools."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 80,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 94,
+      "notes": "Worker is placing a paver, not tapping it with a mallet, and no string line or spirit level are visible."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 93,
+      "trade_identity": 100,
+      "activity_match": 80,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 93,
+      "notes": "The paver is holding a tablet but not tapping a paver with a rubber mallet, which is present but not being used."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 84,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 75,
+      "overall": 84,
+      "notes": "Worker is looking at a smartphone rather than tapping a paver, and there is a faint architectural detail on the far right."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 97,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 97,
+      "notes": "The string line is not clearly visible and there's a hammer instead of a rubber mallet."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 94,
+      "notes": "The left 60% of the image is not completely plain; there are clear window frames and strong shadows visible on the left side, which is not an empty colour-wash or bokeh backdrop."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    }
+  },
+  "pool-services": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 95,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 75,
+      "overall": 95,
+      "notes": "The telescopic pole is visible, but not the entirety of a skimmer net as a distinct tool."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 88,
+      "trade_identity": 100,
+      "activity_match": 60,
+      "setting_correct": 100,
+      "ppe_correct": 90,
+      "composition": 90,
+      "overall": 88,
+      "notes": "The technician is working on equipment, not holding a water test kit up to the light as specified."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 82,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 75,
+      "overall": 82,
+      "notes": "The technician is holding a tablet, not a water test kit, and there is no manual pool vacuum in the water."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 90,
+      "trade_identity": 100,
+      "activity_match": 60,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 90,
+      "notes": "The technician is holding a smartphone, not a water test kit, and there is no manual pool vacuum in the water."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 98,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 98,
+      "notes": "The manual pool vacuum is on the ground, not in the water."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 94,
+      "notes": "The left 60% is plain and out of focus, but there's a discernible window frame in the top right portion of the background, near the customer's face."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all aspects of the brief, including the subject, activity, setting, and composition requirements."
+    }
+  },
+  "tradies": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all aspects of the brief."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 83,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 83,
+      "notes": "The tradie is drilling, not reading a tape measure against a timber stud."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 82,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 95,
+      "ppe_correct": 95,
+      "composition": 90,
+      "overall": 82,
+      "notes": "The tradie is holding a tablet, not crouching and reading a tape measure against a timber stud."
+    },
+    "content-3": {
+      "attempt": 2,
+      "score": 79,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 90,
+      "ppe_correct": 90,
+      "composition": 85,
+      "overall": 79,
+      "notes": "The tradie is looking at a smartphone rather than reading a tape measure against a timber stud."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 85,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 70,
+      "ppe_correct": 95,
+      "composition": 90,
+      "overall": 85,
+      "notes": "The setting is good, but is a finished floor, and not a 'residential renovation site inside a partially built room'. There is no timber stud."
+    },
+    "ai-msg": {
+      "attempt": "re-verify-v2",
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all criteria outlined in the brief."
+    },
+    "content-5": {
+      "attempt": "re-verify-v2",
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 94,
+      "notes": "The left 60% of the image is not entirely composed of plain, empty negative space; there are some indistinct architectural details visible."
+    }
+  },
+  "water-damage-restoration": {
+    "sec-image": {
+      "attempt": "recheck",
+      "score": 89,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 90,
+      "ppe_correct": 95,
+      "composition": 90,
+      "overall": 89,
+      "notes": "The image shows an Australian water damage restoration technician with excellent PPE and tools within a flooded residential environment, but he is holding a moisture meter against the wall, not placing an air mover."
+    },
+    "trade-banner": {
+      "attempt": "recheck",
+      "score": 95,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 95,
+      "notes": "The image perfectly matches the brief, except the worker is not mid-placement of the air mover but has already placed it."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 84,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 85,
+      "overall": 84,
+      "notes": "The activity is slightly off, as the technician is tapping a tablet instead of placing an air mover or using a moisture meter, though a moisture meter is present on the floor."
+    },
+    "content-5": {
+      "attempt": 1,
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 94,
+      "notes": "The left side of the image, while largely empty, includes a brightly lit window frame visible on the far right of the empty space."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 83,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 83,
+      "notes": "The technician is looking at a smartphone rather than placing an air mover or using a moisture meter, and a moisture meter is not visible."
+    },
+    "ai-msg": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all aspects of the brief, presenting a clear, un-composited, and relevant scene."
+    },
+    "improve-customer": {
+      "attempt": 2,
+      "score": 85,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 70,
+      "ppe_correct": 95,
+      "composition": 90,
+      "overall": 85,
+      "notes": "The image shows a water damage restoration technician in appropriate PPE performing restoration activities, but the water damage is less severe than 'flooded' and there is no extraction wand visible."
+    }
+  },
+  "window-cleaners": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 95,
+      "composition": 90,
+      "overall": 94,
+      "notes": "The image perfectly matches the brief, demonstrating all specified elements with high accuracy, although the 'streak-free line' isn't explicitly shown being left behind the blade."
+    },
+    "content-5": {
+      "attempt": 1,
+      "score": 96,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 96,
+      "notes": "There are faint suggestions of a window and some other elements on the left side, which was intended to be completely empty."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 94,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 100,
+      "ppe_correct": 90,
+      "composition": 90,
+      "overall": 94,
+      "notes": "The image successfully depicts an Australian residential window cleaner at work, though an extension pole for the squeegee is not clearly visible, and the microfibre scrim is present but not held."
+    },
+    "ai-msg": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 75,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 95,
+      "ppe_correct": 80,
+      "composition": 70,
+      "overall": 75,
+      "notes": "The activity shows the worker tapping a rugged tablet, not cleaning a window as specified in the brief."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 95,
+      "trade_identity": 100,
+      "activity_match": 95,
+      "setting_correct": 90,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 95,
+      "notes": "The image perfectly captures most details, with the reflection preventing clear viewing of a 'streak-free line'."
+    },
+    "content-3": {
+      "attempt": 2,
+      "score": 76,
+      "trade_identity": 100,
+      "activity_match": 0,
+      "setting_correct": 90,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 76,
+      "notes": "The worker is looking at a smartphone rather than drawing a squeegee across a window, and no microfibre scrim is visible."
+    }
+  }
+}

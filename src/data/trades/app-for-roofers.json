@@ -1,0 +1,82 @@
+{
+  "slug": "app-for-roofers",
+  "pageTitle": "App for Roofers | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "The roofing app that runs your business from the roof to the office. Sophiie manages jobs, quotes, invoices, scheduling and customer messages in one place — accessible from any device, on any site.",
+  "heroTitle": "App for Roofers",
+  "heroSubtitle": "24/7 AI Office Manager for Roofing Companies",
+  "featuresHeading": "Why choose an app for roofers?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/roofers/sec-image.jpg",
+  "features": [
+    {
+      "title": "Job Management App for Roofing Companies",
+      "desc": "Create, assign and track every roofing job from enquiry to completion in one mobile-friendly app. View job status, crew assignments, site addresses and customer notes in real time whether you're on the roof, in the van or back at the office.",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/content-5.jpg"
+    },
+    {
+      "title": "Roofing Quotes & Invoices on the Go",
+      "desc": "Build detailed quotes for roof repairs, re-roofing, storm damage, guttering and inspections using saved pricing templates, then convert approved quotes to tax invoices with one tap. Sophiie sends payment links by SMS or email so customers can settle before you leave the site.",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/content-3.jpg"
+    },
+    {
+      "title": "On-Site Photo Capture & Inspection Reports",
+      "desc": "Attach roof condition photos, measurements, material notes and customer signatures directly to the job record from your phone. Every inspection builds a time-stamped digital report that supports warranty claims, insurance documentation and scope-of-works disputes.",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/ai-office.jpg"
+    },
+    {
+      "title": "Scheduling & Dispatch from the App",
+      "desc": "Book inspections, repairs and re-roofing jobs around crew availability, travel time and weather windows. Sophiie sends branded confirmation and reminder messages to customers and push notifications to your crew, reducing no-shows and keeping everyone on the same schedule.",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/ai-msg.jpg"
+    },
+    {
+      "title": "Xero, ServiceM8 & Simpro Integration",
+      "desc": "Connect the roofing app to Xero, MYOB, ServiceM8, Simpro or your existing field service platform via Zapier or API. Jobs, invoices, payments and customer records sync automatically so your office and your app stay in step without manual data entry.",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Services",
+      "desc": "Add your roofing services (repairs, re-roofing, inspections, storm call-outs, guttering), crew members, service regions and pricing so every job is created correctly from the start.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync Xero, MYOB, ServiceM8, Simpro, Google Calendar and Outlook so jobs, invoices and schedules flow between the app and your existing software automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Manage Jobs from the Field",
+      "desc": "Create jobs, capture photos, build quotes, collect signatures and send invoices from your phone — no return trips to the office needed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Follow-Ups & Reporting",
+      "desc": "Payment reminders, warranty check-ins, seasonal maintenance prompts and job-completion reports run automatically so nothing falls through the cracks.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the roofing app work on mobile and tablet?",
+      "a": "Yes. The app is fully mobile-friendly so crew can manage jobs, capture photos, raise quotes and send invoices from any smartphone or tablet on site."
+    },
+    {
+      "q": "Can the app integrate with Xero and ServiceM8?",
+      "a": "Yes. Sophiie connects to Xero, MYOB, ServiceM8, Simpro and most field service platforms via native integration or Zapier, keeping jobs and invoices in sync automatically."
+    },
+    {
+      "q": "Can crew attach photos and inspection reports directly in the app?",
+      "a": "Yes. Photos, measurements, material notes and customer signatures attach to the job record from the phone, building a time-stamped inspection report without any paperwork."
+    },
+    {
+      "q": "Does the app handle after-hours roofing emergencies?",
+      "a": "Yes. Sophiie captures emergency enquiries 24/7, logs the job and routes urgent storm damage or leak calls to your on-call crew so nothing is missed overnight."
+    }
+  ],
+  "otherTrades": []
+}

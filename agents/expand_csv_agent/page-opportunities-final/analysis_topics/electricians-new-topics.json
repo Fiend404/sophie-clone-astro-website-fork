@@ -1,0 +1,201 @@
+{
+  "industry_slug": "electricians",
+  "industry": "Electricians",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'electricians'",
+  "total_keywords": 27,
+  "subtopics": [
+    {
+      "subtopic": "ai-chatbot",
+      "total_sv": 710,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "electrician dispatch software",
+          "sv": "300"
+        },
+        {
+          "keyword": "electrician invoice app",
+          "sv": "200"
+        },
+        {
+          "keyword": "software for electricians",
+          "sv": "200"
+        },
+        {
+          "keyword": "electrician automation",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-calendar-management",
+      "total_sv": 400,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "electrician scheduling software",
+          "sv": "250"
+        },
+        {
+          "keyword": "scheduling software for electricians",
+          "sv": "150"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 380,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "management software for electricians",
+          "sv": "200"
+        },
+        {
+          "keyword": "scheduling software for electricians",
+          "sv": "150"
+        },
+        {
+          "keyword": "quoting software for electricians",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-email-responder",
+      "total_sv": 370,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "software for electricians",
+          "sv": "200"
+        },
+        {
+          "keyword": "scheduling software for electricians",
+          "sv": "150"
+        },
+        {
+          "keyword": "electrician email",
+          "sv": "10"
+        },
+        {
+          "keyword": "electrician automation",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 360,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "software for electricians",
+          "sv": "200"
+        },
+        {
+          "keyword": "scheduling software for electricians",
+          "sv": "150"
+        },
+        {
+          "keyword": "tool for electricians",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "quoting-software",
+      "total_sv": 230,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for electricians",
+          "sv": "200"
+        },
+        {
+          "keyword": "quoting software for electricians",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 220,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for electricians",
+          "sv": "200"
+        },
+        {
+          "keyword": "invoicing app for electricians",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-custom-training",
+      "total_sv": 210,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for electricians",
+          "sv": "200"
+        },
+        {
+          "keyword": "electrician call answering",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoice-quoting-software",
+      "total_sv": 210,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for electricians",
+          "sv": "200"
+        },
+        {
+          "keyword": "quotes for electricians",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 200,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for electricians",
+          "sv": "200"
+        }
+      ]
+    },
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 200,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for electricians",
+          "sv": "200"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 150,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "scheduling software for electricians",
+          "sv": "150"
+        }
+      ]
+    }
+  ]
+}

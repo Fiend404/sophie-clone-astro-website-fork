@@ -1,0 +1,104 @@
+{
+  "slug": "landscaping",
+  "industryLabel": "Landscaping",
+  "pageTitle": "AI Office Manager for Landscaping Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager built for landscaping companies — answer calls 24/7, schedule crews, send quotes and invoices, and keep every customer message in one place.",
+  "heroTitle": "AI Office Manager for Landscaping Businesses",
+  "heroSubtitle": "24/7 AI receptionist, crew scheduling, dispatch and billing for landscapers",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+  "introHeading": "Why landscaping businesses run on Sophiie",
+  "introBody": "Landscapers lose jobs when spring enquiries flood in while crews are already on-site. Sophiie answers every call 24/7, qualifies design jobs from maintenance calls, and books consultations directly into your calendar. From solo operators to multi-crew teams, she keeps the phones, scheduling and paperwork moving while your teams are on the tools.",
+  "painPoints": [
+    {
+      "title": "Missed peak season calls",
+      "desc": "Spring and autumn bring a flood of landscaping enquiries. When crews are on-site and phones ring unanswered, potential customers move straight to the next company on Google. Every missed call during peak season is lost revenue.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Design versus maintenance mix-ups",
+      "desc": "A customer calling for a complete garden redesign requires different skills than weekly lawn maintenance. Junior staff often mix these up, sending the wrong crew with the wrong equipment, wasting fuel and losing customer confidence.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Last-minute schedule chaos",
+      "desc": "Weather delays, equipment breakdowns and emergency storm callouts force constant rescheduling. Without real-time updates, crews arrive at wrong addresses or double-book jobs, leaving profitable landscaping work on the table.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Delayed quote follow-ups",
+      "desc": "After measuring a property and promising a quote within 24 hours, paperwork piles up and prospects forget. Competitors who respond faster win the job while you are still catching up on evening admin.",
+      "icon": "document"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Capture every seasonal surge",
+      "desc": "Sophiie answers every call during spring rushes and storm cleanups, qualifying urgent tree work from routine maintenance and booking directly into your workflow without interrupting crews on-site.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Smart crew dispatch",
+      "desc": "Jobs are automatically matched to crew skills and equipment availability, with routes optimised to minimise travel time between residential gardens and commercial maintenance contracts.",
+      "icon": "truck"
+    },
+    {
+      "title": "Quotes sent same day",
+      "desc": "Sophiie builds itemised quotes from your pricing templates immediately after site visits, beating competitors to the inbox and speeding up customer approval on large landscaping projects.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Complete property records",
+      "desc": "Every call, email and site note is threaded to the customer record, so crews arrive knowing soil types, previous plantings and gate codes without digging through paperwork.",
+      "icon": "archive"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "more quotes won with faster response times"
+    },
+    {
+      "value": "24/7",
+      "label": "call coverage during peak season"
+    },
+    {
+      "value": "<2 min",
+      "label": "average time to book consultation"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with landscaping software like Service Autopilot or LMN?",
+      "a": "Yes. Two-way sync with Service Autopilot, LMN, Aspire, QuickBooks and Xero keeps jobs, invoices and customer records aligned with your existing landscaping management stack."
+    },
+    {
+      "q": "Can Sophiie tell a residential design job from commercial maintenance?",
+      "a": "Sophiie qualifies calls using your specific criteria, routing high-value design consultations to your senior estimator while scheduling recurring maintenance directly into crew calendars."
+    },
+    {
+      "q": "What happens if a customer insists on speaking to a human?",
+      "a": "Sophiie transfers urgent calls to your mobile or logs detailed callback requests with full context, including property address and service history, so nothing is lost in handover."
+    },
+    {
+      "q": "How quickly can we get started?",
+      "a": "Most landscaping businesses are live within 48 hours. We import your service areas, pricing and crew schedules, then forward your existing number or provide a new dedicated line."
+    },
+    {
+      "q": "Is my customer and job data secure?",
+      "a": "All calls, transcripts and financial records are encrypted at rest and in transit. Data residency can be pinned to Australian servers for compliance with local privacy requirements."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing landscaping jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, dispatching your crews and closing the loop on every customer — book a free demo and see her handle a live landscaping call.",
+  "featuredSubServices": [
+    "ai-receptionist-for-landscapers",
+    "answering-service-for-landscapers",
+    "crew-scheduling-software-for-landscapers",
+    "crm-for-landscapers",
+    "landscaper-quotes",
+    "job-management-software-for-landscapers",
+    "landscaper-leads",
+    "routing-software-for-landscapers",
+    "accounting-software-for-landscapers"
+  ]
+}

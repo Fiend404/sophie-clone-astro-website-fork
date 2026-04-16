@@ -1,0 +1,82 @@
+{
+  "slug": "pest-control-fleet-software",
+  "pageTitle": "Pest Control Fleet Software | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Manage your pest control fleet on autopilot. Sophiie captures calls and enquiries, optimises routes across vehicles, tracks assets and equipment, schedules treatments, and keeps every fleet operation in one place.",
+  "heroTitle": "Pest Control Fleet Software",
+  "heroSubtitle": "24/7 AI Office Manager for Pest Control Fleets",
+  "featuresHeading": "Why choose pest control fleet software?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
+  "features": [
+    {
+      "title": "AI Phone Answering for Pest Control Fleets",
+      "desc": "Sophiie answers 24/7, qualifies jobs across your service territory, assigns to the nearest available vehicle based on capacity and location, and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
+    },
+    {
+      "title": "Pest Control Fleet Scheduling Software",
+      "desc": "Sophiie optimises routes across your fleet, checks vehicle availability, technician skills and travel time to propose efficient daily runs, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
+    },
+    {
+      "title": "Fleet & Asset Management Software for Pest Control",
+      "desc": "Track vehicles, equipment and chemical inventory in every truck. Capture job details, vehicle inspections, asset maintenance schedules and treatment records in one timeline. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
+    },
+    {
+      "title": "AI Messaging for Pest Control Fleet Operations",
+      "desc": "Centralise SMS and email so dispatch updates, ETAs, route changes and appointment confirmations auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
+    },
+    {
+      "title": "AI Website Chatbot for Pest Control Fleet Services",
+      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about service coverage, fleet capabilities and availability, turning casual browsing into booked jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your fleet size, vehicle types, service territories, and equipment capabilities so she understands your dispatch requirements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync calendars, fleet tracking systems, Xero, ServiceM8 or other field management software via Zapier or API.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Your Workflow",
+      "desc": "Dispatch, routing, asset tracking, quotes, invoices and fleet maintenance reminders all run seamlessly in sync.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will this pest control fleet software work with our existing fleet tracking system?",
+      "a": "Yes. Sophiie integrates with telematics and GPS tracking platforms via API or Zapier to coordinate scheduling with real-time vehicle locations."
+    },
+    {
+      "q": "Can we manage vehicle maintenance and asset tracking in the software?",
+      "a": "Yes. Track vehicle service schedules, equipment calibration dates and chemical inventory levels across your fleet with automated maintenance reminders."
+    },
+    {
+      "q": "Does the software handle after-hours pest emergencies across multiple vehicles?",
+      "a": "Yes. AI phone answering runs 24/7 with intelligent dispatch to the nearest available technician based on GPS location and current job status."
+    },
+    {
+      "q": "Can Sophiie optimise routes for multiple vehicles and territories?",
+      "a": "Yes. Sophiie factors travel time, vehicle capacity, technician skills and territory boundaries when scheduling jobs to maximise fleet efficiency."
+    }
+  ],
+  "otherTrades": []
+}

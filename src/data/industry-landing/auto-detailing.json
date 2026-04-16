@@ -1,0 +1,107 @@
+{
+  "slug": "auto-detailing",
+  "industryLabel": "Auto Detailing",
+  "pageTitle": "AI Office Manager for Auto Detailing Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for auto detailing shops. Answer calls 24/7, schedule coating appointments, send quotes and invoices automatically.",
+  "heroTitle": "AI Office Manager for Auto Detailing Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling and billing for detail shops and mobile detailers",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+  "introHeading": "Why auto detailing businesses run on Sophiie",
+  "introBody": "Auto detailing shops lose revenue every time a call goes to voicemail while buffers are running. Sophiie answers every enquiry 24/7, qualifies ceramic coating jobs from quick washes, and books appointments directly into your calendar before the customer hangs up. From fixed-location detail shops to mobile units working driveways, she handles the phones, scheduling and paperwork while your technicians perfect the finish.",
+  "painPoints": [
+    {
+      "title": "Missed calls while on the buffer",
+      "desc": "When you are machine polishing or wearing a respirator, you cannot answer the phone. Every missed call is a ceramic coating or paint correction job booking with your competitor instead.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "High-ticket job qualification",
+      "desc": "A basic wash takes an hour. A ceramic coating takes two days. Junior staff often cannot tell the difference, leaving high-value paint correction slots empty while booking low-margin jobs.",
+      "icon": "filter"
+    },
+    {
+      "title": "Costly no-show appointments",
+      "desc": "Empty bays cost money. When customers forget their booking, you lose half a day of revenue with no time to fill the slot from your waitlist.",
+      "icon": "calendar-x"
+    },
+    {
+      "title": "Late-night invoicing",
+      "desc": "After twelve hours correcting paint, auto detailing owners spend evenings writing invoices and hunting for customer contact details instead of recovering.",
+      "icon": "document"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Answer calls while you compound",
+      "desc": "Sophiie captures every call while you are machine polishing or in the spray booth, booking details directly without interrupting your flow.",
+      "icon": "headphones"
+    },
+    {
+      "title": "Qualify coatings from washes instantly",
+      "desc": "Sophiie asks the right questions to identify ceramic coating and paint correction enquiries, prioritising high-value jobs in your schedule.",
+      "icon": "star"
+    },
+    {
+      "title": "Automated SMS confirmations",
+      "desc": "Customers receive automatic reminders 24 hours before their detail appointment, drastically reducing empty bays and last-minute cancellations.",
+      "icon": "message-check"
+    },
+    {
+      "title": "Instant quotes and invoices",
+      "desc": "Quotes for paint protection film go out immediately; invoices hit your accounting software the moment the final inspection is complete.",
+      "icon": "receipt"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "reduction in no-shows with automated reminders"
+    },
+    {
+      "value": "24/7",
+      "label": "call coverage without hiring a receptionist"
+    },
+    {
+      "value": "<2 min",
+      "label": "average response to new detailing enquiries"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie work for mobile auto detailing businesses?",
+      "a": "Yes. Sophiie schedules appointments with travel time buffers between jobs, confirms addresses for driveway details, and sends customers SMS updates when the detailer is en route."
+    },
+    {
+      "q": "Can Sophiie tell a ceramic coating enquiry from a basic wash?",
+      "a": "Sophiie is trained on your service menu and triages calls — paint correction and ceramic coating jobs are flagged for immediate callback or premium scheduling slots, while quick washes are booked into standard availability."
+    },
+    {
+      "q": "What happens if a customer has a complaint about a detail?",
+      "a": "Sophiie logs the issue with full context and photos if provided, flags it for your attention, and schedules a callback with your most senior detailer to protect your reputation."
+    },
+    {
+      "q": "How fast can we be live?",
+      "a": "Most auto detailing businesses go live within 48 hours — we import your services like ceramic coating and paint correction pricing, connect your calendar, and forward your existing shop line or port your number."
+    },
+    {
+      "q": "Can customers book directly through Sophiie?",
+      "a": "Yes. Sophiie checks your bay availability in real time and books ceramic coating, paint correction and maintenance wash appointments directly into your calendar while capturing vehicle details and customer preferences."
+    },
+    {
+      "q": "Is my customer data secure?",
+      "a": "Yes. All call transcripts, vehicle histories and payment details are encrypted at rest and in transit. Data residency can be pinned to AU for local compliance."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing auto detailing jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, qualifying your ceramic coating leads and filling your bays — book a free demo and see her handle a live auto detailing call.",
+  "featuredSubServices": [
+    "ai-auto-detailing",
+    "auto-detailing-crm",
+    "auto-detailing-scheduling-software",
+    "auto-detailing-invoice-app",
+    "auto-detailing-management-software",
+    "mobile-auto-detailing-software",
+    "auto-detailing-booking-software",
+    "crm-for-mobile-auto-detailing-services"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "industry": "junk-removal",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 11,
+    "rows": [
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 7, "total_volume": 720, "reason": "Software for junk removal businesses", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal quotes", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal app", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal estimates", "sv": "60", "source": "ahrefs"}, {"keyword": "junk removal tools", "sv": "50", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}, {"keyword": "junk removal management", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 6, "total_volume": 690, "reason": "Industry plus software product category", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal app", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal calculator", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal tool", "sv": "100", "source": "ahrefs"}, {"keyword": "junk removal estimates", "sv": "60", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 640, "reason": "Software for junk removal businesses", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal quotes", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal app", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal estimates", "sv": "60", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 570, "reason": "Industry plus software category", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal app", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal business software", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal phone", "sv": "40", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-email-responder", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 530, "reason": "Industry plus software category", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal quotes", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal tool", "sv": "100", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 6, "total_volume": 460, "reason": "Software for junk removal businesses", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal app", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}, {"keyword": "junk removal management", "sv": "30", "source": "ahrefs"}, {"keyword": "junk removal operations software", "sv": "30", "source": "ahrefs"}, {"keyword": "junk removal fleet tracking", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 460, "reason": "Industry plus software product category", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal app", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal scheduling software", "sv": "50", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}, {"keyword": "junk removal management", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 450, "reason": "Industry plus software category", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal app", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal estimates", "sv": "60", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}, {"keyword": "after hours junk removal", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-calendar-management", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 410, "reason": "Software for junk removal industry", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal app", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}, {"keyword": "junk removal management", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 410, "reason": "Industry plus software category", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal app", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}, {"keyword": "junk removal management", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "job-management-software", "industry": "junk-removal", "winner_keyword": "junk removal software", "winner_volume": 200, "winner_cpc": 2.5, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 410, "reason": "Software for junk removal businesses", "all_keywords": [{"keyword": "junk removal software", "sv": "200", "source": "ahrefs"}, {"keyword": "junk removal app", "sv": "150", "source": "ahrefs"}, {"keyword": "junk removal crm", "sv": "30", "source": "ahrefs"}, {"keyword": "junk removal management", "sv": "30", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/junk-removal-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "after hours junk removal (10 SV \u2014 below threshold)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software", "job-management-software", "ai-agents"],
+        "clusters": [
+          {
+            "page_topic": "junk removal software",
+            "slug": "junk-removal-software",
+            "combined_sv": 350,
+            "variants": [
+              {"keyword": "junk removal software", "sv": 200},
+              {"keyword": "junk removal business software", "sv": 150}
+            ]
+          },
+          {
+            "page_topic": "junk removal app",
+            "slug": "junk-removal-app",
+            "combined_sv": 150,
+            "variants": [
+              {"keyword": "junk removal app", "sv": 150}
+            ]
+          },
+          {
+            "page_topic": "junk removal management",
+            "slug": "junk-removal-management",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "junk removal management", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Quoting & Estimates",
+        "sophie_services": ["invoice-quoting-software", "quoting-software", "invoicing-software"],
+        "clusters": [
+          {
+            "page_topic": "junk removal quotes",
+            "slug": "junk-removal-quotes",
+            "combined_sv": 200,
+            "variants": [
+              {"keyword": "junk removal quotes", "sv": 200}
+            ]
+          },
+          {
+            "page_topic": "junk removal calculator",
+            "slug": "junk-removal-calculator",
+            "combined_sv": 150,
+            "variants": [
+              {"keyword": "junk removal calculator", "sv": 150}
+            ]
+          },
+          {
+            "page_topic": "junk removal estimates",
+            "slug": "junk-removal-estimates",
+            "combined_sv": 60,
+            "variants": [
+              {"keyword": "junk removal estimates", "sv": 60}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Tools",
+        "sophie_services": ["quoting-software", "ai-email-responder", "invoice-quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "junk removal tool",
+            "slug": "junk-removal-tool",
+            "combined_sv": 150,
+            "variants": [
+              {"keyword": "junk removal tool", "sv": 100},
+              {"keyword": "junk removal tools", "sv": 50}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "CRM",
+        "sophie_services": ["ai-crm", "ai-contact-hub"],
+        "clusters": [
+          {
+            "page_topic": "junk removal crm",
+            "slug": "junk-removal-crm",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "junk removal crm", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Scheduling & Dispatch",
+        "sophie_services": ["scheduling-software", "ai-calendar-management"],
+        "clusters": [
+          {
+            "page_topic": "junk removal scheduling software",
+            "slug": "junk-removal-scheduling-software",
+            "combined_sv": 50,
+            "variants": [
+              {"keyword": "junk removal scheduling software", "sv": 50}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Operations & Fleet",
+        "sophie_services": ["field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "junk removal operations software",
+            "slug": "junk-removal-operations-software",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "junk removal operations software", "sv": 30}
+            ]
+          },
+          {
+            "page_topic": "junk removal fleet tracking",
+            "slug": "junk-removal-fleet-tracking",
+            "combined_sv": 20,
+            "variants": [
+              {"keyword": "junk removal fleet tracking", "sv": 20}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Phone & Receptionist",
+        "sophie_services": ["ai-receptionist", "ai-call-handling"],
+        "clusters": [
+          {
+            "page_topic": "junk removal phone",
+            "slug": "junk-removal-phone",
+            "combined_sv": 40,
+            "variants": [
+              {"keyword": "junk removal phone", "sv": 40}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 7,
+      "cluster_count": 12,
+      "total_combined_sv": 1310
+    }
+  }
+}

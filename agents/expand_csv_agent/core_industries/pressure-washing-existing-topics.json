@@ -1,0 +1,73 @@
+{
+  "industry": "pressure-washing",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 8,
+    "rows": [
+      {"sweep": "existing", "service": "ai-contact-hub", "industry": "pressure-washing", "winner_keyword": "pressure washing software", "winner_volume": 150, "winner_cpc": 1.8, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 600, "reason": "Product plus industry pattern", "all_keywords": [{"keyword": "pressure washing software", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing leads", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing app", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing crm", "sv": "100", "source": "ahrefs"}, {"keyword": "pressure washing system", "sv": "50", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "pressure-washing", "winner_keyword": "pressure washing software", "winner_volume": 150, "winner_cpc": 1.8, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 550, "reason": "Software product category for pressure washing industry", "all_keywords": [{"keyword": "pressure washing software", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing app", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing leads", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing crm", "sv": "100", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "pressure-washing", "winner_keyword": "pressure washing software", "winner_volume": 150, "winner_cpc": 1.8, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 460, "reason": "Software product category for pressure washing industry", "all_keywords": [{"keyword": "pressure washing software", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing app", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing crm", "sv": "100", "source": "ahrefs"}, {"keyword": "pressure washing system", "sv": "50", "source": "ahrefs"}, {"keyword": "pressure washing estimating", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "pressure-washing", "winner_keyword": "pressure washing software", "winner_volume": 150, "winner_cpc": 1.8, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 450, "reason": "Software product category for pressure washing industry", "all_keywords": [{"keyword": "pressure washing software", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing leads", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing crm", "sv": "100", "source": "ahrefs"}, {"keyword": "pressure washing estimates", "sv": "50", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-billing", "industry": "pressure-washing", "winner_keyword": "pressure washing software", "winner_volume": 150, "winner_cpc": 1.8, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 450, "reason": "Industry plus software product category", "all_keywords": [{"keyword": "pressure washing software", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing app", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing crm", "sv": "100", "source": "ahrefs"}, {"keyword": "pressure washing estimates", "sv": "50", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-calendar-management", "industry": "pressure-washing", "winner_keyword": "pressure washing software", "winner_volume": 150, "winner_cpc": 1.8, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 450, "reason": "Industry plus software product category", "all_keywords": [{"keyword": "pressure washing software", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing app", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing crm", "sv": "100", "source": "ahrefs"}, {"keyword": "pressure washing estimates", "sv": "50", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "pressure-washing", "winner_keyword": "pressure washing software", "winner_volume": 150, "winner_cpc": 1.8, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 450, "reason": "Software product category for pressure washing industry", "all_keywords": [{"keyword": "pressure washing software", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing app", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing crm", "sv": "100", "source": "ahrefs"}, {"keyword": "pressure washing estimates", "sv": "50", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-call-handling", "industry": "pressure-washing", "winner_keyword": "pressure washing software", "winner_volume": 150, "winner_cpc": 1.8, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 400, "reason": "Industry plus software product category", "all_keywords": [{"keyword": "pressure washing software", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing app", "sv": "150", "source": "ahrefs"}, {"keyword": "pressure washing crm", "sv": "100", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/pressure-washing-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "pressure washing estimating (10 SV \u2014 below threshold)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-contact-hub", "ai-billing", "ai-receptionist", "ai-call-handling", "ai-agents"],
+        "clusters": [
+          {"page_topic": "pressure washing software", "slug": "pressure-washing-software", "combined_sv": 150, "variants": [{"keyword": "pressure washing software", "sv": 150}]},
+          {"page_topic": "pressure washing system", "slug": "pressure-washing-system", "combined_sv": 50, "variants": [{"keyword": "pressure washing system", "sv": 50}]}
+        ]
+      },
+      {
+        "subtopic": "App",
+        "sophie_services": ["business-software", "ai-contact-hub", "ai-receptionist", "ai-call-handling", "ai-billing", "ai-calendar-management", "scheduling-software"],
+        "clusters": [
+          {"page_topic": "pressure washing app", "slug": "pressure-washing-app", "combined_sv": 150, "variants": [{"keyword": "pressure washing app", "sv": 150}]}
+        ]
+      },
+      {
+        "subtopic": "CRM",
+        "sophie_services": ["ai-crm", "ai-contact-hub"],
+        "clusters": [
+          {"page_topic": "pressure washing crm", "slug": "pressure-washing-crm", "combined_sv": 100, "variants": [{"keyword": "pressure washing crm", "sv": 100}]}
+        ]
+      },
+      {
+        "subtopic": "Lead Generation",
+        "sophie_services": ["ai-contact-hub", "ai-receptionist", "ai-agents"],
+        "clusters": [
+          {"page_topic": "pressure washing leads", "slug": "pressure-washing-leads", "combined_sv": 150, "variants": [{"keyword": "pressure washing leads", "sv": 150}]}
+        ]
+      },
+      {
+        "subtopic": "Estimates",
+        "sophie_services": ["ai-agents", "ai-billing", "ai-calendar-management", "scheduling-software"],
+        "clusters": [
+          {"page_topic": "pressure washing estimates", "slug": "pressure-washing-estimates", "combined_sv": 50, "variants": [{"keyword": "pressure washing estimates", "sv": 50}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 5,
+      "cluster_count": 6,
+      "total_combined_sv": 650
+    }
+  }
+}

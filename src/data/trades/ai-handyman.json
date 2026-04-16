@@ -1,0 +1,82 @@
+{
+  "slug": "ai-handyman",
+  "pageTitle": "AI Handyman Business Software | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Run your handyman business on autopilot with AI. Sophiie answers calls 24/7, qualifies jobs, schedules appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "heroTitle": "AI Handyman Business Software",
+  "heroSubtitle": "24/7 AI Office Manager for Handyman Services",
+  "featuresHeading": "Why choose AI handyman business software?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/handyman/sec-image.jpg",
+  "features": [
+    {
+      "title": "AI Phone Answering for Handyman",
+      "desc": "Sophiie answers every call 24/7, qualifies jobs (repairs, installations, maintenance, furniture assembly, odd jobs), books into your calendar and stores full transcripts so nothing slips through. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/content-5.jpg"
+    },
+    {
+      "title": "AI Quoting & Invoicing for Handyman Jobs",
+      "desc": "Sophiie generates branded quotes the moment a job is qualified and converts them to tax invoices on completion, syncing automatically with Xero or MYOB. Automated payment reminders chase overdue accounts on a schedule you set, keeping cash flow healthy without awkward follow-up calls.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/content-3.jpg"
+    },
+    {
+      "title": "AI Scheduling for Handyman Services",
+      "desc": "Sophiie checks your availability, travel time between jobs and job duration to propose the most efficient appointment slots, then sends branded confirmations by SMS or email. Behaviourally framed reminders have shown ~32% fewer missed appointments, keeping your daily schedule running without gaps.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-office.jpg"
+    },
+    {
+      "title": "AI Messaging for Handyman Business",
+      "desc": "Centralise SMS and email so quotes, booking confirmations, arrival ETAs, payment reminders and job follow-ups auto-send while customer replies thread back to the job record. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-msg.jpg"
+    },
+    {
+      "title": "AI Website Chatbot for Handyman Services",
+      "desc": "Give your website visitors immediate answers using Sophiie, a smart AI chatbot that handles enquiries about services, pricing and availability around the clock. Designed for effortless integration, it turns casual browsing into booked handyman jobs without you lifting a finger.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your services (repairs, installations, maintenance, furniture assembly, odd jobs), pricing and service regions so she understands your business and qualifies jobs accurately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync calendars, Xero, ServiceM8, Tradify or other handyman software via Zapier or API so bookings and invoices flow automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site so the AI is handling enquiries from every channel.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Let AI Run Your Workflow",
+      "desc": "Bookings, quotes, invoices, job reminders and follow-ups all run automatically so you stay on the tools instead of the phone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does the AI qualify handyman jobs before booking them?",
+      "a": "Sophiie asks callers about the job type, location, urgency and any access requirements, then books only the jobs that match your criteria directly into your calendar."
+    },
+    {
+      "q": "Can the AI send quotes and invoices automatically?",
+      "a": "Yes. Sophiie generates branded quotes from your pricing during the call and converts them to tax invoices on job completion, syncing straight to Xero or MYOB."
+    },
+    {
+      "q": "Does the AI handle after-hours calls and emergency repairs?",
+      "a": "Yes. AI phone answering runs 24/7 and can route urgent calls to you directly or take a message with full job details so you can follow up first thing."
+    },
+    {
+      "q": "Will the AI work with the scheduling and job management software I already use?",
+      "a": "Yes. Sophiie connects to Google Calendar, Outlook, ServiceM8 and Tradify via native integrations or Zapier, pushing bookings and job details without disrupting your current workflow."
+    }
+  ],
+  "otherTrades": []
+}

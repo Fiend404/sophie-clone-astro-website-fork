@@ -1,0 +1,179 @@
+{
+  "industry": "landscapers",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 15,
+    "rows": [
+      {"sweep": "existing", "service": "ai-email-responder", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 460, "reason": "Product plus industry pattern", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "apps for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscapers software", "sv": "100", "source": "ahrefs"}, {"keyword": "tools for landscapers", "sv": "60", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 460, "reason": "Software for landscapers", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscapers software", "sv": "100", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "landscaper quotes", "sv": "70", "source": "ahrefs"}, {"keyword": "landscaper app", "sv": "60", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 7, "total_volume": 450, "reason": "Product plus industry pattern", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscapers software", "sv": "100", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "landscaper app", "sv": "60", "source": "ahrefs"}, {"keyword": "landscaper leads", "sv": "30", "source": "ahrefs"}, {"keyword": "landscapers app", "sv": "20", "source": "ahrefs"}, {"keyword": "answering service for landscaper", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 450, "reason": "Software for landscapers", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "websites for landscapers", "sv": "100", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "landscaper app", "sv": "60", "source": "ahrefs"}, {"keyword": "tools for landscapers", "sv": "60", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-contact-hub", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 400, "reason": "Product plus industry pattern", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscapers software", "sv": "100", "source": "ahrefs"}, {"keyword": "landscaper app", "sv": "60", "source": "ahrefs"}, {"keyword": "landscaper tools", "sv": "60", "source": "ahrefs"}, {"keyword": "landscaper leads", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-custom-training", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 400, "reason": "Product plus industry pattern", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "landscaper quotes", "sv": "70", "source": "ahrefs"}, {"keyword": "landscaper answering service", "sv": "70", "source": "ahrefs"}, {"keyword": "landscaper accounting", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "landscapers", "winner_keyword": "landscapers software", "winner_volume": 100, "winner_cpc": 0.0, "winner_difficulty": 29, "winner_traffic_potential": 3400, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 350, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "landscapers software", "sv": "100", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "routing software for landscapers", "sv": "60", "source": "ahrefs"}, {"keyword": "landscaper app", "sv": "60", "source": "ahrefs"}, {"keyword": "landscapers calendar", "sv": "50", "source": "dfs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 320, "reason": "Software for landscapers", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "landscaper app", "sv": "60", "source": "ahrefs"}, {"keyword": "landscaper accounting", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-calendar-management", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 310, "reason": "Product plus industry targeting software", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "landscaper tools", "sv": "60", "source": "ahrefs"}, {"keyword": "landscapers app", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-chatbot", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 310, "reason": "Product plus industry pattern", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscapers software", "sv": "100", "source": "ahrefs"}, {"keyword": "landscaper tools", "sv": "60", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "job-management-software", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 310, "reason": "Software for landscapers", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "landscaper app", "sv": "60", "source": "ahrefs"}, {"keyword": "landscapers app", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-call-handling", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 290, "reason": "Product plus industry targeting software", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "landscaper app", "sv": "60", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 290, "reason": "Software for landscapers", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "landscaper app", "sv": "60", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "landscapers", "winner_keyword": "software for landscapers", "winner_volume": 150, "winner_cpc": 2.5, "winner_difficulty": 34, "winner_traffic_potential": 3000, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 290, "reason": "Software for landscapers", "all_keywords": [{"keyword": "software for landscapers", "sv": "150", "source": "ahrefs"}, {"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "tools for landscapers", "sv": "60", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "landscapers", "winner_keyword": "landscaper software", "winner_volume": 80, "winner_cpc": 5.0, "winner_difficulty": 41, "winner_traffic_potential": 4700, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 190, "reason": "Industry software query for landscapers", "all_keywords": [{"keyword": "landscaper software", "sv": "80", "source": "ahrefs"}, {"keyword": "landscaper management software", "sv": "60", "source": "ahrefs"}, {"keyword": "landscaper call center", "sv": "30", "source": "ahrefs"}, {"keyword": "landscapers app", "sv": "20", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/landscapers-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "websites for landscapers (websites service, not Sophie scope)",
+        "answering service for landscaper (10 SV \u2014 below threshold)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-email-responder", "ai-contact-hub", "ai-chatbot", "ai-custom-training"],
+        "clusters": [
+          {
+            "page_topic": "software for landscapers",
+            "slug": "software-for-landscapers",
+            "combined_sv": 330,
+            "variants": [
+              {"keyword": "software for landscapers", "sv": 150},
+              {"keyword": "landscapers software", "sv": 100},
+              {"keyword": "landscaper software", "sv": 80}
+            ]
+          },
+          {
+            "page_topic": "landscaper management software",
+            "slug": "landscaper-management-software",
+            "combined_sv": 60,
+            "variants": [
+              {"keyword": "landscaper management software", "sv": 60}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Apps",
+        "sophie_services": ["ai-agents", "job-management-software"],
+        "clusters": [
+          {
+            "page_topic": "apps for landscapers",
+            "slug": "apps-for-landscapers",
+            "combined_sv": 230,
+            "variants": [
+              {"keyword": "apps for landscapers", "sv": 150},
+              {"keyword": "landscaper app", "sv": 60},
+              {"keyword": "landscapers app", "sv": 20}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Quoting",
+        "sophie_services": ["quoting-software", "invoice-quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "landscaper quotes",
+            "slug": "landscaper-quotes",
+            "combined_sv": 70,
+            "variants": [
+              {"keyword": "landscaper quotes", "sv": 70}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Answering & Receptionist",
+        "sophie_services": ["ai-receptionist", "ai-call-handling"],
+        "clusters": [
+          {
+            "page_topic": "landscaper answering service",
+            "slug": "landscaper-answering-service",
+            "combined_sv": 100,
+            "variants": [
+              {"keyword": "landscaper answering service", "sv": 70},
+              {"keyword": "landscaper call center", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Tools",
+        "sophie_services": ["ai-email-responder", "ai-contact-hub", "ai-chatbot", "ai-calendar-management", "field-management-software", "invoice-quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "tools for landscapers",
+            "slug": "tools-for-landscapers",
+            "combined_sv": 120,
+            "variants": [
+              {"keyword": "tools for landscapers", "sv": 60},
+              {"keyword": "landscaper tools", "sv": 60}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Scheduling & Routing",
+        "sophie_services": ["scheduling-software", "ai-calendar-management"],
+        "clusters": [
+          {
+            "page_topic": "routing software for landscapers",
+            "slug": "routing-software-for-landscapers",
+            "combined_sv": 60,
+            "variants": [
+              {"keyword": "routing software for landscapers", "sv": 60}
+            ]
+          },
+          {
+            "page_topic": "landscapers calendar",
+            "slug": "landscapers-calendar",
+            "combined_sv": 50,
+            "variants": [
+              {"keyword": "landscapers calendar", "sv": 50}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Lead Generation",
+        "sophie_services": ["ai-receptionist", "ai-contact-hub"],
+        "clusters": [
+          {
+            "page_topic": "landscaper leads",
+            "slug": "landscaper-leads",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "landscaper leads", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Accounting",
+        "sophie_services": ["invoicing-software", "ai-custom-training"],
+        "clusters": [
+          {
+            "page_topic": "landscaper accounting",
+            "slug": "landscaper-accounting",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "landscaper accounting", "sv": 30}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 8,
+      "cluster_count": 10,
+      "total_combined_sv": 950
+    }
+  }
+}

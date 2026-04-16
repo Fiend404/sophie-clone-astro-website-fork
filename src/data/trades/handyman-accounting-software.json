@@ -1,0 +1,82 @@
+{
+  "slug": "handyman-accounting-software",
+  "pageTitle": "Handyman Accounting Software | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Run your handyman business on autopilot. Sophiie answers calls, creates invoices, tracks expenses, sends payment reminders and keeps every customer message in one place.",
+  "heroTitle": "Handyman Accounting Software",
+  "heroSubtitle": "24/7 AI Office Manager for Handymen",
+  "featuresHeading": "Why choose handyman accounting software?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/handyman/sec-image.jpg",
+  "features": [
+    {
+      "title": "AI Phone Answering for Handyman",
+      "desc": "Sophiie answers 24/7, qualifies jobs (repairs, installations, maintenance), captures billing details and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/content-5.jpg"
+    },
+    {
+      "title": "Handyman Invoicing Software",
+      "desc": "Sophiie generates branded invoices, tracks payments, sends automatic reminders and syncs with Xero for tax-ready records. Electronic invoicing helps reduce errors and meets ATO guidance that digital records help businesses meet their obligations.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/content-3.jpg"
+    },
+    {
+      "title": "Field Management Software for Handymen",
+      "desc": "Capture job details, material costs, before/after photos and receipts in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-office.jpg"
+    },
+    {
+      "title": "AI Messaging for Handyman Business",
+      "desc": "Centralise SMS and email to send quotes, invoices, payment reminders and receipts automatically while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-msg.jpg"
+    },
+    {
+      "title": "AI Website Chatbot for Handyman Services",
+      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs for your handyman small business.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your services (repairs, installations, maintenance), pricing, and service regions so she understands your business.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other handyman software via Zapier or API.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Your Workflow",
+      "desc": "Bookings, quotes, invoices, payment reminders and follow-ups all run seamlessly in sync.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will this handyman accounting software work with Xero?",
+      "a": "Yes. Sophiie syncs invoices, payments and expenses directly to Xero, keeping your books tax-ready and reducing manual data entry."
+    },
+    {
+      "q": "Can Sophiie track materials and expenses for each job?",
+      "a": "Yes. Capture material costs, receipts and expenses against specific jobs so you know exactly what you spent and what you billed."
+    },
+    {
+      "q": "Does the software send automatic payment reminders?",
+      "a": "Yes. Sophiie sends branded SMS and email payment reminders based on your schedule, helping reduce overdue invoices without awkward follow-up calls."
+    },
+    {
+      "q": "Can I create invoices from my phone on site?",
+      "a": "Yes. Sophiie converts completed job details into professional invoices instantly, ready to send before you leave the site or via SMS/email when back at the office."
+    }
+  ],
+  "otherTrades": []
+}

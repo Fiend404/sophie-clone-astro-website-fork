@@ -1,0 +1,105 @@
+{
+  "slug": "arborist",
+  "industryLabel": "Arborist & Tree Services",
+  "pageTitle": "AI Office Manager for Arborist & Tree Services | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager built for arborists — answer emergency calls 24/7, schedule tree crews, send quotes, manage council permits, and automate invoicing.",
+  "heroTitle": "AI Office Manager for Arborist & Tree Services",
+  "heroSubtitle": "24/7 AI receptionist, crew scheduling and job management for tree care professionals",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+  "introHeading": "Why tree care businesses run on Sophiie",
+  "introBody": "Arborists lose jobs when storm season hits and the phones will not stop ringing. Sophiie answers every call 24/7, qualifies emergency tree removals from routine pruning, and schedules crews with the right equipment before the customer hangs up. From solo climbers to multi-crew tree services, she handles the phones, quotes and paperwork while your team is up in the canopy.",
+  "painPoints": [
+    {
+      "title": "Storm season call floods",
+      "desc": "During severe weather, every missed call is a fallen tree blocking a driveway or power line. Most arborists miss forty percent of after-hours emergency enquiries while they are on existing jobs.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Complex job quoting delays",
+      "desc": "Tree removal quotes require photos, risk assessments and sometimes council checks. Slow response means customers call the next arborist while you are still climbing.",
+      "icon": "document"
+    },
+    {
+      "title": "Crew and equipment mismatches",
+      "desc": "Cranes, chippers and climbing crews need precise scheduling. Double-booked equipment or sending a pruning crew to a storm damage job wastes hours and fuel.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Permit paperwork pile-up",
+      "desc": "Council permits, risk assessments and insurance documentation pile up in winter. Without proper records, you face fines or liability issues when something goes wrong.",
+      "icon": "archive"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Emergency storm response",
+      "desc": "Fallen tree calls get flagged and dispatched immediately, with hazard details and GPS locations sent to your crew phones while they are still driving.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Intelligent crew booking",
+      "desc": "Sophiie checks climber availability, equipment allocation and travel time before booking pruning or removal jobs into your calendar.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Automated quotes and invoicing",
+      "desc": "Site visit reminders, quote follow-ups and invoices happen automatically, keeping cash flow steady through quiet winter months.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Complete compliance records",
+      "desc": "Every call, site photo and council permit is threaded to the job file — essential for insurance claims and council audits.",
+      "icon": "document"
+    }
+  ],
+  "stats": [
+    {
+      "value": "47%",
+      "label": "faster quote turnaround during storm season"
+    },
+    {
+      "value": "24/7",
+      "label": "emergency call capture without night staff"
+    },
+    {
+      "value": "3x",
+      "label": "more jobs booked from after-hours enquiries"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with arborist software like Arborgold or Service Autopilot?",
+      "a": "Yes. Two-way sync with Arborgold, Service Autopilot, Jobber and Xero keeps your tree inventory, crew schedules and billing in step with your existing systems."
+    },
+    {
+      "q": "Can Sophiie handle council permit questions?",
+      "a": "Sophiie answers common questions about council tree removal permits, protected species checks and deadlines, logging permit status directly against the relevant job."
+    },
+    {
+      "q": "How does Sophiie triage emergency storm calls?",
+      "a": "She identifies hazardous fallen trees, power line risks and storm damage requiring immediate crane access for instant dispatch, while scheduling non-urgent pruning for standard availability."
+    },
+    {
+      "q": "What happens when a customer demands to speak with a human?",
+      "a": "Sophiie transfers urgent calls to your head climber or logs a priority callback with full context including photos, hazard details and exact location coordinates."
+    },
+    {
+      "q": "How quickly can an arborist business go live?",
+      "a": "Most tree services are live within 48 hours — we import your service areas, tree types, crew skills and equipment lists, then forward your existing number or port it across."
+    },
+    {
+      "q": "Is our customer data safe?",
+      "a": "Calls, site photos and customer records are encrypted at rest and in transit. Data residency stays in AU and complies with privacy regulations for sensitive property information."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing tree jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your emergency calls, scheduling your crews and chasing your quotes — book a free demo and see her handle a live tree care enquiry.",
+  "featuredSubServices": [
+    "software-for-arborists",
+    "software-for-arborists",
+    "software-for-arborists",
+    "software-for-arborists",
+    "software-for-arborists",
+    "software-for-arborists"
+  ]
+}

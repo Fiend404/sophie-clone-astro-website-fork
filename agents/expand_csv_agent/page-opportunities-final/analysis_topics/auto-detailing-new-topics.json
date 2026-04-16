@@ -1,0 +1,120 @@
+{
+  "industry_slug": "auto-detailing",
+  "industry": "Auto Detailing",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'auto-detailing'",
+  "total_keywords": 12,
+  "subtopics": [
+    {
+      "subtopic": "business-software",
+      "total_sv": 60,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for auto detailing",
+          "sv": "40"
+        },
+        {
+          "keyword": "tools for auto detailing",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 60,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for auto detailing",
+          "sv": "40"
+        },
+        {
+          "keyword": "tools for auto detailing",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 60,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for auto detailing",
+          "sv": "40"
+        },
+        {
+          "keyword": "tools for auto detailing",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 40,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for auto detailing",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-calendar-management",
+      "total_sv": 40,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for auto detailing",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoice-quoting-software",
+      "total_sv": 40,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for auto detailing",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 40,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for auto detailing",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "quoting-software",
+      "total_sv": 40,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for auto detailing",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 40,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for auto detailing",
+          "sv": "40"
+        }
+      ]
+    }
+  ]
+}

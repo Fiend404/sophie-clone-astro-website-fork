@@ -1,0 +1,86 @@
+{
+  "industry_slug": "arborists",
+  "industry": "Arborists",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'arborists'",
+  "total_keywords": 7,
+  "subtopics": [
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 30,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for arborists",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-call-handling",
+      "total_sv": 30,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for arborists",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-custom-training",
+      "total_sv": 30,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for arborists",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 30,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for arborists",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 30,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for arborists",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 30,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for arborists",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 30,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for arborists",
+          "sv": "30"
+        }
+      ]
+    }
+  ]
+}

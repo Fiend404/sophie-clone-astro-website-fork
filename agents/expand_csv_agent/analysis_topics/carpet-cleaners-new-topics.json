@@ -1,0 +1,74 @@
+{
+  "industry_slug": "carpet-cleaners",
+  "industry": "Carpet Cleaners",
+  "source_file": "/Users/jasper/Desktop/seo-keyword-research/Carpet_Cleaners_pages.json",
+  "filter_rule": "sv != '0'",
+  "total_keywords": 11,
+  "subtopics": [
+    {
+      "subtopic": "Carpet Cleaning Business Software",
+      "total_sv": 80,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for carpet cleaners",
+          "sv": "80"
+        }
+      ]
+    },
+    {
+      "subtopic": "Carpet Cleaner Tools & Attachments",
+      "total_sv": 45,
+      "keyword_count": 8,
+      "keywords": [
+        {
+          "keyword": "powered turbobrush® hand tool for carpet cleaners",
+          "sv": "10"
+        },
+        {
+          "keyword": "nozzle cleaning tool for upright carpet cleaners",
+          "sv": "0–10"
+        },
+        {
+          "keyword": "stain trapper tool for carpet cleaners",
+          "sv": "0–10"
+        },
+        {
+          "keyword": "universal tool kit for hoover carpet cleaners",
+          "sv": "0–10"
+        },
+        {
+          "keyword": "3-in-1 stair tool for select carpet cleaners",
+          "sv": "0–10"
+        },
+        {
+          "keyword": "3\" tough stain brush tool for carpet cleaners",
+          "sv": "0–10"
+        },
+        {
+          "keyword": "6\" tough stain tool for carpet cleaners",
+          "sv": "0–10"
+        },
+        {
+          "keyword": "bare floor tool for upright carpet cleaners",
+          "sv": "0–10"
+        }
+      ]
+    },
+    {
+      "subtopic": "Carpet Cleaning Quotes & Estimates",
+      "total_sv": 35,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "carpet cleaners quote",
+          "sv": "30"
+        },
+        {
+          "keyword": "carpet cleaners estimate",
+          "sv": "0–10"
+        }
+      ]
+    }
+  ]
+}

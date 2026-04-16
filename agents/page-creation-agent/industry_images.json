@@ -1,0 +1,263 @@
+{
+  "plumbers": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/plumbers/content-5.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/plumbers/sec-image.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/plumbers/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/plumbers/ai-office.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/plumbers/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/plumbers/improve-customer.jpg"
+  },
+  "appliance-repair": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
+  },
+  "auto-detailing": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
+  },
+  "cleaning-services": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/cleaning-services/sec-image.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/cleaning-services/content-5.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/cleaning-services/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/cleaning-services/ai-office.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/cleaning-services/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/cleaning-services/improve-customer.jpg"
+  },
+  "electricians": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
+  },
+  "junk-removal": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/junk-removal/sec-image.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/junk-removal/content-5.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/junk-removal/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/junk-removal/ai-office.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/junk-removal/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/junk-removal/improve-customer.jpg"
+  },
+  "landscapers": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/landscapers/sec-image.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/landscapers/content-5.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/landscapers/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/landscapers/ai-office.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/landscapers/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/landscapers/improve-customer.jpg"
+  },
+  "lawn-care": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
+  },
+  "painters": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/painters/sec-image.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/painters/content-5.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/painters/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/painters/ai-office.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/painters/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/painters/improve-customer.jpg"
+  },
+  "pest-control": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
+  },
+  "pressure-washing": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/pressure-washing/sec-image.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-5.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/pressure-washing/improve-customer.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-msg.jpg"
+  },
+  "roofers": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/roofers/sec-image.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/roofers/content-5.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/roofers/content-3.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/roofers/ai-msg.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/roofers/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/roofers/improve-customer.jpg"
+  },
+  "solar-installers": {
+    "sec-image": "https://sophie-trade-images.b-cdn.net/solar-installers/sec-image.jpg",
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/solar-installers/content-5.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/solar-installers/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-office.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/solar-installers/improve-customer.jpg"
+  },
+  "arborists": {
+    "sec-image": "https://sophie-trade-images.b-cdn.net/arborists/sec-image.jpg",
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/arborists/ai-office.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/arborists/content-3.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/arborists/improve-customer.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/arborists/ai-msg.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/arborists/content-5.jpg"
+  },
+  "carpenters": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/carpenters/sec-image.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/carpenters/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/carpenters/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/carpenters/improve-customer.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/carpenters/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/carpenters/ai-msg.jpg"
+  },
+  "carpet-cleaners": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/sec-image.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/improve-customer.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/ai-msg.jpg"
+  },
+  "concreting": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/concreting/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/concreting/sec-image.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/concreting/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/concreting/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/concreting/improve-customer.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/concreting/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/concreting/ai-msg.jpg"
+  },
+  "fencing": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/fencing/sec-image.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/fencing/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/fencing/improve-customer.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/fencing/content-3.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/fencing/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/fencing/ai-msg.jpg"
+  },
+  "flooring": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
+  },
+  "handyman": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/handyman/sec-image.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/handyman/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/handyman/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/handyman/improve-customer.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/handyman/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/handyman/ai-msg.jpg"
+  },
+  "hvac": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
+  },
+  "locksmiths": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/locksmiths/sec-image.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/locksmiths/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-msg.jpg"
+  },
+  "mold-remediation": {
+    "sec-image": "https://sophie-trade-images.b-cdn.net/mold-remediation/sec-image.jpg",
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/mold-remediation/trade-banner.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/mold-remediation/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/mold-remediation/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/mold-remediation/improve-customer.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/mold-remediation/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/mold-remediation/ai-msg.jpg"
+  },
+  "outdoor-lighting": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/outdoor-lighting/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/outdoor-lighting/sec-image.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/outdoor-lighting/content-3.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/outdoor-lighting/ai-office.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/outdoor-lighting/content-5.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/outdoor-lighting/improve-customer.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/outdoor-lighting/ai-msg.jpg"
+  },
+  "paving-contractors": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/paving-contractors/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/paving-contractors/sec-image.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/paving-contractors/ai-office.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/paving-contractors/content-3.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/paving-contractors/improve-customer.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/paving-contractors/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/paving-contractors/ai-msg.jpg"
+  },
+  "pool-services": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/pool-services/sec-image.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/pool-services/ai-office.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/pool-services/content-3.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/pool-services/improve-customer.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/pool-services/content-5.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/pool-services/ai-msg.jpg"
+  },
+  "tradies": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/tradies/trade-banner.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/tradies/sec-image.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/tradies/ai-office.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/tradies/content-3.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/tradies/improve-customer.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/tradies/ai-msg.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/tradies/content-5.jpg"
+  },
+  "water-damage-restoration": {
+    "sec-image": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/sec-image.jpg",
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/trade-banner.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/ai-office.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/content-5.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/content-3.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/ai-msg.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/improve-customer.jpg"
+  },
+  "window-cleaners": {
+    "trade-banner": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+    "content-5": "https://sophie-trade-images.b-cdn.net/window-cleaners/content-5.jpg",
+    "sec-image": "https://sophie-trade-images.b-cdn.net/window-cleaners/sec-image.jpg",
+    "ai-msg": "https://sophie-trade-images.b-cdn.net/window-cleaners/ai-msg.jpg",
+    "ai-office": "https://sophie-trade-images.b-cdn.net/window-cleaners/ai-office.jpg",
+    "improve-customer": "https://sophie-trade-images.b-cdn.net/window-cleaners/improve-customer.jpg",
+    "content-3": "https://sophie-trade-images.b-cdn.net/window-cleaners/content-3.jpg"
+  }
+}

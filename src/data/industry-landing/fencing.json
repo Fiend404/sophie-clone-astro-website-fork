@@ -1,0 +1,102 @@
+{
+  "slug": "fencing",
+  "industryLabel": "Fencing",
+  "pageTitle": "AI Office Manager for Fencing Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for fencing companies — answer calls 24/7, schedule site visits, send quotes, invoice customers, and manage every lead from enquiry to payment.",
+  "heroTitle": "AI Office Manager for Fencing Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, quoting and billing for fence contractors",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+  "introHeading": "Why fencing businesses run on Sophiie",
+  "introBody": "Fence contractors lose jobs when calls go to voicemail during site work. Sophiie answers every enquiry 24/7, qualifies residential versus commercial projects, books site measures directly into your calendar, and chases quotes so you never follow up late. From solo operators to multi-crew fencing companies, she handles the phones, scheduling and paperwork while your team is on the tools erecting fences.",
+  "painPoints": [
+    {
+      "title": "Missed calls on the tools",
+      "desc": "Homeowners and builders call while you are mixing concrete or digging post holes on site. Every unanswered call is a potential customer moving straight to the next fencing contractor on Google before you even know they rang.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Residential vs commercial mix-ups",
+      "desc": "A residential colourbond quote takes twenty minutes to measure. A ten-kilometre rural boundary fence needs a week of planning and permits. Getting the job type wrong wastes site visits and kills margins.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Quote follow-up falls through",
+      "desc": "You measure ten jobs on Monday but only send three quotes by Friday. The rest get buried under new enquiries and forgotten until the customer calls another fencing company weeks later.",
+      "icon": "message"
+    },
+    {
+      "title": "Evening admin overload",
+      "desc": "Invoices, supplier orders and compliance paperwork eat into family time after dark. Without a dedicated office manager, fencing business owners work weekends just to stay on top of billing and payroll.",
+      "icon": "document"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "24/7 call capture",
+      "desc": "Sophiie answers enquiries while you are pulling wire or setting posts on site, booking site measures and qualifying leads instantly before competitors even see the missed call notification on their phones.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Automatic site scheduling",
+      "desc": "Sophiie checks crew availability and books site measures directly into your calendar, sending confirmation SMS messages with gate codes and detailed access instructions to the homeowner automatically every time.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Quote-to-invoice automation",
+      "desc": "Sophiie generates professional fencing quotes from your site notes and sends them the same day. Once approved by the customer, invoices flow instantly to Xero and payment reminders chase outstanding balances automatically.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Complete job history",
+      "desc": "Every call, SMS and email is threaded to the fencing job card permanently. No more confusion about which gate style the customer chose or where corner posts should be placed.",
+      "icon": "archive"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "more quotes sent with automated follow-up"
+    },
+    {
+      "value": "24/7",
+      "label": "call coverage without hiring a receptionist"
+    },
+    {
+      "value": "<2 hrs",
+      "label": "average time from enquiry to booked site measure"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with fencing software like Buildxact or Xero?",
+      "a": "Yes. Two-way sync with Buildxact, Xero, ServiceM8 and other construction tools keeps your fencing quotes, invoices and job cards updated automatically."
+    },
+    {
+      "q": "Can Sophiie handle both residential and commercial fencing enquiries?",
+      "a": "Sophiie qualifies leads using your custom script, distinguishing between residential colourbond repairs and commercial security fencing, then booking the appropriate crew and allocating the correct amount of time for site measures."
+    },
+    {
+      "q": "What happens if a customer needs to discuss a complex design?",
+      "a": "Sophiie captures the brief, uploads photos to the job card, and schedules a design consultation with your senior estimator, ensuring the customer feels heard and booked immediately."
+    },
+    {
+      "q": "How quickly can we get started?",
+      "a": "Most fencing contractors are live within 48 hours — we import your service areas, fencing types and pricing, connect your existing calendar, and forward your business number or port it directly."
+    },
+    {
+      "q": "Is my customer data secure?",
+      "a": "All calls, site photos and customer details are encrypted at rest and in transit. Data residency can be locked to Australian servers if required."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing fencing jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, booking site measures and closing the loop on every customer — book a free demo and see her handle a live fencing enquiry.",
+  "featuredSubServices": [
+    "fencing-software",
+    "fence-contractor-software",
+    "crm-for-fencing-business",
+    "fencing-estimate-software",
+    "fence-contractor-invoicing-software",
+    "bid-tracking-software-for-fencing-contractors",
+    "ai-marketing-for-fence-contractor"
+  ]
+}

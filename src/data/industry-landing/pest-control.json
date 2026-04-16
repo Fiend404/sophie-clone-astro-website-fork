@@ -1,0 +1,107 @@
+{
+  "slug": "pest-control",
+  "industryLabel": "Pest Control",
+  "pageTitle": "AI Office Manager for Pest Control Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for pest control companies — answer calls 24/7, schedule treatments, send quotes and invoices, and manage compliance automatically.",
+  "heroTitle": "AI Office Manager for Pest Control Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and billing for pest control operators",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+  "introHeading": "Why pest control businesses run on Sophiie",
+  "introBody": "Pest control companies lose jobs when calls go unanswered during swarming season. Sophiie answers every call 24/7, distinguishes termite emergencies from routine inspections, and books treatments directly into your calendar while your technicians are in the field. From one-person operations to multi-crew exterminators, she keeps the phones, scheduling and compliance paperwork moving while your team handles the treatments.",
+  "painPoints": [
+    {
+      "title": "Missed calls during swarm season",
+      "desc": "Termite swarms and bed bug outbreaks trigger panic calls at all hours. Every missed call is a homeowner dialing the next exterminator on Google.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Emergency vs routine triage",
+      "desc": "Termite damage needs immediate attention while a quarterly ant spray can wait. Front desk staff often miss the difference, dispatching crews to the wrong priority jobs.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Compliance paperwork piles up",
+      "desc": "Pesticide application logs, safety data sheets and treatment reports consume hours every week. Technicians finish jobs late, then face mountains of documentation.",
+      "icon": "document"
+    },
+    {
+      "title": "Follow-up treatments forgotten",
+      "desc": "Recurring termite monitoring and quarterly perimeter sprays slip through the cracks without systematic reminders, losing predictable revenue.",
+      "icon": "message"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Capture swarm season enquiries",
+      "desc": "Sophiie answers every call during termite swarms and bed bug peaks, booking inspections while competitors send callers to voicemail.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Automatic emergency triage",
+      "desc": "Termites, wasp nests and venomous spiders get flagged for immediate dispatch; routine sprays slot into standard availability.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Compliance docs on autopilot",
+      "desc": "Treatment records, chemical usage logs and safety documentation generate automatically from job notes, audit-ready and timestamped.",
+      "icon": "document"
+    },
+    {
+      "title": "Never miss recurring revenue",
+      "desc": "Sophiie tracks service agreements and schedules quarterly treatments without manual reminders, keeping contract revenue flowing.",
+      "icon": "calendar"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "more leads captured during peak swarm season"
+    },
+    {
+      "value": "24/7",
+      "label": "coverage for after-hours emergency calls"
+    },
+    {
+      "value": "<2 min",
+      "label": "average time from call to booked inspection"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie distinguish between termite emergencies and routine ant treatments?",
+      "a": "Yes. Sophiie is trained on pest control intake protocols — termites, bed bugs and venomous spiders trigger immediate escalation and technician dispatch, while routine perimeter sprays and minor nuisance pests are scheduled during standard hours."
+    },
+    {
+      "q": "Does Sophiie handle recurring service agreements?",
+      "a": "Sophiie manages your recurring treatment calendar automatically, scheduling quarterly perimeter sprays, termite monitoring visits and annual inspections without manual intervention, ensuring contract retention."
+    },
+    {
+      "q": "Can Sophiie generate chemical compliance reports?",
+      "a": "Yes. Sophiie logs pesticide applications, tracks chemical usage by batch and technician, and generates audit-ready treatment reports that satisfy regulatory requirements and commercial client documentation needs."
+    },
+    {
+      "q": "How does Sophiie dispatch multiple technicians across regions?",
+      "a": "Sophiie checks technician availability, location and certification zones, then assigns jobs to the nearest qualified technician while optimizing routes to minimize windshield time across your service area."
+    },
+    {
+      "q": "Does Sophiie integrate with pest control software like ServiceM8 or AroFlo?",
+      "a": "Yes. Two-way sync with ServiceM8, AroFlo, Simpro, PestRoutes and Xero keeps jobs, chemical inventories, customer records and invoices synchronized with your existing field management stack."
+    },
+    {
+      "q": "What happens when a customer calls about a venomous snake or dangerous pest?",
+      "a": "Sophiie immediately flags high-risk wildlife calls for emergency protocol, alerts your designated specialist technician, and sends safety notifications while booking the earliest available appointment."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing pest control jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, dispatching your technicians and managing your recurring contracts — book a free demo and see her handle a live pest control call.",
+  "featuredSubServices": [
+    "pest-control-answering-service",
+    "pest-control-scheduling-software",
+    "pest-control-crm",
+    "pest-control-invoices",
+    "pest-control-estimating-software",
+    "pest-control-dispatch-software",
+    "marketing-automation-for-pest-control",
+    "pest-control-virtual-receptionist"
+  ]
+}

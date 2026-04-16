@@ -1,0 +1,180 @@
+{
+  "industry": "fencing",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/page-opportunities-final.csv",
+    "row_count": 0,
+    "rows": [],
+    "note": "New industry \u2014 no existing Sophie pages in master CSV yet"
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/fencing-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services for FENCE CONTRACTORS/INSTALLERS. Excludes geo-fencing (marketing/location tech), sport fencing (swords), industrial/pasture/crowd/waste management fencing, consumer quotes/estimates, local queries, templates, 'best'/'free' variants, branded (lowes, colorbond), and ambiguous terms",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [
+        "Geo-fencing (location marketing tech \u2014 different industry)",
+        "Sport fencing (fencing clubs, coaches, scorekeeping \u2014 different industry)",
+        "Industrial/pasture/waste/crowd management fencing"
+      ],
+      "excluded_clusters": [
+        "geo fencing software / geo fencing app (different industry)",
+        "fencing club software (sport fencing)",
+        "fencing quote (consumer)",
+        "fencing estimate template / fencing invoice template (template)",
+        "fencing estimate calculator (consumer)",
+        "lowes fencing quote (branded consumer)",
+        "fencing quote camas wa / cedar park tx (local)",
+        "fencing software free download ('free' variant)",
+        "ai fencing (ambiguous \u2014 sport/geo/contractor)",
+        "ultimate guide to ai for fence contractors (content/guide)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software & CRM",
+        "sophie_services": ["business-software", "field-management-software", "ai-crm", "ai-contact-hub"],
+        "clusters": [
+          {
+            "page_topic": "fencing software",
+            "slug": "fencing-software",
+            "combined_sv": 440,
+            "variants": [
+              {"keyword": "fencing software", "sv": 200},
+              {"keyword": "fencing company software", "sv": 70},
+              {"keyword": "fencing business software", "sv": 60},
+              {"keyword": "software for fencing company", "sv": 60},
+              {"keyword": "software for fencing business", "sv": 50}
+            ]
+          },
+          {
+            "page_topic": "fence contractor software",
+            "slug": "fence-contractor-software",
+            "combined_sv": 180,
+            "variants": [
+              {"keyword": "fence contractor software", "sv": 150},
+              {"keyword": "software for fence contractor", "sv": 30}
+            ]
+          },
+          {
+            "page_topic": "crm for fencing business",
+            "slug": "crm-for-fencing-business",
+            "combined_sv": 230,
+            "variants": [
+              {"keyword": "fencing company crm", "sv": 60},
+              {"keyword": "crm for fencing company", "sv": 50},
+              {"keyword": "crm for fencing business", "sv": 50},
+              {"keyword": "fencing business crm", "sv": 40},
+              {"keyword": "crm for fence contractors", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Estimating",
+        "sophie_services": ["invoice-quoting-software", "quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "fencing estimate software",
+            "slug": "fencing-estimate-software",
+            "combined_sv": 180,
+            "variants": [
+              {"keyword": "fencing estimate software", "sv": 100},
+              {"keyword": "fencing estimating software", "sv": 80}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Invoicing",
+        "sophie_services": ["invoicing-software", "ai-billing"],
+        "clusters": [
+          {
+            "page_topic": "fence contractor invoicing software",
+            "slug": "fence-contractor-invoicing-software",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "fence contractor invoicing software", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Design",
+        "sophie_services": ["business-software"],
+        "clusters": [
+          {
+            "page_topic": "fencing design software",
+            "slug": "fencing-design-software",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "fencing design software", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Time Tracking",
+        "sophie_services": ["job-management-software"],
+        "clusters": [
+          {
+            "page_topic": "fence contractor time and expense tracking app",
+            "slug": "fence-contractor-time-and-expense-tracking-app",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "fence contractor time and expense tracking app", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Bid Tracking",
+        "sophie_services": ["invoice-quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "bid tracking software for fencing contractors",
+            "slug": "bid-tracking-software-for-fencing-contractors",
+            "combined_sv": 20,
+            "variants": [
+              {"keyword": "bid tracking software for fencing contractors", "sv": 20}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "AI",
+        "sophie_services": ["ai-custom-training", "ai-email-responder"],
+        "clusters": [
+          {
+            "page_topic": "ai marketing for fence contractor",
+            "slug": "ai-marketing-for-fence-contractor",
+            "combined_sv": 20,
+            "variants": [
+              {"keyword": "ai marketing for fence contractor", "sv": 20}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Apps",
+        "sophie_services": ["business-software", "field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "fencing app",
+            "slug": "fencing-app",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "fencing app", "sv": 30}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 9,
+      "cluster_count": 10,
+      "total_combined_sv": 1190
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "lawn-care-bookkeeping-software",
+  "pageTitle": "Lawn Care Bookkeeping Software | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Streamline your lawn care finances with AI-powered bookkeeping. Sophiie captures billable jobs, auto-generates invoices, syncs with Xero, and chases payments so your books stay balanced.",
+  "heroTitle": "Lawn Care Bookkeeping Software",
+  "heroSubtitle": "24/7 AI Office Manager for Lawn Care Companies",
+  "featuresHeading": "Why choose lawn care bookkeeping software?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
+  "features": [
+    {
+      "title": "AI Invoicing & Billing for Lawn Care",
+      "desc": "Sophiie auto-generates invoices from completed jobs, tracks materials and labour hours, and syncs with Xero or QuickBooks. Australian small businesses spend an average of 12 hours per week on financial admin; AI bookkeeping cuts this significantly while ensuring ATO-compliant record keeping.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg"
+    },
+    {
+      "title": "Lawn Care Quoting & Invoicing Software",
+      "desc": "Convert approved quotes into invoices instantly, manage deposit schedules for large landscaping projects, and automate recurring billing for weekly or fortnightly maintenance contracts. Centralised digital records ensure every dollar is captured and GST obligations are tracked automatically.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg"
+    },
+    {
+      "title": "Field Management with Integrated Bookkeeping",
+      "desc": "Capture job details, materials used, and hours worked in the field, then auto-sync to your accounting system. This eliminates double-entry errors, supports smoother hand-offs between crews and accounts staff, and meets ATO guidance that electronic records help businesses meet their obligations.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg"
+    },
+    {
+      "title": "AI Messaging for Invoice Follow-ups",
+      "desc": "Automated SMS and email payment reminders reduce overdue accounts while maintaining professional relationships. Sophiie threads all financial communications back to the customer record, matching how Australians now communicate while maintaining a complete audit trail for tax compliance.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg"
+    },
+    {
+      "title": "AI Website Chatbot with Quote Generation",
+      "desc": "Give your website visitors immediate estimates for mowing, fertilisation, or landscaping projects using Sophiie. The smart AI Chatbot captures service details, generates draft quotes, and creates invoice-ready records—turning casual browsing into booked, billable jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your services (mowing, fertilisation, landscaping), pricing structures, and chart of accounts so she understands your billing requirements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync Xero, QuickBooks, MYOB or other accounting software via Zapier or API for seamless financial data flow.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat to capture billable enquiries and service requests.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Your Bookkeeping",
+      "desc": "Invoicing, payment reminders, bank reconciliation, recurring billing and financial reporting all run seamlessly in sync.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will this lawn care bookkeeping software work with Xero or MYOB?",
+      "a": "Yes. Two-way sync with Xero, QuickBooks and MYOB keeps your accounting accurate and eliminates double-entry across your lawn care business."
+    },
+    {
+      "q": "Can Sophiie handle recurring invoices for maintenance contracts?",
+      "a": "Yes. Weekly, fortnightly or monthly mowing contracts are auto-invoiced on schedule with payment tracking and reminder sequences built in."
+    },
+    {
+      "q": "Does the software track GST and help with BAS preparation?",
+      "a": "Yes. Sophiie applies correct GST coding to all invoices and expenses, generating tax-ready reports that streamline your BAS lodgement with the ATO."
+    },
+    {
+      "q": "Can I see which lawn care jobs are most profitable?",
+      "a": "Yes. Job costing features track labour, materials and overheads against each invoice, giving real-time visibility into profit margins by service type."
+    }
+  ],
+  "otherTrades": []
+}

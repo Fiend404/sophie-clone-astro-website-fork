@@ -1,0 +1,82 @@
+{
+  "slug": "lawn-care-scheduling-and-billing-software",
+  "pageTitle": "Lawn Care Scheduling and Billing Software | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Automate your lawn care business with AI scheduling and billing software. Sophiie answers calls 24/7, optimises crew routes, books appointments, sends invoices, and syncs with Xero—so you never miss a job or payment.",
+  "heroTitle": "Lawn Care Scheduling and Billing Software",
+  "heroSubtitle": "24/7 AI Office Manager for Lawn Care Companies",
+  "featuresHeading": "Why choose lawn care scheduling and billing software?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
+  "features": [
+    {
+      "title": "AI Phone Answering for Lawn Care Scheduling",
+      "desc": "Sophiie answers 24/7, qualifies jobs (mowing, fertilisation, seasonal treatments), checks real-time calendar availability, books appointments instantly, and captures billing details. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg"
+    },
+    {
+      "title": "Lawn Care Scheduling Software with Route Optimisation",
+      "desc": "Sophiie checks crew availability, travel time between jobs, and service regions to build efficient daily routes, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg"
+    },
+    {
+      "title": "Field Management with Integrated Billing",
+      "desc": "Capture job details at first contact and track assignments, property notes, completion photos, and job status while auto-generating invoices and syncing with Xero. Centralised digital records support smoother hand-offs between crews and meet ATO guidance that electronic records help businesses meet their obligations, with billing automation ensuring every completed job is invoiced promptly.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg"
+    },
+    {
+      "title": "AI Messaging for Scheduling and Billing Updates",
+      "desc": "Centralise SMS and email so appointment confirmations, route ETAs, invoice reminders, and payment receipts auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg"
+    },
+    {
+      "title": "AI Website Chatbot for Lawn Care Booking",
+      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, checks your live calendar for availability, processes booking requests, and sets up billing details—turning casual browsing into confirmed jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your services (mowing, edging, fertilisation), pricing tiers, service regions, and crew details so she understands your scheduling and billing requirements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync calendars, Xero for billing, and field management software via Zapier or API to unify scheduling and invoicing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site to capture enquiries 24/7.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Your Workflow",
+      "desc": "Bookings, route optimisation, automatic invoicing, recurring billing, and payment reminders all run seamlessly in sync.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will this lawn care scheduling and billing software work with our current calendar and accounting?",
+      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your lawn care business, with automatic invoice generation from completed jobs."
+    },
+    {
+      "q": "Can we keep using our existing CRM or field management software?",
+      "a": "Yes. Use Zapier or API to push contacts, jobs, and billing data to your CRM or existing lawn care software without disruption."
+    },
+    {
+      "q": "Does the software handle route optimisation for multiple crews?",
+      "a": "Yes. Sophiie factors travel time, service locations, and crew availability to propose efficient routes that minimise drive time and maximise billable hours."
+    },
+    {
+      "q": "Can Sophiie handle automated billing and recurring payments?",
+      "a": "Yes. Sophiie auto-generates invoices upon job completion, sends payment reminders, and can set up recurring billing cycles for regular maintenance contracts."
+    }
+  ],
+  "otherTrades": []
+}

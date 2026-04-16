@@ -1,0 +1,108 @@
+{
+  "industry": "roofers",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 17,
+    "rows": [
+      {"sweep": "existing", "service": "ai-email-responder", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 9, "total_volume": 900, "reason": "Product name plus industry target", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "tools for roofers", "sv": "150", "source": "ahrefs"}, {"keyword": "roofer quotes", "sv": "100", "source": "ahrefs"}, {"keyword": "software for roofers", "sv": "100", "source": "ahrefs"}, {"keyword": "roofers service", "sv": "80", "source": "ahrefs"}, {"keyword": "roofers tool", "sv": "40", "source": "ahrefs"}, {"keyword": "roofers app", "sv": "20", "source": "ahrefs"}, {"keyword": "roofers platform", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-chatbot", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 6, "total_volume": 810, "reason": "CRM product for roofing industry", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofer app", "sv": "150", "source": "ahrefs"}, {"keyword": "roofer leads", "sv": "150", "source": "ahrefs"}, {"keyword": "roofer quotes", "sv": "100", "source": "ahrefs"}, {"keyword": "chatbot for roofers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-crm", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 6, "total_volume": 810, "reason": "Product name plus industry target", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofer leads", "sv": "150", "source": "ahrefs"}, {"keyword": "roofer app", "sv": "150", "source": "ahrefs"}, {"keyword": "software for roofers", "sv": "100", "source": "ahrefs"}, {"keyword": "project management for roofers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 6, "total_volume": 760, "reason": "Product name plus industry target", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofer app", "sv": "150", "source": "ahrefs"}, {"keyword": "software for roofers", "sv": "100", "source": "ahrefs"}, {"keyword": "roofers answering service", "sv": "100", "source": "ahrefs"}, {"keyword": "roofers call answering", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-contact-hub", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 710, "reason": "CRM product for roofing industry", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofer app", "sv": "150", "source": "ahrefs"}, {"keyword": "roofer leads", "sv": "150", "source": "ahrefs"}, {"keyword": "roofers platform", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-custom-training", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 580, "reason": "Product name plus industry target", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofer app", "sv": "150", "source": "ahrefs"}, {"keyword": "roofers app", "sv": "20", "source": "ahrefs"}, {"keyword": "project management for roofers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 570, "reason": "Product name plus industry target", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "software for roofers", "sv": "100", "source": "ahrefs"}, {"keyword": "roofers leads", "sv": "60", "source": "ahrefs"}, {"keyword": "call answering for roofers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-call-handling", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 530, "reason": "CRM product for roofing industry", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers answering service", "sv": "100", "source": "ahrefs"}, {"keyword": "roofers app", "sv": "20", "source": "ahrefs"}, {"keyword": "call answering for roofers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "job-management-software", "industry": "roofers", "winner_keyword": "roofer software", "winner_volume": 200, "winner_cpc": 0.35, "winner_difficulty": 57, "winner_traffic_potential": 24000, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 530, "reason": "Software product for roofing industry", "all_keywords": [{"keyword": "roofer software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "software for roofers", "sv": "100", "source": "ahrefs"}, {"keyword": "roofers app", "sv": "20", "source": "ahrefs"}, {"keyword": "project management for roofers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 500, "reason": "CRM product for roofing industry", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "software for roofers", "sv": "100", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "roofers", "winner_keyword": "roofer software", "winner_volume": 200, "winner_cpc": 0.35, "winner_difficulty": 57, "winner_traffic_potential": 24000, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 500, "reason": "Industry plus software product category", "all_keywords": [{"keyword": "roofer software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofer app", "sv": "150", "source": "ahrefs"}, {"keyword": "roofer quotes", "sv": "100", "source": "ahrefs"}, {"keyword": "roofers tool", "sv": "40", "source": "ahrefs"}, {"keyword": "roofers platform", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 6, "total_volume": 480, "reason": "CRM product for roofing industry", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers tool", "sv": "40", "source": "ahrefs"}, {"keyword": "roofers app", "sv": "20", "source": "ahrefs"}, {"keyword": "project management for roofers", "sv": "10", "source": "ahrefs"}, {"keyword": "roofers quotes", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-billing", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 450, "reason": "CRM product for roofing industry", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofers financing", "sv": "40", "source": "ahrefs"}, {"keyword": "project management for roofers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "roofers", "winner_keyword": "roofer software", "winner_volume": 200, "winner_cpc": 0.35, "winner_difficulty": 57, "winner_traffic_potential": 24000, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 450, "reason": "Software product for roofing industry", "all_keywords": [{"keyword": "roofer software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofer app", "sv": "150", "source": "ahrefs"}, {"keyword": "software for roofers", "sv": "100", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-calendar-management", "industry": "roofers", "winner_keyword": "roofer crm", "winner_volume": 200, "winner_cpc": 0.45, "winner_difficulty": 16, "winner_traffic_potential": 400, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 400, "reason": "CRM product for roofing industry", "all_keywords": [{"keyword": "roofer crm", "sv": "200", "source": "ahrefs"}, {"keyword": "roofer software", "sv": "200", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "roofers", "winner_keyword": "roofer software", "winner_volume": 200, "winner_cpc": 0.35, "winner_difficulty": 57, "winner_traffic_potential": 24000, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 390, "reason": "Software product for roofing industry", "all_keywords": [{"keyword": "roofer software", "sv": "200", "source": "ahrefs"}, {"keyword": "roofer app", "sv": "150", "source": "ahrefs"}, {"keyword": "roofers tool", "sv": "40", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "roofers", "winner_keyword": "roofer software", "winner_volume": 200, "winner_cpc": 0.35, "winner_difficulty": 57, "winner_traffic_potential": 24000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 330, "reason": "Industry plus software product category", "all_keywords": [{"keyword": "roofer software", "sv": "200", "source": "ahrefs"}, {"keyword": "software for roofers", "sv": "100", "source": "ahrefs"}, {"keyword": "roofers app", "sv": "20", "source": "ahrefs"}, {"keyword": "project management for roofers", "sv": "10", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/roofers-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "roofers platform (10 SV)",
+        "project management for roofers (10 SV)",
+        "chatbot for roofers (10 SV)",
+        "roofers call answering (10 SV)",
+        "call answering for roofers (10 SV)",
+        "roofers quotes (10 SV)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-email-responder", "ai-chatbot", "ai-contact-hub", "ai-receptionist", "ai-billing", "job-management-software", "invoicing-software", "scheduling-software", "ai-calendar-management"],
+        "clusters": [
+          {"page_topic": "roofers software", "slug": "roofers-software", "combined_sv": 500, "variants": [{"keyword": "roofers software", "sv": 200}, {"keyword": "roofer software", "sv": 200}, {"keyword": "software for roofers", "sv": 100}]}
+        ]
+      },
+      {
+        "subtopic": "CRM",
+        "sophie_services": ["ai-crm", "ai-contact-hub"],
+        "clusters": [
+          {"page_topic": "roofer crm", "slug": "roofer-crm", "combined_sv": 200, "variants": [{"keyword": "roofer crm", "sv": 200}]}
+        ]
+      },
+      {
+        "subtopic": "App",
+        "sophie_services": ["ai-agents", "ai-chatbot", "ai-contact-hub", "ai-crm", "ai-custom-training", "ai-call-handling", "invoice-quoting-software", "invoicing-software", "job-management-software", "scheduling-software", "field-management-software", "quoting-software"],
+        "clusters": [
+          {"page_topic": "roofer app", "slug": "roofer-app", "combined_sv": 170, "variants": [{"keyword": "roofer app", "sv": 150}, {"keyword": "roofers app", "sv": 20}]}
+        ]
+      },
+      {
+        "subtopic": "Lead Generation",
+        "sophie_services": ["ai-chatbot", "ai-crm", "ai-contact-hub", "ai-receptionist"],
+        "clusters": [
+          {"page_topic": "roofer leads", "slug": "roofer-leads", "combined_sv": 210, "variants": [{"keyword": "roofer leads", "sv": 150}, {"keyword": "roofers leads", "sv": 60}]}
+        ]
+      },
+      {
+        "subtopic": "Quoting & Estimates",
+        "sophie_services": ["quoting-software", "invoice-quoting-software", "ai-email-responder", "ai-chatbot"],
+        "clusters": [
+          {"page_topic": "roofer quotes", "slug": "roofer-quotes", "combined_sv": 100, "variants": [{"keyword": "roofer quotes", "sv": 100}]}
+        ]
+      },
+      {
+        "subtopic": "Answering Service",
+        "sophie_services": ["ai-call-handling", "ai-agents", "ai-receptionist"],
+        "clusters": [
+          {"page_topic": "roofers answering service", "slug": "roofers-answering-service", "combined_sv": 100, "variants": [{"keyword": "roofers answering service", "sv": 100}]}
+        ]
+      },
+      {
+        "subtopic": "Tools & Service",
+        "sophie_services": ["ai-email-responder", "field-management-software", "invoice-quoting-software", "quoting-software"],
+        "clusters": [
+          {"page_topic": "tools for roofers", "slug": "tools-for-roofers", "combined_sv": 190, "variants": [{"keyword": "tools for roofers", "sv": 150}, {"keyword": "roofers tool", "sv": 40}]},
+          {"page_topic": "roofers service", "slug": "roofers-service", "combined_sv": 80, "variants": [{"keyword": "roofers service", "sv": 80}]}
+        ]
+      },
+      {
+        "subtopic": "Financing",
+        "sophie_services": ["ai-billing"],
+        "clusters": [
+          {"page_topic": "roofers financing", "slug": "roofers-financing", "combined_sv": 40, "variants": [{"keyword": "roofers financing", "sv": 40}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 8,
+      "cluster_count": 10,
+      "total_combined_sv": 1490
+    }
+  }
+}

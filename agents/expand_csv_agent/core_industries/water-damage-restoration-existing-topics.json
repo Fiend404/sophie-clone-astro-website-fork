@@ -1,0 +1,68 @@
+{
+  "industry": "water-damage-restoration",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 6,
+    "rows": [
+      {"sweep": "existing", "service": "ai-custom-training", "industry": "water-damage-restoration", "winner_keyword": "water damage restoration software", "winner_volume": 200, "winner_cpc": 12.0, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 390, "reason": "Industry plus software category", "all_keywords": [{"keyword": "water damage restoration software", "sv": "200", "source": "ahrefs"}, {"keyword": "water damage restoration marketing", "sv": "150", "source": "ahrefs"}, {"keyword": "water damage restoration training", "sv": "40", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "job-management-software", "industry": "water-damage-restoration", "winner_keyword": "water damage restoration software", "winner_volume": 200, "winner_cpc": 12.0, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 260, "reason": "Software for water damage restoration industry", "all_keywords": [{"keyword": "water damage restoration software", "sv": "200", "source": "ahrefs"}, {"keyword": "water damage restoration tools", "sv": "40", "source": "ahrefs"}, {"keyword": "water damage restoration dispatch", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "water-damage-restoration", "winner_keyword": "water damage restoration software", "winner_volume": 200, "winner_cpc": 12.0, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 260, "reason": "Industry plus software product category", "all_keywords": [{"keyword": "water damage restoration software", "sv": "200", "source": "ahrefs"}, {"keyword": "water damage restoration tools", "sv": "40", "source": "ahrefs"}, {"keyword": "water damage restoration dispatch", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-billing", "industry": "water-damage-restoration", "winner_keyword": "water damage restoration software", "winner_volume": 200, "winner_cpc": 12.0, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 200, "reason": "Software for water damage restoration industry", "all_keywords": [{"keyword": "water damage restoration software", "sv": "200", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-crm", "industry": "water-damage-restoration", "winner_keyword": "water damage restoration software", "winner_volume": 200, "winner_cpc": 12.0, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 200, "reason": "Industry plus software category", "all_keywords": [{"keyword": "water damage restoration software", "sv": "200", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "water-damage-restoration", "winner_keyword": "water damage restoration software", "winner_volume": 200, "winner_cpc": 12.0, "winner_difficulty": 0, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 200, "reason": "Software for water damage restoration industry", "all_keywords": [{"keyword": "water damage restoration software", "sv": "200", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/water-damage-restoration-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": []
+    },
+    "subtopics": [
+      {
+        "subtopic": "Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-crm", "ai-billing", "ai-custom-training", "job-management-software", "scheduling-software"],
+        "clusters": [
+          {"page_topic": "water damage restoration software", "slug": "water-damage-restoration-software", "combined_sv": 200, "variants": [{"keyword": "water damage restoration software", "sv": 200}]}
+        ]
+      },
+      {
+        "subtopic": "Marketing",
+        "sophie_services": ["ai-custom-training", "ai-email-responder"],
+        "clusters": [
+          {"page_topic": "water damage restoration marketing", "slug": "water-damage-restoration-marketing", "combined_sv": 150, "variants": [{"keyword": "water damage restoration marketing", "sv": 150}]}
+        ]
+      },
+      {
+        "subtopic": "Training",
+        "sophie_services": ["ai-custom-training"],
+        "clusters": [
+          {"page_topic": "water damage restoration training", "slug": "water-damage-restoration-training", "combined_sv": 40, "variants": [{"keyword": "water damage restoration training", "sv": 40}]}
+        ]
+      },
+      {
+        "subtopic": "Tools",
+        "sophie_services": ["job-management-software", "scheduling-software", "field-management-software"],
+        "clusters": [
+          {"page_topic": "water damage restoration tools", "slug": "water-damage-restoration-tools", "combined_sv": 40, "variants": [{"keyword": "water damage restoration tools", "sv": 40}]}
+        ]
+      },
+      {
+        "subtopic": "Dispatch",
+        "sophie_services": ["scheduling-software", "job-management-software"],
+        "clusters": [
+          {"page_topic": "water damage restoration dispatch", "slug": "water-damage-restoration-dispatch", "combined_sv": 20, "variants": [{"keyword": "water damage restoration dispatch", "sv": 20}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 5,
+      "cluster_count": 5,
+      "total_combined_sv": 450
+    }
+  }
+}

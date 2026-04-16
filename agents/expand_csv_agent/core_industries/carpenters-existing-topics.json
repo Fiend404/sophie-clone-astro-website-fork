@@ -1,0 +1,131 @@
+{
+  "industry": "carpenters",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/page-opportunities-final.csv",
+    "row_count": 0,
+    "rows": [],
+    "note": "New industry \u2014 no existing Sophie pages in master CSV yet"
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/carpenters-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services for CARPENTRY CONTRACTORS. Dataset was heavily polluted with celebrity noise (Sabrina Carpenter singer, Karen Carpenter, cash app, deepfakes) which was aggressively excluded. Also excludes consumer, templates, samples, examples, 'best'/'free' variants, and the unrelated 'Software Carpentry' nonprofit",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [
+        "Sabrina Carpenter (singer) \u2014 ai/deepfake/nude/voice/management/cash app/booking fee/chatbot/merch variants",
+        "Karen Carpenter (singer) ai",
+        "Ernesto the carpenter",
+        "Software Carpentry (nonprofit teaching programming to scientists \u2014 different industry)"
+      ],
+      "excluded_clusters": [
+        "carpenter invoice template (template)",
+        "carpentry invoice template (template)",
+        "carpentry estimate template (template)",
+        "carpentry quote template (template)",
+        "carpenter invoice example / sample (example)",
+        "carpenter calculator app / carpentry calculator app (user feedback: skip)",
+        "carpenter app (user feedback: skip)",
+        "carpenter design software / carpentry design software / carpenter drawing software (user feedback: skip)",
+        "plumber electrician carpenter app (cross-industry combo)",
+        "software carpentry / software carpentry lessons (nonprofit teaching programming)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "carpenter business software",
+            "slug": "carpenter-business-software",
+            "combined_sv": 280,
+            "variants": [
+              {"keyword": "carpenter business software", "sv": 150},
+              {"keyword": "carpenter contractor software", "sv": 80},
+              {"keyword": "software for carpenters", "sv": 50}
+            ]
+          },
+          {
+            "page_topic": "carpentry software",
+            "slug": "carpentry-software",
+            "combined_sv": 150,
+            "variants": [
+              {"keyword": "carpentry software", "sv": 100},
+              {"keyword": "carpenter software", "sv": 50}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Estimating & Quoting",
+        "sophie_services": ["invoice-quoting-software", "quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "carpentry estimating software",
+            "slug": "carpentry-estimating-software",
+            "combined_sv": 310,
+            "variants": [
+              {"keyword": "carpentry pricing software", "sv": 150},
+              {"keyword": "carpentry estimating software", "sv": 60},
+              {"keyword": "carpentry estimating", "sv": 60},
+              {"keyword": "carpentry estimator software", "sv": 40}
+            ]
+          },
+          {
+            "page_topic": "carpentry takeoff software",
+            "slug": "carpentry-takeoff-software",
+            "combined_sv": 140,
+            "variants": [
+              {"keyword": "carpentry takeoff software", "sv": 100},
+              {"keyword": "carpentry takeoff", "sv": 40}
+            ]
+          },
+          {
+            "page_topic": "carpentry quoting software",
+            "slug": "carpentry-quoting-software",
+            "combined_sv": 100,
+            "variants": [
+              {"keyword": "carpentry quoting software", "sv": 100}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Invoicing",
+        "sophie_services": ["invoicing-software", "ai-billing"],
+        "clusters": [
+          {
+            "page_topic": "carpenter invoicing software",
+            "slug": "carpenter-invoicing-software",
+            "combined_sv": 110,
+            "variants": [
+              {"keyword": "carpentry invoice", "sv": 80},
+              {"keyword": "carpenter invoicing software", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "AI",
+        "sophie_services": ["ai-agents", "ai-custom-training"],
+        "clusters": [
+          {
+            "page_topic": "carpenter ai",
+            "slug": "carpenter-ai",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "carpenter ai", "sv": 30}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 4,
+      "cluster_count": 7,
+      "total_combined_sv": 1120
+    }
+  }
+}

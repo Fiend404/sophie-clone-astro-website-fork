@@ -1,0 +1,160 @@
+{
+  "industry": "arborists",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 7,
+    "rows": [
+      {
+        "sweep": "existing",
+        "service": "ai-call-handling",
+        "industry": "arborists",
+        "winner_keyword": "software for arborists",
+        "winner_volume": 30,
+        "winner_cpc": 7.0,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 30,
+        "reason": "Product plus industry keyword match",
+        "all_keywords": [
+          {"keyword": "software for arborists", "sv": "30", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "existing",
+        "service": "ai-custom-training",
+        "industry": "arborists",
+        "winner_keyword": "software for arborists",
+        "winner_volume": 30,
+        "winner_cpc": 7.0,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 30,
+        "reason": "Product plus industry keyword match",
+        "all_keywords": [
+          {"keyword": "software for arborists", "sv": "30", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "existing",
+        "service": "ai-receptionist",
+        "industry": "arborists",
+        "winner_keyword": "software for arborists",
+        "winner_volume": 30,
+        "winner_cpc": 7.0,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 30,
+        "reason": "Product plus industry keyword match",
+        "all_keywords": [
+          {"keyword": "software for arborists", "sv": "30", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "ai-agents",
+        "industry": "arborists",
+        "winner_keyword": "software for arborists",
+        "winner_volume": 30,
+        "winner_cpc": 7.0,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 30,
+        "reason": "Product plus industry keyword match",
+        "all_keywords": [
+          {"keyword": "software for arborists", "sv": "30", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "business-software",
+        "industry": "arborists",
+        "winner_keyword": "software for arborists",
+        "winner_volume": 30,
+        "winner_cpc": 7.0,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 30,
+        "reason": "Product plus industry keyword match",
+        "all_keywords": [
+          {"keyword": "software for arborists", "sv": "30", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "field-management-software",
+        "industry": "arborists",
+        "winner_keyword": "software for arborists",
+        "winner_volume": 30,
+        "winner_cpc": 7.0,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 30,
+        "reason": "Product plus industry keyword match",
+        "all_keywords": [
+          {"keyword": "software for arborists", "sv": "30", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "job-management-software",
+        "industry": "arborists",
+        "winner_keyword": "software for arborists",
+        "winner_volume": 30,
+        "winner_cpc": 7.0,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 30,
+        "reason": "Product plus industry keyword match",
+        "all_keywords": [
+          {"keyword": "software for arborists", "sv": "30", "source": "ahrefs"}
+        ]
+      }
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/arborists-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services; thin dataset \u2014 only 1 unique keyword (\"software for arborists\" 30 SV) mapped across 7 services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": []
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software", "job-management-software", "ai-agents", "ai-call-handling", "ai-custom-training", "ai-receptionist"],
+        "clusters": [
+          {
+            "page_topic": "software for arborists",
+            "slug": "software-for-arborists",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "software for arborists", "sv": 30}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 1,
+      "cluster_count": 1,
+      "total_combined_sv": 30
+    }
+  }
+}

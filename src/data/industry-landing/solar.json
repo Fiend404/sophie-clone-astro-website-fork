@@ -1,0 +1,105 @@
+{
+  "slug": "solar",
+  "industryLabel": "Solar",
+  "pageTitle": "AI Office Manager for Solar Installers | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager built for solar installation companies — qualify leads 24/7, schedule site assessments, send quotes and follow-ups, and keep your pipeline full.",
+  "heroTitle": "AI Office Manager for Solar Installation Businesses",
+  "heroSubtitle": "24/7 AI receptionist, lead qualification and scheduling for solar installers",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+  "introHeading": "Why solar installation businesses run on Sophiie",
+  "introBody": "Solar buyers expect instant answers when they are ready to compare quotes, often researching after hours. Sophiie captures every enquiry, qualifies residential and commercial prospects, books site assessments directly into your calendar, and nurtures leads until they are ready to sign. Whether you install residential rooftops or commercial arrays, she keeps your sales pipeline moving while your crew focuses on installations and commissioning.",
+  "painPoints": [
+    {
+      "title": "Lost evening and weekend leads",
+      "desc": "Most homeowners research solar outside business hours. Every missed call is a prospect calling the next installer on their list.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Site assessment scheduling delays",
+      "desc": "The back-and-forth to coordinate roof access and crew availability can stretch over days, cooling off hot leads.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Quote follow-ups forgotten",
+      "desc": "Proposals sent but never chased mean deals stall at the kitchen table while competitors stay in touch.",
+      "icon": "message"
+    },
+    {
+      "title": "Unqualified enquiries waste time",
+      "desc": "Spend hours on the phone with renters, shaded roofs or tiny systems instead of qualified buyers ready to install.",
+      "icon": "filter"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Qualify leads instantly",
+      "desc": "Sophiie screens for ownership, roof condition, budget and timeline before the appointment is booked.",
+      "icon": "check-shield"
+    },
+    {
+      "title": "Book site assessments automatically",
+      "desc": "Checks technician availability and schedules roof surveys without the phone tag.",
+      "icon": "calendar-check"
+    },
+    {
+      "title": "Nurture proposals until signed",
+      "desc": "Automated follow-ups keep your quote top-of-mind until the customer decides.",
+      "icon": "message-circle"
+    },
+    {
+      "title": "Sync with your solar CRM",
+      "desc": "Lead details, site notes and job status flow straight into your existing CRM or job management software.",
+      "icon": "sync"
+    }
+  ],
+  "stats": [
+    {
+      "value": "45%",
+      "label": "fewer lost leads with instant 24/7 response"
+    },
+    {
+      "value": "24/7",
+      "label": "lead qualification without hiring night staff"
+    },
+    {
+      "value": "<2 min",
+      "label": "average time to schedule a site assessment"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie qualify residential versus commercial solar leads?",
+      "a": "Yes. Sophiie asks intake questions about property type, system size requirements and decision timeline, tagging leads appropriately so your residential and commercial teams get the right enquiries."
+    },
+    {
+      "q": "Does Sophiie integrate with solar CRMs like HubSpot or Salesforce?",
+      "a": "Sophiie syncs with HubSpot, Salesforce, Zoho and most major CRMs, as well as solar-specific platforms, pushing lead data, site notes and job updates automatically."
+    },
+    {
+      "q": "How does site assessment scheduling work?",
+      "a": "Sophiie checks your technicians' calendars in real time, offers available slots to the homeowner, and books the roof survey with address confirmation and SMS reminders."
+    },
+    {
+      "q": "What happens when a lead asks technical questions about panels or inverters?",
+      "a": "Sophiie handles common questions using your product knowledge base and escalation rules, transferring to your solar consultant for complex system design discussions."
+    },
+    {
+      "q": "Can Sophiie follow up on outstanding quotes?",
+      "a": "Yes. She sends proposal follow-ups via SMS and email, checks for decision blockers, and resurfaces hot leads to your sales team when engagement spikes."
+    },
+    {
+      "q": "How quickly can a solar installer get started?",
+      "a": "Most solar businesses are live within 48 hours — we import your qualification script, service areas and pricing, connect your calendar, and forward your existing number."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing solar leads to competitors?",
+  "ctaBody": "Get Sophiie qualifying your enquiries, booking site assessments and following up on quotes — book a free demo and see her handle a live solar call.",
+  "featuredSubServices": [
+    "crm-for-solar-installers",
+    "solar-installer-software",
+    "crm-for-solar-installers",
+    "solar-installer-software",
+    "crm-for-solar-installers",
+    "solar-installer-software"
+  ]
+}

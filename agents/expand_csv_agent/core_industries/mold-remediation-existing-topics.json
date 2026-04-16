@@ -1,0 +1,70 @@
+{
+  "industry": "mold-remediation",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 13,
+    "rows": [
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 300, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation estimates", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation tools", "sv": "70", "source": "ahrefs"}, {"keyword": "mold remediation quotes", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 270, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation estimates", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation leads", "sv": "70", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-crm", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 260, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation tools", "sv": "70", "source": "ahrefs"}, {"keyword": "mold remediation leads", "sv": "70", "source": "ahrefs"}, {"keyword": "tools for mold remediation", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 250, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation estimates", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation quotes", "sv": "30", "source": "ahrefs"}, {"keyword": "tools for mold remediation", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "job-management-software", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 230, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation tools", "sv": "70", "source": "ahrefs"}, {"keyword": "mold remediation systems", "sv": "40", "source": "ahrefs"}, {"keyword": "tools for mold remediation", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 210, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation tools", "sv": "70", "source": "ahrefs"}, {"keyword": "mold remediation systems", "sv": "40", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-contact-hub", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 210, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation tools", "sv": "70", "source": "ahrefs"}, {"keyword": "mold remediation systems", "sv": "40", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-chatbot", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 200, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation tools", "sv": "70", "source": "ahrefs"}, {"keyword": "mold remediation quotes", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 200, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation estimates", "sv": "100", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-calendar-management", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 190, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation tools", "sv": "70", "source": "ahrefs"}, {"keyword": "tools for mold remediation", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 190, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation tools", "sv": "70", "source": "ahrefs"}, {"keyword": "tools for mold remediation", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 170, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}, {"keyword": "mold remediation tools", "sv": "70", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "mold-remediation", "winner_keyword": "mold remediation software", "winner_volume": 100, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 100, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "mold remediation software", "sv": "100", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/mold-remediation-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": []
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-chatbot", "ai-crm", "ai-contact-hub"],
+        "clusters": [
+          {"page_topic": "mold remediation software", "slug": "mold-remediation-software", "combined_sv": 100, "variants": [{"keyword": "mold remediation software", "sv": 100}]},
+          {"page_topic": "mold remediation systems", "slug": "mold-remediation-systems", "combined_sv": 40, "variants": [{"keyword": "mold remediation systems", "sv": 40}]}
+        ]
+      },
+      {
+        "subtopic": "Tools",
+        "sophie_services": ["ai-agents", "ai-contact-hub", "ai-crm", "field-management-software"],
+        "clusters": [
+          {"page_topic": "mold remediation tools", "slug": "mold-remediation-tools", "combined_sv": 90, "variants": [{"keyword": "mold remediation tools", "sv": 70}, {"keyword": "tools for mold remediation", "sv": 20}]}
+        ]
+      },
+      {
+        "subtopic": "Quoting & Estimates",
+        "sophie_services": ["quoting-software", "invoice-quoting-software", "invoicing-software"],
+        "clusters": [
+          {"page_topic": "mold remediation estimates", "slug": "mold-remediation-estimates", "combined_sv": 100, "variants": [{"keyword": "mold remediation estimates", "sv": 100}]},
+          {"page_topic": "mold remediation quotes", "slug": "mold-remediation-quotes", "combined_sv": 30, "variants": [{"keyword": "mold remediation quotes", "sv": 30}]}
+        ]
+      },
+      {
+        "subtopic": "Lead Generation",
+        "sophie_services": ["ai-crm", "ai-receptionist"],
+        "clusters": [
+          {"page_topic": "mold remediation leads", "slug": "mold-remediation-leads", "combined_sv": 70, "variants": [{"keyword": "mold remediation leads", "sv": 70}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 4,
+      "cluster_count": 6,
+      "total_combined_sv": 430
+    }
+  }
+}

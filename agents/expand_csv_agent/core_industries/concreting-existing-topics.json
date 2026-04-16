@@ -1,0 +1,193 @@
+{
+  "industry": "concreting",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/page-opportunities-final.csv",
+    "row_count": 0,
+    "rows": [],
+    "note": "New industry \u2014 no existing Sophie pages in master CSV yet"
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/concreting-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services; excludes consumer (free estimate lusby), templates (concrete contractor invoice template), 'best' variants, competitor/branded software (tekla, bim), cross-industry (concreting water management \u2014 site water control), and low-intent queries",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "concreting water management (site water control, not SaaS)",
+        "tekla software for concrete contractors (competitor)",
+        "bim software for concrete contractors (competitor category)",
+        "best estimating software for concrete contractors",
+        "best accounting software for concrete contractors",
+        "free estimate concrete contractors in lusby (local consumer)",
+        "concrete contractor invoice template (template)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "concrete contractor software",
+            "slug": "concrete-contractor-software",
+            "combined_sv": 210,
+            "variants": [
+              {"keyword": "concrete contractor software", "sv": 150},
+              {"keyword": "concrete contractor management software", "sv": 60}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Tool & Asset Management",
+        "sophie_services": ["field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "tool management software for concrete contractors",
+            "slug": "tool-management-software-for-concrete-contractors",
+            "combined_sv": 330,
+            "variants": [
+              {"keyword": "tool management software for concrete contractors", "sv": 90},
+              {"keyword": "tool tracking software for concrete contractors", "sv": 80},
+              {"keyword": "tool management tool for concrete contractors", "sv": 80},
+              {"keyword": "tool management solution for concrete contractors", "sv": 80}
+            ]
+          },
+          {
+            "page_topic": "asset tracking software for concrete contractors",
+            "slug": "asset-tracking-software-for-concrete-contractors",
+            "combined_sv": 150,
+            "variants": [
+              {"keyword": "asset management tool for concrete contractors", "sv": 80},
+              {"keyword": "asset tracking software for concrete contractors", "sv": 70}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Estimating & Quoting",
+        "sophie_services": ["invoice-quoting-software", "quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "concrete contractor estimating software",
+            "slug": "concrete-contractor-estimating-software",
+            "combined_sv": 270,
+            "variants": [
+              {"keyword": "concrete contractor estimating software", "sv": 200},
+              {"keyword": "concreting estimating software", "sv": 70}
+            ]
+          },
+          {
+            "page_topic": "concreting takeoff software",
+            "slug": "concreting-takeoff-software",
+            "combined_sv": 60,
+            "variants": [
+              {"keyword": "concreting takeoff software", "sv": 60}
+            ]
+          },
+          {
+            "page_topic": "bid tracking software for concrete contractors",
+            "slug": "bid-tracking-software-for-concrete-contractors",
+            "combined_sv": 20,
+            "variants": [
+              {"keyword": "bid tracking software for concrete contractors", "sv": 20}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Project Management",
+        "sophie_services": ["job-management-software"],
+        "clusters": [
+          {
+            "page_topic": "project management software for concrete contractors",
+            "slug": "project-management-software-for-concrete-contractors",
+            "combined_sv": 50,
+            "variants": [
+              {"keyword": "project management software for concrete contractors", "sv": 50}
+            ]
+          },
+          {
+            "page_topic": "concrete contractor change order software",
+            "slug": "concrete-contractor-change-order-software",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "concrete contractor change order software", "sv": 30}
+            ]
+          },
+          {
+            "page_topic": "concrete contractor daily log app",
+            "slug": "concrete-contractor-daily-log-app",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "concrete contractor daily log app", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Invoicing",
+        "sophie_services": ["invoicing-software", "ai-billing"],
+        "clusters": [
+          {
+            "page_topic": "concrete contractor invoicing software",
+            "slug": "concrete-contractor-invoicing-software",
+            "combined_sv": 40,
+            "variants": [
+              {"keyword": "concrete contractor invoicing software", "sv": 40}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Scheduling",
+        "sophie_services": ["scheduling-software"],
+        "clusters": [
+          {
+            "page_topic": "concrete contractor scheduling software",
+            "slug": "concrete-contractor-scheduling-software",
+            "combined_sv": 20,
+            "variants": [
+              {"keyword": "concrete contractor scheduling software", "sv": 20}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Time Tracking",
+        "sophie_services": ["job-management-software", "field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "concrete contractor time and expense tracking app",
+            "slug": "concrete-contractor-time-and-expense-tracking-app",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "concrete contractor time and expense tracking app", "sv": 30}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "AI & Automation",
+        "sophie_services": ["ai-agents", "ai-custom-training"],
+        "clusters": [
+          {
+            "page_topic": "concrete contractor automation tools",
+            "slug": "concrete-contractor-automation-tools",
+            "combined_sv": 20,
+            "variants": [
+              {"keyword": "concrete contractor automation tools", "sv": 20}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 8,
+      "cluster_count": 13,
+      "total_combined_sv": 1260
+    }
+  }
+}

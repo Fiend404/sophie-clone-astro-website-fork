@@ -1,0 +1,408 @@
+{
+  "industry_slug": "pool-services",
+  "industry": "Pool Services",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'pool-services'",
+  "total_keywords": 70,
+  "subtopics": [
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 1580,
+      "keyword_count": 7,
+      "keywords": [
+        {
+          "keyword": "pool service software",
+          "sv": "1000"
+        },
+        {
+          "keyword": "pool service accounting software",
+          "sv": "200"
+        },
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "software for pool service",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool services app",
+          "sv": "40"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-email-responder",
+      "total_sv": 1380,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "pool service software",
+          "sv": "1000"
+        },
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "software for pool service",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool services app",
+          "sv": "40"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-contact-hub",
+      "total_sv": 1310,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "pool service software",
+          "sv": "1000"
+        },
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool services app",
+          "sv": "40"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        },
+        {
+          "keyword": "pool service call center",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoice-quoting-software",
+      "total_sv": 1300,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "pool service software",
+          "sv": "1000"
+        },
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool services app",
+          "sv": "40"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-calendar-management",
+      "total_sv": 1190,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "pool service software",
+          "sv": "1000"
+        },
+        {
+          "keyword": "pool service management",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services app",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-crm",
+      "total_sv": 1150,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "pool service software",
+          "sv": "1000"
+        },
+        {
+          "keyword": "software for pool service",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool services app",
+          "sv": "40"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 1150,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "pool service software",
+          "sv": "1000"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool services app",
+          "sv": "40"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 1070,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "pool service software",
+          "sv": "1000"
+        },
+        {
+          "keyword": "pool services app",
+          "sv": "40"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-chatbot",
+      "total_sv": 1040,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "pool service software",
+          "sv": "1000"
+        },
+        {
+          "keyword": "pool services app",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 400,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "software for pool service",
+          "sv": "80"
+        },
+        {
+          "keyword": "marketing for pool service",
+          "sv": "60"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "quoting-software",
+      "total_sv": 360,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool service invoice",
+          "sv": "50"
+        },
+        {
+          "keyword": "pool services app",
+          "sv": "40"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        },
+        {
+          "keyword": "pool service quotes",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-call-handling",
+      "total_sv": 340,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for pool service",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 340,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "software for pool service",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 260,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-custom-training",
+      "total_sv": 260,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 260,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        },
+        {
+          "keyword": "pool service crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-billing",
+      "total_sv": 230,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "pool service app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pool services software",
+          "sv": "80"
+        }
+      ]
+    }
+  ]
+}

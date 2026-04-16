@@ -1,0 +1,46 @@
+{
+  "industry_slug": "paving-contractors",
+  "industry": "Paving Contractors",
+  "source_file": "/Users/jasper/Desktop/seo-keyword-research/Paving_Contractors_pages.json",
+  "filter_rule": "sv != '0'",
+  "total_keywords": 4,
+  "subtopics": [
+    {
+      "subtopic": "Paving Contractor Software",
+      "total_sv": 60,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for paving contractors",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "Paving Estimating Software",
+      "total_sv": 20,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "best estimating software for paving contractors",
+          "sv": "10"
+        },
+        {
+          "keyword": "estimating software for paving contractors",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "Paving Bid Tracking Software",
+      "total_sv": 10,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "bid tracking software for paving contractors",
+          "sv": "10"
+        }
+      ]
+    }
+  ]
+}

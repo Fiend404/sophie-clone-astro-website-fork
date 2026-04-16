@@ -1,0 +1,82 @@
+{
+  "slug": "answering-service-for-plumbers",
+  "pageTitle": "Answering Service for Plumbers | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Never miss a plumbing call again. Sophiie answers 24/7, handles emergency calls, qualifies jobs, books appointments and routes urgent callouts to your on-call plumber so no enquiry goes to voicemail.",
+  "heroTitle": "Answering Service for Plumbers",
+  "heroSubtitle": "24/7 AI Office Manager for Plumbing Companies",
+  "featuresHeading": "Why choose an AI answering service for plumbers?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/plumbers/sec-image.jpg",
+  "features": [
+    {
+      "title": "24/7 AI Phone Answering for Plumbers",
+      "desc": "Sophiie answers every call around the clock, qualifies plumbing jobs (emergency leaks, burst pipes, blocked drains, gas issues, hot water failures), books into your calendar and stores full transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-5.jpg"
+    },
+    {
+      "title": "Emergency Call Handling & Dispatch",
+      "desc": "Sophiie distinguishes urgent plumbing situations from routine jobs in real time, routing burst pipes, gas leaks and flooding calls straight to your on-call technician while booking standard maintenance jobs for business hours. Critical calls never hit voicemail and your after-hours time stays protected.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-3.jpg"
+    },
+    {
+      "title": "Job Qualification & Smart Scheduling",
+      "desc": "When Sophiie answers a plumbing call she collects job type, address, urgency and preferred time, then checks technician availability and travel time to book the right plumber into the right slot. Behaviourally framed SMS confirmations have shown ~32% fewer missed appointments, keeping your schedule full and efficient.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-office.jpg"
+    },
+    {
+      "title": "After-Hours & Overflow Call Answering",
+      "desc": "Sophiie covers calls when your office is closed, your team is on-site or lines are busy, so no lead goes unanswered during peak periods or after hours. Every missed-call opportunity captured by the answering service goes straight into your job queue for follow-up or immediate dispatch.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-msg.jpg"
+    },
+    {
+      "title": "Call Transcripts, Message Logs & Follow-Ups",
+      "desc": "Every answered call generates a searchable transcript, job note and follow-up action — quote to send, confirmation SMS to dispatch, or on-call alert to escalate. Nothing falls through the cracks and your team arrives on-site with the full call history already attached to the job.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your plumbing services (emergency repairs, blocked drains, hot water systems, gas fitting, leak detection), emergency protocols and service regions so she qualifies and routes calls correctly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync calendars, ServiceM8, AroFlo, Simpro or other plumbing software via Zapier or API so booked jobs land straight in your existing workflow.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Your Business Line",
+      "desc": "Route your plumbing number to Sophiie for all calls, after-hours only, or overflow when your team is busy — whatever suits your operation.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Your Workflow",
+      "desc": "Emergency routing, job bookings, confirmation messages, call transcripts and follow-up actions all run seamlessly from each answered call.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will this answering service work with our current plumbing software?",
+      "a": "Yes. Sophiie integrates with ServiceM8, AroFlo, Simpro and other plumbing software via Zapier or API, keeping your existing workflows intact."
+    },
+    {
+      "q": "Can Sophiie distinguish between emergency and routine plumbing calls?",
+      "a": "Yes. She asks qualifying questions to identify emergencies (burst pipes, gas leaks, no hot water) and routes them immediately to your on-call plumber, while scheduling non-urgent jobs for business hours."
+    },
+    {
+      "q": "Does the answering service cover after-hours and weekend calls?",
+      "a": "Yes. Sophiie answers around the clock — nights, weekends and public holidays — with emergency escalation to on-call technicians for flooding, gas leaks or other urgent situations."
+    },
+    {
+      "q": "Can Sophiie book plumbing jobs directly into our calendar?",
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8, checking availability, travel time and job type so appointments are booked with the right technician and equipment every time."
+    }
+  ],
+  "otherTrades": []
+}

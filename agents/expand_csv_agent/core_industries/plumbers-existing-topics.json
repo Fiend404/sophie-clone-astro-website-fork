@@ -1,0 +1,125 @@
+{
+  "industry": "plumbers",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 12,
+    "rows": [
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 11, "total_volume": 1820, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "software for plumbers", "sv": "250", "source": "ahrefs"}, {"keyword": "scheduling software for plumbers", "sv": "200", "source": "ahrefs"}, {"keyword": "management software for plumbers", "sv": "200", "source": "ahrefs"}, {"keyword": "plumbers app", "sv": "150", "source": "ahrefs"}, {"keyword": "invoice software for plumbers", "sv": "150", "source": "ahrefs"}, {"keyword": "quoting software for plumbers", "sv": "100", "source": "ahrefs"}, {"keyword": "plumber invoice software", "sv": "60", "source": "ahrefs"}, {"keyword": "plumber dispatch app", "sv": "40", "source": "ahrefs"}, {"keyword": "plumber estimates", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-email-responder", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 10, "total_volume": 1800, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "software for plumbers", "sv": "250", "source": "ahrefs"}, {"keyword": "scheduling software for plumbers", "sv": "200", "source": "ahrefs"}, {"keyword": "business software for plumbers", "sv": "200", "source": "ahrefs"}, {"keyword": "plumber app", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber invoicing", "sv": "150", "source": "ahrefs"}, {"keyword": "quoting software for plumbers", "sv": "100", "source": "ahrefs"}, {"keyword": "invoicing software for plumbers", "sv": "90", "source": "ahrefs"}, {"keyword": "plumber email", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-custom-training", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 11, "total_volume": 1750, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "software for plumbers", "sv": "250", "source": "ahrefs"}, {"keyword": "plumber app", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber invoicing", "sv": "150", "source": "ahrefs"}, {"keyword": "lead generation for plumbers", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber website builder", "sv": "150", "source": "ahrefs"}, {"keyword": "invoicing for plumbers", "sv": "100", "source": "ahrefs"}, {"keyword": "plumber business software", "sv": "100", "source": "ahrefs"}, {"keyword": "plumber dispatch app", "sv": "40", "source": "ahrefs"}, {"keyword": "bookkeeping software for plumbers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 10, "total_volume": 1750, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "software for plumbers", "sv": "250", "source": "ahrefs"}, {"keyword": "scheduling software for plumbers", "sv": "200", "source": "ahrefs"}, {"keyword": "invoice software for plumbers", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber invoicing", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber app", "sv": "150", "source": "ahrefs"}, {"keyword": "quoting software for plumbers", "sv": "100", "source": "ahrefs"}, {"keyword": "invoicing software for plumbers", "sv": "90", "source": "ahrefs"}, {"keyword": "job management for plumbers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 9, "total_volume": 1740, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "software for plumbers", "sv": "250", "source": "ahrefs"}, {"keyword": "plumbers software", "sv": "200", "source": "ahrefs"}, {"keyword": "plumber app", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber invoicing", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber management software", "sv": "150", "source": "ahrefs"}, {"keyword": "invoicing for plumbers", "sv": "100", "source": "ahrefs"}, {"keyword": "plumber booking", "sv": "90", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-crm", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 9, "total_volume": 1690, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "software for plumbers", "sv": "250", "source": "ahrefs"}, {"keyword": "business software for plumbers", "sv": "200", "source": "ahrefs"}, {"keyword": "plumber invoicing", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber app", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber service software", "sv": "150", "source": "ahrefs"}, {"keyword": "invoicing for plumbers", "sv": "100", "source": "ahrefs"}, {"keyword": "plumber booking software", "sv": "40", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 8, "total_volume": 1680, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "software for plumbers", "sv": "250", "source": "ahrefs"}, {"keyword": "after hours plumber", "sv": "250", "source": "ahrefs"}, {"keyword": "scheduling software for plumbers", "sv": "200", "source": "ahrefs"}, {"keyword": "plumbers app", "sv": "150", "source": "ahrefs"}, {"keyword": "invoice software for plumbers", "sv": "150", "source": "ahrefs"}, {"keyword": "call center for plumbers", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 9, "total_volume": 1470, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "software for plumbers", "sv": "250", "source": "ahrefs"}, {"keyword": "management software for plumbers", "sv": "200", "source": "ahrefs"}, {"keyword": "plumber invoicing", "sv": "150", "source": "ahrefs"}, {"keyword": "invoicing for plumbers", "sv": "100", "source": "ahrefs"}, {"keyword": "plumber booking", "sv": "90", "source": "ahrefs"}, {"keyword": "plumber estimates", "sv": "20", "source": "ahrefs"}, {"keyword": "job management for plumbers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 8, "total_volume": 1400, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "software for plumbers", "sv": "250", "source": "ahrefs"}, {"keyword": "scheduling software for plumbers", "sv": "200", "source": "ahrefs"}, {"keyword": "invoice software for plumbers", "sv": "150", "source": "ahrefs"}, {"keyword": "invoicing for plumbers", "sv": "100", "source": "ahrefs"}, {"keyword": "plumber dispatch app", "sv": "40", "source": "ahrefs"}, {"keyword": "job management for plumbers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-contact-hub", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 7, "total_volume": 1350, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "software for plumbers", "sv": "250", "source": "ahrefs"}, {"keyword": "scheduling software for plumbers", "sv": "200", "source": "ahrefs"}, {"keyword": "plumber app", "sv": "150", "source": "ahrefs"}, {"keyword": "invoicing software for plumbers", "sv": "90", "source": "ahrefs"}, {"keyword": "job management for plumbers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 12, "total_volume": 1320, "reason": "Product plus industry software match", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber contractor software", "sv": "200", "source": "ahrefs"}, {"keyword": "plumber invoicing", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber app", "sv": "150", "source": "ahrefs"}, {"keyword": "plumber estimating software", "sv": "150", "source": "ahrefs"}, {"keyword": "invoicing for plumbers", "sv": "100", "source": "ahrefs"}, {"keyword": "plumber business software", "sv": "100", "source": "ahrefs"}, {"keyword": "plumber invoice software", "sv": "60", "source": "ahrefs"}, {"keyword": "plumber accounting software", "sv": "30", "source": "ahrefs"}, {"keyword": "invoice app for plumbers", "sv": "10", "source": "ahrefs"}, {"keyword": "quotes for plumbers", "sv": "10", "source": "ahrefs"}, {"keyword": "job management for plumbers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-calendar-management", "industry": "plumbers", "winner_keyword": "plumber software", "winner_volume": 350, "winner_cpc": 11.0, "winner_difficulty": 26, "winner_traffic_potential": 2400, "winner_source": "ahrefs", "nonzero_count": 7, "total_volume": 950, "reason": "Software product category for plumbers", "all_keywords": [{"keyword": "plumber software", "sv": "350", "source": "ahrefs"}, {"keyword": "plumber crm", "sv": "300", "source": "ahrefs"}, {"keyword": "plumber invoicing", "sv": "150", "source": "ahrefs"}, {"keyword": "invoicing software for plumbers", "sv": "90", "source": "ahrefs"}, {"keyword": "plumber scheduler", "sv": "40", "source": "ahrefs"}, {"keyword": "scheduling app for plumbers", "sv": "10", "source": "ahrefs"}, {"keyword": "job management for plumbers", "sv": "10", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/plumbers-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "plumber email (10 SV)",
+        "bookkeeping software for plumbers (10 SV)",
+        "job management for plumbers (10 SV)",
+        "scheduling app for plumbers (10 SV)",
+        "invoice app for plumbers (10 SV)",
+        "quotes for plumbers (10 SV)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-agents", "ai-crm", "ai-contact-hub", "ai-email-responder", "ai-custom-training"],
+        "clusters": [
+          {"page_topic": "plumber software", "slug": "plumber-software", "combined_sv": 1000, "variants": [{"keyword": "plumber software", "sv": 350}, {"keyword": "software for plumbers", "sv": 250}, {"keyword": "plumbers software", "sv": 200}, {"keyword": "plumber service software", "sv": 150}, {"keyword": "plumber contractor software", "sv": 200}]},
+          {"page_topic": "business software for plumbers", "slug": "business-software-for-plumbers", "combined_sv": 300, "variants": [{"keyword": "business software for plumbers", "sv": 200}, {"keyword": "plumber business software", "sv": 100}]},
+          {"page_topic": "management software for plumbers", "slug": "management-software-for-plumbers", "combined_sv": 350, "variants": [{"keyword": "management software for plumbers", "sv": 200}, {"keyword": "plumber management software", "sv": 150}]}
+        ]
+      },
+      {
+        "subtopic": "CRM",
+        "sophie_services": ["ai-crm", "ai-contact-hub"],
+        "clusters": [
+          {"page_topic": "plumber crm", "slug": "plumber-crm", "combined_sv": 300, "variants": [{"keyword": "plumber crm", "sv": 300}]}
+        ]
+      },
+      {
+        "subtopic": "App",
+        "sophie_services": ["ai-agents", "ai-chatbot", "business-software"],
+        "clusters": [
+          {"page_topic": "plumber app", "slug": "plumber-app", "combined_sv": 300, "variants": [{"keyword": "plumber app", "sv": 150}, {"keyword": "plumbers app", "sv": 150}]}
+        ]
+      },
+      {
+        "subtopic": "Scheduling & Dispatch",
+        "sophie_services": ["scheduling-software", "ai-calendar-management"],
+        "clusters": [
+          {"page_topic": "scheduling software for plumbers", "slug": "scheduling-software-for-plumbers", "combined_sv": 200, "variants": [{"keyword": "scheduling software for plumbers", "sv": 200}]},
+          {"page_topic": "plumber scheduler", "slug": "plumber-scheduler", "combined_sv": 40, "variants": [{"keyword": "plumber scheduler", "sv": 40}]},
+          {"page_topic": "plumber dispatch app", "slug": "plumber-dispatch-app", "combined_sv": 40, "variants": [{"keyword": "plumber dispatch app", "sv": 40}]}
+        ]
+      },
+      {
+        "subtopic": "Booking",
+        "sophie_services": ["ai-appointment-booking", "ai-agents", "field-management-software"],
+        "clusters": [
+          {"page_topic": "plumber booking", "slug": "plumber-booking", "combined_sv": 130, "variants": [{"keyword": "plumber booking", "sv": 90}, {"keyword": "plumber booking software", "sv": 40}]}
+        ]
+      },
+      {
+        "subtopic": "Invoicing & Billing",
+        "sophie_services": ["invoicing-software", "invoice-quoting-software", "ai-billing"],
+        "clusters": [
+          {"page_topic": "plumber invoicing", "slug": "plumber-invoicing", "combined_sv": 340, "variants": [{"keyword": "plumber invoicing", "sv": 150}, {"keyword": "invoicing for plumbers", "sv": 100}, {"keyword": "invoicing software for plumbers", "sv": 90}]},
+          {"page_topic": "invoice software for plumbers", "slug": "invoice-software-for-plumbers", "combined_sv": 210, "variants": [{"keyword": "invoice software for plumbers", "sv": 150}, {"keyword": "plumber invoice software", "sv": 60}]}
+        ]
+      },
+      {
+        "subtopic": "Accounting",
+        "sophie_services": ["invoicing-software", "ai-billing"],
+        "clusters": [
+          {"page_topic": "plumber accounting software", "slug": "plumber-accounting-software", "combined_sv": 30, "variants": [{"keyword": "plumber accounting software", "sv": 30}]}
+        ]
+      },
+      {
+        "subtopic": "Estimating & Quoting",
+        "sophie_services": ["quoting-software", "invoice-quoting-software"],
+        "clusters": [
+          {"page_topic": "quoting software for plumbers", "slug": "quoting-software-for-plumbers", "combined_sv": 100, "variants": [{"keyword": "quoting software for plumbers", "sv": 100}]},
+          {"page_topic": "plumber estimating software", "slug": "plumber-estimating-software", "combined_sv": 150, "variants": [{"keyword": "plumber estimating software", "sv": 150}]},
+          {"page_topic": "plumber estimates", "slug": "plumber-estimates", "combined_sv": 20, "variants": [{"keyword": "plumber estimates", "sv": 20}]}
+        ]
+      },
+      {
+        "subtopic": "Answering & Receptionist",
+        "sophie_services": ["ai-receptionist", "ai-call-handling"],
+        "clusters": [
+          {"page_topic": "after hours plumber", "slug": "after-hours-plumber", "combined_sv": 250, "variants": [{"keyword": "after hours plumber", "sv": 250}]},
+          {"page_topic": "call center for plumbers", "slug": "call-center-for-plumbers", "combined_sv": 30, "variants": [{"keyword": "call center for plumbers", "sv": 30}]}
+        ]
+      },
+      {
+        "subtopic": "Lead Generation & Marketing",
+        "sophie_services": ["ai-custom-training", "ai-email-responder"],
+        "clusters": [
+          {"page_topic": "lead generation for plumbers", "slug": "lead-generation-for-plumbers", "combined_sv": 150, "variants": [{"keyword": "lead generation for plumbers", "sv": 150}]},
+          {"page_topic": "plumber website builder", "slug": "plumber-website-builder", "combined_sv": 150, "variants": [{"keyword": "plumber website builder", "sv": 150}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 11,
+      "cluster_count": 19,
+      "total_combined_sv": 4040
+    }
+  }
+}

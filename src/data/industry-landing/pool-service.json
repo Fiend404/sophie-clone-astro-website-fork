@@ -1,0 +1,105 @@
+{
+  "slug": "pool-service",
+  "industryLabel": "Pool Service",
+  "pageTitle": "AI Office Manager for Pool Service Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager built for pool service companies — answer calls 24/7, schedule routes, send quotes and invoices, and keep every customer message in one place.",
+  "heroTitle": "AI Office Manager for Pool Service Businesses",
+  "heroSubtitle": "24/7 AI receptionist, route scheduling and billing for pool cleaners",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+  "introHeading": "Why pool service businesses run on Sophiie",
+  "introBody": "Pool service owners lose bookings every time a call rings out while they are balancing chemicals or running a vacuum. Sophiie answers every enquiry 24/7, qualifies green algae emergencies from standard weekly cleans, and books directly into your route calendar before the customer hangs up. From solo operators to multi-crew route businesses, she handles the phones, scheduling and billing while your technicians are on the pool deck.",
+  "painPoints": [
+    {
+      "title": "Missed calls during poolside work",
+      "desc": "Vacuuming, skimming and running pumps is loud, wet work. When your hands are in the water or you are hauling equipment, calls go to voicemail and the customer rings the next pool company on the list.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Emergency vs routine triage",
+      "desc": "A green algae bloom needs same-day shock treatment. A weekly chemical check can wait until Thursday. Without trained intake, urgent jobs get mixed into standard routes and customers churn.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Route chaos from last-minute changes",
+      "desc": "One cancellation in the morning throws off the whole day's efficiency. Re-juggling stops across suburbs while driving wastes fuel and pushes techs into overtime.",
+      "icon": "route"
+    },
+    {
+      "title": "Spring opening overwhelm",
+      "desc": "The seasonal rush in spring brings a flood of opening and closing requests. Without dedicated reception, pool service owners drown in enquiries and miss half the season's revenue.",
+      "icon": "calendar-busy"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Answer calls while you skim",
+      "desc": "Sophiie books enquiries 24/7, even when you are underwater vacuuming or backwashing filters.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Route-optimised scheduling",
+      "desc": "She checks crew locations and availability to book stops that minimise drive time and fuel costs.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Automatic recurring invoices",
+      "desc": "Weekly pool service contracts are billed automatically and synced to your accounting software without manual data entry.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Green pool emergency flagging",
+      "desc": "Algae outbreaks and equipment failures are escalated immediately for same-day response, protecting your reputation.",
+      "icon": "zap"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "fewer missed calls during peak route hours"
+    },
+    {
+      "value": "24/7",
+      "label": "booking for algae emergencies and new leads"
+    },
+    {
+      "value": "<2 min",
+      "label": "average response to after-hours enquiries"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with pool service software like Skimmer or PoolCare?",
+      "a": "Yes. Two-way sync with ServiceM8, AroFlo, Tradify, Simpro and Xero keeps jobs, invoices and customer records aligned with your existing pool management stack."
+    },
+    {
+      "q": "Can Sophiie tell a chemical delivery from a repair call?",
+      "a": "Sophiie is trained on your intake script and triages calls accordingly. Chemical-only requests are routed to your delivery schedule, while equipment failures and green pools are dispatched to technicians with repair expertise."
+    },
+    {
+      "q": "How does she handle the spring opening rush?",
+      "a": "Sophiie scales instantly to handle high call volumes during seasonal peaks, qualifying opening and closing requests, booking them into available slots, and flagging upsell opportunities like filter changes or heater checks."
+    },
+    {
+      "q": "Can she manage multiple crew routes?",
+      "a": "Sophiie checks technician locations and workload by zone, booking new stops into the most efficient route to minimise drive time and maintain tight service windows."
+    },
+    {
+      "q": "What happens when a customer has a green pool emergency?",
+      "a": "Algae and equipment failure calls are flagged as urgent and dispatched immediately to your on-call technician, with full context and photos requested via SMS so the tech arrives prepared."
+    },
+    {
+      "q": "How fast can a pool service business go live?",
+      "a": "Most pool service companies are live within 48 hours. We import your service areas, pricing tiers, chemical offerings and route structure, connect your calendar, and forward your existing business line."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing pool service jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, optimising your routes and closing the loop on every customer — book a free demo and see her handle a live pool service call.",
+  "featuredSubServices": [
+    "marketing-for-pool-service",
+    "pool-service-crm",
+    "pool-service-software",
+    "pool-service-invoice",
+    "pool-service-accounting-software",
+    "pool-service-app"
+  ]
+}

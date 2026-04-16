@@ -1,0 +1,506 @@
+{
+  "industry_slug": "pest-control",
+  "industry": "Pest Control",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'pest-control'",
+  "total_keywords": 105,
+  "subtopics": [
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 2070,
+      "keyword_count": 11,
+      "keywords": [
+        {
+          "keyword": "pest control software",
+          "sv": "900"
+        },
+        {
+          "keyword": "pest control management",
+          "sv": "350"
+        },
+        {
+          "keyword": "pest control crm",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for pest control",
+          "sv": "150"
+        },
+        {
+          "keyword": "scheduling software for pest control",
+          "sv": "100"
+        },
+        {
+          "keyword": "routing software for pest control",
+          "sv": "70"
+        },
+        {
+          "keyword": "invoicing software for pest control",
+          "sv": "40"
+        },
+        {
+          "keyword": "pest control invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "pest control scheduling",
+          "sv": "20"
+        },
+        {
+          "keyword": "pest control calendar",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-contact-hub",
+      "total_sv": 2050,
+      "keyword_count": 11,
+      "keywords": [
+        {
+          "keyword": "pest control software",
+          "sv": "900"
+        },
+        {
+          "keyword": "pest control leads",
+          "sv": "300"
+        },
+        {
+          "keyword": "pest control crm",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control system",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for pest control",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control center",
+          "sv": "80"
+        },
+        {
+          "keyword": "virtual receptionist for pest control",
+          "sv": "30"
+        },
+        {
+          "keyword": "sms for pest control",
+          "sv": "20"
+        },
+        {
+          "keyword": "pest control tool",
+          "sv": "10"
+        },
+        {
+          "keyword": "pest control phone",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 2011,
+      "keyword_count": 10,
+      "keywords": [
+        {
+          "keyword": "pest control software",
+          "sv": "900"
+        },
+        {
+          "keyword": "pest control management",
+          "sv": "350"
+        },
+        {
+          "keyword": "pest control crm",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for pest control",
+          "sv": "150"
+        },
+        {
+          "keyword": "portal for pest control",
+          "sv": "101"
+        },
+        {
+          "keyword": "pest control accounting",
+          "sv": "40"
+        },
+        {
+          "keyword": "pest control invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "pest control scheduling",
+          "sv": "20"
+        },
+        {
+          "keyword": "pest control portal",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-custom-training",
+      "total_sv": 2000,
+      "keyword_count": 10,
+      "keywords": [
+        {
+          "keyword": "pest control software",
+          "sv": "900"
+        },
+        {
+          "keyword": "pest control crm",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control training",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control estimates",
+          "sv": "200"
+        },
+        {
+          "keyword": "pest control app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for pest control",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control accounting",
+          "sv": "40"
+        },
+        {
+          "keyword": "pest control invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "pest control scheduling",
+          "sv": "20"
+        },
+        {
+          "keyword": "training for pest control",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 2000,
+      "keyword_count": 11,
+      "keywords": [
+        {
+          "keyword": "pest control software",
+          "sv": "900"
+        },
+        {
+          "keyword": "pest control leads",
+          "sv": "300"
+        },
+        {
+          "keyword": "pest control crm",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for pest control",
+          "sv": "150"
+        },
+        {
+          "keyword": "scheduling software for pest control",
+          "sv": "100"
+        },
+        {
+          "keyword": "pest control receptionist",
+          "sv": "50"
+        },
+        {
+          "keyword": "invoicing software for pest control",
+          "sv": "40"
+        },
+        {
+          "keyword": "virtual receptionist for pest control",
+          "sv": "30"
+        },
+        {
+          "keyword": "pest control scheduling",
+          "sv": "20"
+        },
+        {
+          "keyword": "pest control phone",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 1980,
+      "keyword_count": 10,
+      "keywords": [
+        {
+          "keyword": "pest control software",
+          "sv": "900"
+        },
+        {
+          "keyword": "pest control crm",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control estimates",
+          "sv": "200"
+        },
+        {
+          "keyword": "pest control app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control bookkeeping",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for pest control",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control invoices",
+          "sv": "100"
+        },
+        {
+          "keyword": "pest control accounting",
+          "sv": "40"
+        },
+        {
+          "keyword": "pest control invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "tools for pest control",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-calendar-management",
+      "total_sv": 1800,
+      "keyword_count": 9,
+      "keywords": [
+        {
+          "keyword": "pest control software",
+          "sv": "900"
+        },
+        {
+          "keyword": "pest control crm",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control system",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for pest control",
+          "sv": "150"
+        },
+        {
+          "keyword": "scheduling software for pest control",
+          "sv": "100"
+        },
+        {
+          "keyword": "routing software for pest control",
+          "sv": "70"
+        },
+        {
+          "keyword": "pest control scheduling",
+          "sv": "20"
+        },
+        {
+          "keyword": "pest control calendar",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-call-handling",
+      "total_sv": 1800,
+      "keyword_count": 12,
+      "keywords": [
+        {
+          "keyword": "pest control software",
+          "sv": "900"
+        },
+        {
+          "keyword": "pest control crm",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control system",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for pest control",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control receptionist",
+          "sv": "50"
+        },
+        {
+          "keyword": "pest control accounting",
+          "sv": "40"
+        },
+        {
+          "keyword": "pest control invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "virtual receptionist for pest control",
+          "sv": "30"
+        },
+        {
+          "keyword": "pest control scheduling",
+          "sv": "20"
+        },
+        {
+          "keyword": "lead capture for pest control",
+          "sv": "20"
+        },
+        {
+          "keyword": "pest control phone",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-chatbot",
+      "total_sv": 1770,
+      "keyword_count": 9,
+      "keywords": [
+        {
+          "keyword": "pest control software",
+          "sv": "900"
+        },
+        {
+          "keyword": "pest control crm",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control dispatch software",
+          "sv": "200"
+        },
+        {
+          "keyword": "software for pest control",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control bot",
+          "sv": "50"
+        },
+        {
+          "keyword": "virtual receptionist for pest control",
+          "sv": "30"
+        },
+        {
+          "keyword": "pest control scheduling",
+          "sv": "20"
+        },
+        {
+          "keyword": "pest control sms",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 1590,
+      "keyword_count": 9,
+      "keywords": [
+        {
+          "keyword": "pest control software",
+          "sv": "900"
+        },
+        {
+          "keyword": "pest control crm",
+          "sv": "250"
+        },
+        {
+          "keyword": "pest control app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for pest control",
+          "sv": "150"
+        },
+        {
+          "keyword": "pest control receptionist",
+          "sv": "50"
+        },
+        {
+          "keyword": "pest control invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "virtual receptionist for pest control",
+          "sv": "30"
+        },
+        {
+          "keyword": "pest control scheduling",
+          "sv": "20"
+        },
+        {
+          "keyword": "pest control phone",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-appointment-booking",
+      "total_sv": 430,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "pest control answering service",
+          "sv": "200"
+        },
+        {
+          "keyword": "pest control dispatch software",
+          "sv": "200"
+        },
+        {
+          "keyword": "pest control virtual assistant",
+          "sv": "30"
+        }
+      ]
+    }
+  ]
+}

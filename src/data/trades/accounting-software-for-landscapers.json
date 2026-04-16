@@ -1,0 +1,82 @@
+{
+  "slug": "accounting-software-for-landscapers",
+  "pageTitle": "Accounting Software for Landscapers | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Streamline your landscaping business with AI-powered accounting software. Sophiie handles quoting, invoicing, payments, Xero sync and BAS-ready reporting so your books stay accurate and your cash flow stays healthy.",
+  "heroTitle": "Accounting Software for Landscapers",
+  "heroSubtitle": "24/7 AI Office Manager for Landscaping Companies",
+  "featuresHeading": "Why choose accounting software for landscapers?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/landscapers/sec-image.jpg",
+  "features": [
+    {
+      "title": "Quoting & Tax Invoicing for Landscapers",
+      "desc": "Sophiie generates professional quotes and GST-compliant tax invoices instantly for lawn mowing, garden maintenance, garden design, hardscaping and irrigation jobs. Digital invoicing meets ATO guidance that electronic records help businesses meet their tax obligations and shortens the time from job to payment.",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/content-3.jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Sync",
+      "desc": "Every quote, invoice, payment and refund flows straight into Xero, MYOB or QuickBooks with the right GST codes and chart of accounts mapped to your landscaping services. Reconciliations stay clean and your bookkeeper isn't re-keying line items at month-end.",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/ai-office.jpg"
+    },
+    {
+      "title": "Recurring Billing & Overdue Chasing",
+      "desc": "Set up automated recurring invoices for regular lawn maintenance and garden contracts, take deposits on design jobs, and let Sophiie politely chase overdue accounts on a schedule you set. Steady billing cycles protect cash flow through slower seasonal periods without awkward follow-up calls.",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/ai-msg.jpg"
+    },
+    {
+      "title": "Job Costing & Profit by Service",
+      "desc": "Track materials, labour hours, equipment and subcontractor costs against each job so you can see real margin on a garden design project versus a weekly mowing round or one-off hardscaping job. Sophiie surfaces your most profitable services and customer types so pricing decisions are backed by actual numbers.",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/content-5.jpg"
+    },
+    {
+      "title": "BAS, GST & EOFY Reporting",
+      "desc": "Income, expenses, GST collected and GST paid stay categorised against every job, with digital copies of invoices and supplier receipts attached. When BAS or end of financial year rolls around, your accountant pulls a clean export from Xero, MYOB or QuickBooks instead of chasing paperwork.",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Services & Pricing",
+      "desc": "Load your landscaping services (lawn mowing, garden maintenance, design, hardscaping, irrigation), labour rates, GST settings and payment terms so quotes and invoices generate correctly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Accounting Tools",
+      "desc": "Sync Xero, MYOB or QuickBooks plus your payment processor (Stripe, Square or eftpos) so invoices, payments and fees reconcile automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Bill Straight from the Job",
+      "desc": "Quote at booking, invoice on completion or via recurring schedule, and send a payment link by SMS or email — all without leaving the job record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Reminders & Reporting",
+      "desc": "Sophiie chases overdue invoices and produces revenue, GST and job-profit reports on a schedule you choose, ready for BAS and EOFY.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will this accounting software integrate with Xero or MYOB?",
+      "a": "Yes. Sophiie syncs seamlessly with Xero, MYOB and QuickBooks, automatically pushing invoices and payment data with the correct GST codes to keep your books accurate without double entry."
+    },
+    {
+      "q": "Can Sophiie handle recurring invoices for regular maintenance contracts?",
+      "a": "Yes. Set up recurring billing schedules for weekly, fortnightly or monthly maintenance rounds and Sophiie raises and sends invoices automatically on each cycle."
+    },
+    {
+      "q": "Can Sophiie invoice progress claims on larger landscaping projects?",
+      "a": "Yes. Sophiie supports staged invoicing for design and construction projects, raising deposit, progress and final invoices against agreed milestones and syncing each one back to your accounting software."
+    },
+    {
+      "q": "How does it help with BAS and end-of-year tax time?",
+      "a": "Income, expenses and GST stay categorised against each landscaping job, and your accountant can pull a clean BAS or EOFY export straight from the Xero, MYOB or QuickBooks sync."
+    }
+  ],
+  "otherTrades": []
+}

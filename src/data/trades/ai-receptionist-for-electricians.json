@@ -1,0 +1,82 @@
+{
+  "slug": "ai-receptionist-for-electricians",
+  "pageTitle": "AI Receptionist for Electricians | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Never miss another electrical call. Sophiie answers 24/7, qualifies emergency and routine jobs, schedules appointments, and manages your electrician reception — so you can focus on the tools, not the phone.",
+  "heroTitle": "AI Receptionist for Electricians",
+  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
+  "featuresHeading": "Why choose an AI receptionist for electricians?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
+  "features": [
+    {
+      "title": "24/7 AI Phone Answering for Electricians",
+      "desc": "Sophiie answers every inbound call around the clock, greets callers in your business name, qualifies the job type (switchboard upgrades, rewiring, safety inspections, fault-finding, emergency call-outs) and captures every contact detail. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
+    },
+    {
+      "title": "Emergency Call Routing & Triage",
+      "desc": "Sophiie distinguishes urgent electrical faults — power outages, switchboard failures, safety hazards — from routine enquiries and routes emergencies directly to your on-call electrician by SMS or phone transfer. After-hours coverage means no emergency caller is ever met with voicemail, protecting both revenue and customer safety.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
+    },
+    {
+      "title": "Appointment Booking & Calendar Management",
+      "desc": "Once a job is qualified, Sophiie checks electrician availability, skill set and travel time between sites to offer the best slot, then books directly into your calendar and sends a branded confirmation to the customer. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, keeping your schedule full and revenue consistent.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
+    },
+    {
+      "title": "Lead Capture & Enquiry Follow-Up",
+      "desc": "Every unanswered call, web enquiry and after-hours message is logged as a lead with full contact details and job notes. Sophiie sends an automatic follow-up so no prospect goes cold overnight, and all captured leads flow into your CRM or job management software via Zapier or API.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
+    },
+    {
+      "title": "AI Web Chat & SMS Reception",
+      "desc": "Extend your front desk to your website and SMS line with Sophiie fielding enquiries about services, pricing, availability and compliance certificates across every channel. Messages, replies and booking requests thread back to a single inbox so nothing slips through the cracks between calls.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your electrical services (switchboard upgrades, rewiring, safety inspections, emergency call-outs, commercial fit-outs), service regions, pricing and on-call escalation rules so she handles calls the way you would.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync your calendar, CRM, ServiceM8, Simpro or other job management software via Zapier or API so bookings and leads land exactly where your team works.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat or a booking form on your site — she answers from the first ring, day or night.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Never Miss a Job",
+      "desc": "Every call is answered, every lead is captured and every emergency is escalated — your reception runs without you lifting the phone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie answer calls in our business name?",
+      "a": "Yes. Sophiie greets every caller with your business name and handles the conversation as your virtual receptionist, indistinguishable from an in-house front desk."
+    },
+    {
+      "q": "Does the AI receptionist handle after-hours electrical emergencies?",
+      "a": "Yes. Sophiie runs 24/7 and routes urgent faults — power outages, switchboard failures, safety hazards — directly to your on-call electrician by SMS or live call transfer."
+    },
+    {
+      "q": "Can Sophiie book jobs directly into our calendar?",
+      "a": "Yes. She syncs with Google Calendar, Outlook and ServiceM8, checking availability and travel time so jobs are booked into the right sparky's schedule without double-ups."
+    },
+    {
+      "q": "What happens to calls and enquiries we miss overnight?",
+      "a": "Sophiie answers every call regardless of the hour, logs the lead with full job details and sends an automatic follow-up so no prospect goes cold before your team starts the next morning."
+    }
+  ],
+  "otherTrades": []
+}

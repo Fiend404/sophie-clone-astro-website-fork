@@ -1,0 +1,106 @@
+{
+  "slug": "carpentry",
+  "industryLabel": "Carpentry",
+  "pageTitle": "AI Office Manager for Carpentry Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager built for carpentry businesses — answer calls 24/7, schedule site visits, send detailed quotes, and automate invoicing while you work on site.",
+  "heroTitle": "AI Office Manager for Carpentry Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, quoting and project management for carpenters",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+  "introHeading": "Why carpentry businesses run on Sophiie",
+  "introBody": "Carpenters lose jobs when they cannot answer the phone while cutting timber or working on site. Sophiie answers every call 24/7, qualifies custom kitchen enquiries from standard repairs, and books site visits directly into your calendar. From solo chippies to multi-crew framing operations, she handles the phones, detailed quoting and project coordination while you focus on the build.",
+  "painPoints": [
+    {
+      "title": "Missed calls while on the tools",
+      "desc": "Carpenters cannot answer phones while operating machinery, cutting joinery or working on site. Every missed call is a potential custom kitchen, deck build or renovation project going to the next carpenter on Google.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Evening quoting marathons",
+      "desc": "Detailed carpentry quotes require material calculations, labour estimates and specifications. Without support, carpenters spend every evening and weekend writing quotes instead of resting or spending time with family.",
+      "icon": "document"
+    },
+    {
+      "title": "Site visit scheduling chaos",
+      "desc": "Coordinating site visits between supplier runs, workshop hours and active construction creates scheduling conflicts. Double-bookings and missed appointments delay projects and frustrate potential clients.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Material takeoff delays",
+      "desc": "Customers requesting custom built-ins or architectural joinery wait days for quotes while carpenters find time for material takeoffs. Slow responses mean losing jobs to faster-responding competitors.",
+      "icon": "clock"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Never miss a custom job enquiry",
+      "desc": "Sophiie answers every call while you are cutting timber, installing frames or finishing joinery. She captures detailed specifications for kitchens, decks and renovations so you never lose a custom job to voicemail.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Automated detailed quotes",
+      "desc": "Sophiie generates professional quotes with material allowances, labour rates and project timelines based on your templates. Quotes go out within hours, not days, keeping you ahead of slower competitors.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Site visits booked automatically",
+      "desc": "Sophiie checks your calendar against workshop commitments and site hours, then books site visits directly into your schedule. Customers receive automatic confirmations with addresses and preparation details.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Project management while you build",
+      "desc": "Every call, email and change order is threaded to the specific job file. Sophiie tracks project progress, sends invoice reminders and maintains customer records from first enquiry to final payment.",
+      "icon": "archive"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "fewer quote delays with automated estimating"
+    },
+    {
+      "value": "24/7",
+      "label": "call coverage while you are on the tools"
+    },
+    {
+      "value": "<5 min",
+      "label": "average response time to new enquiries"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie handle complex custom carpentry quotes?",
+      "a": "Yes. Sophiie captures detailed specifications for kitchens, built-ins and architectural joinery, calculates material estimates and labour hours based on your rates, and sends professional quotes automatically."
+    },
+    {
+      "q": "Can Sophiie schedule site visits around my workshop hours?",
+      "a": "Absolutely. Sophiie checks your real-time availability, books site inspections, and sends calendar invites to customers with site addresses and preparation instructions."
+    },
+    {
+      "q": "Does Sophiie integrate with carpenter-specific software?",
+      "a": "Yes. We sync with Buildertrend, CoConstruct, Xero, QuickBooks and calendar apps to keep projects, invoices and customer records aligned with your existing workflow."
+    },
+    {
+      "q": "How does Sophiie handle technical carpentry questions?",
+      "a": "Sophiie is trained on your specific services — timber types, joinery methods, and project types. She qualifies leads by build scope and escalates technical consultations to you with full context."
+    },
+    {
+      "q": "What happens when I am cutting timber and cannot take calls?",
+      "a": "Sophiie answers immediately, captures the enquiry details, qualifies the job type (framing, finishing, cabinetry), and either books a site visit or schedules a callback when you are off the tools."
+    },
+    {
+      "q": "Can Sophiie manage material takeoffs?",
+      "a": "Sophiie captures detailed measurements and specifications from customers, prepares preliminary takeoffs based on your material databases, and flags complex calculations for your review before quoting."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing carpentry jobs to missed calls?",
+  "ctaBody": "Get Sophiie answering your phones, scheduling site visits and sending quotes while you build — book a free demo and see her handle a live carpentry enquiry.",
+  "featuredSubServices": [
+    "carpenter-ai",
+    "carpenter-business-software",
+    "carpentry-quoting-software",
+    "carpentry-estimating-software",
+    "carpentry-takeoff-software",
+    "carpenter-invoicing-software",
+    "carpentry-software"
+  ]
+}

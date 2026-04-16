@@ -1,0 +1,469 @@
+{
+  "industry_slug": "locksmiths",
+  "industry": "Locksmiths",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'locksmiths'",
+  "total_keywords": 87,
+  "subtopics": [
+    {
+      "subtopic": "invoice-quoting-software",
+      "total_sv": 1480,
+      "keyword_count": 8,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith quotes",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith dispatch software",
+          "sv": "200"
+        },
+        {
+          "keyword": "locksmith app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for locksmiths",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith estimates",
+          "sv": "50"
+        },
+        {
+          "keyword": "locksmith service software",
+          "sv": "50"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-custom-training",
+      "total_sv": 1340,
+      "keyword_count": 8,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith management software",
+          "sv": "300"
+        },
+        {
+          "keyword": "locksmith dispatch software",
+          "sv": "200"
+        },
+        {
+          "keyword": "locksmith business software",
+          "sv": "150"
+        },
+        {
+          "keyword": "locksmith answering service",
+          "sv": "100"
+        },
+        {
+          "keyword": "software for locksmiths",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        },
+        {
+          "keyword": "locksmith intake",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 1230,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith management software",
+          "sv": "300"
+        },
+        {
+          "keyword": "locksmith dispatch software",
+          "sv": "200"
+        },
+        {
+          "keyword": "locksmith app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for locksmiths",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-crm",
+      "total_sv": 1100,
+      "keyword_count": 7,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith app",
+          "sv": "150"
+        },
+        {
+          "keyword": "locksmith leads",
+          "sv": "150"
+        },
+        {
+          "keyword": "locksmith business software",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for locksmiths",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith dispatch",
+          "sv": "70"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 1020,
+      "keyword_count": 7,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith dispatch software",
+          "sv": "200"
+        },
+        {
+          "keyword": "locksmith business software",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for locksmiths",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith dispatch",
+          "sv": "70"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        },
+        {
+          "keyword": "locksmith management",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-contact-hub",
+      "total_sv": 960,
+      "keyword_count": 7,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith app",
+          "sv": "150"
+        },
+        {
+          "keyword": "locksmith business software",
+          "sv": "150"
+        },
+        {
+          "keyword": "locksmith answering service",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith dispatch",
+          "sv": "70"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        },
+        {
+          "keyword": "locksmith contact center",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 850,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for locksmiths",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith dispatch",
+          "sv": "70"
+        },
+        {
+          "keyword": "locksmith assistant",
+          "sv": "50"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 850,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for locksmiths",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith dispatch",
+          "sv": "70"
+        },
+        {
+          "keyword": "locksmith estimates",
+          "sv": "50"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 820,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for locksmiths",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith dispatch",
+          "sv": "70"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        },
+        {
+          "keyword": "locksmith management",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-chatbot",
+      "total_sv": 780,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith app",
+          "sv": "150"
+        },
+        {
+          "keyword": "after hours locksmith",
+          "sv": "150"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 700,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "software for locksmiths",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith dispatch",
+          "sv": "70"
+        },
+        {
+          "keyword": "locksmith estimates",
+          "sv": "50"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-call-handling",
+      "total_sv": 690,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "software for locksmiths",
+          "sv": "100"
+        },
+        {
+          "keyword": "locksmith dispatch",
+          "sv": "70"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        },
+        {
+          "keyword": "locksmith call center",
+          "sv": "30"
+        },
+        {
+          "keyword": "locksmith intake",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-calendar-management",
+      "total_sv": 570,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith dispatch",
+          "sv": "70"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        },
+        {
+          "keyword": "locksmith management",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-email-responder",
+      "total_sv": 550,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith dispatch",
+          "sv": "70"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "quoting-software",
+      "total_sv": 530,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "locksmith software",
+          "sv": "450"
+        },
+        {
+          "keyword": "locksmith estimates",
+          "sv": "50"
+        },
+        {
+          "keyword": "locksmith crm",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-appointment-booking",
+      "total_sv": 200,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "locksmith dispatch software",
+          "sv": "200"
+        }
+      ]
+    }
+  ]
+}

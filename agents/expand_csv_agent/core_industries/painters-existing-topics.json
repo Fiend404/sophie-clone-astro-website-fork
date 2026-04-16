@@ -1,0 +1,60 @@
+{
+  "industry": "painters",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 5,
+    "rows": [
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "painters", "winner_keyword": "painter app", "winner_volume": 200, "winner_cpc": 0.4, "winner_difficulty": 77, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 520, "reason": "App product for painter industry", "all_keywords": [{"keyword": "painter app", "sv": "200", "source": "ahrefs"}, {"keyword": "painter estimates", "sv": "150", "source": "ahrefs"}, {"keyword": "painter software", "sv": "100", "source": "ahrefs"}, {"keyword": "painters software", "sv": "70", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-email-responder", "industry": "painters", "winner_keyword": "painter app", "winner_volume": 200, "winner_cpc": 0.4, "winner_difficulty": 77, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 500, "reason": "Product name plus industry target", "all_keywords": [{"keyword": "painter app", "sv": "200", "source": "ahrefs"}, {"keyword": "painter software", "sv": "100", "source": "ahrefs"}, {"keyword": "software for painters", "sv": "80", "source": "ahrefs"}, {"keyword": "painters software", "sv": "70", "source": "ahrefs"}, {"keyword": "tools for painters", "sv": "50", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-chatbot", "industry": "painters", "winner_keyword": "painter software", "winner_volume": 100, "winner_cpc": 0.6, "winner_difficulty": 86, "winner_traffic_potential": 1500, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 140, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "painter software", "sv": "100", "source": "ahrefs"}, {"keyword": "painters app", "sv": "40", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "painters", "winner_keyword": "painter software", "winner_volume": 100, "winner_cpc": 0.6, "winner_difficulty": 86, "winner_traffic_potential": 1500, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 140, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "painter software", "sv": "100", "source": "ahrefs"}, {"keyword": "painters app", "sv": "40", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "painters", "winner_keyword": "painter software", "winner_volume": 100, "winner_cpc": 0.6, "winner_difficulty": 86, "winner_traffic_potential": 1500, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 100, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "painter software", "sv": "100", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/painters-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": []
+    },
+    "subtopics": [
+      {
+        "subtopic": "Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-chatbot", "ai-receptionist", "ai-email-responder"],
+        "clusters": [
+          {"page_topic": "painter software", "slug": "painter-software", "combined_sv": 250, "variants": [{"keyword": "painter software", "sv": 100}, {"keyword": "software for painters", "sv": 80}, {"keyword": "painters software", "sv": 70}]}
+        ]
+      },
+      {
+        "subtopic": "App",
+        "sophie_services": ["business-software", "ai-chatbot", "invoice-quoting-software", "ai-agents"],
+        "clusters": [
+          {"page_topic": "painter app", "slug": "painter-app", "combined_sv": 240, "variants": [{"keyword": "painter app", "sv": 200}, {"keyword": "painters app", "sv": 40}]}
+        ]
+      },
+      {
+        "subtopic": "Estimates",
+        "sophie_services": ["invoice-quoting-software", "quoting-software"],
+        "clusters": [
+          {"page_topic": "painter estimates", "slug": "painter-estimates", "combined_sv": 150, "variants": [{"keyword": "painter estimates", "sv": 150}]}
+        ]
+      },
+      {
+        "subtopic": "Tools",
+        "sophie_services": ["ai-email-responder", "field-management-software"],
+        "clusters": [
+          {"page_topic": "tools for painters", "slug": "tools-for-painters", "combined_sv": 50, "variants": [{"keyword": "tools for painters", "sv": 50}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 4,
+      "cluster_count": 4,
+      "total_combined_sv": 690
+    }
+  }
+}

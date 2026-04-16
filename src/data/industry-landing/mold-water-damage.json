@@ -1,0 +1,106 @@
+{
+  "slug": "mold-water-damage",
+  "industryLabel": "Mold & Water Damage Restoration",
+  "pageTitle": "AI Office Manager for Mold & Water Damage Restoration | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for mold and water damage restoration companies — answer emergency calls 24/7, dispatch crews instantly, and automate insurance documentation.",
+  "heroTitle": "AI Office Manager for Mold & Water Damage Restoration",
+  "heroSubtitle": "24/7 emergency response, crew dispatch, and insurance documentation for restoration companies",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/mold-remediation/trade-banner.jpg",
+  "introHeading": "Why restoration companies run on Sophiie",
+  "introBody": "Water damage waits for no one. When a pipe bursts at midnight or mold spreads through a crawl space, every minute of delay means more property damage and lost revenue. Sophiie answers emergency calls 24/7, instantly dispatches your nearest available crew, and starts documenting the job for insurance before your technicians even arrive. From initial emergency triage to final moisture clearance reports, she keeps your phones, schedules, and paperwork moving while your teams are on-site extracting water and remediating mold.",
+  "painPoints": [
+    {
+      "title": "Missed emergency calls",
+      "desc": "Water damage grows exponentially every hour. When a panicked homeowner calls at 2 AM and gets voicemail, they immediately dial the next restoration company on Google.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Insurance paperwork bottlenecks",
+      "desc": "Every water damage job requires photo logs, moisture readings, and detailed reports for carriers. Manual documentation means hours of evening admin instead of fieldwork.",
+      "icon": "document"
+    },
+    {
+      "title": "Dispatch delays cost jobs",
+      "desc": "Finding the nearest crew with the right dehumidifiers and air scrubbers takes precious minutes during an emergency. Slow response times mean secondary damage and unhappy customers.",
+      "icon": "clock"
+    },
+    {
+      "title": "Mold vs flood triage errors",
+      "desc": "A contained mold inspection needs an IEP in three days. A Category 3 flood needs trucks rolling in 30 minutes. Mixing up the urgency burns crews and loses contracts.",
+      "icon": "alert-circle"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Answer every emergency call",
+      "desc": "Sophiie picks up within seconds at 2 AM, qualifies the water category, and dispatches your on-call crew before the customer hangs up.",
+      "icon": "phone-24-7"
+    },
+    {
+      "title": "Insurance-ready documentation",
+      "desc": "Call transcripts, photo requests, and moisture logs are automatically compiled into carrier-compliant reports, cutting admin time by hours per job.",
+      "icon": "document-check"
+    },
+    {
+      "title": "Smart crew dispatch",
+      "desc": "Sophiie knows which technicians are certified for mold versus water damage and dispatches the nearest qualified crew with the right equipment.",
+      "icon": "truck"
+    },
+    {
+      "title": "Never lose a lead",
+      "desc": "Every enquiry from small mold spots to major floods gets logged, qualified, and followed up automatically, so no job slips through the cracks.",
+      "icon": "message"
+    }
+  ],
+  "stats": [
+    {
+      "value": "24/7",
+      "label": "emergency call coverage without night staff"
+    },
+    {
+      "value": "<90 sec",
+      "label": "average time to crew dispatch"
+    },
+    {
+      "value": "100%",
+      "label": "insurance documentation captured"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with restoration management software like Encircle or PSA?",
+      "a": "Yes. Sophiie connects with Encircle, PSA, Matterport, and leading restoration platforms to sync job data, photos, and moisture readings automatically."
+    },
+    {
+      "q": "Can Sophiie distinguish between a Category 3 flood and a minor leak?",
+      "a": "Sophiie is trained on IICRC standards and your specific protocols. She triages calls based on water category, contamination level, and urgency — dispatching immediately for black water while scheduling gray water for the next available window."
+    },
+    {
+      "q": "How does Sophiie handle insurance adjusters and documentation?",
+      "a": "Sophiie captures initial loss details, prompts callers for photos, and logs all communication in the job file. This creates a complete audit trail that adjusters can access, speeding up claim approvals."
+    },
+    {
+      "q": "Can Sophiie track our dehumidifiers and air scrubbers?",
+      "a": "Yes. Sophiie integrates with your inventory system to check equipment availability when scheduling, ensuring crews arrive with the right air movers, dehumidifiers, and HEPA filtration for the job size."
+    },
+    {
+      "q": "What if a job requires certified mold remediation technicians?",
+      "a": "Sophiie maintains your technician certification database and only dispatches crews with current IICRC mold remediation or water damage restoration certifications based on the job requirements."
+    },
+    {
+      "q": "How fast can we go live?",
+      "a": "Most restoration companies are live within 48 hours. We import your service areas, equipment inventory, technician certifications, and emergency protocols, then forward your existing number or provide a new one."
+    }
+  ],
+  "ctaTitle": "Ready to capture every water damage emergency?",
+  "ctaBody": "Get Sophiie answering your phones, dispatching your crews, and documenting every job for insurance — book a free demo and see her handle a live restoration call.",
+  "featuredSubServices": [
+    "water-damage-restoration-dispatch",
+    "water-damage-restoration-software",
+    "mold-remediation-software",
+    "mold-remediation-leads",
+    "water-damage-restoration-marketing",
+    "mold-remediation-estimates",
+    "mold-remediation-quotes"
+  ]
+}

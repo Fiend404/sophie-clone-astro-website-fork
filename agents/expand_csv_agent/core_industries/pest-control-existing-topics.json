@@ -1,0 +1,131 @@
+{
+  "industry": "pest-control",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 11,
+    "rows": [
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "pest-control", "winner_keyword": "pest control software", "winner_volume": 900, "winner_cpc": 25.0, "winner_difficulty": 30, "winner_traffic_potential": 900, "winner_source": "ahrefs", "nonzero_count": 11, "total_volume": 2070, "reason": "Software product category for trade", "all_keywords": [{"keyword": "pest control software", "sv": "900", "source": "ahrefs"}, {"keyword": "pest control management", "sv": "350", "source": "ahrefs"}, {"keyword": "pest control crm", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control app", "sv": "150", "source": "ahrefs"}, {"keyword": "software for pest control", "sv": "150", "source": "ahrefs"}, {"keyword": "scheduling software for pest control", "sv": "100", "source": "ahrefs"}, {"keyword": "routing software for pest control", "sv": "70", "source": "ahrefs"}, {"keyword": "invoicing software for pest control", "sv": "40", "source": "ahrefs"}, {"keyword": "pest control invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "pest control scheduling", "sv": "20", "source": "ahrefs"}, {"keyword": "pest control calendar", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-contact-hub", "industry": "pest-control", "winner_keyword": "pest control software", "winner_volume": 900, "winner_cpc": 25.0, "winner_difficulty": 30, "winner_traffic_potential": 900, "winner_source": "ahrefs", "nonzero_count": 11, "total_volume": 2050, "reason": "Software product category for pest control businesses", "all_keywords": [{"keyword": "pest control software", "sv": "900", "source": "ahrefs"}, {"keyword": "pest control leads", "sv": "300", "source": "ahrefs"}, {"keyword": "pest control crm", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control app", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control system", "sv": "150", "source": "ahrefs"}, {"keyword": "software for pest control", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control center", "sv": "80", "source": "ahrefs"}, {"keyword": "virtual receptionist for pest control", "sv": "30", "source": "ahrefs"}, {"keyword": "sms for pest control", "sv": "20", "source": "ahrefs"}, {"keyword": "pest control tool", "sv": "10", "source": "ahrefs"}, {"keyword": "pest control phone", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "pest-control", "winner_keyword": "pest control software", "winner_volume": 900, "winner_cpc": 25.0, "winner_difficulty": 30, "winner_traffic_potential": 900, "winner_source": "ahrefs", "nonzero_count": 10, "total_volume": 2011, "reason": "Software product category for trade", "all_keywords": [{"keyword": "pest control software", "sv": "900", "source": "ahrefs"}, {"keyword": "pest control management", "sv": "350", "source": "ahrefs"}, {"keyword": "pest control crm", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control app", "sv": "150", "source": "ahrefs"}, {"keyword": "software for pest control", "sv": "150", "source": "ahrefs"}, {"keyword": "portal for pest control", "sv": "101", "source": "dfs"}, {"keyword": "pest control accounting", "sv": "40", "source": "ahrefs"}, {"keyword": "pest control invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "pest control scheduling", "sv": "20", "source": "ahrefs"}, {"keyword": "pest control portal", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-custom-training", "industry": "pest-control", "winner_keyword": "pest control software", "winner_volume": 900, "winner_cpc": 25.0, "winner_difficulty": 30, "winner_traffic_potential": 900, "winner_source": "ahrefs", "nonzero_count": 10, "total_volume": 2000, "reason": "Software product category for pest control businesses", "all_keywords": [{"keyword": "pest control software", "sv": "900", "source": "ahrefs"}, {"keyword": "pest control crm", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control training", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control estimates", "sv": "200", "source": "ahrefs"}, {"keyword": "pest control app", "sv": "150", "source": "ahrefs"}, {"keyword": "software for pest control", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control accounting", "sv": "40", "source": "ahrefs"}, {"keyword": "pest control invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "pest control scheduling", "sv": "20", "source": "ahrefs"}, {"keyword": "training for pest control", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "pest-control", "winner_keyword": "pest control software", "winner_volume": 900, "winner_cpc": 25.0, "winner_difficulty": 30, "winner_traffic_potential": 900, "winner_source": "ahrefs", "nonzero_count": 11, "total_volume": 2000, "reason": "Software product category for trade", "all_keywords": [{"keyword": "pest control software", "sv": "900", "source": "ahrefs"}, {"keyword": "pest control leads", "sv": "300", "source": "ahrefs"}, {"keyword": "pest control crm", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control app", "sv": "150", "source": "ahrefs"}, {"keyword": "software for pest control", "sv": "150", "source": "ahrefs"}, {"keyword": "scheduling software for pest control", "sv": "100", "source": "ahrefs"}, {"keyword": "pest control receptionist", "sv": "50", "source": "dfs"}, {"keyword": "invoicing software for pest control", "sv": "40", "source": "ahrefs"}, {"keyword": "virtual receptionist for pest control", "sv": "30", "source": "ahrefs"}, {"keyword": "pest control scheduling", "sv": "20", "source": "ahrefs"}, {"keyword": "pest control phone", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "pest-control", "winner_keyword": "pest control software", "winner_volume": 900, "winner_cpc": 25.0, "winner_difficulty": 30, "winner_traffic_potential": 900, "winner_source": "ahrefs", "nonzero_count": 10, "total_volume": 1980, "reason": "Software product category for trade", "all_keywords": [{"keyword": "pest control software", "sv": "900", "source": "ahrefs"}, {"keyword": "pest control crm", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control estimates", "sv": "200", "source": "ahrefs"}, {"keyword": "pest control app", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control bookkeeping", "sv": "150", "source": "ahrefs"}, {"keyword": "software for pest control", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control invoices", "sv": "100", "source": "ahrefs"}, {"keyword": "pest control accounting", "sv": "40", "source": "ahrefs"}, {"keyword": "pest control invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "tools for pest control", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-calendar-management", "industry": "pest-control", "winner_keyword": "pest control software", "winner_volume": 900, "winner_cpc": 25.0, "winner_difficulty": 30, "winner_traffic_potential": 900, "winner_source": "ahrefs", "nonzero_count": 9, "total_volume": 1800, "reason": "Software product category for pest control businesses", "all_keywords": [{"keyword": "pest control software", "sv": "900", "source": "ahrefs"}, {"keyword": "pest control crm", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control app", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control system", "sv": "150", "source": "ahrefs"}, {"keyword": "software for pest control", "sv": "150", "source": "ahrefs"}, {"keyword": "scheduling software for pest control", "sv": "100", "source": "ahrefs"}, {"keyword": "routing software for pest control", "sv": "70", "source": "ahrefs"}, {"keyword": "pest control scheduling", "sv": "20", "source": "ahrefs"}, {"keyword": "pest control calendar", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-call-handling", "industry": "pest-control", "winner_keyword": "pest control software", "winner_volume": 900, "winner_cpc": 25.0, "winner_difficulty": 30, "winner_traffic_potential": 900, "winner_source": "ahrefs", "nonzero_count": 12, "total_volume": 1800, "reason": "Software product category for pest control businesses", "all_keywords": [{"keyword": "pest control software", "sv": "900", "source": "ahrefs"}, {"keyword": "pest control crm", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control app", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control system", "sv": "150", "source": "ahrefs"}, {"keyword": "software for pest control", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control receptionist", "sv": "50", "source": "dfs"}, {"keyword": "pest control accounting", "sv": "40", "source": "ahrefs"}, {"keyword": "pest control invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "virtual receptionist for pest control", "sv": "30", "source": "ahrefs"}, {"keyword": "pest control scheduling", "sv": "20", "source": "ahrefs"}, {"keyword": "lead capture for pest control", "sv": "20", "source": "ahrefs"}, {"keyword": "pest control phone", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-chatbot", "industry": "pest-control", "winner_keyword": "pest control software", "winner_volume": 900, "winner_cpc": 25.0, "winner_difficulty": 30, "winner_traffic_potential": 900, "winner_source": "ahrefs", "nonzero_count": 9, "total_volume": 1770, "reason": "Software product category for pest control businesses", "all_keywords": [{"keyword": "pest control software", "sv": "900", "source": "ahrefs"}, {"keyword": "pest control crm", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control dispatch software", "sv": "200", "source": "ahrefs"}, {"keyword": "software for pest control", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control app", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control bot", "sv": "50", "source": "dfs"}, {"keyword": "virtual receptionist for pest control", "sv": "30", "source": "ahrefs"}, {"keyword": "pest control scheduling", "sv": "20", "source": "ahrefs"}, {"keyword": "pest control sms", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "pest-control", "winner_keyword": "pest control software", "winner_volume": 900, "winner_cpc": 25.0, "winner_difficulty": 30, "winner_traffic_potential": 900, "winner_source": "ahrefs", "nonzero_count": 9, "total_volume": 1590, "reason": "Software product category for trade", "all_keywords": [{"keyword": "pest control software", "sv": "900", "source": "ahrefs"}, {"keyword": "pest control crm", "sv": "250", "source": "ahrefs"}, {"keyword": "pest control app", "sv": "150", "source": "ahrefs"}, {"keyword": "software for pest control", "sv": "150", "source": "ahrefs"}, {"keyword": "pest control receptionist", "sv": "50", "source": "dfs"}, {"keyword": "pest control invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "virtual receptionist for pest control", "sv": "30", "source": "ahrefs"}, {"keyword": "pest control scheduling", "sv": "20", "source": "ahrefs"}, {"keyword": "pest control phone", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-appointment-booking", "industry": "pest-control", "winner_keyword": "pest control answering service", "winner_volume": 200, "winner_cpc": 0.6, "winner_difficulty": 0, "winner_traffic_potential": 60, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 430, "reason": "Answering service feature for pest control industry", "all_keywords": [{"keyword": "pest control answering service", "sv": "200", "source": "ahrefs"}, {"keyword": "pest control dispatch software", "sv": "200", "source": "ahrefs"}, {"keyword": "pest control virtual assistant", "sv": "30", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/pest-control-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "pest control calendar (10 SV)",
+        "pest control tool (10 SV)",
+        "pest control phone (10 SV)",
+        "tools for pest control (10 SV)",
+        "training for pest control (10 SV)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-contact-hub", "ai-crm"],
+        "clusters": [
+          {"page_topic": "pest control software", "slug": "pest-control-software", "combined_sv": 1050, "variants": [{"keyword": "pest control software", "sv": 900}, {"keyword": "software for pest control", "sv": 150}]},
+          {"page_topic": "pest control management", "slug": "pest-control-management", "combined_sv": 350, "variants": [{"keyword": "pest control management", "sv": 350}]},
+          {"page_topic": "pest control system", "slug": "pest-control-system", "combined_sv": 150, "variants": [{"keyword": "pest control system", "sv": 150}]}
+        ]
+      },
+      {
+        "subtopic": "CRM & Contact",
+        "sophie_services": ["ai-crm", "ai-contact-hub"],
+        "clusters": [
+          {"page_topic": "pest control crm", "slug": "pest-control-crm", "combined_sv": 250, "variants": [{"keyword": "pest control crm", "sv": 250}]},
+          {"page_topic": "pest control center", "slug": "pest-control-center", "combined_sv": 80, "variants": [{"keyword": "pest control center", "sv": 80}]}
+        ]
+      },
+      {
+        "subtopic": "Scheduling & Dispatch",
+        "sophie_services": ["scheduling-software", "ai-calendar-management", "ai-chatbot", "ai-appointment-booking"],
+        "clusters": [
+          {"page_topic": "pest control dispatch software", "slug": "pest-control-dispatch-software", "combined_sv": 200, "variants": [{"keyword": "pest control dispatch software", "sv": 200}]},
+          {"page_topic": "scheduling software for pest control", "slug": "scheduling-software-for-pest-control", "combined_sv": 120, "variants": [{"keyword": "scheduling software for pest control", "sv": 100}, {"keyword": "pest control scheduling", "sv": 20}]},
+          {"page_topic": "routing software for pest control", "slug": "routing-software-for-pest-control", "combined_sv": 70, "variants": [{"keyword": "routing software for pest control", "sv": 70}]}
+        ]
+      },
+      {
+        "subtopic": "App",
+        "sophie_services": ["business-software", "ai-agents", "ai-chatbot"],
+        "clusters": [
+          {"page_topic": "pest control app", "slug": "pest-control-app", "combined_sv": 150, "variants": [{"keyword": "pest control app", "sv": 150}]}
+        ]
+      },
+      {
+        "subtopic": "Lead Generation",
+        "sophie_services": ["ai-receptionist", "ai-contact-hub", "ai-call-handling"],
+        "clusters": [
+          {"page_topic": "pest control leads", "slug": "pest-control-leads", "combined_sv": 320, "variants": [{"keyword": "pest control leads", "sv": 300}, {"keyword": "lead capture for pest control", "sv": 20}]}
+        ]
+      },
+      {
+        "subtopic": "Quoting & Estimates",
+        "sophie_services": ["invoice-quoting-software", "quoting-software", "ai-custom-training"],
+        "clusters": [
+          {"page_topic": "pest control estimates", "slug": "pest-control-estimates", "combined_sv": 200, "variants": [{"keyword": "pest control estimates", "sv": 200}]}
+        ]
+      },
+      {
+        "subtopic": "Invoicing & Accounting",
+        "sophie_services": ["invoicing-software", "invoice-quoting-software", "ai-billing"],
+        "clusters": [
+          {"page_topic": "pest control bookkeeping", "slug": "pest-control-bookkeeping", "combined_sv": 150, "variants": [{"keyword": "pest control bookkeeping", "sv": 150}]},
+          {"page_topic": "pest control invoices", "slug": "pest-control-invoices", "combined_sv": 100, "variants": [{"keyword": "pest control invoices", "sv": 100}]},
+          {"page_topic": "invoicing software for pest control", "slug": "invoicing-software-for-pest-control", "combined_sv": 70, "variants": [{"keyword": "invoicing software for pest control", "sv": 40}, {"keyword": "pest control invoicing", "sv": 30}]},
+          {"page_topic": "pest control accounting", "slug": "pest-control-accounting", "combined_sv": 40, "variants": [{"keyword": "pest control accounting", "sv": 40}]}
+        ]
+      },
+      {
+        "subtopic": "Answering & Receptionist",
+        "sophie_services": ["ai-receptionist", "ai-call-handling", "ai-appointment-booking", "ai-chatbot"],
+        "clusters": [
+          {"page_topic": "pest control answering service", "slug": "pest-control-answering-service", "combined_sv": 200, "variants": [{"keyword": "pest control answering service", "sv": 200}]},
+          {"page_topic": "virtual receptionist for pest control", "slug": "virtual-receptionist-for-pest-control", "combined_sv": 80, "variants": [{"keyword": "virtual receptionist for pest control", "sv": 30}, {"keyword": "pest control virtual assistant", "sv": 30}, {"keyword": "pest control receptionist", "sv": 50}]},
+          {"page_topic": "pest control bot", "slug": "pest-control-bot", "combined_sv": 50, "variants": [{"keyword": "pest control bot", "sv": 50}]}
+        ]
+      },
+      {
+        "subtopic": "Portal",
+        "sophie_services": ["business-software", "ai-contact-hub"],
+        "clusters": [
+          {"page_topic": "pest control portal", "slug": "pest-control-portal", "combined_sv": 121, "variants": [{"keyword": "portal for pest control", "sv": 101}, {"keyword": "pest control portal", "sv": 20}]}
+        ]
+      },
+      {
+        "subtopic": "Training",
+        "sophie_services": ["ai-custom-training"],
+        "clusters": [
+          {"page_topic": "pest control training", "slug": "pest-control-training", "combined_sv": 250, "variants": [{"keyword": "pest control training", "sv": 250}]}
+        ]
+      },
+      {
+        "subtopic": "SMS",
+        "sophie_services": ["ai-contact-hub", "ai-chatbot"],
+        "clusters": [
+          {"page_topic": "pest control sms", "slug": "pest-control-sms", "combined_sv": 40, "variants": [{"keyword": "pest control sms", "sv": 20}, {"keyword": "sms for pest control", "sv": 20}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 11,
+      "cluster_count": 20,
+      "total_combined_sv": 4091
+    }
+  }
+}

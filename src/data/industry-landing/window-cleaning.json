@@ -1,0 +1,101 @@
+{
+  "slug": "window-cleaning",
+  "industryLabel": "Window Cleaning",
+  "pageTitle": "AI Office Manager for Window Cleaning Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for window cleaning businesses — answer calls 24/7, schedule rounds, send quotes and invoices, and never lose a lead.",
+  "heroTitle": "AI Office Manager for Window Cleaning Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, routing and billing for window cleaners",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+  "introHeading": "Why window cleaning businesses run on Sophiie",
+  "introBody": "Window cleaners lose jobs when calls go to voicemail while they are on the ladder. Sophiie answers every enquiry 24/7, qualifies residential versus commercial work, and books jobs directly into your round before the squeegee dries. From solo operators to multi-van crews, she keeps the phones, scheduling and paperwork moving while your team focuses on the glass.",
+  "painPoints": [
+    {
+      "title": "Missed calls on the job",
+      "desc": "Window cleaners work at height with water-fed poles in hand. Every ringing phone goes unanswered, and most callers hang up after thirty seconds.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Residential vs commercial mix-ups",
+      "desc": "A three-hour storefront clean pays differently than a full-day high-rise contract. Untrained staff often price small jobs too low or turn away big contracts.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Round optimisation headaches",
+      "desc": "Planning efficient routes across suburbs takes hours every Sunday evening. One wrong booking can send a van backtracking across town, wasting fuel and daylight.",
+      "icon": "map"
+    },
+    {
+      "title": "Chasing payments after dark",
+      "desc": "Invoices sit in the glovebox until Friday night. By the time you send them, customers have forgotten the sparkle and delay payment.",
+      "icon": "document"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Answer calls while you clean",
+      "desc": "Sophiie picks up every call while your crew works at height, capturing the lead before they call the competition.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Smart round scheduling",
+      "desc": "Jobs are clustered by suburb and building type, cutting drive time and letting you fit an extra two cleans into each day.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Instant quotes and invoices",
+      "desc": "Quotes calculate from your square-metre rates and hit the inbox before you pack the van. Invoices sync to Xero as soon as the glass is streak-free.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Every job logged automatically",
+      "desc": "Every call, SMS and email is threaded to the job card — no more confusion about which floor the customer wanted done.",
+      "icon": "archive"
+    }
+  ],
+  "stats": [
+    {
+      "value": "35%",
+      "label": "fewer no-shows with automated SMS reminders"
+    },
+    {
+      "value": "24/7",
+      "label": "call coverage without hiring a receptionist"
+    },
+    {
+      "value": "4 hrs",
+      "label": "admin time saved per week on average"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with my window cleaning software?",
+      "a": "Yes. Two-way sync with ServiceM8, AroFlo, Tradify, Simpro and Xero keeps jobs, invoices and customer records matched to your existing systems."
+    },
+    {
+      "q": "Can Sophiie handle both residential and commercial enquiries?",
+      "a": "Sophiie qualifies every caller using your intake script — she notes building height, window count and access restrictions, then books residential rounds or flags commercial contracts for your review."
+    },
+    {
+      "q": "What if a customer calls about a job already in progress?",
+      "a": "Sophiie recognises existing customers instantly, checks the current job status, and can patch urgent requests through to your mobile or log them for the crew to action on site."
+    },
+    {
+      "q": "How quickly can we get started?",
+      "a": "Most window cleaning businesses are live within 48 hours — we import your pricing by square metre or per pane, define your service suburbs, connect your calendar and forward your existing number."
+    },
+    {
+      "q": "Can customers book regular fortnightly rounds?",
+      "a": "Sophiie schedules recurring bookings at your preferred intervals, confirms access instructions, and sends reminder texts the day before each clean."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing window cleaning jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, planning your rounds and closing the loop on every customer — book a free demo and see her handle a live window cleaning enquiry.",
+  "featuredSubServices": [
+    "window-cleaner-app",
+    "window-cleaner-platform",
+    "window-cleaner-software",
+    "window-cleaners-tools",
+    "window-cleaner-app",
+    "window-cleaner-platform"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "industry_slug": "painters",
+  "industry": "Painters",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'painters'",
+  "total_keywords": 14,
+  "subtopics": [
+    {
+      "subtopic": "invoice-quoting-software",
+      "total_sv": 520,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "painter app",
+          "sv": "200"
+        },
+        {
+          "keyword": "painter estimates",
+          "sv": "150"
+        },
+        {
+          "keyword": "painter software",
+          "sv": "100"
+        },
+        {
+          "keyword": "painters software",
+          "sv": "70"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-email-responder",
+      "total_sv": 500,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "painter app",
+          "sv": "200"
+        },
+        {
+          "keyword": "painter software",
+          "sv": "100"
+        },
+        {
+          "keyword": "software for painters",
+          "sv": "80"
+        },
+        {
+          "keyword": "painters software",
+          "sv": "70"
+        },
+        {
+          "keyword": "tools for painters",
+          "sv": "50"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-chatbot",
+      "total_sv": 140,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "painter software",
+          "sv": "100"
+        },
+        {
+          "keyword": "painters app",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 140,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "painter software",
+          "sv": "100"
+        },
+        {
+          "keyword": "painters app",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 100,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "painter software",
+          "sv": "100"
+        }
+      ]
+    }
+  ]
+}

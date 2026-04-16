@@ -1,0 +1,82 @@
+{
+  "slug": "inventory-management-software-for-plumbers",
+  "pageTitle": "Inventory Management Software for Plumbers | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Run your plumbing business on autopilot. Sophiie captures calls and enquiries, tracks tools and inventory, schedules jobs, sends quotes and invoices, and keeps every customer message in one place.",
+  "heroTitle": "Inventory Management Software for Plumbers",
+  "heroSubtitle": "24/7 AI Office Manager for Plumbing Companies",
+  "featuresHeading": "Why choose inventory management software for plumbers?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/plumbers/sec-image.jpg",
+  "features": [
+    {
+      "title": "AI Phone Answering for Plumbers",
+      "desc": "Sophiie answers 24/7, qualifies jobs (emergency leaks, hot water, blocked drains, commercial fit-outs), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-5.jpg"
+    },
+    {
+      "title": "Tool & Inventory Tracking for Plumbers",
+      "desc": "Sophiie logs parts usage, tool assignments and van stock levels against each job, alerting you when inventory runs low or expensive equipment moves between sites. Digital tool tracking reduces losses and supports ATO guidance that electronic records help businesses meet their obligations.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-3.jpg"
+    },
+    {
+      "title": "Field Management Software for Plumbing Companies",
+      "desc": "Capture job details at first contact and keep assignments, site notes, photos, parts used and job status in one timeline from enquiry to paid. When integrated with inventory tracking, field teams see available stock before accepting jobs, reducing callbacks for missing parts.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-office.jpg"
+    },
+    {
+      "title": "AI Messaging for Plumbing Business",
+      "desc": "Centralise SMS and email so quotes, confirmations, parts-arrival updates and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-msg.jpg"
+    },
+    {
+      "title": "AI Website Chatbot for Plumbing Companies",
+      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your services (general plumbing, gas fitting, roof plumbing, drainage, hot water), pricing, common parts catalogue and service regions so she understands your business.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other plumbing software via Zapier or API to keep inventory and job data aligned.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Your Workflow",
+      "desc": "Bookings, quotes, invoices, inventory alerts, tool checklists and follow-ups all run seamlessly in sync.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will this inventory management software work with our existing plumbing supplies database?",
+      "a": "Yes. Sophiie integrates via Zapier or API with popular plumbing merchant systems and field service software to sync parts catalogues and stock levels."
+    },
+    {
+      "q": "Can plumbers check tool availability from the field?",
+      "a": "Yes. Field teams can query Sophiie via SMS or mobile app to confirm van stock or warehouse availability before quoting on jobs requiring specific parts."
+    },
+    {
+      "q": "Does the software track expensive equipment like drain cameras and jetters?",
+      "a": "Yes. Sophiie logs tool assignments to specific technicians and jobs, helping you track high-value assets and schedule maintenance before breakdowns."
+    },
+    {
+      "q": "Can Sophiie reorder stock automatically when inventory runs low?",
+      "a": "Yes. Set minimum stock thresholds for common parts and Sophiie will alert you or trigger purchase orders when inventory drops below specified levels."
+    }
+  ],
+  "otherTrades": []
+}

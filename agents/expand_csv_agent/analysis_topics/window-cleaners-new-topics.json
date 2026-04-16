@@ -1,0 +1,74 @@
+{
+  "industry_slug": "window-cleaners",
+  "industry": "Window Cleaners",
+  "source_file": "/Users/jasper/Desktop/seo-keyword-research/Window_Cleaners_pages.json",
+  "filter_rule": "sv != '0'",
+  "total_keywords": 11,
+  "subtopics": [
+    {
+      "subtopic": "Best Software & Apps for Window Cleaners",
+      "total_sv": 100,
+      "keyword_count": 7,
+      "keywords": [
+        {
+          "keyword": "app for window cleaners",
+          "sv": "40"
+        },
+        {
+          "keyword": "what's the best software for window cleaners?",
+          "sv": "20"
+        },
+        {
+          "keyword": "pricing software for window cleaners",
+          "sv": "10"
+        },
+        {
+          "keyword": "scheduling software for window cleaners",
+          "sv": "10"
+        },
+        {
+          "keyword": "best app for window cleaners",
+          "sv": "10"
+        },
+        {
+          "keyword": "software for window cleaners",
+          "sv": "0–10"
+        },
+        {
+          "keyword": "crm for window cleaners",
+          "sv": "0–10"
+        }
+      ]
+    },
+    {
+      "subtopic": "AI for Window Cleaners: The Ultimate Guide",
+      "total_sv": 25,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "ultimate guide to ai for window cleaners",
+          "sv": "20"
+        },
+        {
+          "keyword": "ai for window cleaners",
+          "sv": "0–10"
+        }
+      ]
+    },
+    {
+      "subtopic": "Essential Window Cleaning Tools & Equipment",
+      "total_sv": 15,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "window cleaners tool",
+          "sv": "10"
+        },
+        {
+          "keyword": "window cleaners tool belt",
+          "sv": "0–10"
+        }
+      ]
+    }
+  ]
+}

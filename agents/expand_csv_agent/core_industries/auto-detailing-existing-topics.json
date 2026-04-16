@@ -1,0 +1,199 @@
+{
+  "industry": "auto-detailing",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 9,
+    "rows": [
+      {
+        "sweep": "existing",
+        "service": "ai-calendar-management",
+        "industry": "auto-detailing",
+        "winner_keyword": "software for auto detailing",
+        "winner_volume": 40,
+        "winner_cpc": null,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 40,
+        "reason": "Software product plus industry vertical",
+        "all_keywords": [
+          {"keyword": "software for auto detailing", "sv": "40", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "ai-agents",
+        "industry": "auto-detailing",
+        "winner_keyword": "software for auto detailing",
+        "winner_volume": 40,
+        "winner_cpc": null,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 40,
+        "reason": "Software product plus industry vertical",
+        "all_keywords": [
+          {"keyword": "software for auto detailing", "sv": "40", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "business-software",
+        "industry": "auto-detailing",
+        "winner_keyword": "software for auto detailing",
+        "winner_volume": 40,
+        "winner_cpc": null,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 2,
+        "total_volume": 60,
+        "reason": "Software product plus industry vertical",
+        "all_keywords": [
+          {"keyword": "software for auto detailing", "sv": "40", "source": "ahrefs"},
+          {"keyword": "tools for auto detailing", "sv": "20", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "field-management-software",
+        "industry": "auto-detailing",
+        "winner_keyword": "software for auto detailing",
+        "winner_volume": 40,
+        "winner_cpc": null,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 2,
+        "total_volume": 60,
+        "reason": "Software product plus industry vertical",
+        "all_keywords": [
+          {"keyword": "software for auto detailing", "sv": "40", "source": "ahrefs"},
+          {"keyword": "tools for auto detailing", "sv": "20", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "invoice-quoting-software",
+        "industry": "auto-detailing",
+        "winner_keyword": "software for auto detailing",
+        "winner_volume": 40,
+        "winner_cpc": null,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 40,
+        "reason": "Software product plus industry vertical",
+        "all_keywords": [
+          {"keyword": "software for auto detailing", "sv": "40", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "invoicing-software",
+        "industry": "auto-detailing",
+        "winner_keyword": "software for auto detailing",
+        "winner_volume": 40,
+        "winner_cpc": null,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 40,
+        "reason": "Software product plus industry vertical",
+        "all_keywords": [
+          {"keyword": "software for auto detailing", "sv": "40", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "job-management-software",
+        "industry": "auto-detailing",
+        "winner_keyword": "software for auto detailing",
+        "winner_volume": 40,
+        "winner_cpc": null,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 2,
+        "total_volume": 60,
+        "reason": "Software product plus industry vertical",
+        "all_keywords": [
+          {"keyword": "software for auto detailing", "sv": "40", "source": "ahrefs"},
+          {"keyword": "tools for auto detailing", "sv": "20", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "quoting-software",
+        "industry": "auto-detailing",
+        "winner_keyword": "software for auto detailing",
+        "winner_volume": 40,
+        "winner_cpc": null,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 40,
+        "reason": "Software product plus industry vertical",
+        "all_keywords": [
+          {"keyword": "software for auto detailing", "sv": "40", "source": "ahrefs"}
+        ]
+      },
+      {
+        "sweep": "new-pages",
+        "service": "scheduling-software",
+        "industry": "auto-detailing",
+        "winner_keyword": "software for auto detailing",
+        "winner_volume": 40,
+        "winner_cpc": null,
+        "winner_difficulty": null,
+        "winner_traffic_potential": null,
+        "winner_source": "ahrefs",
+        "nonzero_count": 1,
+        "total_volume": 40,
+        "reason": "Product plus industry keyword match",
+        "all_keywords": [
+          {"keyword": "software for auto detailing", "sv": "40", "source": "ahrefs"}
+        ]
+      }
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/auto-detailing-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services; excludes \"tools for auto detailing\" (physical tools). Thin dataset \u2014 1 relevant unique keyword",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "tools for auto detailing (physical tools)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software", "job-management-software", "invoicing-software", "invoice-quoting-software", "quoting-software", "scheduling-software", "ai-calendar-management", "ai-agents"],
+        "clusters": [
+          {
+            "page_topic": "software for auto detailing",
+            "slug": "software-for-auto-detailing",
+            "combined_sv": 40,
+            "variants": [
+              {"keyword": "software for auto detailing", "sv": 40}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 1,
+      "cluster_count": 1,
+      "total_combined_sv": 40
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "lawn-care",
+  "industryLabel": "Lawn Care",
+  "pageTitle": "AI Office Manager for Lawn Care Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager built for lawn care companies — answer calls 24/7, schedule crews, send quotes and invoices, and automate your field operations.",
+  "heroTitle": "AI Office Manager for Lawn Care Businesses",
+  "heroSubtitle": "24/7 AI receptionist, crew scheduling, routing and billing for lawn care professionals",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+  "introHeading": "Why lawn care businesses run on Sophiie",
+  "introBody": "Lawn care operators lose jobs when they miss calls while mowing or driving between sites. Sophiie answers every enquiry 24/7, books jobs directly into your route, and sends quotes before you finish the current lawn. From solo operators to multi-crew landscaping companies, she keeps the phones, scheduling and invoicing moving while your teams are on the mowers.",
+  "painPoints": [
+    {
+      "title": "Missed calls on the mower",
+      "desc": "When you are cutting grass or operating machinery, you cannot answer the phone. Every missed call during spring rush is a homeowner hiring the competitor who picked up first, costing you thousands in lost recurring revenue.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Inefficient routing wastes fuel",
+      "desc": "Driving across town for scattered jobs burns expensive fuel and payroll hours. Without intelligent geographic clustering, your crews spend more time navigating traffic than servicing lawns, eroding profit margins on every single route.",
+      "icon": "map"
+    },
+    {
+      "title": "Seasonal admin bottlenecks",
+      "desc": "Spring brings a flood of enquiries, but you are understaffed in the office handling fieldwork. Quotes pile up for days, invoices delay, and cash flow stalls while you catch up on paperwork after dark.",
+      "icon": "document"
+    },
+    {
+      "title": "Weather chaos and reschedules",
+      "desc": "Rain delays throw your entire week into disarray without warning. Manually calling thirty customers to push bookings takes hours you do not have, and frustrated clients cancel when they cannot reach you for updates.",
+      "icon": "cloud-rain"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Answer calls while you mow",
+      "desc": "Sophiie answers every incoming call while you operate machinery or service existing accounts, capturing full property details and booking jobs directly into your optimized route without you ever touching the phone.",
+      "icon": "headset"
+    },
+    {
+      "title": "Optimized routes save hours",
+      "desc": "Sophiie intelligently books jobs in tight geographic clusters with travel time calculated between stops, cutting windshield hours and diesel costs while fitting more paying lawns into each day.",
+      "icon": "map"
+    },
+    {
+      "title": "Instant quotes close faster",
+      "desc": "Property specifications are captured intelligently during the initial call and professional estimates sent within minutes, beating competitors who take days to respond and winning the job on speed alone.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Weather-proof scheduling",
+      "desc": "Inclement weather alerts automatically trigger SMS notifications to affected customers with instant reschedule options, protecting your calendar capacity and maintaining professional communication standards during unexpected seasonal storms.",
+      "icon": "sun"
+    }
+  ],
+  "stats": [
+    {
+      "value": "35%",
+      "label": "fewer missed appointments with automated SMS reminders"
+    },
+    {
+      "value": "24/7",
+      "label": "call coverage during peak growing season"
+    },
+    {
+      "value": "<2 min",
+      "label": "average response time to quote requests"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with Jobber, Service Autopilot or Real Green?",
+      "a": "Yes. Two-way sync with Jobber, Service Autopilot, Real Green Systems, LMN and QuickBooks keeps your lawn care schedules, customer records and billing in step with your existing field service stack."
+    },
+    {
+      "q": "Can Sophiie handle seasonal volume spikes?",
+      "a": "Sophiie scales instantly to handle spring rush volumes without additional hiring. She can manage hundreds of simultaneous enquiries, quotes and scheduling changes during your busiest mowing weeks."
+    },
+    {
+      "q": "How does Sophiie manage weather-related rescheduling?",
+      "a": "When rain delays occur, Sophiie automatically notifies affected customers via SMS with alternative appointment slots, then updates crew routes in real-time to maximize clear-weather productivity."
+    },
+    {
+      "q": "Can customers book recurring lawn maintenance?",
+      "a": "Sophiie schedules weekly, bi-weekly or seasonal maintenance packages, automatically generating the full series of appointments and billing cycles without manual calendar entry."
+    },
+    {
+      "q": "What happens if a customer needs to speak with my crew leader?",
+      "a": "Sophiie transfers urgent calls to designated field supervisors or logs priority callback requests with full context including property details and service history, ensuring seamless handoff."
+    },
+    {
+      "q": "Is our customer data secure?",
+      "a": "All call recordings, transcripts and customer records are encrypted at rest and in transit. Data residency can be pinned to US or AU regions depending on your compliance requirements."
+    }
+  ],
+  "ctaTitle": "Ready to grow your lawn care business without hiring an office manager?",
+  "ctaBody": "Get Sophiie answering calls, optimizing routes and closing the loop on every customer — book a free demo and see her handle a live lawn care enquiry.",
+  "featuredSubServices": [
+    "ai-lawn-care",
+    "lawn-care-crm",
+    "lawn-care-scheduling-software",
+    "lawn-care-estimating-software",
+    "lawn-care-invoice-software",
+    "lawn-care-leads",
+    "lawn-care-dispatch-software"
+  ]
+}

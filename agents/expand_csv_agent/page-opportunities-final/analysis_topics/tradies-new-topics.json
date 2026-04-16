@@ -1,0 +1,209 @@
+{
+  "industry_slug": "tradies",
+  "industry": "Tradies",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'tradies'",
+  "total_keywords": 36,
+  "subtopics": [
+    {
+      "subtopic": "business-software",
+      "total_sv": 350,
+      "keyword_count": 7,
+      "keywords": [
+        {
+          "keyword": "invoicing software for tradies",
+          "sv": "150"
+        },
+        {
+          "keyword": "tradie software",
+          "sv": "80"
+        },
+        {
+          "keyword": "tradie app",
+          "sv": "40"
+        },
+        {
+          "keyword": "tradies software",
+          "sv": "30"
+        },
+        {
+          "keyword": "software for tradies",
+          "sv": "20"
+        },
+        {
+          "keyword": "tradie jobs",
+          "sv": "20"
+        },
+        {
+          "keyword": "tradie accounting",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "quoting-software",
+      "total_sv": 310,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "invoicing software for tradies",
+          "sv": "150"
+        },
+        {
+          "keyword": "tradie software",
+          "sv": "80"
+        },
+        {
+          "keyword": "tradies app",
+          "sv": "50"
+        },
+        {
+          "keyword": "tradie jobs",
+          "sv": "20"
+        },
+        {
+          "keyword": "tradie quotes",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoice-quoting-software",
+      "total_sv": 210,
+      "keyword_count": 7,
+      "keywords": [
+        {
+          "keyword": "tradie software",
+          "sv": "80"
+        },
+        {
+          "keyword": "tradies app",
+          "sv": "50"
+        },
+        {
+          "keyword": "tradie invoice app",
+          "sv": "20"
+        },
+        {
+          "keyword": "software for tradies",
+          "sv": "20"
+        },
+        {
+          "keyword": "tradie jobs",
+          "sv": "20"
+        },
+        {
+          "keyword": "tradie accounting",
+          "sv": "10"
+        },
+        {
+          "keyword": "tradie quotes",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 140,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "tradies app",
+          "sv": "50"
+        },
+        {
+          "keyword": "tradie app",
+          "sv": "40"
+        },
+        {
+          "keyword": "tradies software",
+          "sv": "30"
+        },
+        {
+          "keyword": "software for tradies",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 130,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "tradie software",
+          "sv": "80"
+        },
+        {
+          "keyword": "tradies app",
+          "sv": "50"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 130,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "tradie software",
+          "sv": "80"
+        },
+        {
+          "keyword": "tradies app",
+          "sv": "50"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 120,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "tradie app",
+          "sv": "40"
+        },
+        {
+          "keyword": "tradies software",
+          "sv": "30"
+        },
+        {
+          "keyword": "software for tradies",
+          "sv": "20"
+        },
+        {
+          "keyword": "tradie accounting",
+          "sv": "10"
+        },
+        {
+          "keyword": "tradie quotes",
+          "sv": "10"
+        },
+        {
+          "keyword": "tradie bookkeeping",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 80,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "tradies app",
+          "sv": "50"
+        },
+        {
+          "keyword": "software for tradies",
+          "sv": "20"
+        },
+        {
+          "keyword": "tradie accounting",
+          "sv": "10"
+        }
+      ]
+    }
+  ]
+}

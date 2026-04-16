@@ -1,0 +1,82 @@
+{
+  "slug": "lawn-care-pricing",
+  "pageTitle": "Lawn Care Pricing | AI Quoting & Estimating Software | Sophiie AI",
+  "metaDescription": "Automate lawn care pricing and quoting. Sophiie generates instant estimates, sends professional quotes, follows up with customers, and converts pricing enquiries into booked jobs 24/7.",
+  "heroTitle": "Lawn Care Pricing",
+  "heroSubtitle": "AI Quoting & Estimating Software for Lawn Care Businesses",
+  "featuresHeading": "Why automate lawn care pricing?",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
+  "features": [
+    {
+      "title": "AI Phone Answering for Lawn Care Quotes",
+      "desc": "Sophiie answers pricing enquiries 24/7, captures property details (lawn size, service type, frequency), calculates estimates using your rates, and sends instant quotes. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
+    },
+    {
+      "title": "Lawn Care Quoting Software",
+      "desc": "Build accurate estimates based on lawn size, terrain, services required (mowing, edging, fertilisation), and travel time. Sophiie references your pricing matrix to ensure every quote protects margins and wins work. Behaviourally framed follow-ups have shown ~32% higher conversion rates on estimates sent.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
+    },
+    {
+      "title": "Instant Estimates via AI Chatbot",
+      "desc": "Let website visitors get pricing immediately. Sophiie's AI chatbot asks the right questions, calculates lawn care pricing on the spot, and schedules site visits for complex jobs. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
+    },
+    {
+      "title": "AI Email Responder for Lawn Care Quotes",
+      "desc": "Handle pricing enquiries from email automatically. Sophiie analyses requests, sends detailed quotes with service breakdowns, and follows up persistently until customers respond. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
+    },
+    {
+      "title": "Invoice & Quote Management",
+      "desc": "Convert accepted estimates into invoices instantly. Track which quotes are pending, accepted, or expired, and automate payment reminders for deposits and final balances. Sophiie keeps your cash flow moving without manual data entry.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your lawn care pricing matrix (per square metre rates, service tiers, add-ons like weed control or hedging), service regions, and availability so she understands your estimating logic.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync quoting software, Xero, ServiceM8, Jobber or other lawn care business tools via Zapier or API.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route pricing enquiries to Sophiie and embed instant quote forms or chatbots on your website.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Your Workflow",
+      "desc": "Enquiry capture, estimate generation, quote follow-ups, booking conversion and invoicing all run seamlessly in sync.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the AI calculate accurate lawn care pricing?",
+      "a": "Yes. Sophiie uses your specific pricing matrix (lawn size, service type, travel distance) to generate consistent, profitable quotes every time."
+    },
+    {
+      "q": "Can customers get instant quotes without calling?",
+      "a": "Yes. The AI chatbot and email responder handle pricing enquiries 24/7, delivering instant estimates for standard services and booking site visits for complex jobs."
+    },
+    {
+      "q": "Does this integrate with our existing lawn care business software?",
+      "a": "Yes. Sophiie connects with ServiceM8, Jobber, Xero and other tools via Zapier or API to push quotes and bookings directly into your workflow."
+    },
+    {
+      "q": "How does Sophiie handle quote follow-ups?",
+      "a": "Sophiie automatically follows up on pending quotes via SMS or email at intervals you set, increasing conversion rates without manual chasing."
+    }
+  ],
+  "otherTrades": []
+}

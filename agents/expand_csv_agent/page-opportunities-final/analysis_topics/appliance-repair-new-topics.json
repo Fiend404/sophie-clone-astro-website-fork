@@ -1,0 +1,42 @@
+{
+  "industry_slug": "appliance-repair",
+  "industry": "Appliance Repair",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'appliance-repair'",
+  "total_keywords": 3,
+  "subtopics": [
+    {
+      "subtopic": "ai-custom-training",
+      "total_sv": 60,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "invoicing software for appliance repair",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 60,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "crm software for appliance repair",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 60,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "invoicing software for appliance repair",
+          "sv": "60"
+        }
+      ]
+    }
+  ]
+}

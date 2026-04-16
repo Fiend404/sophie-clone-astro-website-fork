@@ -1,0 +1,122 @@
+{
+  "industry": "lawn-care",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 13,
+    "rows": [
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 12, "total_volume": 2750, "reason": "Software product category for trade", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care quotes", "sv": "350", "source": "ahrefs"}, {"keyword": "lawn care invoice", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care management", "sv": "150", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "quotes for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "lawn care bookkeeping", "sv": "90", "source": "ahrefs"}, {"keyword": "tools for lawn care", "sv": "70", "source": "ahrefs"}, {"keyword": "lawn care billing", "sv": "60", "source": "ahrefs"}, {"keyword": "lawn care estimates", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-contact-hub", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 12, "total_volume": 2730, "reason": "Software product category for lawn care businesses", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care marketing", "sv": "450", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care leads", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care scheduling", "sv": "150", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "marketing for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "lawn care billing", "sv": "60", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care estimates", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care call center", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 12, "total_volume": 2520, "reason": "Software product category for trade", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care quotes", "sv": "350", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care leads", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care scheduling", "sv": "150", "source": "ahrefs"}, {"keyword": "routing software for lawn care", "sv": "70", "source": "ahrefs"}, {"keyword": "lawn care billing", "sv": "60", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "invoicing software for lawn care", "sv": "30", "source": "ahrefs"}, {"keyword": "scheduling software for lawn care", "sv": "20", "source": "ahrefs"}, {"keyword": "lawn care automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-chatbot", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 10, "total_volume": 2470, "reason": "Software product category for lawn care businesses", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care quotes", "sv": "350", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care leads", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care scheduling", "sv": "150", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care estimates", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 11, "total_volume": 2370, "reason": "Software product category for lawn care businesses", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care quotes", "sv": "350", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care scheduling", "sv": "150", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "lawn care billing", "sv": "60", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care estimates", "sv": "30", "source": "ahrefs"}, {"keyword": "invoicing software for lawn care", "sv": "30", "source": "ahrefs"}, {"keyword": "scheduling software for lawn care", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 11, "total_volume": 2360, "reason": "Software product category for trade", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care quotes", "sv": "350", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care pricing", "sv": "100", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "lawn care billing", "sv": "60", "source": "ahrefs"}, {"keyword": "tool for lawn care", "sv": "50", "source": "dfs"}, {"keyword": "lawn care bids", "sv": "40", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care estimates", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-email-responder", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 11, "total_volume": 2320, "reason": "Software product category for lawn care businesses", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care quotes", "sv": "350", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care scheduling", "sv": "150", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care estimates", "sv": "30", "source": "ahrefs"}, {"keyword": "invoicing software for lawn care", "sv": "30", "source": "ahrefs"}, {"keyword": "scheduling software for lawn care", "sv": "20", "source": "ahrefs"}, {"keyword": "lawn care automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "job-management-software", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 11, "total_volume": 2250, "reason": "Software product category for trade", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care scheduling", "sv": "150", "source": "ahrefs"}, {"keyword": "lawn care management", "sv": "150", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "routing software for lawn care", "sv": "70", "source": "ahrefs"}, {"keyword": "lawn care billing", "sv": "60", "source": "ahrefs"}, {"keyword": "lawn care system", "sv": "60", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "route planning lawn care", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-crm", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 12, "total_volume": 2230, "reason": "Software product category for lawn care businesses", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care leads", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care scheduling", "sv": "150", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "lawn care billing", "sv": "60", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care estimates", "sv": "30", "source": "ahrefs"}, {"keyword": "invoicing software for lawn care", "sv": "30", "source": "ahrefs"}, {"keyword": "scheduling software for lawn care", "sv": "20", "source": "ahrefs"}, {"keyword": "lawn care automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 10, "total_volume": 2100, "reason": "Software product category for trade", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care scheduling", "sv": "150", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "tools for lawn care", "sv": "70", "source": "ahrefs"}, {"keyword": "lawn care contractor software", "sv": "70", "source": "ahrefs"}, {"keyword": "lawn care billing", "sv": "60", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care business management", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 8, "total_volume": 1970, "reason": "Software product category for trade", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care scheduling", "sv": "150", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "lawn care billing", "sv": "60", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care estimates", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-call-handling", "industry": "lawn-care", "winner_keyword": "lawn care software", "winner_volume": 900, "winner_cpc": 12.0, "winner_difficulty": 24, "winner_traffic_potential": 3900, "winner_source": "ahrefs", "nonzero_count": 8, "total_volume": 1950, "reason": "Software product category for lawn care businesses", "all_keywords": [{"keyword": "lawn care software", "sv": "900", "source": "ahrefs"}, {"keyword": "lawn care app", "sv": "500", "source": "ahrefs"}, {"keyword": "lawn care crm", "sv": "200", "source": "ahrefs"}, {"keyword": "lawn care scheduling", "sv": "150", "source": "ahrefs"}, {"keyword": "software for lawn care", "sv": "100", "source": "ahrefs"}, {"keyword": "lawn care billing", "sv": "60", "source": "ahrefs"}, {"keyword": "lawn care invoicing", "sv": "30", "source": "ahrefs"}, {"keyword": "lawn care automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-appointment-booking", "industry": "lawn-care", "winner_keyword": "lawn care scheduling app", "winner_volume": 150, "winner_cpc": 4.5, "winner_difficulty": 9, "winner_traffic_potential": 300, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 150, "reason": "Feature plus industry with app anchor", "all_keywords": [{"keyword": "lawn care scheduling app", "sv": "150", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/lawn-care-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "lawn care automation (10 SV)",
+        "lawn care call center (10 SV)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-contact-hub", "ai-crm"],
+        "clusters": [
+          {"page_topic": "lawn care software", "slug": "lawn-care-software", "combined_sv": 1000, "variants": [{"keyword": "lawn care software", "sv": 900}, {"keyword": "software for lawn care", "sv": 100}]},
+          {"page_topic": "lawn care management", "slug": "lawn-care-management", "combined_sv": 170, "variants": [{"keyword": "lawn care management", "sv": 150}, {"keyword": "lawn care business management", "sv": 20}]},
+          {"page_topic": "lawn care contractor software", "slug": "lawn-care-contractor-software", "combined_sv": 70, "variants": [{"keyword": "lawn care contractor software", "sv": 70}]},
+          {"page_topic": "lawn care system", "slug": "lawn-care-system", "combined_sv": 60, "variants": [{"keyword": "lawn care system", "sv": 60}]}
+        ]
+      },
+      {
+        "subtopic": "Apps",
+        "sophie_services": ["ai-agents", "ai-appointment-booking", "job-management-software"],
+        "clusters": [
+          {"page_topic": "lawn care app", "slug": "lawn-care-app", "combined_sv": 500, "variants": [{"keyword": "lawn care app", "sv": 500}]},
+          {"page_topic": "lawn care scheduling app", "slug": "lawn-care-scheduling-app", "combined_sv": 150, "variants": [{"keyword": "lawn care scheduling app", "sv": 150}]}
+        ]
+      },
+      {
+        "subtopic": "Marketing",
+        "sophie_services": ["ai-contact-hub", "ai-email-responder", "ai-custom-training"],
+        "clusters": [
+          {"page_topic": "lawn care marketing", "slug": "lawn-care-marketing", "combined_sv": 550, "variants": [{"keyword": "lawn care marketing", "sv": 450}, {"keyword": "marketing for lawn care", "sv": 100}]}
+        ]
+      },
+      {
+        "subtopic": "Quoting & Estimating",
+        "sophie_services": ["quoting-software", "invoice-quoting-software", "ai-chatbot", "ai-email-responder"],
+        "clusters": [
+          {"page_topic": "lawn care quotes", "slug": "lawn-care-quotes", "combined_sv": 450, "variants": [{"keyword": "lawn care quotes", "sv": 350}, {"keyword": "quotes for lawn care", "sv": 100}]},
+          {"page_topic": "lawn care pricing", "slug": "lawn-care-pricing", "combined_sv": 100, "variants": [{"keyword": "lawn care pricing", "sv": 100}]},
+          {"page_topic": "lawn care bids", "slug": "lawn-care-bids", "combined_sv": 40, "variants": [{"keyword": "lawn care bids", "sv": 40}]},
+          {"page_topic": "lawn care estimates", "slug": "lawn-care-estimates", "combined_sv": 30, "variants": [{"keyword": "lawn care estimates", "sv": 30}]}
+        ]
+      },
+      {
+        "subtopic": "CRM",
+        "sophie_services": ["ai-crm", "ai-contact-hub"],
+        "clusters": [
+          {"page_topic": "lawn care crm", "slug": "lawn-care-crm", "combined_sv": 200, "variants": [{"keyword": "lawn care crm", "sv": 200}]}
+        ]
+      },
+      {
+        "subtopic": "Lead Generation",
+        "sophie_services": ["ai-receptionist", "ai-contact-hub"],
+        "clusters": [
+          {"page_topic": "lawn care leads", "slug": "lawn-care-leads", "combined_sv": 200, "variants": [{"keyword": "lawn care leads", "sv": 200}]}
+        ]
+      },
+      {
+        "subtopic": "Invoicing & Billing",
+        "sophie_services": ["invoicing-software", "invoice-quoting-software", "ai-billing"],
+        "clusters": [
+          {"page_topic": "lawn care invoice", "slug": "lawn-care-invoice", "combined_sv": 260, "variants": [{"keyword": "lawn care invoice", "sv": 200}, {"keyword": "lawn care invoicing", "sv": 30}, {"keyword": "invoicing software for lawn care", "sv": 30}]},
+          {"page_topic": "lawn care billing", "slug": "lawn-care-billing", "combined_sv": 60, "variants": [{"keyword": "lawn care billing", "sv": 60}]},
+          {"page_topic": "lawn care bookkeeping", "slug": "lawn-care-bookkeeping", "combined_sv": 90, "variants": [{"keyword": "lawn care bookkeeping", "sv": 90}]}
+        ]
+      },
+      {
+        "subtopic": "Scheduling",
+        "sophie_services": ["scheduling-software", "ai-calendar-management"],
+        "clusters": [
+          {"page_topic": "lawn care scheduling", "slug": "lawn-care-scheduling", "combined_sv": 170, "variants": [{"keyword": "lawn care scheduling", "sv": 150}, {"keyword": "scheduling software for lawn care", "sv": 20}]}
+        ]
+      },
+      {
+        "subtopic": "Routing",
+        "sophie_services": ["scheduling-software", "job-management-software", "ai-agents"],
+        "clusters": [
+          {"page_topic": "routing software for lawn care", "slug": "routing-software-for-lawn-care", "combined_sv": 100, "variants": [{"keyword": "routing software for lawn care", "sv": 70}, {"keyword": "route planning lawn care", "sv": 30}]}
+        ]
+      },
+      {
+        "subtopic": "Tools",
+        "sophie_services": ["field-management-software", "invoicing-software", "quoting-software"],
+        "clusters": [
+          {"page_topic": "tools for lawn care", "slug": "tools-for-lawn-care", "combined_sv": 120, "variants": [{"keyword": "tools for lawn care", "sv": 70}, {"keyword": "tool for lawn care", "sv": 50}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 10,
+      "cluster_count": 18,
+      "total_combined_sv": 4340
+    }
+  }
+}

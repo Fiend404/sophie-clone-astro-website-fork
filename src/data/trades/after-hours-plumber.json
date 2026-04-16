@@ -1,0 +1,82 @@
+{
+  "slug": "after-hours-plumber",
+  "pageTitle": "After Hours Plumber | 24/7 AI Receptionist | Sophiie AI",
+  "metaDescription": "Never miss an emergency plumbing call again. Sophiie answers after-hours enquiries 24/7, qualifies emergencies, dispatches your on-call plumber and keeps customers informed until the job is done.",
+  "heroTitle": "After Hours Plumber",
+  "heroSubtitle": "24/7 AI Receptionist for Emergency Plumbing Services",
+  "featuresHeading": "Why choose after hours plumber solutions?",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
+  "features": [
+    {
+      "title": "24/7 Emergency Call Answering & Triage",
+      "desc": "Sophiie answers every after-hours call immediately, qualifies the emergency (burst pipe, gas leak, blocked drain, no hot water, flooding) and separates genuine emergencies from jobs that can wait until morning. With about one in three reported scams starting by phone, customers value a real, responsive voice at 2am — and Sophiie provides exactly that without putting your sleep at risk.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
+    },
+    {
+      "title": "Emergency Dispatch & On-Call Routing",
+      "desc": "Sophiie checks your on-call roster in real time, identifies the nearest available plumber based on location and skill set, and dispatches them immediately with full job details. On-call technicians receive an instant SMS or call with the customer address, fault type and any access instructions captured at first contact.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
+    },
+    {
+      "title": "After-Hours Job Qualification & Pricing",
+      "desc": "Sophiie captures critical details at first contact — leak severity, water shut-off status, property access and whether the fault is residential or strata — and applies your after-hours call-out rates automatically. Customers receive a clear, upfront cost range before dispatch, reducing disputes and protecting your margins on unsociable-hour jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
+    },
+    {
+      "title": "Real-Time ETA & Customer Updates",
+      "desc": "Sophiie sends automatic SMS updates when the plumber is dispatched, when they are 10 minutes away and when the job is complete — keeping distressed customers informed without your technician stopping to make calls. Clear communication during emergencies reduces inbound call volume and improves the post-job review score.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
+    },
+    {
+      "title": "After-Hours Web & SMS Lead Capture",
+      "desc": "Not every emergency caller dials — many text or search online at midnight. Sophiie's website chatbot and SMS channel capture these enquiries, qualify the fault and book the call-out or hold the lead for morning, so no after-hours job slips to a competitor who answers faster.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your emergency service types (burst pipes, gas leaks, blocked drains, no hot water), on-call roster, after-hours rates and dispatch rules so she knows exactly how to triage each call.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync your on-call calendar, rostering system, Xero, ServiceM8 or Simpro via Zapier or API so dispatch and invoicing happen automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Your After-Hours Line",
+      "desc": "Route your after-hours number to Sophiie and embed emergency web chat on your site so every channel is covered around the clock.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Dispatch & Follow-Up",
+      "desc": "Emergency triage, on-call notifications, ETA updates, job invoicing and next-day follow-ups all run seamlessly without waking your office staff.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie distinguish between a true emergency and a job that can wait?",
+      "a": "Yes. Train Sophiie on your criteria — burst pipes, gas leaks and flooding trigger immediate dispatch, while blocked drains or dripping taps get scheduled for business hours — so your on-call plumber is only woken for genuine emergencies."
+    },
+    {
+      "q": "Will this work with our on-call technician roster?",
+      "a": "Yes. Sophiie integrates with your calendar and rostering system to know which plumber is on call, their location and their availability, then dispatches them with full job details the moment an emergency is confirmed."
+    },
+    {
+      "q": "Can Sophiie quote after-hours call-out fees upfront?",
+      "a": "Yes. Sophiie applies your after-hours pricing automatically during the triage call, gives customers a clear cost range before dispatch and logs the agreed rate against the job for invoicing."
+    },
+    {
+      "q": "Does this replace our existing receptionist or just cover after hours?",
+      "a": "Sophiie works 24/7 and complements your day team — daytime staff see full transcripts and emergency notes, while Sophiie handles all after-hours triage, dispatch and customer communication without pulling anyone out of bed."
+    }
+  ],
+  "otherTrades": []
+}

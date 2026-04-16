@@ -1,0 +1,197 @@
+{
+  "industry_slug": "pressure-washing",
+  "industry": "Pressure Washing",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'pressure-washing'",
+  "total_keywords": 33,
+  "subtopics": [
+    {
+      "subtopic": "ai-contact-hub",
+      "total_sv": 600,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "pressure washing software",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing leads",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing crm",
+          "sv": "100"
+        },
+        {
+          "keyword": "pressure washing system",
+          "sv": "50"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 550,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "pressure washing software",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing leads",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing crm",
+          "sv": "100"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 460,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "pressure washing software",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing crm",
+          "sv": "100"
+        },
+        {
+          "keyword": "pressure washing system",
+          "sv": "50"
+        },
+        {
+          "keyword": "pressure washing estimating",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 450,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "pressure washing software",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing leads",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing crm",
+          "sv": "100"
+        },
+        {
+          "keyword": "pressure washing estimates",
+          "sv": "50"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-billing",
+      "total_sv": 450,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "pressure washing software",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing crm",
+          "sv": "100"
+        },
+        {
+          "keyword": "pressure washing estimates",
+          "sv": "50"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-calendar-management",
+      "total_sv": 450,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "pressure washing software",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing crm",
+          "sv": "100"
+        },
+        {
+          "keyword": "pressure washing estimates",
+          "sv": "50"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 450,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "pressure washing software",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing crm",
+          "sv": "100"
+        },
+        {
+          "keyword": "pressure washing estimates",
+          "sv": "50"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-call-handling",
+      "total_sv": 400,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "pressure washing software",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing app",
+          "sv": "150"
+        },
+        {
+          "keyword": "pressure washing crm",
+          "sv": "100"
+        }
+      ]
+    }
+  ]
+}

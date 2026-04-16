@@ -1,0 +1,99 @@
+{
+  "industry_slug": "water-damage-restoration",
+  "industry": "Water Damage Restoration",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'water-damage-restoration'",
+  "total_keywords": 12,
+  "subtopics": [
+    {
+      "subtopic": "ai-custom-training",
+      "total_sv": 390,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "water damage restoration software",
+          "sv": "200"
+        },
+        {
+          "keyword": "water damage restoration marketing",
+          "sv": "150"
+        },
+        {
+          "keyword": "water damage restoration training",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 260,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "water damage restoration software",
+          "sv": "200"
+        },
+        {
+          "keyword": "water damage restoration tools",
+          "sv": "40"
+        },
+        {
+          "keyword": "water damage restoration dispatch",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 260,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "water damage restoration software",
+          "sv": "200"
+        },
+        {
+          "keyword": "water damage restoration tools",
+          "sv": "40"
+        },
+        {
+          "keyword": "water damage restoration dispatch",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-billing",
+      "total_sv": 200,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "water damage restoration software",
+          "sv": "200"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-crm",
+      "total_sv": 200,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "water damage restoration software",
+          "sv": "200"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 200,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "water damage restoration software",
+          "sv": "200"
+        }
+      ]
+    }
+  ]
+}

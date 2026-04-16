@@ -1,0 +1,356 @@
+{
+  "industry": "hvac",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/page-opportunities-final.csv",
+    "row_count": 0,
+    "rows": [],
+    "note": "New industry \u2014 no existing Sophie pages in master CSV yet"
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/hvac-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services for HVAC CONTRACTORS/COMPANIES. Aggressively excludes consumer estimates/quotes/repair pricing, templates, QuickBooks integration variants, competitor brands (workiz, housecall pro, fieldpulse etc.), BUILDING AUTOMATION/BMS (different industry \u2014 facility management), 'hvac app' (ambiguous), content/comparison queries, 'best'/'reviews' variants, and services (not SaaS).",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [
+        "Consumer Quotes & Estimates (hvac quote, hvac estimate, hvac free estimate, free hvac estimate, hvac repair quote/estimate, hvac replacement quote, hvac repair near me free estimate)",
+        "Invoice/Estimate Templates (hvac invoice template, hvac estimate template, hvac invoice \u2014 ambiguous)",
+        "QuickBooks Integration (hvac software compatible with quickbooks, hvac scheduling software quickbooks)",
+        "Building Automation / BMS (hvac building automation, hvac building automation systems, building management system hvac, hvac building management system, mechanical engineering automation hvac \u2014 facility management / different industry)",
+        "Content / Comparison (what is hvac software, hvac system design software comparison)"
+      ],
+      "excluded_clusters": [
+        "best hvac software / best hvac software for small business / best hvac app (best)",
+        "hvac app (ambiguous per precedent)",
+        "hvac software workiz (competitor brand)",
+        "hvac service software reviews (reviews)",
+        "hvac automation (ambiguous \u2014 building automation vs workflow)",
+        "hvac estimating services / hvac takeoff services (services, not SaaS)",
+        "hvac checklist app (user feedback: skip)",
+        "hvac design software (user feedback: skip)",
+        "hvac preventative maintenance software (user feedback: skip)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "hvac software",
+            "slug": "hvac-software",
+            "combined_sv": 2300,
+            "variants": [
+              {"keyword": "hvac software", "sv": 2300}
+            ]
+          },
+          {
+            "page_topic": "hvac business software",
+            "slug": "hvac-business-software",
+            "combined_sv": 2050,
+            "variants": [
+              {"keyword": "hvac business software", "sv": 700},
+              {"keyword": "software for hvac companies", "sv": 350},
+              {"keyword": "hvac software for small businesses", "sv": 350},
+              {"keyword": "hvac office software", "sv": 250},
+              {"keyword": "hvac service business software", "sv": 200},
+              {"keyword": "hvac computer software", "sv": 200}
+            ]
+          },
+          {
+            "page_topic": "hvac management software",
+            "slug": "hvac-management-software",
+            "combined_sv": 1150,
+            "variants": [
+              {"keyword": "hvac management software", "sv": 500},
+              {"keyword": "hvac service management software", "sv": 400},
+              {"keyword": "hvac business management software", "sv": 250}
+            ]
+          },
+          {
+            "page_topic": "hvac service software",
+            "slug": "hvac-service-software",
+            "combined_sv": 600,
+            "variants": [
+              {"keyword": "hvac service software", "sv": 600}
+            ]
+          },
+          {
+            "page_topic": "hvac contractor software",
+            "slug": "hvac-contractor-software",
+            "combined_sv": 250,
+            "variants": [
+              {"keyword": "hvac contractor software", "sv": 250}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Scheduling & Dispatch",
+        "sophie_services": ["scheduling-software", "ai-calendar-management", "ai-appointment-booking"],
+        "clusters": [
+          {
+            "page_topic": "hvac scheduling software",
+            "slug": "hvac-scheduling-software",
+            "combined_sv": 1550,
+            "variants": [
+              {"keyword": "hvac scheduling software", "sv": 900},
+              {"keyword": "hvac scheduling app", "sv": 250},
+              {"keyword": "scheduling software for hvac", "sv": 200},
+              {"keyword": "dispatch scheduling software hvac", "sv": 200}
+            ]
+          },
+          {
+            "page_topic": "hvac dispatch software",
+            "slug": "hvac-dispatch-software",
+            "combined_sv": 1400,
+            "variants": [
+              {"keyword": "hvac dispatch software", "sv": 500},
+              {"keyword": "hvac dispatching software", "sv": 250},
+              {"keyword": "hvac dispatch app", "sv": 250},
+              {"keyword": "hvac dispatch programs", "sv": 200},
+              {"keyword": "dispatch software for hvac", "sv": 200}
+            ]
+          },
+          {
+            "page_topic": "hvac booking software",
+            "slug": "hvac-booking-software",
+            "combined_sv": 250,
+            "variants": [
+              {"keyword": "hvac booking software", "sv": 250}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Field Service",
+        "sophie_services": ["field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "hvac field service software",
+            "slug": "hvac-field-service-software",
+            "combined_sv": 1450,
+            "variants": [
+              {"keyword": "hvac field service management software", "sv": 400},
+              {"keyword": "hvac field service software", "sv": 350},
+              {"keyword": "hvac field service app", "sv": 250},
+              {"keyword": "field service software hvac", "sv": 250},
+              {"keyword": "hvac field service management", "sv": 200}
+            ]
+          },
+          {
+            "page_topic": "commercial hvac field service software",
+            "slug": "commercial-hvac-field-service-software",
+            "combined_sv": 200,
+            "variants": [
+              {"keyword": "commercial hvac field service software", "sv": 200}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Invoicing & Billing",
+        "sophie_services": ["invoicing-software", "ai-billing", "invoice-quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "hvac invoice software",
+            "slug": "hvac-invoice-software",
+            "combined_sv": 1050,
+            "variants": [
+              {"keyword": "hvac invoice software", "sv": 600},
+              {"keyword": "hvac invoicing software", "sv": 450}
+            ]
+          },
+          {
+            "page_topic": "hvac billing software",
+            "slug": "hvac-billing-software",
+            "combined_sv": 750,
+            "variants": [
+              {"keyword": "hvac billing software", "sv": 300},
+              {"keyword": "billing software for hvac", "sv": 250},
+              {"keyword": "hvac billing app", "sv": 200}
+            ]
+          },
+          {
+            "page_topic": "hvac invoice app",
+            "slug": "hvac-invoice-app",
+            "combined_sv": 250,
+            "variants": [
+              {"keyword": "hvac invoice app", "sv": 250}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Estimating & Proposal",
+        "sophie_services": ["invoice-quoting-software", "quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "hvac estimating software",
+            "slug": "hvac-estimating-software",
+            "combined_sv": 950,
+            "variants": [
+              {"keyword": "hvac estimating software", "sv": 400},
+              {"keyword": "hvac estimating", "sv": 350},
+              {"keyword": "estimating software for hvac", "sv": 200}
+            ]
+          },
+          {
+            "page_topic": "hvac proposal software",
+            "slug": "hvac-proposal-software",
+            "combined_sv": 750,
+            "variants": [
+              {"keyword": "hvac proposal software", "sv": 300},
+              {"keyword": "hvac proposal app", "sv": 250},
+              {"keyword": "hvac sales proposal software", "sv": 200}
+            ]
+          },
+          {
+            "page_topic": "hvac load calculation software",
+            "slug": "hvac-load-calculation-software",
+            "combined_sv": 600,
+            "variants": [
+              {"keyword": "hvac load calculation software", "sv": 600}
+            ]
+          },
+          {
+            "page_topic": "hvac pricing software",
+            "slug": "hvac-pricing-software",
+            "combined_sv": 500,
+            "variants": [
+              {"keyword": "hvac pricing software", "sv": 250},
+              {"keyword": "hvac flat rate pricing software", "sv": 250}
+            ]
+          },
+          {
+            "page_topic": "hvac job costing software",
+            "slug": "hvac-job-costing-software",
+            "combined_sv": 200,
+            "variants": [
+              {"keyword": "hvac job costing software", "sv": 200}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "CRM",
+        "sophie_services": ["ai-crm", "ai-contact-hub"],
+        "clusters": [
+          {
+            "page_topic": "hvac crm",
+            "slug": "hvac-crm",
+            "combined_sv": 2100,
+            "variants": [
+              {"keyword": "crm for hvac", "sv": 450},
+              {"keyword": "hvac crm software", "sv": 400},
+              {"keyword": "hvac crm", "sv": 400},
+              {"keyword": "crm for hvac companies", "sv": 350},
+              {"keyword": "crm software for hvac", "sv": 300},
+              {"keyword": "hvac customer management software", "sv": 200}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Project & Work Order Management",
+        "sophie_services": ["job-management-software"],
+        "clusters": [
+          {
+            "page_topic": "hvac project management software",
+            "slug": "hvac-project-management-software",
+            "combined_sv": 500,
+            "variants": [
+              {"keyword": "hvac project management software", "sv": 500}
+            ]
+          },
+          {
+            "page_topic": "hvac work order software",
+            "slug": "hvac-work-order-software",
+            "combined_sv": 450,
+            "variants": [
+              {"keyword": "hvac work order software", "sv": 250},
+              {"keyword": "hvac work order app", "sv": 200}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Answering & Receptionist",
+        "sophie_services": ["ai-receptionist", "ai-call-handling"],
+        "clusters": [
+          {
+            "page_topic": "hvac answering service",
+            "slug": "hvac-answering-service",
+            "combined_sv": 2300,
+            "variants": [
+              {"keyword": "hvac answering service", "sv": 900},
+              {"keyword": "answering service for hvac company", "sv": 500},
+              {"keyword": "hvac after hours answering service", "sv": 350},
+              {"keyword": "hvac call answering service", "sv": 350},
+              {"keyword": "hvac phone answering service", "sv": 200}
+            ]
+          },
+          {
+            "page_topic": "hvac virtual receptionist",
+            "slug": "hvac-virtual-receptionist",
+            "combined_sv": 300,
+            "variants": [
+              {"keyword": "hvac virtual receptionist", "sv": 300}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "AI",
+        "sophie_services": ["ai-agents", "ai-custom-training"],
+        "clusters": [
+          {
+            "page_topic": "hvac ai agent",
+            "slug": "hvac-ai-agent",
+            "combined_sv": 700,
+            "variants": [
+              {"keyword": "hvac ai agent", "sv": 500},
+              {"keyword": "hvac ai", "sv": 200}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Inventory",
+        "sophie_services": ["field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "hvac inventory management software",
+            "slug": "hvac-inventory-management-software",
+            "combined_sv": 450,
+            "variants": [
+              {"keyword": "hvac inventory management software", "sv": 250},
+              {"keyword": "hvac inventory management", "sv": 200}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Accounting",
+        "sophie_services": ["invoicing-software", "ai-billing"],
+        "clusters": [
+          {
+            "page_topic": "hvac accounting software",
+            "slug": "hvac-accounting-software",
+            "combined_sv": 500,
+            "variants": [
+              {"keyword": "hvac accounting software", "sv": 300},
+              {"keyword": "hvac accounting software programs", "sv": 200}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 11,
+      "cluster_count": 26,
+      "total_combined_sv": 23600
+    }
+  }
+}

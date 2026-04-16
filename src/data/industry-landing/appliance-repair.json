@@ -1,0 +1,107 @@
+{
+  "slug": "appliance-repair",
+  "industryLabel": "Appliance Repair",
+  "pageTitle": "AI Office Manager for Appliance Repair Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for appliance repair businesses. Answer calls 24/7, schedule technicians, send quotes, and manage customer relationships in one place.",
+  "heroTitle": "AI Office Manager for Appliance Repair Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and billing for appliance repair technicians",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+  "introHeading": "Why appliance repair businesses run on Sophiie",
+  "introBody": "Appliance repair companies lose revenue every time a customer calls about a broken fridge or washer and reaches voicemail. Sophiie answers every call 24/7, qualifies whether it is a warranty job or private repair, checks parts availability, and books appointments directly into your technicians' schedules. From solo operators to multi-tech companies, she handles the phones, scheduling and paperwork while your team focuses on fixing appliances.",
+  "painPoints": [
+    {
+      "title": "Missed calls while on the tools",
+      "desc": "When your technicians are knee-deep in a dishwasher repair, the office phone rings out. Every missed call is a potential customer booking your competitor instead.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Warranty vs private confusion",
+      "desc": "Manufacturer warranty jobs require different paperwork and billing than direct customer repairs. Mixing them up creates invoicing nightmares and delayed payments.",
+      "icon": "file-question"
+    },
+    {
+      "title": "Parts lookup bottlenecks",
+      "desc": "Customers wait on hold while you check if that heating element or control board is in stock. Slow responses mean lost jobs to faster competitors.",
+      "icon": "package"
+    },
+    {
+      "title": "Evening admin overload",
+      "desc": "Job cards, warranty forms and invoices pile up after hours. Appliance repair technicians spend nights on paperwork instead of resting for tomorrow's calls.",
+      "icon": "document"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "24/7 emergency call capture",
+      "desc": "Broken fridges and ovens don't wait for business hours. Sophiie books urgent repairs at midnight and dispatches your on-call technician automatically.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Smart warranty triage",
+      "desc": "Sophiie identifies manufacturer warranty calls, captures serial numbers and model details, and routes them to your warranty portal while booking private jobs directly.",
+      "icon": "filter"
+    },
+    {
+      "title": "Live scheduling with parts check",
+      "desc": "Appointments are only booked when parts are confirmed in stock. Sophiie checks your inventory and aligns technician routes to minimise travel time.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Instant quotes and invoices",
+      "desc": "Repair estimates go out while the customer is still on the line. Invoices hit your accounting software the moment the job is marked complete.",
+      "icon": "receipt"
+    }
+  ],
+  "stats": [
+    {
+      "value": "35%",
+      "label": "fewer missed appointments with SMS reminders"
+    },
+    {
+      "value": "24/7",
+      "label": "call coverage for urgent fridge and oven failures"
+    },
+    {
+      "value": "<2 min",
+      "label": "average response to new repair enquiries"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with ServiceM8 and Xero?",
+      "a": "Yes. Two-way sync with ServiceM8, AroFlo, Tradify, Simpro and Xero keeps jobs, customer history, warranty paperwork and billing in step with your existing stack."
+    },
+    {
+      "q": "Can Sophiie distinguish warranty calls from private repair work?",
+      "a": "Absolutely. Sophiie follows your intake script to identify manufacturer warranty claims, capturing serial numbers and model details, and routes warranty paperwork separately from direct customer billing."
+    },
+    {
+      "q": "Can Sophiie check parts availability before booking?",
+      "a": "Sophiie can query your inventory system or flag parts-lookup tasks to your team, ensuring technicians are not dispatched for jobs waiting on back-ordered components."
+    },
+    {
+      "q": "What happens if a customer demands a human?",
+      "a": "Sophiie transfers urgent calls to your head technician or logs a priority callback request with full context, including appliance model and fault description, so nothing is lost in handover."
+    },
+    {
+      "q": "How fast can we be live?",
+      "a": "Most appliance repair businesses go live within 48 hours — we import your service rates, warranty forms, common parts database and technician schedules, then port your number or set up call forwarding."
+    },
+    {
+      "q": "Is my customer data safe?",
+      "a": "All call recordings, transcripts and customer records are encrypted at rest and in transit. Data residency can be pinned to AU."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing appliance repair jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, dispatching your technicians and closing the loop on every customer — book a free demo and see her handle a live appliance repair call.",
+  "featuredSubServices": [
+    "appliance-repair-answering-service",
+    "appliance-repair-booking-software",
+    "appliance-repair-crm",
+    "appliance-repair-dispatch-software",
+    "appliance-repair-invoicing-software",
+    "appliance-repair-scheduling-software",
+    "appliance-repair-business-software",
+    "ai-marketing-for-appliance-repair"
+  ]
+}

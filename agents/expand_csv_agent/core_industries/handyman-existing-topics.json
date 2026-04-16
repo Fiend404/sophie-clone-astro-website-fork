@@ -1,0 +1,242 @@
+{
+  "industry": "handyman",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/page-opportunities-final.csv",
+    "row_count": 0,
+    "rows": [],
+    "note": "New industry \u2014 no existing Sophie pages in master CSV yet"
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/handyman-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services for HANDYMAN BUSINESSES. Aggressively excludes consumer hire queries (hire a handyman, find handyman app, app to hire handyman), gig/worker apps (handyman jobs app, gig app, side job app, app like uber), templates, insurance quotes, app development agency queries, and 'best'/'free' variants. 'handyman app' (3.3K SV) dropped as overwhelmingly consumer/gig per precedent.",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [
+        "Consumer/Hire Queries (handyman quote, app to hire handyman, local handyman app, find handyman app, hire a handyman app)",
+        "Gig/Worker Apps (handyman jobs app, handyman gig app, handyman side job app, handyman app like uber)",
+        "Handyman Insurance (handyman insurance quote)",
+        "App Development Agency (handyman app development, handyman app development company, on-demand handyman app development)",
+        "Opinion/Content (ai impact construction workers handymen 2025/2026, property management handyman)"
+      ],
+      "excluded_clusters": [
+        "handyman app (overwhelmingly consumer/gig)",
+        "handyman invoice template / estimate template / quote template (template)",
+        "handyman invoice / estimate form / printable invoice (template/form)",
+        "handyman invoice example / sample (example)",
+        "best handyman software / best software for handyman business (best)",
+        "free handyman app / free app for self-employed handyman / handyman software free (free)",
+        "bookkeeping for handyman business (how-to content)",
+        "handyman pro app (branded)",
+        "handyman software quickbooks (integration)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "handyman software",
+            "slug": "handyman-software",
+            "combined_sv": 900,
+            "variants": [
+              {"keyword": "handyman software", "sv": 900}
+            ]
+          },
+          {
+            "page_topic": "handyman business software",
+            "slug": "handyman-business-software",
+            "combined_sv": 870,
+            "variants": [
+              {"keyword": "handyman business software", "sv": 450},
+              {"keyword": "software for handyman business", "sv": 200},
+              {"keyword": "handyman service business software", "sv": 150},
+              {"keyword": "software for handyman", "sv": 90},
+              {"keyword": "software for handyman company", "sv": 80},
+              {"keyword": "handyman company software", "sv": 70},
+              {"keyword": "handyman service software", "sv": 70}
+            ]
+          },
+          {
+            "page_topic": "handyman management software",
+            "slug": "handyman-management-software",
+            "combined_sv": 350,
+            "variants": [
+              {"keyword": "handyman business management software", "sv": 150},
+              {"keyword": "handyman management software", "sv": 100},
+              {"keyword": "handyman software solutions", "sv": 100}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Apps",
+        "sophie_services": ["field-management-software", "ai-custom-training"],
+        "clusters": [
+          {
+            "page_topic": "handyman business app",
+            "slug": "handyman-business-app",
+            "combined_sv": 150,
+            "variants": [
+              {"keyword": "handyman business app", "sv": 150}
+            ]
+          },
+          {
+            "page_topic": "handyman leads app",
+            "slug": "handyman-leads-app",
+            "combined_sv": 80,
+            "variants": [
+              {"keyword": "handyman leads app", "sv": 80}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Estimating",
+        "sophie_services": ["invoice-quoting-software", "quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "handyman estimating software",
+            "slug": "handyman-estimating-software",
+            "combined_sv": 710,
+            "variants": [
+              {"keyword": "estimating software for handyman", "sv": 200},
+              {"keyword": "handyman estimating software", "sv": 150},
+              {"keyword": "handyman estimate app", "sv": 100},
+              {"keyword": "handyman cost estimator software", "sv": 100},
+              {"keyword": "handyman estimate software", "sv": 80},
+              {"keyword": "handyman estimating app", "sv": 80}
+            ]
+          },
+          {
+            "page_topic": "handyman pricing software",
+            "slug": "handyman-pricing-software",
+            "combined_sv": 240,
+            "variants": [
+              {"keyword": "handyman pricing app", "sv": 150},
+              {"keyword": "handyman pricing software", "sv": 90}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Quoting",
+        "sophie_services": ["invoice-quoting-software", "quoting-software"],
+        "clusters": [
+          {
+            "page_topic": "handyman quoting software",
+            "slug": "handyman-quoting-software",
+            "combined_sv": 210,
+            "variants": [
+              {"keyword": "handyman quote app", "sv": 80},
+              {"keyword": "handyman quoting software", "sv": 70},
+              {"keyword": "handyman quote software", "sv": 60}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Invoicing",
+        "sophie_services": ["invoicing-software", "ai-billing"],
+        "clusters": [
+          {
+            "page_topic": "handyman invoicing software",
+            "slug": "handyman-invoicing-software",
+            "combined_sv": 600,
+            "variants": [
+              {"keyword": "handyman invoicing software", "sv": 200},
+              {"keyword": "handyman invoicing app", "sv": 150},
+              {"keyword": "handyman invoice app", "sv": 150},
+              {"keyword": "handyman invoice software", "sv": 100}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Scheduling & Booking",
+        "sophie_services": ["scheduling-software", "ai-calendar-management"],
+        "clusters": [
+          {
+            "page_topic": "handyman scheduling software",
+            "slug": "handyman-scheduling-software",
+            "combined_sv": 400,
+            "variants": [
+              {"keyword": "handyman scheduling software", "sv": 150},
+              {"keyword": "handyman scheduling app", "sv": 150},
+              {"keyword": "scheduling software for handyman", "sv": 100}
+            ]
+          },
+          {
+            "page_topic": "handyman booking software",
+            "slug": "handyman-booking-software",
+            "combined_sv": 150,
+            "variants": [
+              {"keyword": "handyman booking software", "sv": 90},
+              {"keyword": "handyman booking app", "sv": 60}
+            ]
+          },
+          {
+            "page_topic": "handyman dispatch software",
+            "slug": "handyman-dispatch-software",
+            "combined_sv": 60,
+            "variants": [
+              {"keyword": "handyman dispatch software", "sv": 60}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "CRM",
+        "sophie_services": ["ai-crm", "ai-contact-hub"],
+        "clusters": [
+          {
+            "page_topic": "handyman crm",
+            "slug": "handyman-crm",
+            "combined_sv": 480,
+            "variants": [
+              {"keyword": "crm for handyman", "sv": 200},
+              {"keyword": "handyman crm software", "sv": 100},
+              {"keyword": "crm for handyman business", "sv": 100},
+              {"keyword": "handyman crm", "sv": 80}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Accounting",
+        "sophie_services": ["invoicing-software", "ai-billing"],
+        "clusters": [
+          {
+            "page_topic": "handyman accounting software",
+            "slug": "handyman-accounting-software",
+            "combined_sv": 80,
+            "variants": [
+              {"keyword": "handyman accounting software", "sv": 80}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "AI",
+        "sophie_services": ["ai-agents", "ai-custom-training"],
+        "clusters": [
+          {
+            "page_topic": "ai handyman",
+            "slug": "ai-handyman",
+            "combined_sv": 80,
+            "variants": [
+              {"keyword": "ai handyman", "sv": 80}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 10,
+      "cluster_count": 15,
+      "total_combined_sv": 5360
+    }
+  }
+}

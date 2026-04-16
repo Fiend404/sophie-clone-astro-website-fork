@@ -1,0 +1,67 @@
+{
+  "industry": "tradies",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 8,
+    "rows": [
+      {"sweep": "new-pages", "service": "business-software", "industry": "tradies", "winner_keyword": "invoicing software for tradies", "winner_volume": 150, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 7, "total_volume": 350, "reason": "Invoicing software for tradies", "all_keywords": [{"keyword": "invoicing software for tradies", "sv": "150", "source": "ahrefs"}, {"keyword": "tradie software", "sv": "80", "source": "ahrefs"}, {"keyword": "tradie app", "sv": "40", "source": "ahrefs"}, {"keyword": "tradies software", "sv": "30", "source": "ahrefs"}, {"keyword": "software for tradies", "sv": "20", "source": "ahrefs"}, {"keyword": "tradie jobs", "sv": "20", "source": "ahrefs"}, {"keyword": "tradie accounting", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "tradies", "winner_keyword": "invoicing software for tradies", "winner_volume": 150, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 50, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 310, "reason": "Invoicing software for tradies", "all_keywords": [{"keyword": "invoicing software for tradies", "sv": "150", "source": "ahrefs"}, {"keyword": "tradie software", "sv": "80", "source": "ahrefs"}, {"keyword": "tradies app", "sv": "50", "source": "ahrefs"}, {"keyword": "tradie jobs", "sv": "20", "source": "ahrefs"}, {"keyword": "tradie quotes", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "tradies", "winner_keyword": "tradie software", "winner_volume": 80, "winner_cpc": null, "winner_difficulty": 1, "winner_traffic_potential": 60, "winner_source": "ahrefs", "nonzero_count": 7, "total_volume": 210, "reason": "Industry software query for tradies", "all_keywords": [{"keyword": "tradie software", "sv": "80", "source": "ahrefs"}, {"keyword": "tradies app", "sv": "50", "source": "ahrefs"}, {"keyword": "tradie invoice app", "sv": "20", "source": "ahrefs"}, {"keyword": "software for tradies", "sv": "20", "source": "ahrefs"}, {"keyword": "tradie jobs", "sv": "20", "source": "ahrefs"}, {"keyword": "tradie accounting", "sv": "10", "source": "ahrefs"}, {"keyword": "tradie quotes", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "job-management-software", "industry": "tradies", "winner_keyword": "tradies app", "winner_volume": 50, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 140, "reason": "Tradie app software product category", "all_keywords": [{"keyword": "tradies app", "sv": "50", "source": "ahrefs"}, {"keyword": "tradie app", "sv": "40", "source": "ahrefs"}, {"keyword": "tradies software", "sv": "30", "source": "ahrefs"}, {"keyword": "software for tradies", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "tradies", "winner_keyword": "tradie software", "winner_volume": 80, "winner_cpc": null, "winner_difficulty": 1, "winner_traffic_potential": 60, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 130, "reason": "Industry software query for tradies", "all_keywords": [{"keyword": "tradie software", "sv": "80", "source": "ahrefs"}, {"keyword": "tradies app", "sv": "50", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "tradies", "winner_keyword": "tradie software", "winner_volume": 80, "winner_cpc": null, "winner_difficulty": 1, "winner_traffic_potential": 60, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 130, "reason": "Industry software query for tradies", "all_keywords": [{"keyword": "tradie software", "sv": "80", "source": "ahrefs"}, {"keyword": "tradies app", "sv": "50", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "tradies", "winner_keyword": "tradie app", "winner_volume": 40, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 6, "total_volume": 120, "reason": "App product for trade businesses", "all_keywords": [{"keyword": "tradie app", "sv": "40", "source": "ahrefs"}, {"keyword": "tradies software", "sv": "30", "source": "ahrefs"}, {"keyword": "software for tradies", "sv": "20", "source": "ahrefs"}, {"keyword": "tradie accounting", "sv": "10", "source": "ahrefs"}, {"keyword": "tradie quotes", "sv": "10", "source": "ahrefs"}, {"keyword": "tradie bookkeeping", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "tradies", "winner_keyword": "tradies app", "winner_volume": 50, "winner_cpc": 3.0, "winner_difficulty": 0, "winner_traffic_potential": 20, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 80, "reason": "Tradie app software product category", "all_keywords": [{"keyword": "tradies app", "sv": "50", "source": "ahrefs"}, {"keyword": "software for tradies", "sv": "20", "source": "ahrefs"}, {"keyword": "tradie accounting", "sv": "10", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/tradies-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "tradie accounting (10 SV)",
+        "tradie quotes (10 SV)",
+        "tradie bookkeeping (10 SV)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-agents", "scheduling-software", "job-management-software", "invoice-quoting-software", "invoicing-software"],
+        "clusters": [
+          {"page_topic": "tradie software", "slug": "tradie-software", "combined_sv": 130, "variants": [{"keyword": "tradie software", "sv": 80}, {"keyword": "tradies software", "sv": 30}, {"keyword": "software for tradies", "sv": 20}]}
+        ]
+      },
+      {
+        "subtopic": "App",
+        "sophie_services": ["job-management-software", "field-management-software", "ai-agents", "scheduling-software", "invoice-quoting-software", "invoicing-software"],
+        "clusters": [
+          {"page_topic": "tradies app", "slug": "tradies-app", "combined_sv": 90, "variants": [{"keyword": "tradies app", "sv": 50}, {"keyword": "tradie app", "sv": 40}]}
+        ]
+      },
+      {
+        "subtopic": "Invoicing",
+        "sophie_services": ["invoicing-software", "invoice-quoting-software", "business-software", "quoting-software"],
+        "clusters": [
+          {"page_topic": "invoicing software for tradies", "slug": "invoicing-software-for-tradies", "combined_sv": 170, "variants": [{"keyword": "invoicing software for tradies", "sv": 150}, {"keyword": "tradie invoice app", "sv": 20}]}
+        ]
+      },
+      {
+        "subtopic": "Jobs",
+        "sophie_services": ["job-management-software", "business-software", "quoting-software", "invoice-quoting-software"],
+        "clusters": [
+          {"page_topic": "tradie jobs", "slug": "tradie-jobs", "combined_sv": 20, "variants": [{"keyword": "tradie jobs", "sv": 20}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 4,
+      "cluster_count": 4,
+      "total_combined_sv": 410
+    }
+  }
+}

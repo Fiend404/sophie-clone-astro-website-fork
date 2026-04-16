@@ -1,0 +1,119 @@
+{
+  "industry": "electricians",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 12,
+    "rows": [
+      {"sweep": "existing", "service": "ai-chatbot", "industry": "electricians", "winner_keyword": "electrician dispatch software", "winner_volume": 300, "winner_cpc": 290.0, "winner_difficulty": 7, "winner_traffic_potential": 150, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 710, "reason": "Dispatch software for electricians", "all_keywords": [{"keyword": "electrician dispatch software", "sv": "300", "source": "ahrefs"}, {"keyword": "electrician invoice app", "sv": "200", "source": "ahrefs"}, {"keyword": "software for electricians", "sv": "200", "source": "ahrefs"}, {"keyword": "electrician automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-calendar-management", "industry": "electricians", "winner_keyword": "electrician scheduling software", "winner_volume": 250, "winner_cpc": 12.0, "winner_difficulty": 7, "winner_traffic_potential": 3200, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 400, "reason": "Product plus industry with software anchor", "all_keywords": [{"keyword": "electrician scheduling software", "sv": "250", "source": "ahrefs"}, {"keyword": "scheduling software for electricians", "sv": "150", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "job-management-software", "industry": "electricians", "winner_keyword": "management software for electricians", "winner_volume": 200, "winner_cpc": 17.0, "winner_difficulty": 15, "winner_traffic_potential": 3300, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 380, "reason": "Management software for electrician industry", "all_keywords": [{"keyword": "management software for electricians", "sv": "200", "source": "ahrefs"}, {"keyword": "scheduling software for electricians", "sv": "150", "source": "ahrefs"}, {"keyword": "quoting software for electricians", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-email-responder", "industry": "electricians", "winner_keyword": "software for electricians", "winner_volume": 200, "winner_cpc": 13.0, "winner_difficulty": 7, "winner_traffic_potential": 3500, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 370, "reason": "Generic software plus industry target", "all_keywords": [{"keyword": "software for electricians", "sv": "200", "source": "ahrefs"}, {"keyword": "scheduling software for electricians", "sv": "150", "source": "ahrefs"}, {"keyword": "electrician email", "sv": "10", "source": "ahrefs"}, {"keyword": "electrician automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "electricians", "winner_keyword": "software for electricians", "winner_volume": 200, "winner_cpc": 13.0, "winner_difficulty": 7, "winner_traffic_potential": 3500, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 360, "reason": "Product plus industry targeting software", "all_keywords": [{"keyword": "software for electricians", "sv": "200", "source": "ahrefs"}, {"keyword": "scheduling software for electricians", "sv": "150", "source": "ahrefs"}, {"keyword": "tool for electricians", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "electricians", "winner_keyword": "software for electricians", "winner_volume": 200, "winner_cpc": 13.0, "winner_difficulty": 7, "winner_traffic_potential": 3500, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 230, "reason": "Product plus industry targeting software", "all_keywords": [{"keyword": "software for electricians", "sv": "200", "source": "ahrefs"}, {"keyword": "quoting software for electricians", "sv": "30", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "electricians", "winner_keyword": "software for electricians", "winner_volume": 200, "winner_cpc": 13.0, "winner_difficulty": 7, "winner_traffic_potential": 3500, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 220, "reason": "Software product for electrician industry", "all_keywords": [{"keyword": "software for electricians", "sv": "200", "source": "ahrefs"}, {"keyword": "invoicing app for electricians", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-custom-training", "industry": "electricians", "winner_keyword": "software for electricians", "winner_volume": 200, "winner_cpc": 13.0, "winner_difficulty": 7, "winner_traffic_potential": 3500, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 210, "reason": "Generic software plus industry target", "all_keywords": [{"keyword": "software for electricians", "sv": "200", "source": "ahrefs"}, {"keyword": "electrician call answering", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "electricians", "winner_keyword": "software for electricians", "winner_volume": 200, "winner_cpc": 13.0, "winner_difficulty": 7, "winner_traffic_potential": 3500, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 210, "reason": "Software product for electrician industry", "all_keywords": [{"keyword": "software for electricians", "sv": "200", "source": "ahrefs"}, {"keyword": "quotes for electricians", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "electricians", "winner_keyword": "software for electricians", "winner_volume": 200, "winner_cpc": 13.0, "winner_difficulty": 7, "winner_traffic_potential": 3500, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 200, "reason": "Generic software plus industry target", "all_keywords": [{"keyword": "software for electricians", "sv": "200", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "electricians", "winner_keyword": "software for electricians", "winner_volume": 200, "winner_cpc": 13.0, "winner_difficulty": 7, "winner_traffic_potential": 3500, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 200, "reason": "Software product for electrician industry", "all_keywords": [{"keyword": "software for electricians", "sv": "200", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "electricians", "winner_keyword": "scheduling software for electricians", "winner_volume": 150, "winner_cpc": 14.0, "winner_difficulty": 12, "winner_traffic_potential": 200, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 150, "reason": "Scheduling software for electricians", "all_keywords": [{"keyword": "scheduling software for electricians", "sv": "150", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/electricians-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "electrician automation (10 SV \u2014 below threshold)",
+        "electrician email (10 SV \u2014 below threshold)",
+        "tool for electricians (10 SV \u2014 below threshold + physical tool)",
+        "electrician call answering (10 SV \u2014 below threshold)",
+        "quotes for electricians (10 SV \u2014 below threshold)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Scheduling & Dispatch",
+        "sophie_services": ["ai-calendar-management", "ai-chatbot", "scheduling-software", "ai-agents", "ai-email-responder", "job-management-software"],
+        "clusters": [
+          {
+            "page_topic": "electrician scheduling software",
+            "slug": "electrician-scheduling-software",
+            "combined_sv": 400,
+            "variants": [
+              {"keyword": "electrician scheduling software", "sv": 250},
+              {"keyword": "scheduling software for electricians", "sv": 150}
+            ]
+          },
+          {
+            "page_topic": "electrician dispatch software",
+            "slug": "electrician-dispatch-software",
+            "combined_sv": 300,
+            "variants": [
+              {"keyword": "electrician dispatch software", "sv": 300}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software"],
+        "clusters": [
+          {
+            "page_topic": "software for electricians",
+            "slug": "software-for-electricians",
+            "combined_sv": 200,
+            "variants": [
+              {"keyword": "software for electricians", "sv": 200}
+            ]
+          },
+          {
+            "page_topic": "management software for electricians",
+            "slug": "management-software-for-electricians",
+            "combined_sv": 200,
+            "variants": [
+              {"keyword": "management software for electricians", "sv": 200}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Invoicing",
+        "sophie_services": ["invoicing-software", "ai-billing", "ai-chatbot"],
+        "clusters": [
+          {
+            "page_topic": "electrician invoice app",
+            "slug": "electrician-invoice-app",
+            "combined_sv": 220,
+            "variants": [
+              {"keyword": "electrician invoice app", "sv": 200},
+              {"keyword": "invoicing app for electricians", "sv": 20}
+            ]
+          }
+        ]
+      },
+      {
+        "subtopic": "Quoting",
+        "sophie_services": ["quoting-software", "invoice-quoting-software", "job-management-software"],
+        "clusters": [
+          {
+            "page_topic": "quoting software for electricians",
+            "slug": "quoting-software-for-electricians",
+            "combined_sv": 30,
+            "variants": [
+              {"keyword": "quoting software for electricians", "sv": 30}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 4,
+      "cluster_count": 6,
+      "total_combined_sv": 1350
+    }
+  }
+}

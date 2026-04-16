@@ -1,0 +1,280 @@
+{
+  "industry_slug": "window-cleaners",
+  "industry": "Window Cleaners",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'window-cleaners'",
+  "total_keywords": 45,
+  "subtopics": [
+    {
+      "subtopic": "invoice-quoting-software",
+      "total_sv": 200,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        },
+        {
+          "keyword": "window cleaner app",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaners tools",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaner platform",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 180,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        },
+        {
+          "keyword": "window cleaner app",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaner platform",
+          "sv": "20"
+        },
+        {
+          "keyword": "window cleaner quotes",
+          "sv": "10"
+        },
+        {
+          "keyword": "scheduling software for window cleaners",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 160,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        },
+        {
+          "keyword": "window cleaner app",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaners software",
+          "sv": "10"
+        },
+        {
+          "keyword": "scheduling software for window cleaners",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-chatbot",
+      "total_sv": 160,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        },
+        {
+          "keyword": "window cleaner app",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaners software",
+          "sv": "10"
+        },
+        {
+          "keyword": "scheduling software for window cleaners",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 160,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        },
+        {
+          "keyword": "window cleaner app",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaners software",
+          "sv": "10"
+        },
+        {
+          "keyword": "window cleaners tool",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 160,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        },
+        {
+          "keyword": "window cleaner app",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaner management",
+          "sv": "10"
+        },
+        {
+          "keyword": "scheduling software for window cleaners",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-billing",
+      "total_sv": 150,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        },
+        {
+          "keyword": "window cleaner app",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaners software",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-contact-hub",
+      "total_sv": 140,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        },
+        {
+          "keyword": "window cleaner platform",
+          "sv": "20"
+        },
+        {
+          "keyword": "window cleaners software",
+          "sv": "10"
+        },
+        {
+          "keyword": "scheduling software for window cleaners",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "quoting-software",
+      "total_sv": 120,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        },
+        {
+          "keyword": "window cleaner quotes",
+          "sv": "10"
+        },
+        {
+          "keyword": "window cleaner management",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-crm",
+      "total_sv": 110,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        },
+        {
+          "keyword": "window cleaner quotes",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-call-handling",
+      "total_sv": 100,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "window cleaner software",
+          "sv": "100"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-email-responder",
+      "total_sv": 100,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "window cleaner app",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaners tools",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaners software",
+          "sv": "10"
+        },
+        {
+          "keyword": "window cleaner quotes",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 60,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "window cleaner app",
+          "sv": "40"
+        },
+        {
+          "keyword": "window cleaners software",
+          "sv": "10"
+        },
+        {
+          "keyword": "window cleaner quotes",
+          "sv": "10"
+        }
+      ]
+    }
+  ]
+}

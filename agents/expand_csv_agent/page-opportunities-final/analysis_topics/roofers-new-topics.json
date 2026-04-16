@@ -1,0 +1,456 @@
+{
+  "industry_slug": "roofers",
+  "industry": "Roofers",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'roofers'",
+  "total_keywords": 82,
+  "subtopics": [
+    {
+      "subtopic": "ai-email-responder",
+      "total_sv": 900,
+      "keyword_count": 9,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "tools for roofers",
+          "sv": "150"
+        },
+        {
+          "keyword": "roofer quotes",
+          "sv": "100"
+        },
+        {
+          "keyword": "software for roofers",
+          "sv": "100"
+        },
+        {
+          "keyword": "roofers service",
+          "sv": "80"
+        },
+        {
+          "keyword": "roofers tool",
+          "sv": "40"
+        },
+        {
+          "keyword": "roofers app",
+          "sv": "20"
+        },
+        {
+          "keyword": "roofers platform",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-chatbot",
+      "total_sv": 810,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofer app",
+          "sv": "150"
+        },
+        {
+          "keyword": "roofer leads",
+          "sv": "150"
+        },
+        {
+          "keyword": "roofer quotes",
+          "sv": "100"
+        },
+        {
+          "keyword": "chatbot for roofers",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-crm",
+      "total_sv": 810,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofer leads",
+          "sv": "150"
+        },
+        {
+          "keyword": "roofer app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for roofers",
+          "sv": "100"
+        },
+        {
+          "keyword": "project management for roofers",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 760,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofer app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for roofers",
+          "sv": "100"
+        },
+        {
+          "keyword": "roofers answering service",
+          "sv": "100"
+        },
+        {
+          "keyword": "roofers call answering",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-contact-hub",
+      "total_sv": 710,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofer app",
+          "sv": "150"
+        },
+        {
+          "keyword": "roofer leads",
+          "sv": "150"
+        },
+        {
+          "keyword": "roofers platform",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-custom-training",
+      "total_sv": 580,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofer app",
+          "sv": "150"
+        },
+        {
+          "keyword": "roofers app",
+          "sv": "20"
+        },
+        {
+          "keyword": "project management for roofers",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 570,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "software for roofers",
+          "sv": "100"
+        },
+        {
+          "keyword": "roofers leads",
+          "sv": "60"
+        },
+        {
+          "keyword": "call answering for roofers",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-call-handling",
+      "total_sv": 530,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers answering service",
+          "sv": "100"
+        },
+        {
+          "keyword": "roofers app",
+          "sv": "20"
+        },
+        {
+          "keyword": "call answering for roofers",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 530,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "roofer software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "software for roofers",
+          "sv": "100"
+        },
+        {
+          "keyword": "roofers app",
+          "sv": "20"
+        },
+        {
+          "keyword": "project management for roofers",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 500,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "software for roofers",
+          "sv": "100"
+        }
+      ]
+    },
+    {
+      "subtopic": "quoting-software",
+      "total_sv": 500,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "roofer software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofer app",
+          "sv": "150"
+        },
+        {
+          "keyword": "roofer quotes",
+          "sv": "100"
+        },
+        {
+          "keyword": "roofers tool",
+          "sv": "40"
+        },
+        {
+          "keyword": "roofers platform",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoice-quoting-software",
+      "total_sv": 480,
+      "keyword_count": 6,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers tool",
+          "sv": "40"
+        },
+        {
+          "keyword": "roofers app",
+          "sv": "20"
+        },
+        {
+          "keyword": "project management for roofers",
+          "sv": "10"
+        },
+        {
+          "keyword": "roofers quotes",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-billing",
+      "total_sv": 450,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofers financing",
+          "sv": "40"
+        },
+        {
+          "keyword": "project management for roofers",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 450,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "roofer software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofer app",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for roofers",
+          "sv": "100"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-calendar-management",
+      "total_sv": 400,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "roofer crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofer software",
+          "sv": "200"
+        }
+      ]
+    },
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 390,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "roofer software",
+          "sv": "200"
+        },
+        {
+          "keyword": "roofer app",
+          "sv": "150"
+        },
+        {
+          "keyword": "roofers tool",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 330,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "roofer software",
+          "sv": "200"
+        },
+        {
+          "keyword": "software for roofers",
+          "sv": "100"
+        },
+        {
+          "keyword": "roofers app",
+          "sv": "20"
+        },
+        {
+          "keyword": "project management for roofers",
+          "sv": "10"
+        }
+      ]
+    }
+  ]
+}

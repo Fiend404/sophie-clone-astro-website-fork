@@ -1,0 +1,55 @@
+{
+  "industry": "outdoor-lighting",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 11,
+    "rows": [
+      {"sweep": "existing", "service": "ai-email-responder", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 50, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}, {"keyword": "outdoor lighting quotes", "sv": "20", "source": "ahrefs"}, {"keyword": "outdoor lighting automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 50, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}, {"keyword": "outdoor lighting quotes", "sv": "20", "source": "ahrefs"}, {"keyword": "outdoor lighting scheduler", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 40, "reason": "Valid app product for industry", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}, {"keyword": "outdoor lighting quotes", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 40, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}, {"keyword": "outdoor lighting quotes", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 40, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}, {"keyword": "outdoor lighting quotes", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 30, "reason": "Valid app product for industry", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}, {"keyword": "outdoor lighting automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-chatbot", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 30, "reason": "Product plus industry keyword match", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}, {"keyword": "outdoor lighting automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 30, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}, {"keyword": "outdoor lighting automation", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-call-handling", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 20, "reason": "Product plus industry keyword match", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 20, "reason": "Valid app product for industry", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "outdoor-lighting", "winner_keyword": "outdoor lighting app", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": 0, "winner_traffic_potential": 0, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 20, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "outdoor lighting app", "sv": "20", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/outdoor-lighting-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services; thin dataset \u2014 only 2 unique keywords at SV \u2265 20",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "outdoor lighting automation (10 SV \u2014 below threshold)",
+        "outdoor lighting scheduler (10 SV \u2014 below threshold)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "App",
+        "sophie_services": ["business-software", "field-management-software", "ai-agents", "ai-chatbot", "ai-call-handling", "ai-receptionist", "ai-email-responder", "invoicing-software", "invoice-quoting-software", "quoting-software", "scheduling-software"],
+        "clusters": [
+          {"page_topic": "outdoor lighting app", "slug": "outdoor-lighting-app", "combined_sv": 20, "variants": [{"keyword": "outdoor lighting app", "sv": 20}]}
+        ]
+      },
+      {
+        "subtopic": "Quotes",
+        "sophie_services": ["quoting-software", "invoice-quoting-software", "invoicing-software"],
+        "clusters": [
+          {"page_topic": "outdoor lighting quotes", "slug": "outdoor-lighting-quotes", "combined_sv": 20, "variants": [{"keyword": "outdoor lighting quotes", "sv": 20}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 2,
+      "cluster_count": 2,
+      "total_combined_sv": 40
+    }
+  }
+}

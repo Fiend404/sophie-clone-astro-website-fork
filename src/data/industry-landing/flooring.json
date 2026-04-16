@@ -1,0 +1,107 @@
+{
+  "slug": "flooring",
+  "industryLabel": "Flooring",
+  "pageTitle": "AI Office Manager for Flooring Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for flooring businesses — answer calls 24/7, schedule installations, send quotes, and sync every customer interaction to your CRM.",
+  "heroTitle": "AI Office Manager for Flooring Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, estimating and invoicing for flooring contractors",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+  "introHeading": "Why flooring businesses run on Sophiie",
+  "introBody": "Flooring contractors lose jobs when calls go unanswered during installations. Sophiie answers every enquiry 24/7, qualifies carpet versus timber versus tile jobs, and books measure-ups directly into your calendar while your crews are on site measuring or laying floors. From independent installers to multi-crew flooring operations, she keeps the phones, scheduling and paperwork moving while your team focuses on perfect installations.",
+  "painPoints": [
+    {
+      "title": "Missed calls during installations",
+      "desc": "Flooring crews can't answer the phone when they're knee-deep in a carpet stretch or tile cut. Every missed call is a homeowner ringing the next installer on Google, costing you thousands in lost timber and carpet revenue.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Residential vs commercial mix-ups",
+      "desc": "A carpet repair enquiry eats up the same phone time as a full commercial vinyl fit-out, but the revenue potential is worlds apart. Without proper triage, you waste hours quoting small jobs while big contracts slip away.",
+      "icon": "git-compare"
+    },
+    {
+      "title": "Measure-up scheduling chaos",
+      "desc": "Flooring jobs always need two site visits: measure and install. Coordinating these appointments across multiple crews, supplier delivery dates and customer availability turns into a weekly scheduling nightmare that eats your evenings.",
+      "icon": "calendar-clock"
+    },
+    {
+      "title": "Slow estimate turnaround",
+      "desc": "Accurate flooring estimates require complex material calculations, waste factors, and current supplier pricing lookups. When detailed quotes take days to reach customers, impatient homeowners have already signed with faster competing installers.",
+      "icon": "calculator"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Never miss a flooring lead",
+      "desc": "Sophiie answers every call whether you're underlaying carpet or cutting tiles, qualifying the job type and material before the customer hangs up.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Automated measure and install bookings",
+      "desc": "Sophiie checks crew availability and books both site measure-ups and installation dates directly into your calendar with complete customer details attached.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Instant flooring estimates",
+      "desc": "Sophiie calculates material quantities, applies standard waste factors, and sends professional flooring quotes while your prospect is still on the phone.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Complete job history",
+      "desc": "Every call, SMS and email threaded to the flooring job — carpet grade, subfloor condition, and customer preferences all tracked in one central place.",
+      "icon": "archive"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "fewer missed leads with AI call answering"
+    },
+    {
+      "value": "24/7",
+      "label": "coverage during installations and after hours"
+    },
+    {
+      "value": "<5 min",
+      "label": "average time to send flooring estimate"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with flooring software like Measure Square or RFMS?",
+      "a": "Yes. Sophiie integrates with Measure Square, RFMS, Floorplanner and other flooring tools, plus syncs with Xero, QuickBooks and MYOB to keep your quotes, jobs and invoices aligned."
+    },
+    {
+      "q": "Can Sophiie handle different types of flooring enquiries?",
+      "a": "Sophiie is trained on your flooring catalogue — carpet, timber, laminate, vinyl, tile and epoxy. She qualifies enquiries by material type, room dimensions, and commercial versus residential scope."
+    },
+    {
+      "q": "How does measure-up scheduling work?",
+      "a": "Sophiie books site measure appointments based on crew availability, captures room dimensions and subfloor conditions via the call, and automatically schedules the follow-up installation once materials are confirmed."
+    },
+    {
+      "q": "What happens with commercial flooring projects?",
+      "a": "For commercial enquiries, Sophiie captures square metreage, downtime constraints, safety requirements and project timelines, then flags these for priority estimator callback or on-site assessment."
+    },
+    {
+      "q": "Can Sophiie calculate materials and waste factors?",
+      "a": "Sophiie applies your waste factors and material prices to calculate instant estimates. For complex commercial takeoffs, she books the measure-up and prepares preliminary calculations based on provided dimensions."
+    },
+    {
+      "q": "How fast can our flooring business be live?",
+      "a": "Most flooring businesses are live within 48 hours — we import your flooring ranges, pricing tables, and crew calendars, then port your number or set up call forwarding."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing flooring jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your calls, booking your measure-ups and sending your flooring quotes — book a free demo and see her handle a live flooring enquiry.",
+  "featuredSubServices": [
+    "ai-flooring",
+    "flooring-business-software",
+    "flooring-crm",
+    "flooring-estimating-software",
+    "flooring-scheduling-software",
+    "flooring-lead-management",
+    "flooring-contractor-software",
+    "flooring-measure-software"
+  ]
+}

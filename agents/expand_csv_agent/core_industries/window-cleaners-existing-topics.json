@@ -1,0 +1,68 @@
+{
+  "industry": "window-cleaners",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 13,
+    "rows": [
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 200, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}, {"keyword": "window cleaner app", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaners tools", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaner platform", "sv": "20", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 180, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}, {"keyword": "window cleaner app", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaner platform", "sv": "20", "source": "ahrefs"}, {"keyword": "window cleaner quotes", "sv": "10", "source": "ahrefs"}, {"keyword": "scheduling software for window cleaners", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 160, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}, {"keyword": "window cleaner app", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaners software", "sv": "10", "source": "ahrefs"}, {"keyword": "scheduling software for window cleaners", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-chatbot", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 160, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}, {"keyword": "window cleaner app", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaners software", "sv": "10", "source": "ahrefs"}, {"keyword": "scheduling software for window cleaners", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 160, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}, {"keyword": "window cleaner app", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaners software", "sv": "10", "source": "ahrefs"}, {"keyword": "window cleaners tool", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 160, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}, {"keyword": "window cleaner app", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaner management", "sv": "10", "source": "ahrefs"}, {"keyword": "scheduling software for window cleaners", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-billing", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 150, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}, {"keyword": "window cleaner app", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaners software", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-contact-hub", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 140, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}, {"keyword": "window cleaner platform", "sv": "20", "source": "ahrefs"}, {"keyword": "window cleaners software", "sv": "10", "source": "ahrefs"}, {"keyword": "scheduling software for window cleaners", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 120, "reason": "Software product category for industry.", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}, {"keyword": "window cleaner quotes", "sv": "10", "source": "ahrefs"}, {"keyword": "window cleaner management", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-crm", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 110, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}, {"keyword": "window cleaner quotes", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-call-handling", "industry": "window-cleaners", "winner_keyword": "window cleaner software", "winner_volume": 100, "winner_cpc": 2.0, "winner_difficulty": 81, "winner_traffic_potential": 14000, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 100, "reason": "Software product matches industry target", "all_keywords": [{"keyword": "window cleaner software", "sv": "100", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-email-responder", "industry": "window-cleaners", "winner_keyword": "window cleaner app", "winner_volume": 40, "winner_cpc": 1.2, "winner_difficulty": 0, "winner_traffic_potential": 40, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 100, "reason": "App product plus industry vertical", "all_keywords": [{"keyword": "window cleaner app", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaners tools", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaners software", "sv": "10", "source": "ahrefs"}, {"keyword": "window cleaner quotes", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "window-cleaners", "winner_keyword": "window cleaner app", "winner_volume": 40, "winner_cpc": 1.2, "winner_difficulty": 0, "winner_traffic_potential": 40, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 60, "reason": "App product plus industry vertical", "all_keywords": [{"keyword": "window cleaner app", "sv": "40", "source": "ahrefs"}, {"keyword": "window cleaners software", "sv": "10", "source": "ahrefs"}, {"keyword": "window cleaner quotes", "sv": "10", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/window-cleaners-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": [
+        "window cleaner quotes (10 SV)",
+        "window cleaner management (10 SV)",
+        "scheduling software for window cleaners (10 SV)",
+        "window cleaners software (10 SV)",
+        "window cleaners tool (10 SV)"
+      ]
+    },
+    "subtopics": [
+      {
+        "subtopic": "Software",
+        "sophie_services": ["business-software", "field-management-software", "ai-chatbot", "ai-agents", "ai-contact-hub", "ai-crm", "ai-billing", "ai-call-handling", "scheduling-software", "job-management-software", "invoicing-software", "invoice-quoting-software", "quoting-software"],
+        "clusters": [
+          {"page_topic": "window cleaner software", "slug": "window-cleaner-software", "combined_sv": 100, "variants": [{"keyword": "window cleaner software", "sv": 100}]},
+          {"page_topic": "window cleaner platform", "slug": "window-cleaner-platform", "combined_sv": 20, "variants": [{"keyword": "window cleaner platform", "sv": 20}]}
+        ]
+      },
+      {
+        "subtopic": "App",
+        "sophie_services": ["business-software", "field-management-software", "ai-chatbot", "ai-agents", "ai-email-responder", "ai-billing", "scheduling-software", "invoicing-software", "invoice-quoting-software"],
+        "clusters": [
+          {"page_topic": "window cleaner app", "slug": "window-cleaner-app", "combined_sv": 40, "variants": [{"keyword": "window cleaner app", "sv": 40}]}
+        ]
+      },
+      {
+        "subtopic": "Tools",
+        "sophie_services": ["ai-email-responder", "invoice-quoting-software"],
+        "clusters": [
+          {"page_topic": "window cleaners tools", "slug": "window-cleaners-tools", "combined_sv": 40, "variants": [{"keyword": "window cleaners tools", "sv": 40}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 3,
+      "cluster_count": 4,
+      "total_combined_sv": 200
+    }
+  }
+}

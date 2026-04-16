@@ -1,0 +1,616 @@
+{
+  "industry_slug": "lawn-care",
+  "industry": "Lawn Care",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'lawn-care'",
+  "total_keywords": 129,
+  "subtopics": [
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 2750,
+      "keyword_count": 12,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care quotes",
+          "sv": "350"
+        },
+        {
+          "keyword": "lawn care invoice",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care management",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "quotes for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "lawn care bookkeeping",
+          "sv": "90"
+        },
+        {
+          "keyword": "tools for lawn care",
+          "sv": "70"
+        },
+        {
+          "keyword": "lawn care billing",
+          "sv": "60"
+        },
+        {
+          "keyword": "lawn care estimates",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-contact-hub",
+      "total_sv": 2730,
+      "keyword_count": 12,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care marketing",
+          "sv": "450"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care leads",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care scheduling",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "marketing for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "lawn care billing",
+          "sv": "60"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care estimates",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care call center",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 2520,
+      "keyword_count": 12,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care quotes",
+          "sv": "350"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care leads",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care scheduling",
+          "sv": "150"
+        },
+        {
+          "keyword": "routing software for lawn care",
+          "sv": "70"
+        },
+        {
+          "keyword": "lawn care billing",
+          "sv": "60"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "invoicing software for lawn care",
+          "sv": "30"
+        },
+        {
+          "keyword": "scheduling software for lawn care",
+          "sv": "20"
+        },
+        {
+          "keyword": "lawn care automation",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-chatbot",
+      "total_sv": 2470,
+      "keyword_count": 10,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care quotes",
+          "sv": "350"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care leads",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care scheduling",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care estimates",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care automation",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 2370,
+      "keyword_count": 11,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care quotes",
+          "sv": "350"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care scheduling",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "lawn care billing",
+          "sv": "60"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care estimates",
+          "sv": "30"
+        },
+        {
+          "keyword": "invoicing software for lawn care",
+          "sv": "30"
+        },
+        {
+          "keyword": "scheduling software for lawn care",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "quoting-software",
+      "total_sv": 2360,
+      "keyword_count": 11,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care quotes",
+          "sv": "350"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care pricing",
+          "sv": "100"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "lawn care billing",
+          "sv": "60"
+        },
+        {
+          "keyword": "tool for lawn care",
+          "sv": "50"
+        },
+        {
+          "keyword": "lawn care bids",
+          "sv": "40"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care estimates",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-email-responder",
+      "total_sv": 2320,
+      "keyword_count": 11,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care quotes",
+          "sv": "350"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care scheduling",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care estimates",
+          "sv": "30"
+        },
+        {
+          "keyword": "invoicing software for lawn care",
+          "sv": "30"
+        },
+        {
+          "keyword": "scheduling software for lawn care",
+          "sv": "20"
+        },
+        {
+          "keyword": "lawn care automation",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 2250,
+      "keyword_count": 11,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care scheduling",
+          "sv": "150"
+        },
+        {
+          "keyword": "lawn care management",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "routing software for lawn care",
+          "sv": "70"
+        },
+        {
+          "keyword": "lawn care billing",
+          "sv": "60"
+        },
+        {
+          "keyword": "lawn care system",
+          "sv": "60"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "route planning lawn care",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-crm",
+      "total_sv": 2230,
+      "keyword_count": 12,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care leads",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care scheduling",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "lawn care billing",
+          "sv": "60"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care estimates",
+          "sv": "30"
+        },
+        {
+          "keyword": "invoicing software for lawn care",
+          "sv": "30"
+        },
+        {
+          "keyword": "scheduling software for lawn care",
+          "sv": "20"
+        },
+        {
+          "keyword": "lawn care automation",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 2100,
+      "keyword_count": 10,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care scheduling",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "tools for lawn care",
+          "sv": "70"
+        },
+        {
+          "keyword": "lawn care contractor software",
+          "sv": "70"
+        },
+        {
+          "keyword": "lawn care billing",
+          "sv": "60"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care business management",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 1970,
+      "keyword_count": 8,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care scheduling",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "lawn care billing",
+          "sv": "60"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care estimates",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-call-handling",
+      "total_sv": 1950,
+      "keyword_count": 8,
+      "keywords": [
+        {
+          "keyword": "lawn care software",
+          "sv": "900"
+        },
+        {
+          "keyword": "lawn care app",
+          "sv": "500"
+        },
+        {
+          "keyword": "lawn care crm",
+          "sv": "200"
+        },
+        {
+          "keyword": "lawn care scheduling",
+          "sv": "150"
+        },
+        {
+          "keyword": "software for lawn care",
+          "sv": "100"
+        },
+        {
+          "keyword": "lawn care billing",
+          "sv": "60"
+        },
+        {
+          "keyword": "lawn care invoicing",
+          "sv": "30"
+        },
+        {
+          "keyword": "lawn care automation",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-appointment-booking",
+      "total_sv": 150,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "lawn care scheduling app",
+          "sv": "150"
+        }
+      ]
+    }
+  ]
+}

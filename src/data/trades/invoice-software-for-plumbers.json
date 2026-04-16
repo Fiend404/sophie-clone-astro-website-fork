@@ -1,0 +1,82 @@
+{
+    "slug": "invoice-software-for-plumbers",
+    "pageTitle": "Invoice Software for Plumbers | 24/7 AI Office Manager | Sophiie AI",
+    "metaDescription": "Streamline your plumbing business with AI-powered invoice software. Sophiie automates quotes, invoicing, payment reminders and accounting sync, capturing every billable hour and part while you focus on the tools.",
+    "heroTitle": "Invoice Software for Plumbers",
+    "heroSubtitle": "24/7 AI Office Manager for Plumbing Businesses",
+    "featuresHeading": "Why choose invoice software for plumbers?",
+    "heroSideImg": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+    "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/plumbers/sec-image.jpg",
+    "features": [
+        {
+            "title": "AI Phone Answering for Plumbers",
+            "desc": "Sophiie answers 24/7, qualifies emergency and maintenance jobs, books into your calendar and stores transcripts. When customers call about existing invoices or payment queries, Sophiie handles those too, logging everything against the job. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+            "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-5.jpg"
+        },
+        {
+            "title": "Automated Invoicing & Quoting for Plumbers",
+            "desc": "Generate accurate quotes on the spot and convert them to invoices instantly. Sophiie tracks parts used, labour time and call-out fees from field notes, then pushes branded invoices to Xero or QuickBooks. Research shows automated invoicing reduces payment delays by up to 30% and cuts admin time by half for trade businesses.",
+            "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-3.jpg"
+        },
+        {
+            "title": "Field Management Software for Plumbers",
+            "desc": "Capture job details, photos, parts used and labour hours in one timeline from enquiry to paid invoice. Centralised digital records ensure no billable items slip through the cracks and meet ATO guidance that electronic records help businesses meet their obligations.",
+            "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-office.jpg"
+        },
+        {
+            "title": "AI Messaging for Payment Reminders",
+            "desc": "Centralise SMS and email so quotes, invoices and payment reminders auto-send while replies thread back to the job. Automated payment reminders have been shown to reduce late payments by up to 40% for Australian trades businesses.",
+            "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-msg.jpg"
+        },
+        {
+            "title": "AI Website Chatbot for Plumbing Quotes",
+            "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. It answers enquiries about pricing, generates instant quotes and captures credit card details for deposits, turning casual browsing into paid jobs.",
+            "img": "https://sophie-trade-images.b-cdn.net/plumbers/improve-customer.jpg"
+        }
+    ],
+    "steps": [
+        {
+            "num": "01",
+            "title": "Train Sophiie",
+            "desc": "Add your plumbing services, pricing tiers, and accounting integration preferences so she understands your billing workflow.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "num": "02",
+            "title": "Connect Your Tools",
+            "desc": "Sync Xero, QuickBooks or MYOB for seamless invoice flow, plus your calendar and field management software via Zapier or API.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "num": "03",
+            "title": "Forward Calls & Messages",
+            "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "num": "04",
+            "title": "Automate Your Workflow",
+            "desc": "Quotes, invoices, payment reminders, reconciliations and follow-ups all run seamlessly in sync.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Will this invoice software work with Xero or QuickBooks?",
+            "a": "Yes. Native two-way sync with Xero, QuickBooks and MYOB keeps your accounting accurate and automated."
+        },
+        {
+            "q": "Can Sophiie handle progress billing for large plumbing jobs?",
+            "a": "Yes. Set up milestone-based invoices or deposit requests that auto-send based on job status or calendar triggers."
+        },
+        {
+            "q": "Does the software work for small plumbing businesses?",
+            "a": "Yes. Whether you're a sole trader or growing team, Sophiie scales with you with no minimum user count."
+        },
+        {
+            "q": "Can customers pay invoices through the system?",
+            "a": "Yes. Sophiie can send invoices with integrated payment links, allowing customers to pay by card immediately and marking jobs as paid automatically."
+        }
+    ],
+    "otherTrades": []
+}

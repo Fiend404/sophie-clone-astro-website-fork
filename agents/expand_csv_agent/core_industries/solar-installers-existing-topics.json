@@ -1,0 +1,45 @@
+{
+  "industry": "solar-installers",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 11,
+    "rows": [
+      {"sweep": "existing", "service": "ai-crm", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 60, "reason": "Product plus industry keyword match", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}, {"keyword": "solar installer leads", "sv": "10", "source": "ahrefs"}, {"keyword": "solar installer platform", "sv": "10", "source": "ahrefs"}, {"keyword": "software for solar installers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-receptionist", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 5, "total_volume": 60, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}, {"keyword": "solar installer leads", "sv": "10", "source": "ahrefs"}, {"keyword": "solar installer support", "sv": "10", "source": "ahrefs"}, {"keyword": "software for solar installers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 50, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}, {"keyword": "solar installer leads", "sv": "10", "source": "ahrefs"}, {"keyword": "software for solar installers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-call-handling", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 50, "reason": "Product plus industry keyword match", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}, {"keyword": "solar installer leads", "sv": "10", "source": "ahrefs"}, {"keyword": "software for solar installers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 50, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}, {"keyword": "software for solar installers", "sv": "10", "source": "ahrefs"}, {"keyword": "solar installer platform", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "job-management-software", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 4, "total_volume": 50, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}, {"keyword": "solar installer platform", "sv": "10", "source": "ahrefs"}, {"keyword": "software for solar installers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-billing", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 40, "reason": "Product plus industry keyword match", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}, {"keyword": "software for solar installers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-email-responder", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 40, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}, {"keyword": "software for solar installers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 40, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}, {"keyword": "software for solar installers", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 3, "total_volume": 40, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "software for solar installers", "sv": "10", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "solar-installers", "winner_keyword": "solar installer software", "winner_volume": 20, "winner_cpc": null, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 2, "total_volume": 30, "reason": "Valid software product for industry", "all_keywords": [{"keyword": "solar installer software", "sv": "20", "source": "ahrefs"}, {"keyword": "solar installer crm", "sv": "10", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/solar-installers-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services; thin dataset \u2014 only 1 unique keyword at SV \u2265 20",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": []
+    },
+    "subtopics": [
+      {
+        "subtopic": "Software",
+        "sophie_services": ["business-software", "field-management-software", "job-management-software", "ai-crm", "ai-receptionist", "ai-agents", "ai-call-handling", "ai-billing", "ai-email-responder", "invoicing-software", "invoice-quoting-software", "quoting-software", "scheduling-software"],
+        "clusters": [
+          {"page_topic": "solar installer software", "slug": "solar-installer-software", "combined_sv": 20, "variants": [{"keyword": "solar installer software", "sv": 20}]}
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 1,
+      "cluster_count": 1,
+      "total_combined_sv": 20
+    }
+  }
+}

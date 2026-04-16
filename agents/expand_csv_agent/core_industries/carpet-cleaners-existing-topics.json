@@ -1,0 +1,53 @@
+{
+  "industry": "carpet-cleaners",
+  "master_core_data": {
+    "path": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+    "row_count": 12,
+    "rows": [
+      {"sweep": "existing", "service": "ai-call-handling", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-chatbot", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-contact-hub", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "existing", "service": "ai-crm", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "ai-agents", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "business-software", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "field-management-software", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoice-quoting-software", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "invoicing-software", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "job-management-software", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "quoting-software", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]},
+      {"sweep": "new-pages", "service": "scheduling-software", "industry": "carpet-cleaners", "winner_keyword": "software for carpet cleaners", "winner_volume": 80, "winner_cpc": 12.0, "winner_difficulty": null, "winner_traffic_potential": null, "winner_source": "ahrefs", "nonzero_count": 1, "total_volume": 80, "reason": "Software product query for carpet cleaning industry", "all_keywords": [{"keyword": "software for carpet cleaners", "sv": "80", "source": "ahrefs"}]}
+    ]
+  },
+  "topic_clusters": {
+    "source": "analysis_topics/carpet-cleaners-new-topics.json",
+    "filter_rules": {
+      "min_sv": 20,
+      "dedup": true,
+      "relevance": "B2B SaaS + AI products aligned with Sophie services; thin dataset \u2014 only 1 unique keyword mapped across 12 services",
+      "page_topic_rule": "exact-match keyword, lowercase; slug = kebab-case of page_topic",
+      "excluded_subtopics": [],
+      "excluded_clusters": []
+    },
+    "subtopics": [
+      {
+        "subtopic": "Business Software",
+        "sophie_services": ["business-software", "field-management-software", "job-management-software", "invoicing-software", "invoice-quoting-software", "quoting-software", "scheduling-software", "ai-agents", "ai-call-handling", "ai-chatbot", "ai-contact-hub", "ai-crm"],
+        "clusters": [
+          {
+            "page_topic": "software for carpet cleaners",
+            "slug": "software-for-carpet-cleaners",
+            "combined_sv": 80,
+            "variants": [
+              {"keyword": "software for carpet cleaners", "sv": 80}
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "subtopic_count": 1,
+      "cluster_count": 1,
+      "total_combined_sv": 80
+    }
+  }
+}

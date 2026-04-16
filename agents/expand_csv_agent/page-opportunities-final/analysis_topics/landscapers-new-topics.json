@@ -1,0 +1,370 @@
+{
+  "industry_slug": "landscapers",
+  "industry": "Landscapers",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'landscapers'",
+  "total_keywords": 64,
+  "subtopics": [
+    {
+      "subtopic": "ai-email-responder",
+      "total_sv": 460,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "apps for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscapers software",
+          "sv": "100"
+        },
+        {
+          "keyword": "tools for landscapers",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "quoting-software",
+      "total_sv": 460,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscapers software",
+          "sv": "100"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "landscaper quotes",
+          "sv": "70"
+        },
+        {
+          "keyword": "landscaper app",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 450,
+      "keyword_count": 7,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscapers software",
+          "sv": "100"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "landscaper app",
+          "sv": "60"
+        },
+        {
+          "keyword": "landscaper leads",
+          "sv": "30"
+        },
+        {
+          "keyword": "landscapers app",
+          "sv": "20"
+        },
+        {
+          "keyword": "answering service for landscaper",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 450,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "websites for landscapers",
+          "sv": "100"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "landscaper app",
+          "sv": "60"
+        },
+        {
+          "keyword": "tools for landscapers",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-contact-hub",
+      "total_sv": 400,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscapers software",
+          "sv": "100"
+        },
+        {
+          "keyword": "landscaper app",
+          "sv": "60"
+        },
+        {
+          "keyword": "landscaper tools",
+          "sv": "60"
+        },
+        {
+          "keyword": "landscaper leads",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-custom-training",
+      "total_sv": 400,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "landscaper quotes",
+          "sv": "70"
+        },
+        {
+          "keyword": "landscaper answering service",
+          "sv": "70"
+        },
+        {
+          "keyword": "landscaper accounting",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 350,
+      "keyword_count": 5,
+      "keywords": [
+        {
+          "keyword": "landscapers software",
+          "sv": "100"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "routing software for landscapers",
+          "sv": "60"
+        },
+        {
+          "keyword": "landscaper app",
+          "sv": "60"
+        },
+        {
+          "keyword": "landscapers calendar",
+          "sv": "50"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 320,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "landscaper app",
+          "sv": "60"
+        },
+        {
+          "keyword": "landscaper accounting",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-calendar-management",
+      "total_sv": 310,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "landscaper tools",
+          "sv": "60"
+        },
+        {
+          "keyword": "landscapers app",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-chatbot",
+      "total_sv": 310,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscapers software",
+          "sv": "100"
+        },
+        {
+          "keyword": "landscaper tools",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 310,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "landscaper app",
+          "sv": "60"
+        },
+        {
+          "keyword": "landscapers app",
+          "sv": "20"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-call-handling",
+      "total_sv": 290,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "landscaper app",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "business-software",
+      "total_sv": 290,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "landscaper app",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoice-quoting-software",
+      "total_sv": 290,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "software for landscapers",
+          "sv": "150"
+        },
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "tools for landscapers",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 190,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "landscaper software",
+          "sv": "80"
+        },
+        {
+          "keyword": "landscaper management software",
+          "sv": "60"
+        },
+        {
+          "keyword": "landscaper call center",
+          "sv": "30"
+        },
+        {
+          "keyword": "landscapers app",
+          "sv": "20"
+        }
+      ]
+    }
+  ]
+}

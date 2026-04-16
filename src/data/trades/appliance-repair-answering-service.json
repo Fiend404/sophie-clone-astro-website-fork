@@ -1,0 +1,82 @@
+{
+  "slug": "appliance-repair-answering-service",
+  "pageTitle": "Appliance Repair Answering Service | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Never miss an appliance repair call again. Sophiie answers 24/7, qualifies jobs, books technicians, sends confirmations and routes urgent breakdowns — so every enquiry turns into a booked job.",
+  "heroTitle": "Appliance Repair Answering Service",
+  "heroSubtitle": "24/7 AI Office Manager for Appliance Repair Companies",
+  "featuresHeading": "Why choose an answering service for appliance repair?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
+  "features": [
+    {
+      "title": "24/7 AI Phone Answering for Appliance Repair",
+      "desc": "Sophiie picks up every call around the clock, qualifies the job (refrigerator, washing machine, dryer, oven, dishwasher, commercial appliance), gathers the appliance brand and fault details, and books the technician directly into your calendar. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
+    },
+    {
+      "title": "Emergency Breakdown Routing",
+      "desc": "When a customer calls with an urgent breakdown — a failed fridge full of stock, a flooded washing machine — Sophiie flags the priority, escalates to your on-call technician by SMS and confirms an ETA with the customer. Critical jobs never sit in a voicemail queue until morning.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
+    },
+    {
+      "title": "Appointment Booking & Technician Dispatch",
+      "desc": "Sophiie checks technician availability, travel time and diagnostic windows to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, keeping technician schedules full and revenue predictable.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
+    },
+    {
+      "title": "Call Transcripts & Customer Message Capture",
+      "desc": "Every call, SMS and web enquiry is logged with a full transcript and stored against the customer record — appliance brand, model number, fault description and contact details captured at first contact. No information falls through the cracks when a second technician picks up the job.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
+    },
+    {
+      "title": "After-Hours & Overflow Answering",
+      "desc": "Sophiie handles after-hours calls, lunch-break overflow and peak-period surges without a receptionist on the payroll. Customers get a live, intelligent response any time they call, and you get a qualified job in your calendar when you start the day.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your appliance types (refrigerator, washing machine, dryer, oven, dishwasher, commercial), service regions, technician names and any emergency escalation rules.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Calendar & Tools",
+      "desc": "Sync Google Calendar, Outlook, ServiceM8 or Simpro so Sophiie books jobs straight into the right technician's schedule without double handling.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Your Business Line",
+      "desc": "Route your business number to Sophiie full-time, after hours only, or on overflow when your team is busy — set it up in minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Every Call Becomes a Booked Job",
+      "desc": "Sophiie qualifies the enquiry, books the technician, sends the customer a confirmation and logs the full transcript — all before you pick up the next call.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie answer calls after hours and on weekends?",
+      "a": "Yes. Sophiie runs 24/7 including evenings, weekends and public holidays, so no appliance repair enquiry goes to voicemail when your team is offline."
+    },
+    {
+      "q": "Can it route urgent breakdown calls to an on-call technician?",
+      "a": "Yes. Sophiie detects emergency jobs, flags the priority and sends an SMS alert to your on-call technician with the customer's contact details and fault description."
+    },
+    {
+      "q": "Will it book jobs directly into our existing calendar or job management software?",
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, ServiceM8 and Simpro, checking technician availability and travel time before confirming an appointment with the customer."
+    },
+    {
+      "q": "What information does Sophiie capture from each call?",
+      "a": "Sophiie collects the customer's name, contact number, appliance brand and model, fault description and preferred time — all stored as a full transcript against the job record."
+    }
+  ],
+  "otherTrades": []
+}

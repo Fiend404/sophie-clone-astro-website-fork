@@ -1,0 +1,107 @@
+{
+  "slug": "concrete-paving",
+  "industryLabel": "Concrete & Paving",
+  "pageTitle": "AI Office Manager for Concrete & Paving Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for concrete and paving contractors — answer calls 24/7, schedule pours, send quotes and invoices, and keep jobs on track.",
+  "heroTitle": "AI Office Manager for Concrete & Paving Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and invoicing for concrete and paving contractors",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/concreting/trade-banner.jpg",
+  "introHeading": "Why concrete and paving businesses run on Sophiie",
+  "introBody": "Concrete contractors lose jobs when calls go unanswered during pours. Sophiie captures every enquiry 24/7, qualifies driveway repairs from commercial slabs, schedules crews around weather delays, and chases quotes so you don't have to. Whether you pour residential driveways or manage multi-crew paving operations, she keeps the phones, calendar and paperwork flowing while your team is on the screed.",
+  "painPoints": [
+    {
+      "title": "Missed calls during pours",
+      "desc": "Concrete waits for no one. When your crew is mid-pour on a commercial slab, you cannot stop to answer the phone. Every missed call represents a driveway, foundation or paving project going straight to your competitor while your hands are in the mix.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Weather rescheduling chaos",
+      "desc": "Rain delays destroy carefully planned pour schedules. Manually shifting a week of concrete bookings while fielding frustrated customer calls consumes hours of office time and damages relationships before the cement even arrives on site.",
+      "icon": "cloud-lightning"
+    },
+    {
+      "title": "Quote follow-ups forgotten",
+      "desc": "You visit a site, promise a quote by Friday, then become buried in the next job. Without systematic follow-up, qualified leads for decorative driveways and commercial footings go cold within days, killing your win rate.",
+      "icon": "document"
+    },
+    {
+      "title": "Crew dispatch confusion",
+      "desc": "Group texts and whiteboard schedules create dangerous ambiguity about which crew holds the pump truck, which site is cured and ready for paving, and where materials should be delivered, leading to costly downtime and delays.",
+      "icon": "truck"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Capture calls while pouring",
+      "desc": "Sophiie answers every call while your crew is on the screed, distinguishes between decorative driveway enquiries and commercial slab work, and books qualified leads directly into your calendar without interrupting the pour.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Weather-aware rescheduling",
+      "desc": "When rain delays a concrete pour, Sophiie automatically texts affected customers, proposes alternative dates based on actual crew and equipment availability, and rebuilds your schedule so you don't lose a week to weather.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Same-day professional quotes",
+      "desc": "Sophiie generates accurate estimates for standard concrete and paving work using your stored pricing tables, then sends branded quotes immediately after the site visit while your company is still fresh in the customer's mind.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Every conversation on record",
+      "desc": "Every phone call, text message and email regarding a specific slab or driveway automatically threads to the job card, ensuring your paving crews arrive on site knowing exactly what the customer expects and what was promised.",
+      "icon": "archive"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "fewer scheduling conflicts from weather delays"
+    },
+    {
+      "value": "24/7",
+      "label": "call capture even during active pours"
+    },
+    {
+      "value": "<2 min",
+      "label": "average quote response time"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with concreting business software?",
+      "a": "Yes. Sophiie connects with simPRO, AroFlo, Tradify, Xero and other platforms used by concrete and paving contractors, syncing jobs, invoices, customer records and schedules automatically."
+    },
+    {
+      "q": "How does Sophiie handle weather-related cancellations?",
+      "a": "When you mark a pour rained out, Sophiie automatically notifies the customer, suggests alternative dates based on crew availability, and reschedules the job without the usual phone tag and administrative overhead."
+    },
+    {
+      "q": "Can Sophiie tell an urgent repair from a new installation?",
+      "a": "Sophiie follows your triage script to distinguish between cracked driveway emergencies requiring immediate attention and new decorative concrete or paving projects that can be booked into standard availability."
+    },
+    {
+      "q": "What happens if a customer demands to speak with a human?",
+      "a": "Sophiie transfers urgent calls to your site supervisor or logs detailed callback requests with full context, ensuring you never lose track of a hot lead or an angry customer demanding immediate attention."
+    },
+    {
+      "q": "How quickly can a concreting business go live?",
+      "a": "Most concrete and paving contractors are live within 48 hours. We import your service areas, pricing structures, crew schedules and equipment lists, then connect your existing phone number or set up call forwarding."
+    },
+    {
+      "q": "Is my customer data secure?",
+      "a": "All call transcripts, job details and customer records are encrypted at rest and in transit. Data residency can be pinned to AU."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing concrete jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your calls, dispatching your crews and closing every quote loop — book a free demo and see her handle a live concreting enquiry.",
+  "featuredSubServices": [
+    "concrete-contractor-software",
+    "concrete-contractor-scheduling-software",
+    "concrete-contractor-estimating-software",
+    "concrete-contractor-invoicing-software",
+    "bid-tracking-software-for-concrete-contractors",
+    "project-management-software-for-concrete-contractors",
+    "concrete-contractor-automation-tools",
+    "software-for-paving-contractors"
+  ]
+}

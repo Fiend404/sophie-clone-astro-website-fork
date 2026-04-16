@@ -1,0 +1,261 @@
+{
+  "industry_slug": "cleaning-services",
+  "industry": "Cleaning Services",
+  "source_file": "/Users/jasper/Desktop/sophie/website/15th-april/page-opportunities-final.csv",
+  "filter_rule": "industry == 'cleaning-services'",
+  "total_keywords": 35,
+  "subtopics": [
+    {
+      "subtopic": "business-software",
+      "total_sv": 410,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "software for cleaning service",
+          "sv": "150"
+        },
+        {
+          "keyword": "quotes for cleaning services",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoicing-software",
+      "total_sv": 410,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "software for cleaning service",
+          "sv": "150"
+        },
+        {
+          "keyword": "quotes for cleaning services",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "quoting-software",
+      "total_sv": 390,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "pricing for cleaning services",
+          "sv": "100"
+        },
+        {
+          "keyword": "quotes for cleaning services",
+          "sv": "60"
+        },
+        {
+          "keyword": "proposals for cleaning services",
+          "sv": "30"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-calendar-management",
+      "total_sv": 350,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "software for cleaning service",
+          "sv": "150"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-chatbot",
+      "total_sv": 350,
+      "keyword_count": 4,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "cleaning services quotes",
+          "sv": "100"
+        },
+        {
+          "keyword": "cleaning services leads",
+          "sv": "40"
+        },
+        {
+          "keyword": "scheduling software for cleaning services",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "job-management-software",
+      "total_sv": 350,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "software for cleaning service",
+          "sv": "150"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-crm",
+      "total_sv": 300,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "cleaning services management",
+          "sv": "100"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-call-handling",
+      "total_sv": 270,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "cleaning service leads",
+          "sv": "70"
+        }
+      ]
+    },
+    {
+      "subtopic": "invoice-quoting-software",
+      "total_sv": 260,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "quotes for cleaning services",
+          "sv": "60"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-custom-training",
+      "total_sv": 250,
+      "keyword_count": 3,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "cleaning service training",
+          "sv": "40"
+        },
+        {
+          "keyword": "training for cleaning services",
+          "sv": "10"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-receptionist",
+      "total_sv": 240,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        },
+        {
+          "keyword": "cleaning services leads",
+          "sv": "40"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-agents",
+      "total_sv": 200,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-contact-hub",
+      "total_sv": 200,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        }
+      ]
+    },
+    {
+      "subtopic": "field-management-software",
+      "total_sv": 200,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        }
+      ]
+    },
+    {
+      "subtopic": "scheduling-software",
+      "total_sv": 200,
+      "keyword_count": 1,
+      "keywords": [
+        {
+          "keyword": "software for cleaning services",
+          "sv": "200"
+        }
+      ]
+    },
+    {
+      "subtopic": "ai-email-responder",
+      "total_sv": 170,
+      "keyword_count": 2,
+      "keywords": [
+        {
+          "keyword": "software for cleaning service",
+          "sv": "150"
+        },
+        {
+          "keyword": "virtual assistant for cleaning services",
+          "sv": "20"
+        }
+      ]
+    }
+  ]
+}
