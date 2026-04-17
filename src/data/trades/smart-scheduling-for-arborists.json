@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-arborists",
+  "pageTitle": "Smart Scheduling for Arborists",
+  "metaDescription": "AI-powered scheduling for arborist businesses. Manage tree work appointments, optimise crew routes, reduce no-shows with automated SMS reminders.",
+  "heroTitle": "Smart Scheduling Built for Arborist Businesses",
+  "heroSubtitle": "Stop juggling phone calls, paperwork, and calendars. Sophiie's AI-powered scheduling manages your tree work appointments, optimises crew travel time, and sends automated reminders—so you can focus on the trees, not the admin.",
+  "featuresHeading": "Smart Scheduling Features for Arborists",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Drag-and-Drop Calendar for Tree Jobs",
+      "desc": "Reschedule pruning, removals, and stump grinding jobs instantly with drag-and-drop calendar management. Move appointments around weather delays, urgent storm damage work, or crew availability without double-booking. See your week at a glance with colour-coded job types and crew assignments.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders Reduce No-Shows",
+      "desc": "Send automatic appointment confirmations and reminders to customers for scheduled tree work. Sophiie sends SMS reminders 24 hours before the job, reducing no-shows by up to 32%. Customers can confirm or request rescheduling with a simple text reply—no phone tag required.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Route Optimisation Between Jobs",
+      "desc": "Sophiie optimises your crew's daily schedule based on job locations, reducing travel time between tree removal sites, pruning jobs, and mulching work. Smart routing means less fuel costs, more jobs per day, and crews arriving on time. Automatically factors in traffic and distance.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Team Calendar Management",
+      "desc": "Manage multiple arborist crews from one central calendar. Assign jobs based on crew skills, equipment availability, and certifications. Each team member sees their own schedule on mobile, with job details, customer addresses, and access requirements. Track who's where, when.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Availability-Based Booking",
+      "desc": "Let customers book tree inspections and pruning assessments based on your real-time availability. Sophiie only shows open time slots that match crew capacity and equipment needs. Prevents overbooking during peak storm season or double-booking the chipper truck.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books or You Schedule the Job",
+      "desc": "When a customer calls about a tree removal or pruning job, Sophiie checks your calendar availability and books the appointment directly. Or you manually add jobs to the calendar after site inspections. Each appointment includes job type, estimated duration, crew assignment, and equipment needs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Sends Automated Reminders",
+      "desc": "24 hours before the scheduled tree work, Sophiie automatically sends an SMS reminder to the customer with the appointment time, crew arrival window, and any site access instructions. Customers can confirm with a text reply, and you'll see confirmation status in the calendar.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Routes Optimised, Crew Sees Schedule",
+      "desc": "Sophiie analyses the day's jobs and optimises the route to minimise travel time between worksites. Your climbers and groundies see their daily schedule on mobile with job addresses, customer notes, and navigation links. No more back-and-forth texts about 'where are we going next?'",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Reschedule with Drag and Drop",
+      "desc": "When weather hits or an emergency storm job comes in, drag the affected appointments to new time slots. Sophiie automatically sends rescheduling notifications to customers and updates crew calendars. No manual texting, no confused customers showing up on the wrong day.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle last-minute storm damage jobs?",
+      "a": "Yes. You can instantly add emergency tree removal or storm damage jobs to the calendar, and Sophiie will reschedule other non-urgent work as needed. It sends automatic notifications to affected customers and updates crew schedules in real time. Your team sees the urgent job appear on their mobile calendar immediately."
+    },
+    {
+      "q": "How does route optimisation work for tree jobs?",
+      "a": "Sophiie analyses all scheduled jobs for the day and calculates the most efficient route based on job locations. It factors in travel time between worksites, typical traffic patterns, and job duration. This reduces fuel costs and means your crew can fit in more jobs per day without rushing."
+    },
+    {
+      "q": "Can I assign specific jobs to climbers or crews?",
+      "a": "Absolutely. Each calendar appointment can be assigned to a specific crew or team member. You can filter the calendar view by climber, groundie, or crew, and ensure high-risk tree removals go to your most experienced climbers. Each crew member sees only their own jobs on the mobile app."
+    },
+    {
+      "q": "What happens if a customer doesn't reply to the SMS reminder?",
+      "a": "If a customer doesn't confirm the appointment via SMS, Sophiie flags it in your calendar so you can follow up with a quick call. You can also set up automatic follow-up texts for unconfirmed jobs. This gives you time to fill the slot if they've forgotten or need to reschedule."
+    }
+  ],
+  "otherTrades": []
+}

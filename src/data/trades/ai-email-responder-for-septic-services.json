@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-septic-services",
+  "pageTitle": "AI Email Responder for Septic Services",
+  "metaDescription": "AI-powered email responder for septic service businesses. Automatically handles enquiries, confirms pump-outs, answers FAQs, and manages customer communications 24/7.",
+  "heroTitle": "Never Miss Another Email Enquiry",
+  "heroSubtitle": "AI-powered email responder that handles septic service enquiries, confirms pump-outs, and answers customer questions while you're in the field.",
+  "featuresHeading": "AI Email Features for Septic Service Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Responses to Septic Enquiries",
+      "desc": "AI automatically replies to common questions about pump-out schedules, tank inspections, system maintenance, and emergency services. Handles enquiries about residential septic systems, commercial grease traps, and compliance certificates while you're on the tools.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Knowledge Base for Septic Systems",
+      "desc": "Build a library of responses specific to your septic services — pump-out frequencies, tank size recommendations, maintenance schedules, and pricing guides. AI learns your business's expertise on aerobic vs anaerobic systems, soil testing requirements, and council regulations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Booking Confirmations and Service Updates",
+      "desc": "Automatically sends email confirmations for scheduled pump-outs, tank inspections, and maintenance visits. Updates customers when you're running early or late, with automated service completion summaries including tank condition reports and recommendations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Document Attachments for Compliance",
+      "desc": "Store and automatically send common documents — pump-out receipts, inspection certificates, compliance reports, maintenance guides, and emergency contact sheets. AI attaches the right documents based on email context, saving you from searching through folders on the ute.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Smart Routing for Complex Queries",
+      "desc": "AI handles routine enquiries about scheduling and pricing, but escalates technical questions about failing systems, unusual odours, or permit requirements directly to you. Flags urgent emails from real estate agents needing pre-sale inspections or property managers reporting overflows.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Load Your Septic Knowledge",
+      "desc": "Upload your service guides, pricing sheets, pump-out schedules, and common FAQs about septic systems. AI learns how you explain tank maintenance, soil absorption requirements, and when homeowners need to upgrade their systems.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Responds to Septic Enquiries",
+      "desc": "Customer emails asking about pump-out schedules, inspection pricing, or emergency services get instant, accurate replies. AI answers questions about tank sizes, maintenance frequency, and what to do if their alarm goes off — all in your business's tone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Service Communications",
+      "desc": "Confirmation emails for booked pump-outs, reminders before scheduled visits, and completion summaries with tank condition notes. Property managers get compliance certificates automatically attached. All tracked back to the customer record and job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Handle What Matters",
+      "desc": "Complex questions about failing drain fields, unusual tank issues, or council permit requirements get flagged for your review. You respond to the technical stuff while AI handles routine scheduling, pricing, and maintenance enquiries.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI answer technical questions about septic systems?",
+      "a": "AI handles common technical questions based on your knowledge base — pump-out frequencies, tank capacity recommendations, maintenance schedules, and basic troubleshooting. Complex issues like failing drain fields, soil percolation problems, or system redesigns are flagged for your expert review."
+    },
+    {
+      "q": "What happens with urgent overflow or alarm emails?",
+      "a": "AI recognises urgency keywords (overflow, alarm, smell, backup) and immediately flags these emails while sending an acknowledgment to the customer. You can set up SMS or push notifications so you're alerted to emergency enquiries even when you're underground working on another job."
+    },
+    {
+      "q": "How does it handle compliance certificate requests?",
+      "a": "AI can automatically attach standard compliance certificates and pump-out receipts to email replies. For pre-sale inspections or council compliance reports that need your sign-off, it confirms the booking and adds the job to your schedule, then reminds you to attach the final certificate after completion."
+    },
+    {
+      "q": "Can it manage emails from property managers and real estate agents?",
+      "a": "Yes — AI recognises contacts tagged as property managers or agents and can prioritise their enquiries. Automatically handles routine requests for pump-out schedules across multiple properties, sends compliance documentation, and escalates urgent pre-settlement inspection requests to you."
+    }
+  ],
+  "otherTrades": []
+}

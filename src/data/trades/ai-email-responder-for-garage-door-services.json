@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-garage-door-services",
+  "pageTitle": "AI Email Responder for Garage Door Services",
+  "metaDescription": "Sophiie's AI email responder automatically handles customer enquiries, confirms bookings, and answers FAQs for garage door businesses. Never miss an email again.",
+  "heroTitle": "Never Miss Another Customer Email",
+  "heroSubtitle": "AI-powered email responses for garage door services. Handle installation enquiries, repair requests, and service bookings automatically—while you're on the tools.",
+  "featuresHeading": "AI Email Management Built for Garage Door Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Responses to Installation and Repair Enquiries",
+      "desc": "Sophiie automatically replies to emails asking about new garage door installations, broken spring repairs, motor replacements, and panel damage. Captures job details like door type, size, opener brand, and urgency. Sends professionally worded responses with your pricing structure, availability, and next steps—all from your knowledge base.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations and Service Reminders",
+      "desc": "When customers email to book a service or installation, Sophiie confirms the appointment, sends calendar invites, and provides pre-visit instructions (like clearing the driveway or disconnecting openers). Automatically sends reminder emails 24 hours before the job so customers are ready when you arrive.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "FAQ Handling for Common Garage Door Questions",
+      "desc": "Garage door customers often ask the same questions: tilt door vs roller door costs, B&D vs Merlin openers, safety compliance for new builds, insulation options, and warranty coverage. Sophiie answers these instantly using your pre-loaded knowledge base. Frees you from typing the same responses about sectional doors, spring ratings, or emergency release mechanisms.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Attachment Library for Quotes, Specs, and Care Guides",
+      "desc": "Automatically attaches PDF quotes, product catalogues (Merlin, Centurion, B&D), installation specs, and maintenance guides to email replies. Customers asking about specific door models get brochures and pricing sheets instantly. Send care instructions for new installations or safety compliance certificates without lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Smart Routing for Complex Technical Queries",
+      "desc": "When emails involve custom door sizes, commercial roller shutters, complex motor issues, or insurance claims, Sophiie flags them and routes to you or your senior technician. You only see emails that need human expertise—everything else is handled automatically with your business's tone of voice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on Your Garage Door Services",
+      "desc": "Upload your pricing for sectional doors, tilt doors, and roller doors. Add product specs for Merlin, B&D, Centurion openers. Include common repair scenarios like broken springs, off-track doors, and faulty motors. Sophiie learns your tone—whether you're technical and detailed or friendly and reassuring.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Email Inbox",
+      "desc": "Link your business Gmail or Outlook account to Sophiie. All incoming emails route through the AI responder. You'll see every message in your CRM, but Sophiie handles replies automatically based on the content and your pre-set rules.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Handles Enquiries and Bookings 24/7",
+      "desc": "A customer emails at 10pm asking about a noisy roller door. Sophiie replies within seconds, asks clarifying questions (age of door, brand, noise type), explains likely causes (worn rollers, loose chain, dry tracks), and offers to book an inspection. By the time you check emails in the morning, the job is already in your calendar.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Review and Refine as Needed",
+      "desc": "Check the AI-handled emails in your dashboard. See what Sophiie sent, what attachments went out, and which enquiries were flagged for your review. Adjust response templates, update your knowledge base with new products or pricing, and refine the AI's tone over time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle technical questions about different garage door types?",
+      "a": "Yes. You train Sophiie on your product range—sectional doors, tilt doors, roller doors, panel-lift doors. Include details on brands you install (Merlin, B&D, Centurion, Boss), motor types, insulation ratings, and safety features. Sophiie will answer customer questions about the differences, costs, and suitability for their situation using your knowledge base."
+    },
+    {
+      "q": "What happens if a customer emails about a complex commercial job?",
+      "a": "Sophiie recognises keywords like 'warehouse', 'industrial roller shutter', 'fire-rated door', or 'three-phase motor' and flags the email as complex. It sends a holding reply acknowledging the enquiry and letting the customer know you'll respond personally. You get a notification to review and reply with your expertise."
+    },
+    {
+      "q": "Can Sophiie send quotes and product brochures automatically?",
+      "a": "Yes. Upload your PDFs—price lists, Merlin/B&D catalogues, installation guides, safety compliance documents. When a customer asks about pricing or a specific product, Sophiie attaches the relevant files to the reply. You can also set rules like 'always send the care guide after confirming a new installation'."
+    },
+    {
+      "q": "How does Sophiie handle urgent repair requests via email?",
+      "a": "Sophiie scans for urgency keywords like 'won't close', 'stuck open', 'broken spring', or 'door fell off track'. It prioritises these emails, sends an immediate acknowledgement, captures the customer's phone number and address, and either books an emergency slot or escalates to you if outside normal hours. You can set rules for same-day vs next-day responses based on job type."
+    }
+  ],
+  "otherTrades": []
+}

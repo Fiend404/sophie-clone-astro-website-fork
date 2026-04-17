@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-painters",
+  "pageTitle": "AI Phone Answering for Painters",
+  "metaDescription": "Never miss a painting job again. Sophiie's AI phone answering for painters handles calls 24/7, books jobs, and captures lead details while you're on the brush.",
+  "heroTitle": "Never Miss a Painting Job While You're on the Brush",
+  "heroSubtitle": "AI phone answering built for painters. Sophiie captures every enquiry, books jobs into your calendar, and handles after-hours calls — so you can focus on delivering quality work.",
+  "featuresHeading": "AI Phone Answering Features Built for Painting Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Answer Every Call 24/7",
+      "desc": "Sophiie picks up every painting enquiry the moment it comes in — whether you're cutting in, rolling walls, or covered in paint. Callers get a natural AI voice that greets them professionally, captures their name, property details, and job type (interior, exterior, commercial, residential). No more missed opportunities because you couldn't reach your phone in time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Capture Complete Job Details",
+      "desc": "Sophiie asks the right questions to qualify every painting enquiry. How many rooms? Interior or exterior? Timeframe? Special prep work needed? Every detail is captured in a structured format and sent to you instantly — so you can quote accurately without follow-up calls or site visits for jobs that aren't serious.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Book Quotes Directly into Your Calendar",
+      "desc": "When a caller wants an on-site quote, Sophiie checks your availability and books a time that works for both of you. The appointment goes straight into your calendar with the customer's details, address, and job notes. No double-booking, no back-and-forth texts, and no forgotten appointments.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Handle After-Hours and Overflow Calls",
+      "desc": "Most homeowners ring painters outside business hours — after work or on weekends when they're planning projects. Sophiie answers every call, day or night, and captures leads while they're hot. During busy periods when you're already on three jobs, overflow calls don't go to voicemail — they're handled professionally and logged for follow-up.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Screen Spam and Time-Wasters",
+      "desc": "Sophiie filters out robocalls, sales pitches, and price shoppers who aren't ready to book. Every genuine painting enquiry gets through with full context — job type, urgency, budget expectations — so you know which leads are worth calling back first. Stop wasting time on calls that never turn into jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls Your Number",
+      "desc": "Whether you're on a roof, mixing paint, or spraying a fence, Sophiie answers every call with a professional greeting. The caller hears a natural voice, not a robotic menu, and the conversation flows like they're speaking to your office admin.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Captures Job Details",
+      "desc": "Sophiie asks about the painting project — interior or exterior, number of rooms, surfaces, colours, prep requirements, and timeframe. All details are captured in real-time and structured so you can quote without guessing or playing phone tag.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Appointment Booked or Lead Logged",
+      "desc": "If the caller wants an on-site quote, Sophiie books a time into your calendar. If they're just enquiring, the lead is logged with full context. Either way, you get an instant SMS and email summary with the customer's name, number, and job details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Follow Up or Turn Up",
+      "desc": "Review the call summary when you're off the tools. High-priority jobs are flagged. Bookings are in your calendar with reminder alerts. You follow up with qualified leads and ignore the spam — all without listening to voicemails or deciphering scribbled notes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie answer questions about paint types and finishes?",
+      "a": "Yes. You train Sophiie with your preferred products, surface types, and finish recommendations. When a caller asks whether they need low-sheen or semi-gloss for bathroom walls, Sophiie can answer based on your knowledge base — or let them know you'll discuss options during the quote."
+    },
+    {
+      "q": "What happens if a caller wants an urgent same-day job?",
+      "a": "Sophiie flags urgent enquiries and sends you an immediate alert. If you've set same-day availability windows, Sophiie can offer those times. Otherwise, it captures the urgency level and passes the lead to you for a call-back within minutes."
+    },
+    {
+      "q": "Does Sophiie handle commercial painting enquiries differently?",
+      "a": "Yes. You can configure Sophiie to ask different qualifying questions for commercial jobs — square meterage, access requirements, timeline, compliance needs, strata approval. Commercial leads are tagged separately so you can prioritise and quote them appropriately."
+    },
+    {
+      "q": "Can Sophiie tell callers my hourly rate or quote prices over the phone?",
+      "a": "You control what pricing information Sophiie shares. Most painters prefer Sophiie to book a quote appointment rather than give estimates over the phone, but you can set price ranges for common jobs (e.g. \"a standard bedroom interior typically starts from $X\") if that suits your workflow."
+    }
+  ],
+  "otherTrades": []
+}

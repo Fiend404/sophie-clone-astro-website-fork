@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-demolition-contractors",
+  "pageTitle": "AI Email Responder for Demolition Contractors",
+  "metaDescription": "Automated email management for demolition contractors. Sophiie's AI Email Responder handles enquiries, confirms jobs, answers questions, and attaches safety docs 24/7.",
+  "heroTitle": "Never Miss Another Demolition Enquiry Email Again",
+  "heroSubtitle": "Sophiie's AI Email Responder handles your inbox 24/7, sending professional replies to site enquiries, confirming bookings, and attaching safety documentation while you're on site.",
+  "featuresHeading": "Smart Email Automation for Demolition Work",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Demolition Enquiry Responses",
+      "desc": "AI automatically replies to project enquiries with relevant information about your demolition services, typical timelines for residential/commercial jobs, and next steps for site assessments. Captures job details like structure type, location, asbestos concerns, and urgency level.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automatic Safety Document Delivery",
+      "desc": "When clients email requesting public liability insurance, asbestos management plans, SWMS, or demolition method statements, AI instantly attaches the correct current documents from your library without you lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Permit and Compliance FAQ Handling",
+      "desc": "Answers repetitive questions about council permits, demolition notifications, noise restrictions, working hours, site fencing requirements, and asbestos testing procedures using your knowledge base and local council guidelines.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Job Confirmation and Site Access Details",
+      "desc": "Automatically confirms booked demolition jobs via email, sends site access instructions, pre-start checklists, and what clients need to prepare before your crew arrives. Reduces day-of confusion and delays.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Intelligent Routing for Complex Enquiries",
+      "desc": "AI recognises when an email requires your personal attention—large commercial tenders, heritage demolitions, hazardous materials queries, or council disputes—and flags them for manual response while handling routine emails automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Email Inbox",
+      "desc": "Link your demolition business email account to Sophiie in under 2 minutes. Works with Gmail, Outlook, or any IMAP email service you're already using.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Load Your Knowledge Base",
+      "desc": "Upload your safety certificates, SWMS templates, permit guides, service area details, typical project timelines, and FAQs about asbestos, noise, site access, and pricing structure.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Set Your Response Rules",
+      "desc": "Tell Sophiie how to handle different email types—instant replies for permit questions, document attachment triggers, what needs your approval, and when to escalate complex structural or hazardous material enquiries.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "AI Handles Your Inbox",
+      "desc": "Sophiie monitors your email 24/7, sending professional responses about demolition services, attaching safety docs, confirming jobs, and answering permit questions while you focus on running machinery and managing crews.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI answer specific questions about asbestos and hazardous materials?",
+      "a": "Yes. You upload your asbestos management procedures, testing requirements, and licensed removalist details into Sophiie's knowledge base. The AI uses this to answer common questions about asbestos surveys, safe removal timelines, and compliance. Complex or unusual hazmat enquiries are flagged for your manual review."
+    },
+    {
+      "q": "What if someone emails about a large commercial tender or heritage demolition?",
+      "a": "Sophiie's AI recognises keywords and context that indicate high-value or complex projects—like 'heritage building', 'multi-storey', 'council heritage approval', or 'structural engineer required'. These emails are automatically flagged and forwarded to you for personal attention, while routine enquiries are handled instantly."
+    },
+    {
+      "q": "How does it handle council permit and notification enquiries?",
+      "a": "You provide Sophiie with your standard permit procedures, council notification timelines, and local authority requirements. The AI references this information to answer questions about demolition permits, required documentation, notification periods, and noise restrictions specific to your service areas."
+    },
+    {
+      "q": "Can it automatically send safety certificates and SWMS documents?",
+      "a": "Absolutely. Upload your public liability certificate, WorkCover insurance, SWMS templates, asbestos management plans, and method statements to Sophiie's document library. When clients email requesting these, the AI instantly attaches the relevant current documents and confirms receipt."
+    }
+  ],
+  "otherTrades": []
+}

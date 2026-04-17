@@ -1,0 +1,92 @@
+{
+  "slug": "painters",
+  "pageTitle": "AI for Painters | Sophiie AI Office Manager",
+  "metaDescription": "Sophiie is the AI office manager for painting businesses. Answer calls 24/7, book jobs, manage quotes, and keep your team organised—all on autopilot.",
+  "heroTitle": "Stop Losing Painting Jobs to Missed Calls and Messy Admin",
+  "heroSubtitle": "Sophiie is the AI-powered office manager that answers your calls, books jobs, sends quotes, and keeps your painting business running while you're on the tools",
+  "features": [
+    {
+      "title": "Never Miss Another Painting Enquiry—24/7 AI Call Answering",
+      "desc": "Sophiie answers every call with a natural Australian voice, even when you're up a ladder or covered in paint. She captures job details, checks urgency, books site inspections into your calendar, and sends you a summary. No more lost revenue from missed calls or customers hanging up on voicemail.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Scheduling for Painting Crews and Site Visits",
+      "desc": "Drag-and-drop calendar for interior jobs, exterior repaints, and site inspections. Sophiie sends automated SMS reminders to customers (cuts no-shows by ~32%), optimises travel between job sites, and syncs with your team's availability. Perfect for managing multiple crews across residential and commercial projects.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Every Painting Job from Quote to Final Coat",
+      "desc": "Each job gets a timeline with photos, colour selections, prep notes, and progress updates. Your crew can see what's been quoted, what prep work is needed, and when the final walkthrough is scheduled. No more confusion over which rooms get which colours or whether trim work was included in the quote.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified Inbox for SMS, Email, and Customer Messages",
+      "desc": "All customer communication threads back to the job record. Sophiie drafts AI-powered replies to quote follow-ups, colour confirmation requests, and scheduling questions. Your team sees the full conversation history, and nothing falls through the cracks when handing over jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI Chatbot Captures Painting Enquiries from Your Website",
+      "desc": "Website visitors can describe their painting project, upload photos of rooms or exterior surfaces, and book a quote visit—even at 10pm on Sunday. Sophiie qualifies the lead, checks your availability, and adds it to your calendar. Hands off to you only when needed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    },
+    {
+      "title": "Train Sophiie on Your Painting Business",
+      "desc": "Upload your standard colour palettes, quote templates, surface prep guides, and warranty terms. Sophiie learns your pricing structure for interior vs exterior work, your preferred paint brands, and how you handle urgent touch-ups. She'll answer customer questions in your voice and apply your processes automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Calendar and Phone Number",
+      "desc": "Link your existing Google Calendar or Outlook, forward your business number to Sophiie, and she's live in minutes. Your existing jobs and availability carry over—no data entry required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Upload Your Painting Business Knowledge",
+      "desc": "Add your service area, typical job types (interior repaints, exterior weatherboard, commercial fitouts), pricing guides, and preferred paint suppliers. Sophiie uses this to answer caller questions and generate accurate quotes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Let Sophiie Handle Calls and Enquiries",
+      "desc": "Sophiie starts answering calls, booking site inspections, sending quotes, and managing follow-ups. You'll get real-time notifications for urgent jobs and end-of-day summaries for everything else. Focus on painting, not phone tag.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Refine and Scale Your Operations",
+      "desc": "Review Sophiie's call transcripts and job timelines to spot patterns—common objections, busy seasons, high-value job types. Train her to upsell interior + exterior packages, promote eco-friendly paint options, or prioritise commercial clients. She gets smarter every week.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with my existing CRM or accounting software?",
+      "a": "Yes. Sophiie syncs with Xero, MYOB, QuickBooks, Google Calendar, Outlook, and ServiceM8. Jobs, invoices, and customer records stay in sync across all your tools. If you're using something else, we can usually build a custom integration."
+    },
+    {
+      "q": "How much does Sophiie cost for a painting business?",
+      "a": "Sophiie is ~$300 AUD/month with no lock-in contracts. That's less than hiring a part-time admin or paying for a call answering service. Most painting businesses recover the cost after just one extra job booked per month."
+    },
+    {
+      "q": "How long does it take to set up Sophiie for my painting business?",
+      "a": "Most painters are live within 30 minutes. You'll connect your calendar, forward your phone number, and upload a few documents (your service list, pricing guide, service area). Sophiie handles the rest. You can refine her responses and knowledge base as you go."
+    },
+    {
+      "q": "Can Sophiie handle after-hours calls for urgent painting repairs?",
+      "a": "Absolutely. Sophiie answers 24/7 and can triage urgent jobs (like storm damage or water leak ceiling repairs) versus standard repaints. She'll capture all the details, send you an SMS alert for emergencies, and book non-urgent enquiries into your calendar for the next business day."
+    },
+    {
+      "q": "Can customers book a quote visit directly through Sophiie?",
+      "a": "Yes. Sophiie checks your calendar availability in real-time and books site inspections without needing your input. Customers get an instant SMS confirmation with the date, time, and your contact details. She'll also send them a reminder 24 hours before the visit."
+    },
+    {
+      "q": "What if a caller asks about specialty finishes or products Sophiie doesn't know about?",
+      "a": "Sophiie will flag the question and either hand the call to you (if you're available) or capture the details and schedule a callback. You can then add that specialty knowledge to her system—lime wash, Venetian plaster, low-VOC paints, heritage colour matching—so she handles it next time."
+    }
+  ],
+  "otherTrades": []
+}

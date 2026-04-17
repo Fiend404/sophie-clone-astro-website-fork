@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-irrigation-installers",
+  "pageTitle": "AI Quotes for Irrigation Installers",
+  "metaDescription": "AI quoting software for irrigation installers. Generate professional quotes for sprinkler systems, drip irrigation, and bore installations. Track conversions.",
+  "heroTitle": "Quote Irrigation Jobs in Minutes, Not Hours",
+  "heroSubtitle": "AI-powered quoting software that generates professional proposals for residential lawns, commercial irrigation, and bore systems while you're still on-site.",
+  "featuresHeading": "Everything You Need to Quote Irrigation Jobs Professionally",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "System-Specific Quote Templates",
+      "desc": "Pre-built quote templates for every irrigation job type: residential sprinkler systems, drip irrigation for gardens, commercial turf systems, bore installations, and rainwater harvesting. Each template includes industry-standard component lists, labour rates, and material calculations tailored to Australian irrigation standards.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Zone-Based Pricing Calculations",
+      "desc": "Automatically calculates pricing based on irrigation zones, coverage area, water pressure requirements, and soil type. Factors in sprinkler head quantities, pipe lengths, controller specifications, and valve counts. Adjusts pricing for sloped terrain, existing infrastructure, and access challenges specific to each property.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Smart Quote Follow-Up Sequences",
+      "desc": "Automated follow-up messages sent at optimal intervals for irrigation quotes. Reminds homeowners about seasonal installation windows, water saving benefits, and council rebate deadlines. Tracks which quotes are opened, how long customers spend reviewing them, and sends gentle nudges when quotes are about to expire.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Component Library with Live Pricing",
+      "desc": "Built-in library of irrigation components from major Australian suppliers: Hunter, Rain Bird, Toro, Netafim, and local wholesalers. Automatically updates component pricing, availability, and spec sheets. Includes images and descriptions of controllers, valves, sprinkler heads, drip line, and bore pumps to help customers visualise the system.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "Tracks conversion rates by job type: residential vs commercial, new installs vs upgrades, bore systems vs mains-fed. Identifies which quote templates win the most work, which price points get accepted fastest, and where you're losing jobs to competitors. Flags quotes that need price adjustments or follow-up calls.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Site Details",
+      "desc": "Record property measurements, water pressure readings, existing infrastructure, soil conditions, and customer preferences while on-site. Add photos of the lawn, garden beds, and water points. Note any sloping, shaded areas, or obstacles that affect system design.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Generate Professional Quote",
+      "desc": "AI selects the appropriate template (residential sprinklers, drip irrigation, commercial turf) and populates it with zone calculations, component lists, and labour estimates. Includes system diagrams, water efficiency ratings, and maintenance schedules. Quote is ready to send in under 5 minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Follow-Ups",
+      "desc": "System sends the quote immediately, then follows up after 3 days if unopened, and again at 7 days with seasonal reminders about summer water restrictions or spring installation windows. Tracks when the customer views the quote and flags hot leads who've opened it multiple times.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Convert and Schedule",
+      "desc": "When a quote is accepted, it automatically converts to a scheduled job with all system specifications, component orders, and site notes carried forward. Generates purchase orders for your irrigation supplier and adds the installation to your calendar with appropriate time allocations for system complexity.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the quoting system handle complex commercial irrigation projects?",
+      "a": "Yes. The AI handles multi-zone commercial systems including sports fields, golf courses, parks, and large corporate landscapes. It calculates separate pricing for turf zones, garden bed drip systems, and rainwater harvesting integration. You can include detailed specifications for controllers, master valves, flow sensors, and weather-based irrigation management systems. Each quote can be customised for staged installations or staged payments."
+    },
+    {
+      "q": "Does it account for different irrigation methods in one quote?",
+      "a": "Absolutely. A single quote can include pop-up sprinklers for lawn areas, drip irrigation for garden beds and hedges, micro-spray for pots and planters, and subsurface drip for turf. The system calculates separate zone requirements, pressure needs, and component lists for each method, then presents it as one comprehensive proposal with clear breakdowns."
+    },
+    {
+      "q": "How does it handle bore system quotes vs mains-fed systems?",
+      "a": "The AI has separate templates for bore-fed and mains-fed systems. Bore quotes include pump specifications, pressure tank sizing, filtration requirements, and power supply considerations. It factors in bore flow rates, water quality testing, and council compliance requirements. For mains-fed systems, it includes backflow prevention, water meter sizing, and council approval documentation."
+    },
+    {
+      "q": "Can I include water-saving rebate information in quotes?",
+      "a": "Yes. You can add council rebate details, water efficiency ratings, and annual water saving estimates to every quote. The system can store templates for different council areas across Australia, automatically including relevant rebate amounts, eligibility criteria, and application links. This helps customers see the true cost after rebates and positions you as knowledgeable about local incentives."
+    }
+  ],
+  "otherTrades": []
+}

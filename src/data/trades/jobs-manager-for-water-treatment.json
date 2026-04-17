@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-water-treatment",
+  "pageTitle": "Jobs Manager for Water Treatment",
+  "metaDescription": "Centralised job tracking for water treatment businesses. Track every job from enquiry to invoice with timelines, photos, and status updates.",
+  "heroTitle": "Stop Losing Track of Water Treatment Jobs",
+  "heroSubtitle": "Centralised job management from first enquiry to final invoice. Every filtration install, water testing job, and maintenance contract tracked in one place.",
+  "featuresHeading": "Everything You Need to Track Water Treatment Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Job Timelines for Every Water Treatment Project",
+      "desc": "Track every water filtration install, testing job, or maintenance contract from enquiry to completion. Each job has a full timeline showing initial water test results, equipment quotes, installation dates, follow-up testing, and customer sign-off. When your team arrives at a property for a six-month filter replacement, they see the entire system history, previous test results, and any customer notes about water quality concerns. No more digging through emails or calling the office to find out what system was installed or when the last service was done.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Photo Documentation for Water Quality and Equipment",
+      "desc": "Attach photos directly to each job timeline. Capture before-and-after shots of water quality, TDS meter readings, equipment installations, plumbing connections, and filter condition. When a customer queries their water test results from three months ago, pull up the job and show them the exact photo of the test strip or meter reading. Perfect for warranty claims, equipment troubleshooting, and proving work quality. Photos stay with the job record permanently, organised by date and linked to specific job stages.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Job Stage Tracking for Complex Water Treatment Projects",
+      "desc": "Track multi-stage water treatment jobs through every phase: initial water testing → system design → quote approval → equipment ordered → installation scheduled → system installed → follow-up testing → customer training → final sign-off. Each stage has its own status, notes, and assignee. When a commercial filtration install runs over multiple days or requires coordinating with plumbers and electricians, everyone on your team sees exactly what's been done and what's next. Handovers between technicians are seamless because the job timeline shows everything.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Task Assignments for Water Treatment Teams",
+      "desc": "Assign specific tasks within each job to different team members. One technician handles the initial water test and report, another orders the filtration equipment, a third does the installation, and the lead tech returns for final testing and customer handover. Each person sees their assigned tasks and can update progress without needing to call or text updates. Perfect for businesses running multiple crews across different regions or managing both residential and commercial water treatment projects simultaneously.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Job Notes and Water Quality History",
+      "desc": "Add detailed notes to any job: customer water quality complaints, specific taste or odour issues, TDS readings, pH levels, hardness measurements, filter types installed, and system specifications. When a customer calls about their reverse osmosis system six months after install, open their job history and see every detail: what water problems they reported, what equipment was recommended, test results before and after, and any follow-up services. Build a complete water quality history for every customer that helps you provide better ongoing service and maintenance.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Enquiry Creates Job Record",
+      "desc": "When a customer enquires about water filtration, testing, or system maintenance, a new job record is created automatically. Initial details are captured: location, water source (town, bore, tank), reported issues (taste, smell, hardness), and urgency. The job starts at 'Enquiry' stage and is assigned to your water treatment specialist for initial assessment.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Track Testing and System Design",
+      "desc": "Your technician conducts on-site water testing, logs results (TDS, pH, hardness, contaminants) directly to the job timeline, and uploads photos of test readings. They design a treatment solution, attach equipment specs and quotes, then move the job to 'Quoted' stage. Customer receives the quote, and when accepted, the job automatically progresses to 'Equipment Ordered' with notes about lead times and supplier details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Installation and Progress Updates",
+      "desc": "When equipment arrives, the job moves to 'Scheduled' with installation date and assigned technician. During install, progress updates are added: plumbing connections completed, filtration system installed, water testing in progress. Photos of the installed system, connection points, and final test results are attached. The job timeline shows exactly what's been done, making it easy for a second technician to assist or take over if needed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Completion and Maintenance Tracking",
+      "desc": "After final water testing confirms the system is working correctly, customer training is logged, warranty details are attached, and the job is marked 'Complete'. Filter replacement schedules and maintenance intervals are noted in the job record. When the customer is due for a six-month filter change, you open the original job, see exactly what system was installed, and create a new linked job for the service visit with full context.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track water test results and equipment specs in the job timeline?",
+      "a": "Yes. Each job has a timeline where you can log water test results (TDS, pH, hardness, contaminants), attach photos of test readings, and store equipment specifications. When you install a reverse osmosis system or filtration unit, all the technical details stay with that job record. Six months later when the customer needs a filter replacement, you open the job and see exactly what system was installed, what the original water quality issues were, and what results were achieved."
+    },
+    {
+      "q": "How does Jobs Manager handle multi-stage water treatment projects?",
+      "a": "Water treatment jobs often involve multiple stages: initial testing → system design → quote → equipment ordering → installation → follow-up testing → customer training. Jobs Manager tracks each stage with its own status, notes, and assigned team member. You can see at a glance which jobs are waiting for equipment to arrive, which are ready for installation, and which need follow-up testing. Perfect for complex commercial installs or whole-house filtration systems that take several days to complete."
+    },
+    {
+      "q": "Can multiple technicians work on the same water treatment job?",
+      "a": "Absolutely. Assign different tasks to different team members within the same job. One technician might do the initial water testing and report, another handles equipment ordering and scheduling, and a senior technician completes the installation and final testing. Everyone sees the complete job timeline with all notes, photos, and progress updates. Handovers are seamless because nothing gets lost between phone calls or text messages."
+    },
+    {
+      "q": "Does Jobs Manager store customer water quality history?",
+      "a": "Yes. Every job for a customer builds their water quality history. When a customer who had a filtration system installed two years ago calls about water taste, you can pull up their original job, see what issues they reported, what test results showed, what system was recommended, and how it performed. You can also see all subsequent service visits, filter replacements, and any new water quality concerns. This history helps you provide better ongoing service and quickly diagnose recurring issues."
+    }
+  ],
+  "otherTrades": []
+}

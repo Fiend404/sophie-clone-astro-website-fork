@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-roofers",
+  "pageTitle": "Customer CRM for Roofers",
+  "metaDescription": "AI-powered customer CRM built for roofing businesses. Track every lead, job, and customer interaction in one place. Automated follow-ups and lifetime value tracking.",
+  "heroTitle": "Never Lose Track of a Roofing Customer Again",
+  "heroSubtitle": "AI-powered CRM that automatically organises every customer enquiry, quote, job, and follow-up. Built for roofing businesses that want to turn more leads into loyal customers.",
+  "featuresHeading": "Complete Customer Visibility for Your Roofing Business",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Unified Customer Profiles for Every Property Owner",
+      "desc": "Every roofing customer gets a complete record automatically. Track homeowners with multiple properties, property managers with rental portfolios, strata managers with commercial buildings, and insurance contacts. See their full history—emergency leak repairs, scheduled gutter cleans, re-roofing quotes, warranty work—all in one place. When Mrs. Thompson calls about her investment property, you instantly see you've already done her family home and holiday house.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "AI Lead Scoring for Roofing Enquiries",
+      "desc": "Not all roofing leads are equal. Sophiie's AI automatically scores incoming enquiries based on job type, property value, urgency, and customer history. A property manager requesting quotes for ten rental properties gets flagged as high-value. A homeowner in a premium suburb enquiring about a full re-roof gets prioritised over a basic gutter clean. Storm damage enquiries during peak season get scored by insurance likelihood and property location.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Up for Quotes and Maintenance",
+      "desc": "Sophiie tracks every quote you send and automatically follows up. That $15,000 re-roofing quote gets a check-in after three days, then again after a week. Customers who had emergency leak repairs get automatic reminders for annual roof inspections. Property managers who've used you before get targeted follow-ups when maintenance windows approach. Never miss a conversion because you forgot to follow up.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Customer Lifetime Value Tracking",
+      "desc": "See exactly which customers are driving your roofing business revenue. Track total spend per customer, average job value, repeat booking patterns, and referral history. Identify your best customers—the property manager who's used you for 12 rentals, the homeowner who gets annual maintenance, the builder who subcontracts all their roofing work. Segment customers by property type, suburb, job frequency, and total value to focus your marketing and service delivery.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "At-Risk Customer Alerts",
+      "desc": "Sophiie flags customers who are slipping away. A property manager who used to book you quarterly hasn't called in nine months? You get an alert. A homeowner who's always booked annual roof inspections is now overdue? Automated reminder. High-value customers who've had service issues or long wait times get flagged for priority attention. Turn customer retention into a system, not an afterthought.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Every Enquiry Becomes a Customer Record",
+      "desc": "When a homeowner calls about a roof leak or a property manager emails about gutter cleaning quotes, Sophiie automatically creates or updates their customer profile. All contact details, property addresses, enquiry types, and conversation history are captured instantly. No manual data entry, no lost details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Scores and Prioritises Leads",
+      "desc": "Sophiie's AI analyses each enquiry and assigns a priority score. A strata manager requesting quotes for five commercial buildings gets flagged as high-value. A homeowner in a premium suburb asking about full re-roofing gets scored higher than basic maintenance. You know which leads to prioritise when you're on the roof all day.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Follow-Ups Keep Customers Engaged",
+      "desc": "Sophiie tracks every quote, job, and interaction, then automatically sends follow-ups at the right time. Unanswered quotes get check-ins. Completed jobs trigger review requests. Customers due for annual maintenance get timely reminders. Your CRM actively works to convert leads and retain customers while you're up on roofs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Value and Spot Opportunities",
+      "desc": "View customer lifetime value, repeat booking patterns, and at-risk account alerts in your dashboard. Identify property managers worth nurturing, homeowners ready for roof upgrades, and customers who haven't booked in a while. Turn customer data into revenue opportunities with AI-powered insights.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does the CRM handle customers with multiple properties?",
+      "a": "Sophiie links all properties to a single customer record. When a homeowner or property manager has multiple addresses, you see the complete relationship—every property, every job, total lifetime value. This is crucial for roofing businesses because property managers, landlords, and builders often have portfolios. You can track which properties need maintenance, which have had recent work, and the total value of the relationship across all sites."
+    },
+    {
+      "q": "Can it track insurance jobs and claims separately?",
+      "a": "Yes. Sophiie lets you tag jobs as insurance work and track claim numbers, assessor details, and approval status within the customer record. You can filter for all insurance jobs, see which customers tend to have insurance work (valuable for storm season planning), and track the full timeline from damage assessment to final claim payment. This keeps insurance jobs organised separately while maintaining the complete customer history."
+    },
+    {
+      "q": "How does lead scoring work for roofing enquiries?",
+      "a": "Sophiie's AI considers job type (full re-roof vs. gutter clean), property location (premium suburbs score higher), customer type (property managers and builders score as high-value), urgency (emergency leaks get priority), and history (repeat customers score higher). During storm season, it prioritises leads with insurance coverage and larger properties. You can customise scoring rules based on your business priorities—some roofers prefer high-volume maintenance work, others target premium re-roofing projects."
+    },
+    {
+      "q": "Does it integrate with my existing invoicing or accounting software?",
+      "a": "Sophiie's CRM integrates with Xero, MYOB, and QuickBooks. Customer records sync automatically—when you create an invoice in your accounting software, it links back to the customer profile in Sophiie. This means you can track both the relationship history (calls, quotes, jobs) and the financial history (invoices, payments, outstanding amounts) in one place. Customer lifetime value calculations include all invoiced work automatically."
+    }
+  ],
+  "otherTrades": []
+}

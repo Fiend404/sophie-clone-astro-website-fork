@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-electricians",
+  "pageTitle": "Jobs Manager for Electricians",
+  "metaDescription": "Centralised job management software for electricians. Track every electrical job from enquiry to invoice with automated workflows, photo uploads, and team handovers.",
+  "heroTitle": "Track Every Electrical Job From First Call to Final Invoice",
+  "heroSubtitle": "Purpose-built job management software for electricians. Never lose track of a switchboard upgrade, rewire, or fault-finding job again. Sophiie organises every job in one place so you and your team always know what's happening.",
+  "featuresHeading": "Everything You Need to Track Electrical Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Job Timeline for Every Electrical Project",
+      "desc": "From the moment a customer rings about a faulty circuit to the day you invoice for a commercial fitout, every job has its own timeline. See exactly what's been done, what's next, and who's responsible. Perfect for complex jobs like switchboard upgrades or multi-room rewires that span days or weeks.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Photo & Document Storage Per Job",
+      "desc": "Upload photos of switchboards, wiring diagrams, test certificates, and compliance reports directly to the job record. Your apprentice can see the site photos you took yesterday. You can review meter readings from last week. Everything's attached to the job, not buried in your phone's camera roll.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Job Stages From Quote to Complete",
+      "desc": "See at a glance which jobs are quoted, approved, scheduled, in progress, or finished. Know exactly which rewires are waiting on customer approval, which data cable installs are booked for next Tuesday, and which fault-finding jobs still need a follow-up visit. No more sticky notes or forgotten jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Clean Team Handovers and Task Assignment",
+      "desc": "Assign specific tasks to your team members. Your Level 2 sparkie knows he's doing the switchboard upgrade on Thursday. Your apprentice knows he's pulling cables on the fitout. When someone's off sick, the next person can see exactly what's been done and what's left. No more 'mate, what did you do on that job?'",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Notes and Updates That Actually Get Saved",
+      "desc": "Add notes to any job: 'Customer wants extra GPO in the garage', 'Existing wiring is aluminium — needs full rewire', 'Test and tag completed 12/3'. Your whole team can see critical info before they arrive on site. No more relying on memory or hoping the text message didn't get deleted.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "New Job Created Automatically",
+      "desc": "When a customer calls about a power point installation or fault finding, Sophiie creates a job record instantly. All the details — customer name, address, job type, urgency — are captured and organised before you've even picked up your tools.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Track Progress Through Every Stage",
+      "desc": "Move jobs from 'quoted' to 'scheduled' to 'in progress' with one tap. See which switchboard upgrades are waiting on parts, which LED downlight installs are booked for Friday, and which smoke alarm services are done and ready to invoice.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Add Photos, Notes & Updates On Site",
+      "desc": "Take a photo of the existing switchboard, add a note about asbestos in the ceiling, upload the test certificate. Everything goes straight into the job timeline. Your offsider can review it before the next visit, and you've got a complete record for compliance.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete and Handoff to Invoicing",
+      "desc": "When the job's done, mark it complete. Sophiie links the completed job to the customer record and flags it ready for invoicing. No more finishing a three-day rewire and forgetting to send the invoice until the customer chases you a month later.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track multi-visit electrical jobs like full house rewires?",
+      "a": "Yes. Each job has a timeline showing every visit, what was completed, materials used, and what's left to do. Perfect for staged jobs like commercial fitouts, switchboard upgrades, or rewires that happen over multiple days."
+    },
+    {
+      "q": "Can my apprentices and other sparkies see job details?",
+      "a": "Absolutely. You control who sees what. Your team can view assigned jobs, see photos from previous visits, read notes about customer requests, and update job status when they finish tasks. Everyone stays on the same page."
+    },
+    {
+      "q": "What if I need to store compliance certificates or test results?",
+      "a": "Upload any document or photo to the job record. Test and tag certificates, electrical safety certificates, switchboard diagrams, meter readings — all stored against the specific job. Easy to find when you need them for audits or warranty claims."
+    },
+    {
+      "q": "Does this replace my electrical work order template?",
+      "a": "Yes. Instead of printing or emailing work order templates, every job is a digital record with all the same information plus automatic tracking, team collaboration, and photo storage. Much faster than filling out paperwork."
+    }
+  ],
+  "otherTrades": []
+}

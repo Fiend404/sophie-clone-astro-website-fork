@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-junk-removal",
+  "pageTitle": "Invoicing for Junk Removal",
+  "metaDescription": "Automate invoicing for your junk removal business. Send professional invoices, track payments, and follow up on overdue accounts. Integrates with Xero, MYOB, and QuickBooks.",
+  "heroTitle": "Professional Invoicing for Junk Removal Businesses",
+  "heroSubtitle": "Send branded invoices the moment jobs wrap up, automate payment reminders, and keep cash flowing without the admin headache. Built for junk removal operators who'd rather be on-site than chasing payments.",
+  "featuresHeading": "Everything you need to invoice junk removal jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Job-to-Invoice Creation",
+      "desc": "Generate professional invoices the moment a junk removal job is marked complete. Line items automatically pull from job notes—cubic metres hauled, disposal fees, additional labour charges, heavy item surcharges. No double-entry, no missed items. Each invoice links back to the job record with before/after photos and site notes for full transparency.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Set it once and forget it. Sophiie sends friendly payment reminders at 7, 14, and 30 days for overdue invoices. Each reminder includes a direct payment link and references the specific load-out job. Polite, professional, and persistent—so you're not the one awkwardly texting customers about outstanding balances while you're elbow-deep in a garage cleanout.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Accounting Software Integration",
+      "desc": "Syncs directly with Xero, MYOB, and QuickBooks. Invoices flow straight into your accounting system with correct GST treatment, disposal levy codes, and job categories. Reconcile bank feeds in minutes instead of hours. Your BAS lodgement becomes a breeze when every tip run and renovation cleanout is already categorised and tracked.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job Type",
+      "desc": "See exactly which services make you money. Break down revenue by residential cleanouts, estate sales, construction waste, hoarder jobs, or commercial strip-outs. Track payment timelines for different customer types—real estate agents who pay NET 30, homeowners who pay on the spot, builders who take 60 days. Identify your most profitable work and plan accordingly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates",
+      "desc": "Brand every invoice with your logo, colours, and payment terms. Set up different templates for residential vs commercial work. Include disposal receipts, weight dockets, or tip photos as attachments. Add specific terms for minimum loads, after-hours surcharges, hazardous material handling, or multi-storey access fees. Looks professional, communicates clearly, gets paid faster.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Mark the Job Complete",
+      "desc": "When the trailer's loaded and you're pulling out of the driveway, tap 'Complete' in Sophiie. Job notes, load size, disposal fees, and any extras are already logged from your on-site crew or your own voice notes during the job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Generates Automatically",
+      "desc": "Sophiie creates a branded invoice pulling line items straight from the completed job record. Cubic metres hauled, disposal levy, labour hours, mattress surcharges, stair access fees—all itemised. Customer gets it via email and SMS with a payment link before you're off their street.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders for Unpaid Invoices",
+      "desc": "If payment doesn't land within your terms, Sophiie sends polite follow-ups automatically. First reminder at 7 days, second at 14, final notice at 30. Each includes the payment link and job reference. You're not chasing—Sophiie does that while you're booking the next cleanout.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Sync to Your Accounting System",
+      "desc": "Every invoice flows into Xero, MYOB, or QuickBooks with correct GST codes and job categories. Reconcile bank feeds in minutes. Track debtors by customer type, see which jobs pay fastest, and have clean books for your accountant without touching a spreadsheet.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice for disposal fees and surcharges separately?",
+      "a": "Yes. Sophiie lets you itemise every charge—cubic metres, disposal levies, mattress fees, e-waste handling, stair access, after-hours surcharges, hazardous material disposal. Each line item pulls from your job notes or pre-set rate cards. Customers see exactly what they're paying for, and you avoid disputes over 'hidden fees' because it's all transparent on the invoice."
+    },
+    {
+      "q": "What happens if a customer doesn't pay within my terms?",
+      "a": "Sophiie automatically sends payment reminders at intervals you set—typically 7, 14, and 30 days overdue. Each reminder includes the payment link and references the specific job. You can escalate manually if needed, but most customers pay after the first or second reminder. The system tracks every overdue invoice by customer and job type, so you can spot repeat late payers and adjust terms accordingly."
+    },
+    {
+      "q": "Does it integrate with Xero or MYOB for my BAS?",
+      "a": "Fully. Every invoice syncs to Xero, MYOB, or QuickBooks with correct GST treatment, disposal levy codes, and expense categories. When you reconcile your bank feed, transactions are already matched to invoices. Your accountant gets clean books, your BAS is accurate, and you're not manually entering invoice data at the end of each quarter."
+    },
+    {
+      "q": "Can I send invoices with before/after photos attached?",
+      "a": "Absolutely. Each invoice can include job photos, disposal receipts, or weight dockets as attachments. Handy for estate cleanouts, hoarder jobs, or commercial strip-outs where customers want proof of what was removed. Upload from your phone on-site, and Sophiie attaches them to the invoice automatically. Builds trust and reduces payment disputes."
+    }
+  ],
+  "otherTrades": []
+}

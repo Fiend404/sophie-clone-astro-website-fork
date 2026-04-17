@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-plasterers",
+  "pageTitle": "Smart Scheduling for Plasterers | Sophiie AI",
+  "metaDescription": "AI-powered scheduling for plasterers. Automate bookings, reduce no-shows 32%, optimise travel, and manage your team's calendar effortlessly.",
+  "heroTitle": "Stop Playing Calendar Tetris with Your Plastering Jobs",
+  "heroSubtitle": "AI-powered scheduling that books jobs, coordinates your team, sends automated reminders, and optimises travel between sites—so you can focus on the trowel, not the phone.",
+  "featuresHeading": "Smart Scheduling Built for Plastering Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "AI-Powered Job Booking That Knows Your Availability",
+      "desc": "Sophiie checks your team's calendar in real-time and books plastering jobs into available slots automatically. Whether it's a patch-and-paint repair, full ceiling replacement, or multi-room rendering job, the AI knows how long each type of work takes and schedules accordingly. Customers can book during your lunch break, after hours, or while you're on the tools—without you touching the phone. No more double-bookings, no more playing phone tag to find a time that works.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders That Cut No-Shows by 32%",
+      "desc": "Sophiie sends automatic appointment reminders to your customers 24 hours before their scheduled job. A quick text confirming the date, time, and job type means fewer no-shows and fewer wasted trips. For plastering work—where prep, materials, and drying times need to run to schedule—this keeps your workflow on track. Customers can confirm or reschedule with a single tap, and the calendar updates instantly. No more turning up to an empty site with a ute full of gear.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team Calendar Management for Multi-Crew Jobs",
+      "desc": "Managing a plastering team across multiple sites gets messy fast. Sophiie's shared calendar shows who's where, which jobs are running, and when each crew member is available. Assign jobs to specific plasterers or apprentices, flag when you need two people for ceiling work, and avoid scheduling conflicts when someone's on leave or at the supplier. Everyone sees the same schedule, updated in real-time. Perfect for coordinating patch jobs, big commercial fit-outs, and everything in between.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Route Optimisation to Minimise Drive Time",
+      "desc": "Sophiie analyses your scheduled jobs and suggests the most efficient order to tackle them based on location. Instead of zigzagging across suburbs, you work in a logical geographic flow—reducing fuel costs and getting more jobs done per day. Especially useful for plasterers running small repairs, quote visits, and final inspections across different sites. The AI learns your usual service areas and builds smarter schedules over time, saving you hours behind the wheel every week.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Drag-and-Drop Rescheduling When Plans Change",
+      "desc": "Plasterboard delivery delayed? Painter running late? Weather ruined your rendering job? Just drag the job to a new time slot and Sophiie automatically sends updated appointment details to the customer and your team. No need to make phone calls, send texts manually, or update three different calendars. The entire schedule adjusts in seconds, keeping everyone informed and your workflow intact. Rescheduling goes from a 20-minute headache to a 20-second task.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Plastering Job",
+      "desc": "A customer calls or fills out your website form requesting a cornice repair. Sophiie checks your calendar, sees you have availability Thursday afternoon, and books the job automatically. The customer gets an instant SMS confirmation with the date, time, and your contact details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Sends Automated Reminders",
+      "desc": "24 hours before the job, Sophiie texts the customer: 'Hi, this is Sophiie from [Your Business]. Confirming your plastering job tomorrow at 2pm. Reply YES to confirm or call to reschedule.' The customer confirms, and you know they'll be there.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "You See Your Day's Schedule at a Glance",
+      "desc": "Open Sophiie in the morning and see your entire day mapped out: 8am ceiling patch in Bondi, 11am render quote in Maroubra, 2pm cornice job in Randwick. The AI has ordered them geographically to minimise drive time. Your apprentice has his own schedule synced on his phone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Job Gets Rescheduled Without the Hassle",
+      "desc": "The 11am quote calls to push back to Friday. You drag the appointment to Friday 10am in Sophiie. The customer instantly receives an updated SMS. The calendar adjusts, freeing up your Thursday morning for an urgent patch job that just came in. Total time: 15 seconds.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle scheduling for multiple plasterers or crews?",
+      "a": "Yes. Sophiie supports team calendar management, so you can assign jobs to specific plasterers or apprentices. Each team member can view their own schedule on their phone, and you get a master view of everyone's availability. Perfect for coordinating multi-crew jobs like large commercial fit-outs or when you need two people for ceiling work."
+    },
+    {
+      "q": "How does Sophiie know how long a plastering job will take?",
+      "a": "You set default durations for common job types (e.g. 1 hour for a patch-and-paint, 3 hours for a ceiling replacement, full day for rendering). Sophiie uses these estimates when booking jobs automatically. You can adjust durations for specific jobs as needed, and the AI learns your typical scheduling patterns over time."
+    },
+    {
+      "q": "What happens if a customer needs to reschedule after Sophiie has booked them in?",
+      "a": "Customers can call or text back to reschedule. If they call, Sophiie handles it and offers alternative time slots based on your availability. If they text, you (or Sophiie's AI) can suggest new times, and once confirmed, the calendar updates automatically and the customer gets a new appointment confirmation. Simple drag-and-drop rescheduling on your end, too."
+    },
+    {
+      "q": "Does Sophiie work with plastering jobs that depend on other trades (painters, electricians, builders)?",
+      "a": "Yes. You can add notes to each job indicating dependencies (e.g. 'wait for electrician to finish before ceiling install'). Sophiie's calendar shows these details so you can coordinate timing with other trades. You can also schedule follow-up visits for final touches after painters are done, or book inspections once rendering has cured. Everything stays organised in one place."
+    }
+  ],
+  "otherTrades": []
+}

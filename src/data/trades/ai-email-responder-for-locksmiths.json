@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-locksmiths",
+  "pageTitle": "AI Email Responder for Locksmiths",
+  "metaDescription": "Sophiie's AI email responder handles locksmith enquiries 24/7, answers FAQs, confirms bookings, and routes complex queries automatically. Save hours on admin.",
+  "heroTitle": "Never miss a locksmith enquiry again",
+  "heroSubtitle": "Sophiie's AI email responder handles customer emails 24/7, answers common questions about lock changes and emergency callouts, and routes complex security enquiries to you automatically",
+  "featuresHeading": "How Sophiie's AI email responder works for locksmiths",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 email response for locksmith enquiries",
+      "desc": "Sophiie monitors your inbox around the clock and responds instantly to customer emails. Whether it's a residential lock change enquiry at 2am or a commercial master key system question on Sunday, customers get immediate acknowledgement and answers to common questions. Emergency lockout requests are flagged and routed to your mobile immediately.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart handling of locksmith-specific questions",
+      "desc": "Trained on your services and pricing, Sophiie answers FAQs about key cutting, lock installations, safe openings, master key systems, restricted keyways, and security upgrades. It references your knowledge base to provide accurate information about service areas, response times for emergency callouts, and availability for scheduled work — all in your business's tone of voice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automatic booking confirmations and scheduling",
+      "desc": "When customers email to book a lock change, rekey, or security audit, Sophiie confirms available time slots, sends calendar invites, and adds the job to your schedule. Follow-up emails with job details, arrival windows, and preparation instructions are sent automatically. Reduces back-and-forth email chains from five messages to one.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Intelligent routing for complex enquiries",
+      "desc": "Sophiie identifies emails that need your personal attention — detailed commercial security assessments, insurance claims, warranty issues, or unusual lock problems — and escalates them with full context. You see the customer's enquiry, previous job history, and Sophiie's assessment of urgency, so you can respond with all the information you need.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Document library for quotes and specs",
+      "desc": "Store price lists, product spec sheets for restricted keyways, master key system templates, and insurance documentation templates. Sophiie attaches the right documents to email responses automatically — sending your residential lock pricing to a homeowner, or commercial access control specs to a property manager — without you having to search through folders.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect your locksmith email",
+      "desc": "Link your business email to Sophiie in under 2 minutes. Add your service list, pricing for common jobs (lock changes, rekeying, key cutting), service areas, and emergency callout fees. Upload your standard documents like price lists and lock brand spec sheets.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie learns your locksmith business",
+      "desc": "Train Sophiie on your most common enquiries: residential vs commercial work, restricted keyway systems, safe servicing, master key setups, emergency lockout response times. Set your tone — professional for strata managers, reassuring for distressed lockout customers. Define which enquiries to handle automatically and which to escalate.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers get instant responses",
+      "desc": "A homeowner emails at 9pm asking about changing locks after a break-in. Sophiie replies within seconds with your emergency callout process, approximate pricing, and availability. A property manager emails about a master key system for 20 units. Sophiie confirms you handle commercial work, requests building details, and schedules a site assessment — all while you're finishing another job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You focus on locksmith work, not inbox",
+      "desc": "Each morning, review Sophiie's overnight activity: 8 enquiries answered, 3 jobs booked, 2 complex commercial quotes escalated for your review. Jump straight into the jobs that need your expertise. Your inbox becomes a revenue dashboard, not an admin burden. Reclaim 10+ hours per week previously spent on routine email back-and-forth.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle emergency lockout enquiries properly?",
+      "a": "Yes. Sophiie is trained to recognise urgent lockout situations in emails and responds immediately with your emergency callout process, estimated arrival time, and fees. It flags these enquiries as high-priority and sends you a mobile notification so you can follow up by phone if needed. For after-hours lockouts, it can provide your emergency contact number or book the first available slot the next morning based on your preferences."
+    },
+    {
+      "q": "How does Sophiie know the difference between residential and commercial locksmith enquiries?",
+      "a": "Sophiie analyses the email content and sender details to determine job type. A homeowner asking about changing door locks gets residential pricing and a simple booking process. A facilities manager enquiring about a master key system for an office building gets commercial service information, requests for building plans, and an offer to schedule a site assessment. You define how each enquiry type should be handled during setup."
+    },
+    {
+      "q": "Can it send technical documents like restricted keyway specs or security audit templates?",
+      "a": "Absolutely. Upload your product spec sheets, restricted keyway catalogs, master key system templates, insurance forms, and security assessment checklists to Sophiie's document library. When a customer emails asking about high-security locks or commercial access control, Sophiie attaches the relevant documents automatically. You can organise documents by job type, lock brand, or customer segment."
+    },
+    {
+      "q": "What happens if someone emails about an unusual lock problem Sophiie can't answer?",
+      "a": "Sophiie escalates it to you with full context. If a customer describes a vintage safe mechanism, an antique door lock, or a complex access control fault that's outside its knowledge base, you'll get a notification with the customer's original email, any relevant job history, and Sophiie's assessment of what information it couldn't provide. You can then respond personally with your expertise."
+    }
+  ],
+  "otherTrades": []
+}

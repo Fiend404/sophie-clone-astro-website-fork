@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-insulation-installers",
+  "pageTitle": "Invoicing for Insulation Installers",
+  "metaDescription": "Streamline invoicing for your insulation business. Automated payment reminders, Xero/MYOB integration, and job-linked billing. Get paid faster with Sophiie's invoicing software.",
+  "heroTitle": "Get Paid Faster for Every Insulation Job",
+  "heroSubtitle": "Stop chasing payments and losing track of invoices. Sophiie's invoicing software creates professional bills tied to each job, sends automated reminders, and syncs with your accounting system—so you can focus on installing, not admin.",
+  "featuresHeading": "Everything You Need to Invoice Insulation Jobs Professionally",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Linked Invoice Generation",
+      "desc": "Every completed insulation job automatically generates a professional invoice with materials used, labour hours, safety compliance documentation, and R-value specifications. Whether it's ceiling batts, wall insulation, or a full retrofit, your invoices include all job details with photos and material receipts attached. No more manually typing up invoices at the end of a long install day.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends polite payment reminders to customers on your behalf—7 days after invoice, 14 days, and at 30 days overdue. For domestic insulation jobs, this means homeowners get a gentle nudge without you having to make awkward phone calls. For commercial builders and project managers, reminders include retention details and milestone breakdowns. Reduces overdue invoices by up to 60%.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Integration",
+      "desc": "Invoices sync directly to your accounting software—no double entry, no reconciliation headaches. Material costs from your supplier invoices, subcontractor labour, and compliance certificates all flow through to your BAS. Track job profitability by comparing invoice amounts to actual material and labour costs. Perfect for managing multiple retrofit projects or new build developments simultaneously.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job Type",
+      "desc": "See exactly which insulation services are most profitable—ceiling batts, wall insulation, acoustic solutions, or underfloor. Track payment patterns for residential vs commercial clients. Identify slow-paying builders or project managers before taking on more work. Monitor seasonal cash flow trends (winter ceiling jobs vs summer wall insulation) to plan material purchases and crew scheduling.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates",
+      "desc": "Professional invoice templates tailored to insulation work—itemised by room/zone, R-value requirements met, compliance certificates included, and warranty terms clearly stated. Separate templates for domestic, commercial, and government-funded energy efficiency programs. Add your ABN, licence number, and payment terms. Include photos of completed installations and thermal imaging results where relevant.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Installation",
+      "desc": "Finish the ceiling batts, wall insulation, or retrofit job. Take final photos, note materials used (batts, rolls, adhesives), and mark the job as complete in Sophiie. The system pulls all job details, hours worked, and material quantities from your job record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Generate the Invoice Automatically",
+      "desc": "Sophiie creates a professional invoice with itemised costs, R-value compliance notes, safety certificates, and payment terms. Review and adjust if needed (add disposal fees, scaffolding hire, or extra materials). Click send—the invoice goes to the homeowner or builder via email with a payment link.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track Payment Status",
+      "desc": "Watch payment status in real-time. When customers pay online, Sophiie marks the invoice as paid and syncs to Xero or MYOB. For overdue invoices, automated reminders go out at set intervals. You see exactly which jobs are paid, pending, or overdue—by customer, project, or date range.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Analyse Cash Flow & Profitability",
+      "desc": "Review weekly or monthly reports showing revenue by job type (ceiling vs wall, residential vs commercial), average payment time, and outstanding amounts. Compare invoice totals to material and labour costs to see real profit margins. Use insights to adjust pricing, target higher-margin work, or chase slow-paying clients.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice separately for materials and labour on insulation jobs?",
+      "a": "Yes. Sophiie lets you itemise invoices by material type (batts, rolls, adhesive, vapour barriers) and labour hours or zones. This is especially useful for commercial builders who need detailed breakdowns, or for government energy efficiency programs that require separate line items. You can also attach supplier receipts and compliance certificates to each invoice."
+    },
+    {
+      "q": "How does invoicing work for multi-stage insulation projects?",
+      "a": "For larger retrofits or new builds, you can set up milestone invoicing—deposit on booking, progress payment after ceiling install, final payment after wall insulation and inspection. Sophiie tracks each stage, sends invoices at the right time, and links payments to specific job phases. Retention amounts and compliance holdbacks are automatically calculated and tracked."
+    },
+    {
+      "q": "Does Sophiie handle GST and BAS reporting for insulation businesses?",
+      "a": "Absolutely. All invoices include GST calculations, and the Xero/MYOB integration ensures your BAS lodgement is accurate. You can tag expenses (material purchases, vehicle costs, safety equipment) and match them to invoiced jobs. This makes quarterly BAS simple and ensures you're claiming all eligible deductions related to insulation work."
+    },
+    {
+      "q": "What if a customer disputes an invoice or claims incomplete work?",
+      "a": "Sophiie's job-linked invoicing includes timestamped photos, site notes, and material usage records—so you have proof of work completed. If a customer disputes an invoice, you can instantly pull up the job timeline, show before/after photos, R-value compliance documentation, and signed-off checklists. This reduces disputes and speeds up resolution with builders or homeowners."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-refrigeration-services",
+  "pageTitle": "Invoicing for Refrigeration Services",
+  "metaDescription": "Automated invoicing software for refrigeration businesses. Create professional invoices, track payments, send reminders, and integrate with Xero. Get paid faster.",
+  "heroTitle": "Get Paid Faster with Automated Invoicing for Your Refrigeration Business",
+  "heroSubtitle": "Stop chasing payments and spending hours on paperwork. Sophiie creates professional invoices instantly from completed jobs, sends automated reminders, and tracks every dollar—so you can focus on keeping commercial fridges and cool rooms running.",
+  "featuresHeading": "Everything You Need to Invoice Refrigeration Jobs Professionally",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Invoice Generation from Completed Refrigeration Jobs",
+      "desc": "As soon as you mark a commercial fridge repair, cool room service, or refrigerant top-up complete in Sophiie, a professional invoice is automatically generated with all job details, parts used, labour hours, and your ABN. No more paper invoices lost in the ute or forgotten until weeks later.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders That Actually Work",
+      "desc": "Sophiie sends polite payment reminders automatically—7 days before due date, on due date, and escalating follow-ups for overdue invoices. Especially valuable for commercial refrigeration clients who process invoices monthly. You'll never have to chase a restaurant or supermarket accounts department again.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Direct Integration with Xero, MYOB, and QuickBooks",
+      "desc": "Every refrigeration invoice syncs automatically to your accounting software. Parts costs for compressors, refrigerant, evaporators, and labour are categorised correctly. Your accountant gets clean data, BAS time becomes simple, and you always know your true profit per job—whether it's a walk-in freezer installation or an emergency call-out.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Real-Time Cash Flow Tracking by Job Type and Customer",
+      "desc": "See exactly which commercial clients owe money, which refrigeration job types are most profitable, and how your cash flow trends month-to-month. Identify slow payers before they become a problem. Know whether preventative maintenance contracts or emergency repairs deliver better margins.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates for Different Refrigeration Services",
+      "desc": "Create separate invoice templates for commercial refrigeration, residential air conditioning, cool room installations, preventative maintenance contracts, and emergency repairs. Each template includes the right terms, payment schedules, and line items. Your restaurant clients get different terms than your supermarket accounts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Refrigeration Job",
+      "desc": "Mark the commercial fridge repair, cool room service, or refrigerant leak fix as complete in Sophiie. All job details—parts used (compressors, thermostats, refrigerant), labour hours, travel time, and any photos—are already logged in the job record from your technician notes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Generates the Invoice Automatically",
+      "desc": "Within seconds, Sophiie creates a professional invoice using your customised template. Line items match the job type—whether it's a walk-in freezer installation, preventative maintenance, or emergency supermarket refrigeration repair. Your ABN, payment terms (Net 7, Net 30, etc.), and bank details are all included.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Invoice Sent to Customer, Automated Reminders Begin",
+      "desc": "The invoice is emailed to the restaurant, café, supermarket, or commercial client immediately. Sophiie starts the automated reminder schedule—friendly heads-up 7 days before due date, reminder on due date, and escalating follow-ups for overdue invoices. You never have to manually chase payment again.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Payments and Cash Flow in Real Time",
+      "desc": "See which refrigeration jobs are paid, which are overdue, and how cash flow looks across all your commercial clients. Sophiie syncs everything to Xero or MYOB, flags slow payers, and shows you which service types (installations vs. repairs vs. maintenance contracts) are most profitable. Make smarter business decisions based on actual data, not guesswork.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice for refrigerant and parts separately from labour on refrigeration jobs?",
+      "a": "Yes. Sophiie lets you create detailed line items for parts (compressors, evaporators, refrigerant by type and quantity), labour hours, travel time, and call-out fees. You can customise how these appear on invoices—some refrigeration businesses separate refrigerant costs to comply with regulations, others bundle everything. Templates are fully flexible to match your pricing structure."
+    },
+    {
+      "q": "How do payment reminders work for commercial refrigeration clients who process invoices monthly?",
+      "a": "Sophiie's automated reminders are configurable. For commercial clients like supermarkets or restaurant chains with monthly accounts payable cycles, you can adjust reminder timing to match their payment schedule (e.g., remind 14 days before end of month). The system learns which clients pay on time and reduces reminder frequency accordingly, while escalating follow-ups for chronic late payers."
+    },
+    {
+      "q": "Does the invoicing system integrate with Xero for refrigeration business accounting?",
+      "a": "Absolutely. Every invoice Sophiie creates syncs automatically to Xero, MYOB, or QuickBooks. Parts costs, refrigerant purchases, labour, and travel are categorised correctly for tax purposes. Your accountant gets clean data for BAS and year-end reporting. You can track profitability by job type (cool room installations vs. emergency repairs), customer, or time period—all within your existing accounting software."
+    },
+    {
+      "q": "Can I send invoices immediately after completing an emergency refrigeration repair?",
+      "a": "Yes. The moment you mark a job complete—whether it's a midnight supermarket freezer breakdown or an urgent restaurant cool room repair—Sophiie generates and sends the invoice. This is especially valuable for emergency call-outs where customers expect immediate billing. Many refrigeration businesses report getting paid 40% faster because invoices arrive while the customer still remembers the urgency of the problem you just solved."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-pool-services",
+  "pageTitle": "Customer CRM for Pool Services",
+  "metaDescription": "AI-powered customer CRM for pool service businesses. Track every enquiry, service, and chemical sale. Automate follow-ups and increase customer lifetime value.",
+  "heroTitle": "Customer CRM Built for Pool Service Businesses",
+  "heroSubtitle": "Track every pool customer from first enquiry to repeat maintenance. AI-powered contact management that links calls, texts, service history, chemical purchases, and equipment installs — all in one place.",
+  "featuresHeading": "AI-Powered CRM Features for Pool Service Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Pool Customer Timeline",
+      "desc": "Every interaction with each pool customer is automatically logged and threaded. Initial enquiry call about green pool water, the site visit notes, water test results, chemical sales, pump replacements, weekly service logs, and warranty claims — all visible in one customer record. Your crew can see the entire pool history before arriving onsite.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "AI Lead Scoring for Pool Enquiries",
+      "desc": "Sophiie automatically scores incoming pool enquiries based on job type, location, urgency, and past behaviour. New pool builds and equipment upgrades score higher than one-off cleans. High-value leads get priority follow-up reminders, while low-intent enquiries go into a nurture sequence.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Service Frequency Tracking & At-Risk Alerts",
+      "desc": "Sophiie monitors your regular maintenance customers and flags accounts that have gone quiet. If a weekly pool service customer hasn't booked in three weeks, or a quarterly salt cell clean customer is overdue, you get an automated alert. Prevents churn and keeps recurring revenue steady.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Customer Lifetime Value & Chemical Purchase History",
+      "desc": "Track total revenue per pool customer across service visits, chemical sales, equipment installs, and repairs. See which customers are high-value (regular maintenance + equipment upgrades) vs one-off jobs. Chemical purchase history helps you anticipate reorders and suggest pool care packages.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Automated Nurture Sequences for Seasonal Pool Work",
+      "desc": "Set up automated follow-up sequences for seasonal pool jobs. Pool opening enquiries in winter get a drip campaign until spring. Heat pump quotes get follow-ups every two weeks. Equipment warranty reminders go out automatically. Sophiie nurtures leads without you lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Record Auto-Created on First Contact",
+      "desc": "When a pool owner calls about a green pool or requests a quote for a new chlorinator, Sophiie creates a customer record and logs the enquiry details — name, address, pool type, equipment, and issue. The record starts building from day one.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Every Interaction Added to Customer Timeline",
+      "desc": "Site visits, water test results, chemical deliveries, pump replacements, weekly service notes, and warranty claims are all logged to the customer timeline. Your crew can pull up the full pool history on their phone before they arrive.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Flags At-Risk Accounts & Upsell Opportunities",
+      "desc": "Sophiie monitors service frequency and flags customers who haven't booked recently. It also surfaces upsell opportunities — pools with aging equipment, customers who mentioned wanting automation, or quarterly services coming due.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Ups & Nurture Campaigns",
+      "desc": "High-value leads get immediate follow-up reminders. Seasonal enquiries go into drip campaigns. At-risk customers get re-engagement messages. Chemical reorder reminders go out automatically. Your CRM works while you're in the van.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie CRM track water chemistry history for each pool?",
+      "a": "Yes. You can log water test results, chemical dosing, and balance adjustments to each customer record. Over time, you build a chemistry profile for each pool — helpful for diagnosing recurring issues or training new staff."
+    },
+    {
+      "q": "How does the at-risk customer alert work for pool maintenance?",
+      "a": "Sophiie monitors service frequency for recurring customers. If a weekly service customer hasn't booked in three weeks, or a quarterly salt cell clean is overdue, you get an automated alert. You can also set custom thresholds based on your service intervals."
+    },
+    {
+      "q": "Does Sophiie integrate with pool service route planning software?",
+      "a": "Sophiie's CRM syncs with Smart Scheduling, so customer addresses, service notes, and equipment details flow into your route planning. You can also export customer data to third-party route optimisation tools if needed."
+    },
+    {
+      "q": "Can I track chemical sales and equipment purchases per customer?",
+      "a": "Absolutely. Every chemical sale, pump replacement, chlorinator install, and accessory purchase is logged to the customer record. You can see total lifetime value, identify high-value customers, and track which pools are due for equipment upgrades."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "roofers",
+  "pageTitle": "AI for Roofers | Sophiie AI Office Manager",
+  "metaDescription": "AI-powered office manager for roofing businesses. Answers calls 24/7, books jobs, manages quotes, and handles admin so you can stay on the tools. Built for Australian roofers.",
+  "heroTitle": "Your AI Office Manager for Roofing",
+  "heroSubtitle": "Sophiie handles calls, bookings, quotes, and admin 24/7 — so you never miss a job while you're on the roof",
+  "features": [
+    {
+      "title": "24/7 AI Phone Answering for Roofers",
+      "desc": "Sophiie answers every call with a natural voice, even when you're up a ladder or finishing a tile replacement. Captures job details (roof type, leak location, urgency), books inspections into your calendar, and sends you a summary. No more missed emergency calls or lost weekend work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Scheduling & Dispatch",
+      "desc": "Drag-and-drop calendar built for roofing crews. Schedule roof inspections, re-roofs, gutter jobs, and emergency repairs. Automated SMS reminders cut no-shows by 32%. Optimises travel between sites and syncs with your team's availability in real-time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Complete Jobs Timeline & Photo Tracking",
+      "desc": "Every roofing job gets a timeline from first call to final invoice. Upload before/after photos, track material orders, log safety checks, and hand over jobs cleanly to apprentices or subcontractors. Perfect for warranty claims and council compliance.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified SMS & Email Inbox",
+      "desc": "All customer messages in one place, threaded by job. Send automated 'on our way' alerts before inspections, quote follow-ups, and review requests after re-roofs. Sophiie suggests replies based on your previous messages and job context.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Website Chatbot for Roof Enquiries",
+      "desc": "Sophiie's chatbot answers common questions (roof types, costs, timelines, insurance claims) 24/7 on your website. Captures lead details, books free inspections, and filters storm chasers from genuine roof jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    },
+    {
+      "title": "Customise Sophiie to Your Roofing Business",
+      "desc": "Train Sophiie on your service area, roof types (Colorbond, tile, slate), pricing structure, and warranty terms. She learns your tone of voice and handles customer questions the way you would — whether it's a gutter clean or a full re-roof.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Roofing Business",
+      "desc": "Link your phone number, calendar, and existing tools (Xero, ServiceM8, Google Calendar). Sophiie syncs with your current setup — no need to migrate data or change workflows.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train Sophiie on Your Services",
+      "desc": "Upload your service list (roof repairs, re-roofs, gutter replacement, flashing), service areas, pricing guides, and common roof types you work with. Sophiie learns how you talk about Colorbond vs tile, storm damage vs wear-and-tear.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Starts Answering Calls",
+      "desc": "From day one, Sophiie greets callers, captures roof job details, books inspections, and routes emergency leak calls based on your urgency rules. You get real-time notifications and can jump in anytime.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Jobs & Get Paid Faster",
+      "desc": "Manage every roofing job from inspection to final invoice in one place. Sophiie sends automated quote follow-ups, payment reminders, and review requests. Integrates with Xero and MYOB for seamless invoicing and BAS tracking.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with my existing roofing software?",
+      "a": "Yes. Sophiie connects with popular tools like Xero, MYOB, QuickBooks, ServiceM8, Google Calendar, and Outlook. Your existing workflows stay intact — Sophiie just handles the calls, messaging, and admin on top."
+    },
+    {
+      "q": "How much does Sophiie cost for a roofing business?",
+      "a": "Sophiie is around $300 AUD per month. That replaces the cost of a receptionist, call answering service, or missed jobs from unanswered calls. Most roofing businesses recover that cost from one extra job per month."
+    },
+    {
+      "q": "How long does setup take for a roofing company?",
+      "a": "Most roofing businesses are live within 24–48 hours. You connect your phone and calendar, upload your service list and pricing guides, and Sophiie starts answering calls. We handle the technical setup — you just provide the roofing knowledge."
+    },
+    {
+      "q": "Can Sophiie handle after-hours emergency roof calls?",
+      "a": "Absolutely. Sophiie answers 24/7, including weekends and public holidays. She can triage emergency leak calls, book urgent inspections, and notify you immediately based on your escalation rules. Perfect for storm season and after-hours work."
+    },
+    {
+      "q": "Can customers book roof inspections directly into my calendar?",
+      "a": "Yes. Sophiie books inspections, re-roof quotes, and follow-up jobs directly into your calendar based on your availability. She sends automated SMS confirmations and reminders, which reduces no-shows by around 32%."
+    },
+    {
+      "q": "Does Sophiie understand different roof types and roofing terms?",
+      "a": "Yes. You train Sophiie on your specific services — Colorbond, tile, slate, gutter replacement, flashing, ridge capping, storm damage repairs, etc. She learns industry language and can answer customer questions about roof types, materials, timelines, and insurance claims."
+    }
+  ],
+  "otherTrades": []
+}

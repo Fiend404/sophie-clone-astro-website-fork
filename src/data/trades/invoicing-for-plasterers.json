@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-plasterers",
+  "pageTitle": "Invoicing for Plasterers",
+  "metaDescription": "Invoicing software built for plasterers. Create professional invoices, automate payment reminders, track cash flow by job, and integrate with Xero and MYOB.",
+  "heroTitle": "Professional Invoicing Software Built for Plasterers",
+  "heroSubtitle": "Stop chasing payments and losing track of job costs. Sophiie creates professional invoices the moment a job's complete, sends automated payment reminders, and syncs directly with your accounting software — so you get paid faster and stay on top of cash flow.",
+  "featuresHeading": "Everything You Need to Invoice Plastering Jobs Professionally",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Invoice Creation from Completed Plastering Jobs",
+      "desc": "Every time you finish a job — whether it's a full house skim, ceiling repairs, or cornice installation — Sophiie automatically generates a professional invoice with all job details, materials used, labour hours, and agreed pricing. No more sitting in the ute at the end of the day manually writing invoices or trying to remember what you quoted three weeks ago.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders and Overdue Follow-Ups",
+      "desc": "Sophiie sends polite payment reminders automatically when invoices are due, and escalates follow-ups for overdue accounts — so you don't have to make awkward phone calls or waste time chasing plasterers' invoices. Set your own reminder schedule and let the system handle the rest while you're on the tools.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Seamless Xero, MYOB, and QuickBooks Integration",
+      "desc": "Every invoice Sophiie creates syncs directly with your accounting software — Xero, MYOB, or QuickBooks. No double-entry, no manual data transfers, no invoices lost between systems. Your accountant gets clean, up-to-date books, and you save hours at BAS time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job, Customer, and Time Period",
+      "desc": "See exactly which plastering jobs are paid, pending, or overdue at a glance. Track cash flow by customer (which builders pay on time vs which housing companies always run late), by job type (do your cornice jobs pay faster than render work?), or by week/month to manage your business finances more strategically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates for Different Plastering Services",
+      "desc": "Create separate invoice templates for residential skimming, commercial plastering, repair work, and rendering jobs. Each template can include your ABN, business logo, payment terms, and service-specific line items — so every invoice looks professional and matches the job type without manual editing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Plastering Job and Mark It Done",
+      "desc": "When you finish a ceiling skim, wall repair, or cornice run, you mark the job complete in Sophiie. The system already has all the job details, materials used, and agreed pricing from when the job was booked and quoted.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Generates the Invoice Automatically",
+      "desc": "The moment you mark a job complete, Sophiie creates a professional invoice with your business branding, ABN, payment terms, and all job line items. The invoice is sent to the customer immediately — no waiting, no manual data entry, no invoice lost in the glovebox.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Chase Payment for You",
+      "desc": "Sophiie sends a polite payment reminder when the invoice is due, and follows up automatically if it goes overdue. You set the schedule once, and the system handles all the follow-ups — so you don't have to remember who owes what or make awkward calls while you're mixing plaster.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Cash Flow and Sync with Your Accountant",
+      "desc": "See which jobs are paid, pending, or overdue in real time. Every invoice syncs to Xero, MYOB, or QuickBooks, so your accountant always has clean books. At BAS time, everything's already reconciled — no shoebox of crumpled invoices, no last-minute panic.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I create separate invoice templates for residential and commercial plastering work?",
+      "a": "Yes. You can set up different invoice templates for each type of plastering service — residential skimming, commercial rendering, repair work, cornice installation, etc. Each template can have its own line items, pricing structure, and payment terms, so every invoice matches the job without manual editing."
+    },
+    {
+      "q": "Does Sophiie integrate with Xero and MYOB for plastering businesses?",
+      "a": "Yes. Sophiie syncs every invoice directly with Xero, MYOB, and QuickBooks. When you send an invoice, it's automatically recorded in your accounting software — no double-entry, no manual transfers, no lost invoices. Your accountant gets clean, up-to-date books, and BAS time becomes much simpler."
+    },
+    {
+      "q": "How do automated payment reminders work for overdue plastering invoices?",
+      "a": "You set your own reminder schedule (e.g. send a reminder 3 days before due date, then 7 days overdue, then 14 days overdue). Sophiie sends polite, professional reminders automatically, so you don't have to track who owes what or make awkward phone calls. The system escalates follow-ups until the invoice is paid."
+    },
+    {
+      "q": "Can I track which builders or housing companies pay on time vs which always run late?",
+      "a": "Yes. Sophiie tracks cash flow by customer, so you can see exactly which builders pay invoices within terms and which housing companies always run 30+ days late. This helps you decide which customers to prioritise, which ones need stricter payment terms, and where your cash flow risks are."
+    }
+  ],
+  "otherTrades": []
+}

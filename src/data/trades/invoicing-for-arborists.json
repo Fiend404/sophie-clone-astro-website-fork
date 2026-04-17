@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-arborists",
+  "pageTitle": "Invoicing for Arborists",
+  "metaDescription": "Streamline arborist invoicing with automated billing, payment reminders, and Xero integration. Track cash flow by job and reduce admin time for tree care businesses.",
+  "heroTitle": "Get Paid Faster for Your Tree Care Services",
+  "heroSubtitle": "Automated invoicing and payment tracking that frees you from admin work and keeps your arborist business cash flow healthy.",
+  "featuresHeading": "Everything You Need to Invoice Tree Care Jobs Faster",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Linked Invoice Generation",
+      "desc": "Every tree removal, pruning job, or emergency storm work automatically creates an invoice tied to the job record. All crew notes, photos of wood chip removal, and extra services like stump grinding flow straight into the invoice. No manual data entry, no missing line items.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Set up smart reminder sequences for overdue invoices. Sophiie sends polite SMS and email nudges to clients who haven't paid for completed hedge trimming or land clearing work. Customise reminder timing and tone to match your business relationships. Reduces chasing time by 70%.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Integration",
+      "desc": "Invoices sync automatically to your accounting software. No double-handling or manual export. Your accountant sees real-time data for BAS prep. Track GST, reconcile payments, and generate P&L reports by job type (residential tree removal vs commercial land clearing).",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job & Customer",
+      "desc": "See which clients pay on time and which drag out payments for tree lopping or mulch delivery. Track profitability per job category: which services bring in the most margin? Spot seasonal cash flow patterns and plan crew schedules around high-revenue periods.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates",
+      "desc": "Professional invoice templates tailored for arborist work. Include line items for hourly rates, equipment hire, wood chip removal, stump grinding add-ons. Add your ABN, payment terms, and bank details. Attach before/after photos or site safety certificates directly to the invoice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Job",
+      "desc": "Your crew finishes a large eucalyptus removal and updates the job status to 'Complete' in Sophiie. They attach photos of the cleared site and note the extra stump grinding work requested on-site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Auto-Generated",
+      "desc": "Sophiie pulls all job details, labour hours, equipment costs, and add-on services into a professional invoice. It's branded with your logo, includes payment terms, and calculates GST automatically. Ready to send in seconds.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Client Receives & Pays",
+      "desc": "The invoice lands in the client's inbox with a payment link. They can pay by card, bank transfer, or arrange terms. Payment status syncs back to Sophiie and your accounting software in real-time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Ups",
+      "desc": "If payment doesn't arrive by the due date, Sophiie sends polite reminders via SMS and email. You see exactly which invoices are overdue and can prioritise follow-up calls for high-value jobs. No more spreadsheets or manual tracking.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice for multiple jobs in one statement for commercial clients?",
+      "a": "Yes. Sophiie lets you batch multiple tree pruning or land clearing jobs into a single invoice for strata managers, councils, or commercial property clients. Each job line item shows the date, location, and service type for easy reconciliation."
+    },
+    {
+      "q": "Does it handle variation invoices for extra work discovered on-site?",
+      "a": "Absolutely. If your crew finds additional hazardous branches or the client requests extra stump grinding after the quote was accepted, you can add variation line items to the invoice. These are tracked separately so you can see how often scope changes happen."
+    },
+    {
+      "q": "How does the Xero integration work for arborist businesses?",
+      "a": "Sophiie syncs invoices, payments, and client records to Xero automatically. Your chart of accounts stays clean with job categories like 'Tree Removal', 'Pruning', 'Stump Grinding'. GST is calculated correctly, and payments reconcile without manual matching. Your accountant can run reports by service type or client."
+    },
+    {
+      "q": "Can I track which types of arborist jobs are most profitable?",
+      "a": "Yes. Sophiie's cash flow dashboard breaks down revenue and margin by job category. You'll see if emergency storm work brings in higher margins than scheduled pruning contracts, or if residential tree removals are more profitable than commercial land clearing. Use this data to focus your marketing and crew allocation."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-concreters",
+  "pageTitle": "AI Quotes for Concreters",
+  "metaDescription": "AI-powered quoting software for concrete contractors. Generate accurate quotes faster, follow up automatically, and track conversion rates for Australian concreters.",
+  "heroTitle": "Stop Losing Concrete Jobs to Slow Quotes",
+  "heroSubtitle": "AI-powered quoting that turns enquiries into booked jobs while you're still on site. Generate professional quotes in minutes, follow up automatically, and never miss another concreting opportunity.",
+  "featuresHeading": "Everything You Need to Quote Concrete Jobs Faster",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Specific Quote Templates",
+      "desc": "Pre-built templates for driveways, slabs, footings, patios, and exposed aggregate. Enter the measurements and job details—Sophiie calculates materials, labour, and your margin. Adjust pricing by m², thickness, mesh requirements, or finishes. Every quote looks professional and includes your ABN, payment terms, and variations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Quote Generation from Enquiries",
+      "desc": "Customer calls about a driveway while you're pouring a slab? Sophiie captures the job details during the call, pulls up your driveway template, and drafts the quote. You review and send it from your phone in under 5 minutes. No waiting until you're back at the laptop, no lost momentum.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Quote Follow-Ups",
+      "desc": "Sophiie tracks every quote status: sent, opened, accepted, or ignored. If a customer hasn't responded in 3 days, Sophiie sends a polite follow-up SMS or email. After 7 days, another nudge. You set the intervals—Sophiie handles the chasing. Never let a hot lead go cold because you forgot to follow up.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "See which types of concrete jobs convert best, which price points win, and where quotes are getting rejected. Track conversion rates by job type—driveways vs slabs vs exposed aggregate. Identify if you're losing work on price, timing, or something else. Make smarter pricing decisions backed by your own data.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Mobile Quote Approval & Sending",
+      "desc": "Review, edit, and send quotes from your phone while you're on the tools. Customer wants to add steel reinforcement or upgrade to a broom finish? Update the quote on the spot, recalculate, and send. No need to wait until you're back at the office. Get quotes out faster, close jobs quicker.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Enquiry Comes In",
+      "desc": "Customer calls or messages about a new driveway. Sophiie captures job type, dimensions, finish preference, and timeline during the conversation. All the details you need to quote accurately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Drafts the Quote",
+      "desc": "Based on the job details, Sophiie pulls up your driveway template, calculates square metres, applies your pricing for standard grey concrete, and generates a quote. Includes breakdown for materials, labour, site prep, and mesh if needed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "You Review & Send",
+      "desc": "Notification pops up on your phone. You review the quote, tweak the price if needed, add a note about timing, and hit send. The customer gets a professional PDF in their inbox within minutes of the call. You're back on the tools.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automatic Follow-Ups",
+      "desc": "If the customer doesn't respond, Sophiie sends a friendly follow-up SMS after 3 days. Still nothing? Another nudge at 7 days. When they accept, Sophiie moves the job to your calendar and notifies you. No quotes fall through the cracks.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I customise quotes for different concrete finishes?",
+      "a": "Yes. You can create separate templates for standard grey, coloured, exposed aggregate, stencilled, or polished finishes. Each template has its own pricing structure, material costs, and labour rates. When an enquiry comes in, you select the relevant template and Sophiie adjusts the quote accordingly."
+    },
+    {
+      "q": "Does Sophiie calculate material quantities for quotes?",
+      "a": "Sophiie applies the pricing rules you set, but it doesn't auto-calculate concrete volume or reinforcement quantities. You input the job measurements and specifications—Sophiie uses your per-m² rates, fixed costs, and margin settings to generate the quote total. It's flexible enough to handle driveways, slabs, footings, and decorative work."
+    },
+    {
+      "q": "What happens if a customer wants to change the quote after I've sent it?",
+      "a": "You can update any quote before it's accepted. If the customer calls and wants to upgrade to exposed aggregate or add extra thickness, open the quote in Sophiie, adjust the template or pricing, and resend. The new version replaces the old one, and the customer gets an updated PDF instantly."
+    },
+    {
+      "q": "How does quote follow-up work for concreting jobs?",
+      "a": "You set the follow-up schedule—typically a polite SMS or email after 3 days if the customer hasn't responded, then another nudge at 7 days. For time-sensitive jobs (like slabs that need to be poured before the frame goes up), you can shorten the intervals. Sophiie stops following up once the customer accepts, declines, or you mark the quote as closed."
+    }
+  ],
+  "otherTrades": []
+}

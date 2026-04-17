@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-carpet-cleaners",
+  "pageTitle": "Jobs Manager for Carpet Cleaners",
+  "metaDescription": "Complete job tracking for carpet cleaners. Manage every job from enquiry to invoice with timelines, photos, and status updates. Never lose track of a cleaning job again.",
+  "heroTitle": "Track Every Carpet Cleaning Job From Start to Finish",
+  "heroSubtitle": "Stop juggling notebooks, spreadsheets, and memory. Sophiie's Jobs Manager gives carpet cleaners one place to track every job—from first enquiry to final invoice—with photos, notes, and handover tools built in.",
+  "featuresHeading": "Everything You Need to Manage Carpet Cleaning Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Job History for Every Carpet Clean",
+      "desc": "See every detail of a carpet cleaning job in one timeline: customer contact info, room measurements, stain types, pre-treatment notes, equipment used, drying times, and before/after photos. No more hunting through message threads or paper worksheets to remember what happened on-site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Photo Documentation Built Into Job Records",
+      "desc": "Attach unlimited before and after photos directly to each carpet cleaning job. Document stains, damage, cleaned areas, and results. Photos stay with the job record permanently—perfect for warranty claims, customer disputes, or showing the quality of your deep cleans.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Job Stages From Quote to Completion",
+      "desc": "Follow every carpet cleaning job through stages: enquiry → quoted → booked → pre-treatment scheduled → cleaned → drying → invoiced. See exactly where each job sits at a glance. Know which jobs need follow-up, which are waiting for dry time, and which are ready for invoice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Seamless Job Handover Between Team Members",
+      "desc": "When your offsider takes over a job, they see every note, photo, and customer request in the job timeline. No more \"what did the customer say about the lounge?\" or \"did we pre-treat that wine stain?\" Clean handovers mean consistent service, even when you're rotating crew between residential and commercial cleans.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Task Assignments and Job Notes for Multi-Room Cleans",
+      "desc": "Break large carpet cleaning jobs into tasks: vacuum pre-treatment, spot clean lounge, steam clean bedrooms, apply protector to hallway. Assign tasks to team members, add notes on fibre types or cleaning methods, and tick them off as you go. Perfect for managing whole-house cleans or commercial office jobs with multiple areas.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Enquiry Comes In and Job Record is Created",
+      "desc": "Customer calls or messages about carpet cleaning. Sophiie's Jobs Manager creates a job record instantly, capturing customer details, address, number of rooms, carpet types, stain concerns, and any special requests (pet odour removal, stain protection, etc.).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Add Notes, Photos, and Job Details On-Site",
+      "desc": "At the property, your technician adds notes to the job record: carpet fibre types, room measurements, pre-existing damage, pre-treatment products used. Snap before photos of stains or worn areas. All details attach to the job timeline automatically—accessible from your phone or tablet.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Update Job Status as Work Progresses",
+      "desc": "Move the job through stages as you go: pre-treatment done → cleaning in progress → drying period → final inspection. Team members see real-time updates. Customers know where their job sits without needing to call. Everyone stays aligned on timing and next steps.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete Job and Keep Full Record for Future Bookings",
+      "desc": "Mark the job complete once carpets are dry and customer is happy. The job record—with all notes, photos, products used, and timing—stays in the system permanently. Next time this customer books, you'll know exactly what was done last time: which rooms, what stains, what cleaning method worked best.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I attach before and after photos to carpet cleaning jobs?",
+      "a": "Yes. Upload unlimited photos directly to each job record. Before and after shots, stain close-ups, or photos of problem areas all attach to the job timeline. Great for showing customers the results, documenting warranty work, or training new technicians on stain removal techniques."
+    },
+    {
+      "q": "How does job handover work for carpet cleaning teams?",
+      "a": "Every job has a complete timeline showing customer requests, technician notes, photos, and task status. When you hand over a job to another team member, they see everything: which rooms are done, what products were used, how long drying takes, and any customer concerns. No lost details between crew changes."
+    },
+    {
+      "q": "Can I track different job stages for residential vs. commercial carpet cleans?",
+      "a": "Yes. Customise job stages to fit your workflow. Residential jobs might go: enquiry → quoted → booked → cleaned → invoiced. Commercial jobs might include: site inspection → quote → contract signed → scheduled clean → quality check → invoiced. Track each job type the way your business works."
+    },
+    {
+      "q": "Does the Jobs Manager track which cleaning products and equipment were used?",
+      "a": "Yes. Add notes to each job record documenting cleaning solutions, pre-treatments, stain removers, protectors, and equipment used (truck mount, portable extractor, encapsulation machine). Helpful for warranty claims, customer allergies, repeat bookings, or when a customer asks \"what did you use last time that worked so well?\""
+    }
+  ],
+  "otherTrades": []
+}

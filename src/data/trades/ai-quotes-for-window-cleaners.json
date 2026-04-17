@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-window-cleaners",
+  "pageTitle": "AI Quotes for Window Cleaners",
+  "metaDescription": "AI-powered quoting for window cleaning businesses. Generate accurate quotes instantly, automate follow-ups, track conversions. Made for Aussie window cleaners.",
+  "heroTitle": "Send Professional Window Cleaning Quotes in Minutes, Not Hours",
+  "heroSubtitle": "Stop losing jobs to competitors who quote faster. Sophiie's AI generates accurate, professional quotes for residential and commercial window cleaning jobs—automatically.",
+  "featuresHeading": "AI Quoting Built for Window Cleaning Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Smart Window Cleaning Quote Templates",
+      "desc": "Pre-built templates for residential windows, storefronts, office buildings, high-rise access, and post-construction cleans. Each template includes your pricing for ground floor, first floor, second floor+, difficulty factors (ladders vs rope access), and extras like frame cleaning, fly screen removal, or gutter clearing. AI adjusts pricing based on number of windows, access requirements, and property type. Every quote looks professional and consistent.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Quote Generation from Enquiry Details",
+      "desc": "When a customer calls or fills in your website form, Sophiie captures property type, number of windows, storeys, access requirements, and service frequency. AI generates an accurate quote immediately using your pricing rules. Quotes include line items for each service (window cleaning, frame wipe, fly screen clean), access fees, and optional add-ons. Sent via email or SMS within minutes of the enquiry.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Quote Follow-Up Sequences",
+      "desc": "Sophiie automatically sends a follow-up message if a customer hasn't responded to your quote within 2 days, 5 days, and 7 days. Each message is friendly and non-pushy—just a gentle reminder that the quote is ready whenever they're ready to book. You can customise the timing and messaging. Includes a one-click 'Accept Quote' button that books the job directly into your calendar. No more manual follow-ups or lost opportunities.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "See exactly which quotes convert to bookings and which don't. Track conversion rates by service type (residential vs commercial), property size, and price point. Identify if you're pricing too high or too low. Compare quote acceptance rates month-over-month. Filter by quote value, date sent, and customer type. Helps you refine your pricing strategy and win more work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Pricing for Regular Cleans",
+      "desc": "Set up special pricing for weekly, fortnightly, and monthly window cleaning contracts. AI automatically applies discounts for recurring work and calculates annual contract values. Quotes can include seasonal variations (more frequent in dusty months, less in winter). Lock in commercial contracts with clear pricing for 6 or 12 months. Regular clean quotes show customers the savings compared to one-off jobs—encouraging them to commit to ongoing service.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Your Pricing Rules",
+      "desc": "Tell Sophiie your rates for ground floor windows, first floor, second floor+, and any difficulty premiums (ladder work, rope access, heavy grime). Add pricing for extras like frame cleaning, fly screen removal, or post-construction cleans. Set different rates for residential vs commercial jobs. Create recurring clean packages (weekly, fortnightly, monthly) with discounted pricing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Customer Enquiry Captured",
+      "desc": "A homeowner or business owner calls or submits a website form asking for a quote. Sophiie asks about the property (house, shopfront, office building), number of windows or storeys, access requirements, and desired service frequency. All details are recorded against the customer record and used to generate an accurate quote.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Generates & Sends Quote",
+      "desc": "Sophiie instantly creates a professional quote using your pricing rules. The quote includes line items for window cleaning, frame wipe, fly screens, access fees, and any extras. Sent via email or SMS with a one-click 'Accept' button. Customer can review, ask questions, or book the job immediately. You get a notification that the quote has been sent.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Auto Follow-Up & Track Conversions",
+      "desc": "If the customer doesn't respond, Sophiie sends friendly follow-up messages at intervals you choose. When a quote is accepted, the job is automatically added to your calendar and linked to the customer record. You can see which quotes converted, which ones didn't, and adjust your pricing or messaging to win more work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle quotes for high-rise or rope access window cleaning?",
+      "a": "Yes. You can set specific pricing rules for rope access, high-rise work, or water-fed pole systems. Sophiie will ask about building height, access requirements, and safety equipment needed during the enquiry. The quote will include all relevant access fees and safety compliance costs. You can also flag complex commercial jobs for manual review before the quote is sent."
+    },
+    {
+      "q": "How does Sophiie calculate pricing for commercial buildings with hundreds of windows?",
+      "a": "You define pricing tiers based on window count, building storeys, and access difficulty. For large commercial jobs, Sophiie can use a per-window rate or a per-floor rate depending on your preference. The quote will itemise each floor or section, making it clear and easy for property managers to understand. You can also apply bulk discounts for large jobs automatically."
+    },
+    {
+      "q": "What if a customer wants to negotiate the quote or add extra services?",
+      "a": "Sophiie allows customers to reply to quotes via SMS or email. If they ask for changes, you'll get a notification and can adjust the quote manually or let Sophiie generate a revised version based on the new requirements. All quote versions are tracked in the customer's record, so you can see the negotiation history and final agreed price."
+    },
+    {
+      "q": "Can I offer different pricing for regular window cleaning contracts?",
+      "a": "Absolutely. You can set up recurring clean pricing for weekly, fortnightly, or monthly contracts. Sophiie will automatically calculate the discounted rate and show the customer the annual savings compared to one-off cleans. This encourages customers to commit to regular service. You can also lock in contract pricing for 6 or 12 months, protecting you from having to re-quote constantly."
+    }
+  ],
+  "otherTrades": []
+}

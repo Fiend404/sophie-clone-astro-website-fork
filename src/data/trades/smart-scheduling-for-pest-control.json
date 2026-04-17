@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-pest-control",
+  "pageTitle": "Smart Scheduling for Pest Control",
+  "metaDescription": "AI-powered scheduling software for pest control businesses. Optimise routes, reduce no-shows by 32%, manage team calendars, and automate appointment reminders.",
+  "heroTitle": "Smart Scheduling Software Built for Pest Control Operators",
+  "heroSubtitle": "Stop juggling service runs on whiteboards and spreadsheets. Sophiie's AI-powered scheduling optimises your routes, eliminates no-shows, and keeps your team coordinated across termite inspections, rodent treatments, and regular spray jobs.",
+  "featuresHeading": "Smart Scheduling features designed for pest control workflows",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Route-Optimised Job Scheduling",
+      "desc": "Schedule termite inspections, rodent treatments, and spray jobs by suburb and service area. Sophiie's AI maps your technicians' movements to minimise travel time between a commercial kitchen treatment and the next residential pest inspection. Drag-and-drop rescheduling when an emergency wasp nest callout comes through. Your team gets daily run sheets with jobs ordered by location, not booking time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Appointment Reminders",
+      "desc": "Customers forget about their quarterly pest treatments or termite follow-ups. Sophiie automatically sends SMS reminders 48 hours and 24 hours before each appointment, with the technician's name and arrival window. Includes one-tap confirmation and reschedule links. This simple automation reduces no-shows by 32% — meaning fewer wasted trips to empty properties and more billable jobs completed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team Calendar Management by Zone",
+      "desc": "See all technicians' calendars in one view, colour-coded by service area. Assign termite inspections to your Level 2 timber pest inspector, routine sprays to junior techs, and commercial treatments to your experienced operators. Sophiie flags scheduling conflicts when two technicians are double-booked in the same zone or when a job requires specialist equipment that's already allocated elsewhere.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Availability-Based Booking",
+      "desc": "Customers can book pest inspections and treatments based on real-time technician availability in their area. Sophiie checks your team's calendars, travel time from their last job, and service capacity before offering appointment slots. Emergency pest jobs can override the schedule, automatically shifting lower-priority routine sprays to the next available window without manual replanning.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Recurring Service Scheduling",
+      "desc": "Set up quarterly commercial pest treatments, monthly rodent monitoring, or annual termite inspections that auto-schedule at the right intervals. Sophiie sends renewal reminders to customers two weeks before their next service is due and books the appointment once confirmed. Tracks which properties are overdue for follow-up treatments and flags them for proactive outreach.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer books pest treatment online or by phone",
+      "desc": "A homeowner requests a termite inspection via your website or calls about a rodent problem. Sophiie checks which technician covers their suburb, reviews the calendar for available slots, and books the appointment. The customer receives instant SMS confirmation with appointment details and what to expect during the visit.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI optimises daily routes by location",
+      "desc": "Each morning, Sophiie organises your technicians' job lists by suburb and service area. A routine spray in Strathfield is scheduled before the rodent treatment three streets away, not after a job on the other side of town. Emergency wasp removals slot into the nearest available technician's route with minimal disruption to pre-planned appointments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated reminders reduce missed appointments",
+      "desc": "Sophiie sends SMS reminders 48 hours and 24 hours before each pest treatment or inspection. The message includes the technician's name, arrival window, and preparation instructions (e.g., 'Please ensure pets are secured and kitchen surfaces are clear'). Customers can confirm or reschedule with one tap. No-show rates drop by 32%.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Calendar adjusts in real-time as jobs change",
+      "desc": "A commercial treatment runs over time, or a customer calls to reschedule their termite follow-up. Drag the job to a new slot and Sophiie automatically shifts the rest of the day's appointments, updates travel times, and sends new SMS alerts to affected customers. Your team's mobile app reflects changes instantly so everyone stays coordinated.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle both scheduled treatments and emergency pest callouts?",
+      "a": "Yes. The Smart Scheduling system recognises urgent jobs (wasp nests, bed bug infestations, commercial health code issues) and prioritises them. You can flag emergency slots that override the regular schedule, or Sophiie can suggest the nearest available technician based on current location and job type. Routine appointments automatically shift to accommodate urgent pest work without manual replanning."
+    },
+    {
+      "q": "How does route optimisation work for pest control service areas?",
+      "a": "Sophiie maps your technicians' daily jobs by suburb and postcode, then sequences them to minimise travel time. A termite inspection in Homebush is scheduled before the rodent treatment in Strathfield, not after a spray job in Parramatta. The system factors in job duration (a full termite inspection takes longer than a routine spray), traffic patterns, and equipment requirements when planning routes. Most pest control businesses save 45–60 minutes per technician per day."
+    },
+    {
+      "q": "Can I set up recurring pest control schedules for commercial clients?",
+      "a": "Absolutely. Create recurring service schedules for quarterly restaurant treatments, monthly strata building sprays, or annual termite inspections. Sophiie auto-schedules the next appointment after each completed job, sends renewal reminders to the client two weeks before the next service is due, and books the appointment once confirmed. You can see all upcoming recurring jobs in a dashboard view and adjust intervals as needed."
+    },
+    {
+      "q": "What happens if a customer needs to reschedule their pest appointment?",
+      "a": "Customers can reschedule via the SMS reminder link or by calling your business. Sophiie shows available slots with the same technician (important for ongoing termite treatments) or the nearest alternative. When you drag the appointment to a new time, the system automatically updates travel times for other jobs that day, sends a new confirmation to the customer, and notifies the technician. No double-handling or manual calendar tetris."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-demolition-contractors",
+  "pageTitle": "AI Chatbot for Demolition Contractors",
+  "metaDescription": "AI-powered website chatbot for demolition contractors. Capture enquiries, answer site safety questions, and book demo jobs 24/7 while you're on site.",
+  "heroTitle": "Never Miss a Demolition Enquiry With Your AI Website Assistant",
+  "heroSubtitle": "Your website chatbot captures job leads, answers permit questions, and qualifies demo projects 24/7—even when you're operating heavy machinery or on hazardous sites.",
+  "featuresHeading": "AI Chatbot Features for Demolition Contractors",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Demolition Enquiry Capture",
+      "desc": "Your AI chatbot engages website visitors immediately, qualifying demolition projects by asking about structure type, square metres, site access, and timeline. Captures full contact details and job specifics whether visitors land at 2pm or 2am, ensuring every potential teardown enquiry is logged.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Answers to Technical Questions",
+      "desc": "Powered by your demolition knowledge base, the chatbot answers common questions about asbestos surveys, permit requirements, neighbouring property protection, dust control measures, and structural engineering assessments. Provides accurate information about your services without you needing to be online.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Project-Specific Qualification",
+      "desc": "The chatbot asks industry-specific qualifying questions: Is asbestos present? What's the build date? Is it residential or commercial? Any site access restrictions? This pre-qualification means you only spend time on viable demolition jobs that match your capabilities and licensing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Direct Site Assessment Booking",
+      "desc": "Visitors can book demolition site assessments directly through the chatbot without playing phone tag. It checks your availability, confirms suitable time slots, and sends automated appointment confirmations with site safety requirements and what documentation to prepare.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Seamless Handoff to Your Team",
+      "desc": "When enquiries require detailed structural assessments or complex project discussions, the chatbot smoothly hands off to your team with full conversation context. Every interaction is logged to the customer record, so you can follow up with complete background on what was discussed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Load Your Demolition Knowledge",
+      "desc": "Upload your service information—residential demo, commercial teardowns, asbestos removal, concrete crushing, site remediation. Include your permit processes, safety protocols, and typical project timelines. Sophiie's AI learns your demolition expertise and terminology.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Embed Chatbot on Your Website",
+      "desc": "Add a simple code snippet to your demolition contractor website. The AI chatbot appears in the corner of every page, ready to engage visitors browsing your residential demo work, commercial projects, or asbestos removal services.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Chatbot Qualifies Demolition Leads",
+      "desc": "When a property owner visits your site, the chatbot asks about their demolition project: structure type, location, hazardous materials, access constraints, and urgency. It captures full enquiry details and books site assessments while you're operating excavators or managing active teardowns.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review and Convert Enquiries",
+      "desc": "Each demolition enquiry appears in your Sophiie dashboard with complete project details, qualification notes, and conversation history. Follow up with qualified leads about site assessments, structural engineering requirements, and project quotes—converting website visitors into booked demolition jobs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot handle technical demolition questions?",
+      "a": "Yes. The AI chatbot is trained on your specific demolition services and knowledge base. It can answer questions about asbestos handling procedures, permit requirements, neighbouring property protection, dust suppression methods, site access needs, and typical project timelines. For complex structural engineering queries, it seamlessly hands off to your team with full context."
+    },
+    {
+      "q": "What information does the chatbot capture from demolition enquiries?",
+      "a": "The chatbot asks industry-specific qualifying questions: property type and location, structure size and construction date, presence of asbestos or hazardous materials, site access constraints, neighbouring property proximity, project timeline and urgency, and any special requirements. It captures full contact details and preferred assessment times, giving you everything needed to quote accurately."
+    },
+    {
+      "q": "Does the chatbot work after hours and weekends?",
+      "a": "Absolutely. Your AI chatbot operates 24/7/365. Property owners researching demolition contractors often browse websites after work hours or on weekends. The chatbot captures these enquiries immediately, books site assessments into your calendar, and ensures you're first to respond—critical in the competitive demolition market where timing matters."
+    },
+    {
+      "q": "Can I customise the chatbot for different demolition services?",
+      "a": "Yes. You can tailor the chatbot's questions and responses for residential demolition, commercial teardowns, asbestos removal, concrete crushing, or site remediation. Set up different conversation flows based on project type, adjust qualifying questions for each service line, and ensure the chatbot reflects your specific demolition capabilities and licensing."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-cleaning-services",
+  "pageTitle": "Invoicing for Cleaning Services",
+  "metaDescription": "Professional invoicing software for cleaning businesses. Create invoices, track payments, send reminders, and integrate with Xero using automated templates.",
+  "heroTitle": "Get Paid Faster with Professional Invoicing for Cleaning Services",
+  "heroSubtitle": "Stop chasing payments and spending hours on paperwork. Sophiie automates your cleaning business invoicing from job completion to payment, with integrated accounting and automated reminders that get you paid 40% faster.",
+  "featuresHeading": "Everything You Need for Professional Cleaning Service Invoicing",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automatic Invoice Creation from Completed Jobs",
+      "desc": "When your team marks a commercial clean, end-of-lease, or regular residential service as complete, Sophiie instantly generates a professional invoice with all job details, hours worked, materials used, and your customised cleaning service invoice template. No more sitting at the computer after a 12-hour day entering line items.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Payment Reminders and Follow-Ups",
+      "desc": "Sophiie automatically sends invoices to clients, then follows up with polite reminders at 7 days, 14 days, and 30 days overdue. Property managers and strata committees get consistent prompts without you having to write awkward emails or make uncomfortable phone calls. Get paid faster while maintaining professional relationships.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Direct Integration with Xero, MYOB, and QuickBooks",
+      "desc": "Every invoice syncs automatically with your accounting software. Job costs, payments received, and GST tracking all flow through without double-entry. Your accountant gets clean books and you're BAS-ready without the end-of-quarter panic that hits most cleaning operators.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job Type and Client",
+      "desc": "See exactly which commercial contracts are profitable, which residential clients pay on time, and which property managers are consistently late. Track revenue by service type (office cleaning, carpet cleaning, window cleaning) and time period to make informed decisions about pricing and capacity.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customised Templates for Every Service Type",
+      "desc": "Create different invoice templates for one-off deep cleans, recurring weekly services, end-of-lease packages, and commercial contracts. Include your ABN, terms, bank details, and service descriptions that match each job type. Every invoice looks professional and includes exactly what that client needs to see.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Completion Triggers Invoice",
+      "desc": "Your cleaner finishes a commercial office job and marks it complete in Sophiie. The system instantly generates an invoice with all job details, hours, materials, and your standard payment terms.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Sent Automatically",
+      "desc": "Sophiie emails the invoice to the property manager or client immediately, using your customised cleaning service invoice template with your branding, ABN, and bank details. No manual sending required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Payment Reminders",
+      "desc": "If payment isn't received within your terms (7, 14, or 30 days), Sophiie sends polite follow-up reminders automatically. You get notified when invoices hit overdue thresholds so you can take action on problem accounts.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Sync with Your Accounting Software",
+      "desc": "Every invoice, payment, and adjustment flows automatically into Xero, MYOB, or QuickBooks. Your books stay current, GST is tracked correctly, and you've got real-time visibility on cash flow across all your cleaning contracts.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle different invoice templates for commercial vs residential cleaning?",
+      "a": "Yes. You can create separate invoice templates for office cleaning contracts, residential one-offs, end-of-lease packages, carpet cleaning, window cleaning, or any other service type. Each template can include different line items, terms, and payment instructions specific to that job category."
+    },
+    {
+      "q": "Does it work with Xero and MYOB for BAS reporting?",
+      "a": "Absolutely. Sophiie integrates directly with Xero, MYOB, and QuickBooks. Every invoice syncs automatically, including GST tracking, payment status, and job codes. Your accountant gets clean data and you're always BAS-ready without manual reconciliation."
+    },
+    {
+      "q": "What happens if a property manager or client doesn't pay on time?",
+      "a": "Sophiie automatically sends polite payment reminders at intervals you set (typically 7, 14, and 30 days overdue). You get notified when invoices hit critical overdue thresholds. The system tracks payment history by client so you can identify chronic late payers and adjust your terms or service approach."
+    },
+    {
+      "q": "Can I track which cleaning services are most profitable?",
+      "a": "Yes. Sophiie's cash flow tracking shows revenue and payment patterns by service type (e.g. commercial contracts vs one-off deep cleans), client type, and time period. You can see which jobs pay fastest, which clients are most reliable, and where your most profitable work comes from."
+    }
+  ],
+  "otherTrades": []
+}

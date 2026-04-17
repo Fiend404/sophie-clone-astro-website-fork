@@ -1,0 +1,92 @@
+{
+  "slug": "pest-control",
+  "pageTitle": "AI for Pest Control Businesses | Sophiie AI",
+  "metaDescription": "AI office manager for pest control businesses. Answer calls 24/7, book jobs, send quotes, and manage customers—automated. Built for Aussie pest controllers.",
+  "heroTitle": "Your AI Office Manager for Pest Control",
+  "heroSubtitle": "Sophiie answers calls, books jobs, sends quotes, and manages your customer pipeline—so you can focus on eliminating pests, not chasing paperwork.",
+  "features": [
+    {
+      "title": "24/7 AI Call Answering for Pest Control",
+      "desc": "Never miss another termite inspection or spider removal enquiry. Sophiie answers every call with a natural Aussie voice, captures job details (property type, pest issue, urgency), and books appointments directly into your calendar. Handles after-hours emergencies and filters out time-wasters while you're under a house or up a ladder.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Scheduling & Dispatch for Pest Jobs",
+      "desc": "Route technicians efficiently between termite inspections, rodent treatments, and general pest services. Sophiie optimises travel time, sends automated SMS reminders to reduce no-shows, and updates your team's calendar in real-time. Drag-and-drop rescheduling when a job runs over or weather delays outdoor treatments.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Jobs Manager with Treatment Records",
+      "desc": "Track every pest job from initial inspection to follow-up treatment. Attach photos of termite damage, store treatment product labels, log bait station locations, and maintain compliance records—all in one timeline. Seamlessly hand over commercial contracts or ongoing monitoring jobs between technicians with full history intact.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "AI Messaging for Customer Updates",
+      "desc": "Unified SMS and email inbox that keeps customers informed throughout the treatment process. Send automated appointment confirmations, pre-arrival notifications, post-treatment care instructions, and follow-up reminders for quarterly services. All messages thread back to the customer record and job timeline for complete context.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Website Chat That Books Pest Inspections",
+      "desc": "Sophiie's AI chatbot sits on your website answering visitor questions about termite barriers, rodent control pricing, and treatment methods 24/7. Captures enquiry details, qualifies the pest issue, and books inspection appointments directly—even at 11pm when homeowners discover a wasp nest or rat droppings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    },
+    {
+      "title": "Train Sophiie on Your Pest Protocols",
+      "desc": "Customise Sophiie to match your service area, treatment methods, and pricing structure. Upload your termite inspection checklist, chemical safety data sheets, and service packages. Sophiie learns your tone of voice, understands your seasonal pest patterns, and handles customer questions exactly how you would—without the $60k salary.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Pest Control Systems",
+      "desc": "Link Sophiie to your existing calendar, CRM, and accounting software (Xero, MYOB, ServiceM8). Import your customer list, service areas, and treatment packages. Takes about 15 minutes—no technical skills required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train Sophiie on Your Services",
+      "desc": "Upload your pest treatment guides, pricing sheets, and service protocols. Teach Sophiie how you handle termite inspections vs. general pest services, your service radius, and when to escalate urgent situations like wasp attacks or commercial fumigations.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Set Your Availability & Routing",
+      "desc": "Define your technicians' schedules, treatment time blocks, and travel zones. Sophiie uses this to book inspections efficiently, suggest optimal routes, and send customers accurate arrival windows. Automatically blocks out lunch breaks and chemical safety periods.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Go Live & Start Booking Jobs",
+      "desc": "Forward your business number to Sophiie or embed the chatbot on your website. She'll start answering calls, booking termite inspections, sending quotes for rodent baiting programs, and managing your customer pipeline—while you're treating properties or driving between jobs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with pest control software like ServiceM8 or PestPac?",
+      "a": "Yes. Sophiie integrates with ServiceM8, Xero, MYOB, QuickBooks, and most calendar/CRM systems via API. If you use PestPac or another specialist platform, we can set up custom integrations or use Zapier to sync job data, customer records, and invoices bidirectionally."
+    },
+    {
+      "q": "How much does Sophiie cost for a pest control business?",
+      "a": "Sophiie costs around $300 AUD per month—about 1/10th the cost of a part-time receptionist. No lock-in contracts, no hidden fees for call volumes or message usage. You get unlimited calls, SMS, emails, and access to all features including the jobs manager, scheduling, and AI chatbot."
+    },
+    {
+      "q": "How quickly can we get Sophiie set up for our pest control company?",
+      "a": "Most pest control businesses are live within 24–48 hours. You'll connect your calendar and phone number, upload your service menu and treatment protocols, and Sophiie handles the rest. Our team assists with training Sophiie on pest-specific terminology (termites, rodent baiting, fumigation) during onboarding."
+    },
+    {
+      "q": "Can Sophiie handle emergency pest calls after hours?",
+      "a": "Absolutely. Sophiie answers calls 24/7, including evenings, weekends, and public holidays. She can triage urgent situations (wasp attacks, commercial kitchen infestations, snake removals) and either book emergency callouts, escalate to your on-call technician via SMS, or schedule next-day inspections based on your protocols."
+    },
+    {
+      "q": "Will customers be able to book termite inspections directly through Sophiie?",
+      "a": "Yes. Sophiie checks your team's availability in real-time and books inspection appointments that fit your schedule. She asks qualifying questions (property type, size, previous treatments), suggests appropriate time slots based on travel routing, and sends automated confirmation SMS with preparation instructions."
+    },
+    {
+      "q": "Can Sophiie store compliance records and treatment certificates?",
+      "a": "Yes. Every pest job in Sophiie's Jobs Manager can store treatment records, chemical safety data sheets, photos of termite damage or bait station placements, and completion certificates. This keeps you compliant with Australian Standards (AS 3660) and makes it easy to retrieve records during warranty claims or follow-up inspections."
+    }
+  ],
+  "otherTrades": []
+}

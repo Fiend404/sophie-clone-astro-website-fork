@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-snow-removal",
+  "pageTitle": "Invoicing for Snow Removal",
+  "metaDescription": "Automated invoicing software for snow removal contractors. Create professional invoices, track payments, send automated reminders, and integrate with Xero and MYOB.",
+  "heroTitle": "Professional Invoicing for Snow Removal Contractors",
+  "heroSubtitle": "Generate invoices instantly after every job, track payments automatically, and get paid faster with Sophiie's invoicing system built for snow removal businesses.",
+  "featuresHeading": "Invoicing Features Built for Snow Removal Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Invoice Creation After Snow Clearing Jobs",
+      "desc": "Generate professional invoices the moment you finish a driveway, car park, or commercial property clearing. Each invoice automatically pulls job details, service dates, square footage cleared, salt/de-icer used, and pricing from your completed job records. No more manual invoice writing in the truck or waiting until you're back at the office.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders for Seasonal Clients",
+      "desc": "Set up automatic payment reminder sequences for your seasonal snow removal contracts and one-off jobs. Sophiie sends friendly SMS and email reminders at 7, 14, and 30 days overdue, reducing the time you spend chasing payments during the busy winter season when every hour counts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Cash Flow by Property and Contract Type",
+      "desc": "Monitor which commercial contracts are paid up, which residential driveways are overdue, and your total outstanding invoices by property type. Filter by contract vs. one-off jobs, service date, or payment status to understand your cash position during the snow season when income fluctuates with weather patterns.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Direct Integration with Xero and MYOB",
+      "desc": "Sophiie syncs every snow removal invoice directly to your Xero or MYOB account. Invoice numbers, payment status, customer records, and GST codes flow automatically into your accounting software, eliminating double data entry and making BAS time straightforward even after a hectic winter season.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Bulk Invoicing for Multi-Property Contracts",
+      "desc": "Generate invoices for all properties in a commercial contract with one click after a major snow event. Perfect for property management companies, retail centres, or industrial complexes where you clear multiple sites. Each property gets its own itemised invoice while maintaining the master contract relationship.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Snow Clearing Job",
+      "desc": "Finish clearing the driveway, car park, or commercial site. Mark the job complete in Sophiie, noting services provided (plowing, salting, de-icing), area cleared, and any special conditions like ice buildup or additional passes required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Generates the Invoice Automatically",
+      "desc": "The system creates a professional invoice using your pricing templates, job details, and customer information. Invoices include service date, property address, work performed, materials used, and total charges with GST calculated correctly for Australian tax compliance.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customer Receives Invoice Immediately",
+      "desc": "Invoice is emailed to the property owner or property manager within minutes of job completion. For commercial contracts, invoices can be scheduled to send at month-end or after accumulated snowfall events, matching your contract billing terms.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Payments and Follow Up Automatically",
+      "desc": "Monitor which invoices are paid, pending, or overdue from your dashboard. Sophiie sends automated reminders to clients who haven't paid, and syncs payment status to Xero or MYOB when customers pay via bank transfer or card, keeping your books current without manual updates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice per snowfall event or monthly for seasonal contracts?",
+      "a": "Yes, Sophiie supports both billing models. For per-event billing, invoices generate automatically after each clearing job. For seasonal contracts, you can set monthly invoicing schedules or invoice after accumulated snow events (e.g. every 3 call-outs). The system tracks which properties have been serviced and tallies charges according to your contract terms."
+    },
+    {
+      "q": "How does invoicing work for emergency call-outs versus contracted properties?",
+      "a": "Emergency one-off jobs generate individual invoices immediately after completion, typically with higher rates for urgent service. Contracted properties pull pricing from your seasonal agreement templates. You can set different invoice templates for emergency work, residential driveways, commercial contracts, and property management accounts, ensuring correct pricing every time."
+    },
+    {
+      "q": "Can I include photos of snow depth or property conditions on invoices?",
+      "a": "Yes, attach photos directly to the job record in Sophiie, and they'll appear on the invoice or as an accompanying job summary. This is especially useful for commercial clients who need documentation of snow accumulation, ice conditions, or before/after clearing photos for their records or insurance purposes."
+    },
+    {
+      "q": "Does Sophiie handle GST for snow removal invoicing?",
+      "a": "Absolutely. Sophiie calculates GST on every invoice according to Australian tax requirements. When synced to Xero or MYOB, GST codes are mapped correctly, making BAS preparation straightforward. You can also generate GST reports filtered by date range, client type, or service category for your accountant during tax time."
+    }
+  ],
+  "otherTrades": []
+}

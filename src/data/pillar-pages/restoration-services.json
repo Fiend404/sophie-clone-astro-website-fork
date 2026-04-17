@@ -1,0 +1,92 @@
+{
+  "slug": "restoration-services",
+  "pageTitle": "AI for Restoration Services | Sophiie AI",
+  "metaDescription": "AI-powered office manager for restoration businesses. Answer calls 24/7, manage jobs, dispatch crews, and handle customer communications. Built for Australian restoration services.",
+  "heroTitle": "Your AI Office Manager for Restoration Services",
+  "heroSubtitle": "Answer every emergency call, dispatch crews faster, and manage jobs from first contact to final invoice — all while you're on site handling water damage, fire restoration, and mould remediation",
+  "features": [
+    {
+      "title": "Never Miss an Emergency Call Again",
+      "desc": "Sophiie answers every call 24/7 with a natural AI voice trained for restoration emergencies. Captures critical details — property type, damage extent, urgency level, and insurance information — then immediately notifies your dispatch team. No more lost leads during storm seasons or after-hours emergencies when every minute counts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Crew Dispatch and Scheduling",
+      "desc": "Optimise your crew dispatch with AI-powered scheduling that factors in job location, equipment needs, and technician expertise. Sophiie automatically sends SMS confirmations and arrival notifications to property owners, reducing anxious callbacks during emergency situations. Drag-and-drop rescheduling when jobs run over or new emergencies arise.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Complete Job Timeline with Photo Documentation",
+      "desc": "Track every restoration job from initial assessment to final sign-off. Upload before/after photos, moisture readings, and scope reports directly to the job timeline. Perfect for insurance claims documentation and team handovers when multiple crews work on multi-day restorations. All notes, updates, and customer communications in one place.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified Customer Communications",
+      "desc": "Manage all customer SMS, emails, and calls from one inbox. Send automated job updates, arrival notifications, and insurance claim status messages. Sophiie drafts responses using your business's tone and restoration terminology, so property owners stay informed without constant phone calls during stressful situations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "24/7 Website Enquiry Capture",
+      "desc": "Your website chatbot answers visitor questions about water damage, fire restoration, mould remediation, and insurance claims after hours. Captures emergency details, books initial assessments, and immediately alerts your on-call team for urgent situations. Works around the clock when restoration emergencies don't wait for business hours.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    },
+    {
+      "title": "Train Sophiie on Your Restoration Processes",
+      "desc": "Customise Sophiie with your specific service offerings, pricing structures, and insurance preferred supplier agreements. Teach her your triage process for assessing damage severity, your equipment availability, and your response time guarantees. She learns your business terminology and adapts to your workflow, from emergency callouts to scheduled preventative maintenance.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Business Systems",
+      "desc": "Link your existing calendar, Xero or MYOB accounting, and current CRM if you have one. Sophiie integrates with your workflow in minutes, pulling in your crew schedules, service areas, and equipment inventory. Import your customer database and job history to give Sophiie context on repeat clients and insurance providers.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Teach Sophiie Your Services and Processes",
+      "desc": "Upload your service menu — water extraction, structural drying, fire damage restoration, mould remediation, content cleaning. Set your emergency response protocols, insurance claim procedures, and pricing structures. Sophiie learns which questions to ask callers based on damage type and whether it's an insurance job or private work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Your Business Number",
+      "desc": "Redirect your main line to Sophiie — she answers in your business name and follows your call handling preferences. Set rules for urgent callouts (immediate SMS to on-call crew), quote requests (captured for next business day), and existing customer calls (routed based on job status). You stay in control of every interaction.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Sophiie Starts Managing Your Office",
+      "desc": "From day one, Sophiie answers calls, books assessments, dispatches crews, sends customer updates, and tracks job progress. You receive real-time notifications for emergencies and end-of-day summaries for everything else. Focus on restoration work while Sophiie handles the office admin that used to eat hours of your day.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie integrate with our existing CRM and accounting software?",
+      "a": "Yes. Sophiie integrates with popular platforms including Xero, MYOB, QuickBooks, and ServiceM8. Customer records, job data, and invoicing sync automatically. If you use a specialised restoration management system, Sophiie can connect via API or Zapier to keep everything in one workflow."
+    },
+    {
+      "q": "How much does Sophiie cost for a restoration business?",
+      "a": "Sophiie costs approximately $300 AUD per month, which typically replaces a part-time receptionist or call answering service. There's no per-call charges or hidden fees — unlimited calls, messages, and jobs are included. Most restoration businesses recover the cost by converting just one or two additional emergency callouts per month that they would have previously missed."
+    },
+    {
+      "q": "How quickly can we get Sophiie set up and answering calls?",
+      "a": "Most restoration businesses are fully operational within 48 hours. The initial setup takes about 30 minutes to connect your systems and teach Sophiie your services. We'll help you configure emergency protocols, insurance procedures, and call routing rules. You can test Sophiie's responses before forwarding your main line, and we provide training for your team."
+    },
+    {
+      "q": "Can Sophiie handle emergency calls at 3am and dispatch our on-call crew?",
+      "a": "Absolutely. Sophiie works 24/7 and knows your emergency protocols. When an urgent call comes in — burst pipes, fire damage, severe weather — she captures critical details (damage type, severity, property access), assesses urgency based on your criteria, and immediately sends an SMS or notification to your on-call technician with all the information needed to respond. Property owners receive confirmation that help is on the way."
+    },
+    {
+      "q": "How does Sophiie handle booking initial assessments and site inspections?",
+      "a": "Sophiie checks your crew calendar in real-time and offers available time slots based on job location and urgency. For emergencies, she prioritises immediate dispatch. For insurance assessments and non-urgent work, she books appointments during business hours. Customers receive SMS confirmations with technician details, and your team gets calendar invites with all the job information captured during the call."
+    },
+    {
+      "q": "Can Sophiie help with insurance claim documentation and communication?",
+      "a": "Yes. Sophiie captures insurance details during the initial call — insurer name, claim number, policy holder information. She maintains a complete job timeline with photos, moisture readings, scope updates, and customer communications, which streamlines your claims documentation. You can also train Sophiie to send standard updates to loss adjusters and insurance companies at key job milestones."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-painters",
+  "pageTitle": "Jobs Manager for Painters | Sophiie.ai",
+  "metaDescription": "Track every painting job from enquiry to invoice. Sophiie's Jobs Manager gives painting companies complete visibility over work orders, equipment, and project timelines.",
+  "heroTitle": "Never Lose Track of a Painting Job Again",
+  "heroSubtitle": "Sophiie's Jobs Manager gives your painting company complete visibility over every project — from first quote to final coat. Track prep work, paint specs, equipment, and crew assignments in one place.",
+  "featuresHeading": "Everything Your Painting Company Needs to Track Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Track Every Painting Job Stage",
+      "desc": "See exactly where each project sits: quoted → colour approved → prep scheduled → undercoat → topcoat → final inspection → invoiced. Your whole painting company knows what's happening without a single phone call.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Job Timeline with Paint Specs & Photos",
+      "desc": "Every job has a complete timeline showing paint brands, colour codes, surface prep notes, equipment used, and site photos. New crew members can see the full history before they arrive on site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Assign Tasks to Your Painting Crew",
+      "desc": "Break jobs into prep, undercoat, topcoat, trim, and cleanup tasks. Assign each task to specific crew members. Everyone knows what they're doing and what equipment to bring.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Handover Jobs Without Confusion",
+      "desc": "When one painter finishes prep and another crew handles topcoat, the full job context transfers cleanly. No lost notes, no missed surface prep details, no confusion about paint requirements.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Work Order Templates for Painting Jobs",
+      "desc": "Create reusable painting work order templates for interior repaints, exterior weatherboard, new construction, or commercial projects. Pre-fill common paint specs, equipment checklists, and task sequences.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Created from Enquiry",
+      "desc": "When a customer enquires about a repaint, Sophiie creates the job record automatically. Captures property type, rooms to paint, surface condition, and customer's colour preferences.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Add Paint Specs & Site Photos",
+      "desc": "After your site visit, log paint brands, colour codes, surface prep requirements, and photos of areas needing attention. All details live with the job, not scattered across texts.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Assign Crew & Track Progress",
+      "desc": "Break the job into prep, undercoat, topcoat stages. Assign tasks to painters. They update job status from their phones. You see real-time progress without chasing calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Job Complete → Invoice",
+      "desc": "When the final coat is done and customer approves, mark the job complete. The full job record — hours, materials, paint used — flows straight into your invoice.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track paint brands and colour codes for each job?",
+      "a": "Yes. Every job has fields for paint brand, product line, colour name, colour code, sheen level, and number of coats. Your crew sees the exact specs before they arrive on site."
+    },
+    {
+      "q": "How do I hand over a job when one painter does prep and another does topcoat?",
+      "a": "Each job has a timeline showing every task completed, notes left, and photos taken. The next painter sees the full history — surface prep done, undercoat applied, areas masked — without asking you what happened."
+    },
+    {
+      "q": "Can I create painting work order templates for common jobs?",
+      "a": "Yes. Build templates for interior repaints, exterior weatherboard, new construction, or commercial jobs. Pre-fill task checklists, equipment requirements, and standard paint specs. Saves time on every quote."
+    },
+    {
+      "q": "What happens when a customer changes their mind on colours mid-job?",
+      "a": "Add a note to the job timeline with the new colour choice and updated paint code. Everyone assigned to the job gets notified. The original specs stay in the timeline for reference."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-landscapers",
+  "pageTitle": "AI Quotes for Landscapers",
+  "metaDescription": "AI-powered quoting software for landscaping businesses. Generate professional quotes in minutes, automate follow-ups, track conversions. Built for Aussie landscapers.",
+  "heroTitle": "Professional Quotes That Win More Landscaping Jobs",
+  "heroSubtitle": "Generate detailed, professional quotes for garden designs, lawn care, decking, retaining walls, and paving in minutes. Sophiie's AI creates customised quotes while you're still on-site, then automatically follows up until the job is won.",
+  "featuresHeading": "Everything You Need to Quote Landscaping Jobs Fast",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Quotes for Every Landscaping Service",
+      "desc": "Generate detailed quotes for any job type—from simple lawn mowing packages to complex garden transformations with retaining walls, paving, decking, irrigation, and plantings. Sophiie's templates include line items for materials (turf, pavers, sleepers, mulch, plants), equipment hire, waste removal, and labour hours. Quote while you're still on-site or from notes captured during a phone enquiry. Each quote automatically includes scope of work, exclusions, payment terms, and ABN details.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Customisable Templates for Different Job Types",
+      "desc": "Set up quote templates for your most common services—lawn maintenance contracts, garden makeovers, retaining wall installations, decking projects, or turf laying. Each template pre-populates with standard line items, your current material costs, typical labour rates, and margin targets. Adjust quantities and add custom items on the fly. Include optional add-ons like irrigation systems, garden lighting, or ongoing maintenance packages. Maintain consistent branding and pricing across every quote your team sends.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Ups That Win Jobs",
+      "desc": "Sophiie tracks every quote sent and automatically follows up with customers who haven't responded. A gentle reminder after 3 days, a check-in after a week, and a final follow-up before the quote expires. Landscaping jobs often sit in the 'thinking about it' stage—automated follow-ups keep you top of mind without you lifting a finger. Track which quotes are opened, which customers are engaging, and which need a phone call. Convert 30-40% more quotes into booked jobs just by staying in touch consistently.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "See exactly which types of landscaping jobs convert best, which price points win most often, and where you're losing out. Track conversion rates by service type (paving vs garden design vs maintenance), customer source (referral vs website vs door knock), and quote value. Identify if you're quoting too high on decking jobs or too low on retaining walls. Spot patterns—like quotes sent within 24 hours converting 2x better—and adjust your process. Use real data to refine your pricing and win rate over time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Professional Presentation Every Time",
+      "desc": "Every quote sent through Sophiie is branded, itemised, and professional—no scribbled notes on the back of a business card. Include site photos, design sketches, or reference images directly in the quote PDF. Add payment terms, deposit requirements, project timelines, and warranty information. Customers can accept quotes with one click, triggering automatic job creation and scheduling. Look like a premium landscaping business even if you're a one-person operation. Win more high-value jobs by presenting yourself professionally from the first interaction.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Job Details On-Site or Over the Phone",
+      "desc": "Walk the property and note measurements, scope, and customer requests in Sophiie. Or let Sophiie's AI capture the details during an enquiry call—square metres of lawn, number of garden beds, retaining wall height, paving area, preferred materials. All information flows directly into your quoting system, so nothing gets lost between the site visit and the quote.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Select Template and Customise Line Items",
+      "desc": "Choose the relevant quote template—garden makeover, retaining wall, paving, or custom design. Sophiie pre-populates with standard materials and labour rates. Adjust quantities, add specific plants or materials, include hire equipment, and note any site-specific challenges (steep slope, difficult access, soil removal). Add optional extras like irrigation, lighting, or ongoing maintenance contracts. Review pricing and margin in real-time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send Professional Quote Instantly",
+      "desc": "Generate a branded, itemised PDF quote and send it via email or SMS while you're still on-site or within minutes of getting back to the ute. Include site photos, scope of work, exclusions, payment terms, and project timeline. Customer receives a link to view, accept, or ask questions. Track when they open the quote and how long they spend reviewing it. First impression matters—send quotes fast and look professional.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Ups and Conversion Tracking",
+      "desc": "Sophiie automatically follows up with customers who haven't responded—gentle reminders at 3 days, 7 days, and before expiry. Track which quotes convert, which are still pending, and which have gone cold. See conversion rates by job type, price point, and customer source. Refine your pricing and follow-up timing based on real data. Turn more quotes into booked landscaping jobs without chasing manually.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I create quotes for different landscaping services like paving, decking, and garden design?",
+      "a": "Yes. Sophiie supports unlimited custom quote templates for every service you offer—lawn care, garden transformations, retaining walls, paving, decking, irrigation, turf installation, or ongoing maintenance contracts. Each template can include service-specific line items, materials, equipment hire, waste removal, and labour rates. You can also create combo quotes that bundle multiple services (e.g. new lawn plus garden beds plus irrigation)."
+    },
+    {
+      "q": "How does Sophiie handle material costs and supplier pricing changes?",
+      "a": "You can update material costs (pavers, turf, sleepers, mulch, plants, soil) in your quote templates whenever supplier prices change. Sophiie also supports margin-based pricing—set a target margin percentage and it calculates the quote price automatically. For large projects with fluctuating material costs, you can add a price validity clause or lock in quotes based on confirmed supplier pricing. Track cost vs quoted price to ensure you're maintaining healthy margins on every landscaping job."
+    },
+    {
+      "q": "Can I include site photos or design sketches in my landscaping quotes?",
+      "a": "Absolutely. Upload site photos, design sketches, reference images, or even 3D renders directly into your quotes. Visual quotes help customers understand the scope—especially for complex garden designs, paving patterns, or retaining wall layouts. You can also attach mood boards, plant palettes, or material samples. Professional presentation builds trust and justifies premium pricing for high-quality landscaping work."
+    },
+    {
+      "q": "What happens when a customer accepts a quote?",
+      "a": "When a customer clicks 'accept' on a quote, Sophiie automatically creates a job record, moves it to the scheduling stage, and notifies your team. You can set up deposit invoicing to trigger immediately upon acceptance. The job timeline includes all quote details, site notes, and customer communication history. From there, you schedule the work, order materials, assign crew, and track progress—all connected to the original quote."
+    }
+  ],
+  "otherTrades": []
+}

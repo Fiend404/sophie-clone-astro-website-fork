@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-roofers",
+  "pageTitle": "Jobs Manager for Roofers | Sophiie.ai",
+  "metaDescription": "Centralised roofing project management software for Australian roofers. Track every job from enquiry to invoice with timeline notes, photos, and status updates.",
+  "heroTitle": "Roofing Project Management That Actually Works",
+  "heroSubtitle": "Stop losing track of jobs between your ute, phone, and notebook. Sophiie's Jobs Manager gives you one place to track every roofing job from first enquiry to final invoice—with photos, notes, and handovers your whole crew can follow.",
+  "featuresHeading": "Everything You Need to Manage Roofing Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Job Timelines for Every Roofing Project",
+      "desc": "Track each roofing job from enquiry through to completion with a visual timeline. See when the customer first called, when you quoted the roof replacement, when they accepted, when your crew started the tear-off, and when you sent the final invoice. Add photos of damaged tiles, sarking, or flashing issues directly to the job record. No more digging through text messages to remember what stage a re-roof is at.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Handover Jobs Cleanly Between Crew Members",
+      "desc": "When one roofer starts a job and another finishes it, nothing gets lost. Every note, measurement, and photo lives in the job record. Your apprentice can see exactly what the senior roofer found during the inspection. Your estimator's notes from the roof replacement calculator measurements are right there. Everyone knows which valleys need re-flashing or if the customer wants Colorbond or tiled finish.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Job Stages from Quote to Invoice",
+      "desc": "See at a glance which roofing jobs are quoted, accepted, scheduled, in progress, complete, or invoiced. Your roofing work order template flows through the system automatically. Know which re-roofs are waiting on materials, which repairs are booked for next week, and which projects are ready to invoice. Stop chasing jobs that fall through the cracks between the office and the roof.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Centralised Notes and Task Assignments",
+      "desc": "Assign specific tasks to crew members directly in the job record. \"Check ridge capping on north side,\" \"Order custom flashing for chimney,\" \"Take before photos for insurance claim.\" Everyone gets a notification, and you can see who's done what. Add safety notes about asbestos roofing, steep pitches, or power lines. Your whole team stays on the same page without a dozen phone calls.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Photo Documentation Attached to Each Job",
+      "desc": "Upload before and after photos of every roof directly to the job timeline. Show customers the cracked tiles, rusted valleys, or storm damage that triggered the quote. Document your work for warranty claims. Keep a visual record of tricky details like custom flashing or penetration seals. Photos stay with the job forever, not buried in your phone's camera roll or lost when you upgrade devices.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Enquiry Creates a Job Record",
+      "desc": "When a homeowner calls about a roof leak or requests a re-roof quote, Sophiie creates a job record automatically. All their details, the job type (repair, replacement, gutter work), and urgency level are captured. Your roofing estimate template is linked to the job from day one. You're already organised before you even get on the roof.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Track the Job Through Every Stage",
+      "desc": "Move jobs through stages as work progresses: quoted → accepted → scheduled → in progress → complete → invoiced. Add notes after the site inspection (\"3 valleys need replacing, sarking intact\"), upload photos of damaged areas, and assign prep tasks to your crew. The job timeline shows everything that's happened and what's next. No more mental load remembering which re-roof is which.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Your Team Updates Jobs from the Field",
+      "desc": "Roofers on-site can add notes, upload photos, and mark tasks complete from their phones. \"Found additional rot in fascia—needs quote variation,\" \"Tiles delivered, starting tear-off tomorrow,\" \"Customer wants gutters checked too.\" Everyone in the office and on the tools sees updates in real time. Handovers between crew members are seamless because the job record has everything.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Mark Complete and Review the Job History",
+      "desc": "When the roof's finished, mark the job complete. The full timeline—from first enquiry through to final invoice—is saved forever. Review what went well, what took longer than expected, and what materials you used. Next time you quote a similar job, you've got accurate data. No more guessing or relying on memory when a customer calls back six months later.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I attach photos of roof damage to each job?",
+      "a": "Yes. Upload unlimited photos directly to the job timeline—damaged tiles, rusted valleys, storm damage, before/after shots. Photos stay with the job record forever, so you can pull them up for warranty claims, insurance, or when the customer calls back months later. No more hunting through your camera roll."
+    },
+    {
+      "q": "How do I hand over a roofing job to another crew member?",
+      "a": "Every job has a complete timeline with notes, photos, tasks, and status updates. When you assign a job to someone else, they see everything: your site inspection notes, measurements from the roof replacement calculator, material orders, safety warnings (asbestos, steep pitch). They're up to speed in seconds, not half an hour of phone tag."
+    },
+    {
+      "q": "Does the Jobs Manager integrate with my roofing work order template?",
+      "a": "Yes. Sophiie uses your existing roofing work order template and populates it automatically from the job record. Customer details, job type, crew assignments, materials—it's all pulled from the job timeline. You're not re-typing the same information over and over. The work order flows through from enquiry to completion."
+    },
+    {
+      "q": "Can I see which roofing jobs are waiting on materials or approvals?",
+      "a": "Absolutely. The Jobs Manager dashboard shows every job's current stage: quoted, accepted, scheduled, in progress, waiting on materials, complete, invoiced. Filter by stage to see which re-roofs are ready to start, which repairs are waiting on council approval, or which projects are ready to invoice. You'll never lose track of a job stuck in limbo."
+    }
+  ],
+  "otherTrades": []
+}

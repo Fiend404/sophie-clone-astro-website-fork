@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-plumbers",
+  "pageTitle": "Invoicing for Plumbers",
+  "metaDescription": "Automated invoicing software for plumbers. Send professional invoices instantly after job completion, track payments, chase overdue accounts, and integrate with Xero and MYOB.",
+  "heroTitle": "Get Paid Faster with Automated Plumbing Invoices",
+  "heroSubtitle": "Stop losing money on late payments and paperwork. Sophiie sends invoices the moment you finish a job, tracks every dollar owed, and chases overdue accounts automatically so you can focus on the tools.",
+  "featuresHeading": "Invoicing Features Built for Plumbers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Invoices Sent Instantly After Job Completion",
+      "desc": "The moment you mark a blocked drain clearance or tap replacement as complete in Sophiie, the system generates and emails a professional invoice to the customer. Includes job details, parts used, labour hours, photos of the work, and payment terms. Customer gets it while the job's still fresh in their mind, which means faster payment.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders and Overdue Follow-Ups",
+      "desc": "Sophiie automatically sends friendly payment reminders before the due date, then escalates politely for overdue invoices. First reminder at 7 days, second at 14 days, final notice at 30 days. Tracks who's paid, who's late, and who needs a phone call. Reduces your average payment time from 45 days to under 21 days.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Direct Integration with Xero, MYOB, and QuickBooks",
+      "desc": "Every invoice, payment, and customer detail syncs automatically to your accounting software. No double entry, no reconciliation headaches, no errors in your BAS. Sophiie creates the invoice in your accounting system the same second it's sent to the customer, with all line items, GST codes, and job references correct.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job, Customer, or Time Period",
+      "desc": "Real-time dashboard shows you what's been invoiced, what's been paid, and what's overdue. Filter by customer (see if that big strata manager is paying on time), by job type (are hot water jobs more profitable than drainage?), or by month. Know exactly what's coming in before you commit to that new ute or extra apprentice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates for Different Plumbing Services",
+      "desc": "Set up different invoice templates for residential maintenance, commercial fit-outs, emergency call-outs, and renovation projects. Each template includes the right payment terms, warranty info, and service-specific line items. Your emergency burst pipe invoices look different from your bathroom renovation invoices, because they are different jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Mark the Job as Complete",
+      "desc": "You finish replacing a leaking toilet cistern, take a photo of the new installation, and mark the job complete in Sophiie on your phone. The system already has all the job details, parts used, and time spent from your earlier entries.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Generated and Sent Automatically",
+      "desc": "Sophiie creates a professional invoice with your logo, ABN, payment terms, and itemised charges. It's emailed to the customer within seconds. The invoice also appears in your Xero account automatically, with correct GST codes and account allocations.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Chase Payment",
+      "desc": "If the customer hasn't paid by the due date, Sophiie sends a polite reminder email. If still unpaid after 14 days, another reminder goes out. At 30 days, you get a notification to follow up personally. No more spreadsheets tracking who owes what.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Cash Flow and Payment Patterns",
+      "desc": "Check your dashboard to see which customers pay fast and which are slow. See how much revenue is coming in this week versus last month. Use the data to decide whether to offer payment plans for big jobs or stop working for customers who never pay on time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle progress invoicing for large plumbing jobs?",
+      "a": "Yes. For multi-day jobs like commercial fit-outs or bathroom renovations, you can set up progress invoicing milestones (e.g. 30% on rough-in, 30% on fixture install, 40% on completion). Sophiie sends each invoice automatically when you mark that stage complete, and tracks total amount invoiced versus total job value."
+    },
+    {
+      "q": "Does it work with trade accounts and supplier invoices?",
+      "a": "Sophiie's invoicing focuses on billing your customers for completed plumbing work. It doesn't manage your supplier invoices or trade account purchases — those stay in your accounting software. However, it does let you add parts/materials line items to customer invoices so you can mark up supplies correctly."
+    },
+    {
+      "q": "What if a customer disputes an invoice?",
+      "a": "Sophiie flags disputed invoices and pauses automated reminders for that specific invoice. You handle the dispute personally (phone call, site visit, whatever's needed), then either adjust the invoice amount in the system or mark it resolved. Once resolved, reminders resume if still unpaid."
+    },
+    {
+      "q": "Can I send invoices from my own email domain, not Sophiie's?",
+      "a": "Yes. Invoices are sent from your business email address (e.g. admin@yourplumbingbusiness.com.au), not a generic Sophiie address. Customers see your branding, your contact details, and your ABN. Sophiie just automates the creation and sending behind the scenes."
+    }
+  ],
+  "otherTrades": []
+}

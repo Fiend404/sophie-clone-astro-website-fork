@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-excavation-contractors",
+  "pageTitle": "AI Text Messaging for Excavation Contractors",
+  "metaDescription": "AI-powered SMS messaging for excavation contractors. Automated job confirmations, site updates, and client communications. Keep customers informed from dig to completion.",
+  "heroTitle": "Stop Playing Phone Tag with Clients — Send Smart SMS Updates Instead",
+  "heroSubtitle": "AI-powered text messaging keeps excavation clients informed from site prep to final backfill, without you lifting your phone between jobs.",
+  "featuresHeading": "AI Text Messaging Built for Excavation Contractors",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Job Confirmation & Site Prep Updates",
+      "desc": "Sophiie sends SMS confirmations when excavation jobs are booked, with automatic follow-ups 48 hours before dig date. Clients get text alerts when site prep is complete, services are marked, or if ground conditions require schedule changes — all sent automatically from your business number.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-Site Progress Messaging",
+      "desc": "Send templated SMS updates at key excavation milestones: \"Excavator on site and digging commenced\", \"Trenching complete, ready for inspection\", \"Backfill underway\". Your crew taps a button in Sophiie and clients get professional progress texts without anyone stopping work to type messages.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Unified SMS Inbox Threaded to Jobs",
+      "desc": "Every text message — inbound and outbound — links automatically to the excavation job and customer record. See the full SMS conversation history alongside job photos, site plans, and quotes. No more hunting through personal phone messages to find what a client said about access or spoil removal.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote Follow-Up & Payment Reminder Texts",
+      "desc": "Sophiie automatically texts clients when excavation quotes are sent, with smart follow-ups after 3 and 7 days if they haven't responded. Once the dig's complete, automated SMS payment reminders go out on invoice due dates and for overdue accounts — all trackable in one messaging timeline.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI-Suggested Replies & Message Templates",
+      "desc": "When clients text questions about dig depth, spoil disposal, or access requirements, Sophiie suggests replies based on your excavation business's usual answers. Pre-built templates for common scenarios (weather delays, permit waiting, equipment breakdowns) let you send professional SMS responses with one tap.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Client Books Excavation — Sophiie Sends Confirmation SMS",
+      "desc": "When a new trenching or earthmoving job is scheduled, Sophiie automatically texts the client: \"G'day [Name], your excavation at [Address] is locked in for [Date]. We'll send a reminder 2 days before. Any site access issues, reply to this text.\" No manual message drafting required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Crew Sends Progress Updates from the Cab",
+      "desc": "Your excavator operator or offsider opens Sophiie on their phone, taps the job, and selects \"Digging Started\" or \"Inspection Ready\" from the message template list. Client gets an instant SMS update while your crew keeps working. All progress texts save to the job timeline automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Client Questions Arrive in One Unified Inbox",
+      "desc": "Client texts \"Can you dig deeper for the footings?\" — that message appears in Sophiie's SMS inbox, already linked to their excavation job. You see the job details, site plan, and original quote alongside the conversation. Sophiie suggests a reply based on your pricing and capabilities. Tap to send or edit first.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Ups on Quotes & Invoices",
+      "desc": "Three days after sending an excavation quote via Sophiie, the system texts: \"Hi [Name], just checking if you had any questions about the quote for your site cut and fill? Happy to adjust scope if needed.\" Once the job's invoiced, payment reminders go out automatically on due dates — all SMS activity tracked per customer.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie send SMS updates when we hit rock or need permit delays?",
+      "a": "Yes — you can set up custom message templates for common excavation scenarios like unexpected rock, service relocation delays, or wet weather holds. Your crew taps the relevant template and Sophiie sends the SMS to the client with job-specific details auto-filled. All delay messages save to the job timeline so there's a record of what was communicated and when."
+    },
+    {
+      "q": "Do clients text back to my normal business mobile number?",
+      "a": "Sophiie sends and receives SMS using your existing business mobile number, so clients see messages from the number they already know. All inbound replies route into Sophiie's unified inbox where they're automatically linked to the customer and job. You can respond from Sophiie's app or desktop — no need to juggle multiple phones or SIM cards."
+    },
+    {
+      "q": "Can I send bulk SMS updates if weather delays multiple excavation jobs?",
+      "a": "Yes — if a rain event or permit office closure affects multiple jobs scheduled for the same day, you can select those jobs in Sophiie and send a batch SMS update in one action. Each client gets a personalised text with their job details and new date, and all messages thread back to their individual job records for compliance tracking."
+    },
+    {
+      "q": "Does Sophiie handle after-hours texts from clients asking about site prep?",
+      "a": "Sophiie can send automated SMS replies to after-hours client texts, acknowledging their message and letting them know you'll respond during business hours. For urgent queries (like access issues the day before a dig), you can set Sophiie to forward those texts to your mobile as well. All after-hours SMS activity logs to the job timeline so nothing gets missed when you start work in the morning."
+    }
+  ],
+  "otherTrades": []
+}

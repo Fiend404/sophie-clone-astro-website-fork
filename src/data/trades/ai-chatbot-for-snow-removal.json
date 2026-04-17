@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-snow-removal",
+  "pageTitle": "AI Chatbot for Snow Removal",
+  "metaDescription": "AI chatbot for snow removal businesses. Capture enquiries, book jobs, and answer customer questions 24/7 on your website. Never miss a lead again.",
+  "heroTitle": "Capture Every Snow Removal Enquiry with AI Chatbot",
+  "heroSubtitle": "Your website works 24/7 answering questions, booking jobs, and capturing leads — even while you're out ploughing at 3am",
+  "featuresHeading": "AI Chatbot Features for Snow Removal Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Website Enquiry Capture",
+      "desc": "Your AI chatbot greets every website visitor and captures their details instantly. When a property manager checks your site at midnight during a snowfall, the chatbot collects their location, property size, service needs, and urgency. No more missed opportunities because someone visited outside business hours.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Answers to Common Questions",
+      "desc": "The chatbot answers frequent questions about your snow removal services without you lifting a finger. Service areas? Check. Residential vs commercial pricing structure? Covered. Seasonal contract availability? Answered. It's trained on your business knowledge, so responses match your actual services and policies.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Service Area and Job Type Qualification",
+      "desc": "The chatbot qualifies leads before they reach you. It asks about property location, type (residential driveway, commercial car park, strata complex), frequency needed (per-event or seasonal contract), and required services (ploughing, salting, de-icing). You only see pre-qualified enquiries ready for follow-up.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Emergency Job Capture During Snow Events",
+      "desc": "When the snow hits and your phone's buried in calls, your website chatbot keeps capturing new enquiries. Customers describe their situation, upload photos of their driveway or car park, mark urgency level, and the chatbot creates a prioritised lead record. You review the queue between jobs instead of missing calls.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Handoff to Human When Needed",
+      "desc": "Complex questions get escalated seamlessly. If someone asks about multi-year commercial contracts or specialised equipment requirements, the chatbot captures their details and flags it for personal follow-up. You handle the high-value conversations while the chatbot filters everything else.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Visitor Lands on Your Site",
+      "desc": "A commercial property manager searching for snow removal opens your website at 11pm. The AI chatbot widget appears: 'Hi! Looking for snow removal services? I can help you get a quote or answer questions.'",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Chatbot Qualifies the Enquiry",
+      "desc": "The manager asks about seasonal contracts for a 50-space car park. The chatbot asks their suburb, property details, and contract preferences (per-event vs seasonal). It explains your service area coverage and typical response times during snow events.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Lead Details Captured and Stored",
+      "desc": "The chatbot collects the manager's name, mobile, email, property address, and job requirements. It creates a lead record tagged 'commercial seasonal contract' and sends you a notification. The conversation transcript is saved for context.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Follow Up on Qualified Leads",
+      "desc": "Next morning, you review the chatbot-captured leads. The commercial enquiry is already qualified with all the details you need to prepare a quote. You call the property manager, reference the conversation, and close the seasonal contract.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot handle emergency requests during overnight snowfalls?",
+      "a": "Yes. The chatbot captures emergency enquiries 24/7, asking about location, urgency, property type, and access details. It creates prioritised lead records you can review between jobs. While it can't dispatch your crew (you control that), it ensures no website visitor leaves without their details being captured, even at 2am during a snow event."
+    },
+    {
+      "q": "Will the chatbot know about my specific service areas and pricing?",
+      "a": "Absolutely. You train the chatbot with your service area boundaries, pricing structure (residential vs commercial, per-event vs seasonal), equipment capabilities, and typical response times. When someone asks 'Do you service Aspen?' or 'What's a seasonal contract cost?', the chatbot answers based on your actual business policies."
+    },
+    {
+      "q": "What happens if a customer asks something the chatbot can't answer?",
+      "a": "The chatbot recognises when a question is beyond its knowledge base — like custom equipment requests or multi-property commercial contracts. It immediately offers to capture the customer's details for a personal callback, explaining 'That's a great question — let me get your details so our team can give you a proper answer.' You get a flagged lead for follow-up."
+    },
+    {
+      "q": "Can the chatbot handle both residential and commercial enquiries?",
+      "a": "Yes. It asks qualifying questions to determine property type, then tailors its responses. For a homeowner, it might discuss driveway clearing and per-event pricing. For a strata manager, it asks about car park size, access points, salt storage, and seasonal contract terms. Each enquiry is tagged appropriately so you know what you're walking into."
+    }
+  ],
+  "otherTrades": []
+}

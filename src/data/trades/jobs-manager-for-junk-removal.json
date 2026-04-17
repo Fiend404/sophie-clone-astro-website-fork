@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-junk-removal",
+  "pageTitle": "Jobs Manager for Junk Removal",
+  "metaDescription": "Centralised job tracking for junk removal businesses. Track every job from enquiry to final invoice with photos, notes, and team handovers. Australian-made software.",
+  "heroTitle": "Track Every Junk Removal Job from First Call to Final Invoice",
+  "heroSubtitle": "Stop losing jobs in messy spreadsheets and text threads. Sophiie's Jobs Manager gives you one clear view of every collection, disposal, and cleanout — with photos, notes, and automatic updates your whole team can see.",
+  "featuresHeading": "Everything You Need to Manage Junk Removal Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Job Timeline from Enquiry to Disposal",
+      "desc": "Every junk removal job gets a timeline that tracks the entire lifecycle. See when the customer first enquired, what items need removing, pickup date, disposal location, weight/volume estimates, and completion status. Add photos of items before and after removal, attach disposal receipts, and log any special handling requirements. Your team knows exactly what's happening with each job without asking.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Photo Documentation for Every Collection",
+      "desc": "Attach unlimited photos to each junk removal job. Capture before-and-after shots, hazardous materials, access issues, or proof of proper disposal. Photos sync to the job timeline automatically and can be shared with customers or used for insurance claims. Perfect for estate cleanouts, construction debris, or commercial clearances where visual records matter.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Job Stages That Match Your Workflow",
+      "desc": "Track junk removal jobs through stages that reflect how you actually work: enquiry → site visit → quoted → accepted → scheduled → in progress → collected → disposed → complete. See exactly where each job sits, what needs doing next, and which jobs are waiting on customer confirmation. Drag-and-drop jobs between stages as they move through your process.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Team Notes and Task Assignments",
+      "desc": "Add internal notes to each job — access challenges, special equipment needed, disposal site preferences, customer requests. Assign specific tasks to crew members (e.g. 'Joe: bring extra straps', 'Sarah: confirm dump hours'). Notes and tasks stay with the job record so everyone on the truck knows the full story before they arrive on site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Clean Handovers Between Crew Members",
+      "desc": "When one crew finishes a collection and another handles disposal, or when jobs span multiple days, handovers are seamless. The incoming crew sees all photos, notes, customer details, and progress in one place. No more phone tag or lost context. Perfect for large estate cleanouts or commercial projects that require multiple trips.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Created from Customer Enquiry",
+      "desc": "When a customer calls or messages about a junk removal job, Sophiie creates a new job record. The job captures property address, items to remove (furniture, appliances, construction debris, green waste), access details, preferred pickup date, and any special requirements. The job appears in your pipeline with a status of 'enquiry' or 'quoted'.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Schedule Collection and Assign Crew",
+      "desc": "Once the customer accepts, move the job to 'scheduled'. Add it to your calendar, assign crew members, and allocate the truck and equipment needed (trailer, straps, PPE for hazardous materials). The job timeline updates automatically and crew members get notified. Add notes like 'narrow driveway — bring smaller trailer' or 'council permit required'.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Crew Updates Progress On-Site",
+      "desc": "On collection day, crew members access the job from their phones. They add photos of items before removal, update the job status to 'in progress', log actual volume or weight collected, and note disposal location. If the job requires multiple trips or unexpected items are found (asbestos, e-waste), they add notes and photos to the timeline in real-time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete Job with Disposal Records",
+      "desc": "After disposal, mark the job 'complete'. Attach disposal receipts, transfer station dockets, or recycling certificates to the job record. The complete job timeline — from first call to final disposal — is archived and linked to the customer record. You can pull reports on jobs completed, volume disposed, or revenue by job type (residential vs commercial).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track multiple loads for one junk removal job?",
+      "a": "Yes. If a large cleanout or estate clearance requires multiple trips, you can add sub-tasks or multiple 'collection' entries to the same job record. Each trip can have its own photos, disposal location, and weight/volume notes. The job stays open until all loads are complete, giving you a full picture of the entire project."
+    },
+    {
+      "q": "How do I record disposal locations and recycling vs landfill?",
+      "a": "Add notes and attachments to each job specifying where items were taken (transfer station, recycling centre, charity shop, landfill). You can create custom tags like 'recycled', 'landfill', 'donated' to categorise jobs. This is especially useful for commercial clients who require disposal records or sustainability reporting."
+    },
+    {
+      "q": "Can crew members access jobs from their phones while on the road?",
+      "a": "Absolutely. Crew members log into Sophiie from their phones and see their assigned jobs for the day. They can view all job details, customer address, access notes, and photos. They can also add photos, update job status, and leave notes from the job site. Everything syncs in real-time so the office always knows where each job is up to."
+    },
+    {
+      "q": "What if we specialise in hazardous waste or commercial cleanouts?",
+      "a": "The Jobs Manager handles all types of junk removal. For hazardous materials (asbestos, chemicals, e-waste), you can flag jobs with custom tags, add safety notes, attach disposal certificates, and track compliance requirements. For commercial cleanouts (office fit-outs, construction debris), you can track multiple loads, assign larger crews, and attach commercial invoices or purchase orders to the job."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-carpenters",
+  "pageTitle": "Jobs Manager for Carpenters",
+  "metaDescription": "Centralised job tracking for carpentry businesses. Track every job from enquiry to invoice with timelines, photos, and status updates. Built for Australian carpenters.",
+  "heroTitle": "Stop losing track of carpentry jobs in spreadsheets and notebooks",
+  "heroSubtitle": "Track every deck, renovation, kitchen fit-out, and custom build from first enquiry to final invoice. One clear timeline per job, with photos, notes, and handover built in.",
+  "featuresHeading": "Everything you need to track carpentry jobs from start to finish",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Track Every Carpentry Job from Enquiry to Completion",
+      "desc": "Each deck build, kitchen renovation, pergola, or custom joinery project gets its own job card with a full timeline. See at a glance whether a job is quoted, accepted, scheduled, on-site, waiting on timber delivery, or ready to invoice. No more digging through text messages or trying to remember which job is which.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Photo Timeline for Every Project Stage",
+      "desc": "Attach photos directly to each job — pre-start site photos, progress shots of framing or fit-outs, finished deck or cabinetry pics. Everything lives in one place, timestamped and organised. Perfect for showing clients progress, documenting variations, or handing over to a team member who's picking up mid-job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Notes and Updates That Travel with the Job",
+      "desc": "Add notes about site access, timber specs, client requests, or safety issues. Every update is logged on the job timeline with a timestamp. When your apprentice or subcontractor picks up the job, they see the full history — no need to call you from the site asking for details you've already worked out.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Clean Job Handovers Between Team Members",
+      "desc": "Assign jobs to specific team members or subbies. They get instant access to the job card with all notes, photos, client contact details, and site requirements. When you're finishing a deck frame and your apprentice is coming back to fit the decking, they know exactly what's been done and what's next.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Stage-Based Job Tracking: Quoted → Invoiced",
+      "desc": "See which jobs are at which stage: quoted, accepted, scheduled, in progress, complete, or invoiced. Helps you prioritise follow-ups (chase that deck quote), plan your week (which renovations are starting Monday), and spot bottlenecks (three jobs stuck waiting on final sign-off).",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "New Enquiry Becomes a Job Card",
+      "desc": "When a homeowner calls about a deck, kitchen reno, or pergola, Sophiie creates a job card automatically. Job type, site address, and client contact details are captured and saved. No more scribbling notes on the back of receipts.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Add Photos, Notes, and Status Updates as You Go",
+      "desc": "On-site doing a deck frame? Snap a photo, add a note about a level issue or client change request, and update the job status to 'in progress'. Everything logs to the timeline with a timestamp. Your team sees updates in real time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Hand Over Jobs to Team Members Cleanly",
+      "desc": "Assign the job to your apprentice or another chippy. They open the job card on their phone and see the full history: site access details, what's been done, what timber's on-site, and what's next. No need for a 20-minute briefing call.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Job Progress to Invoice",
+      "desc": "Move the job card through stages as you go: quoted → accepted → scheduled → in progress → complete → invoiced. You see at a glance which jobs need your attention, which are ready to invoice, and which are waiting on client sign-off.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I attach multiple photos to each carpentry job?",
+      "a": "Yes. You can attach as many photos as you need to each job — pre-start site shots, progress pics of framing or decking, finished kitchen or pergola photos. All photos are timestamped and organised on the job timeline, so you can show clients progress or refer back when needed."
+    },
+    {
+      "q": "How do job handovers work when my apprentice picks up a job mid-week?",
+      "a": "Assign the job to your apprentice or subbie, and they get instant access to the full job card: all notes, photos, client contact details, site access info, and what's been done so far. Everything's in one place, so they don't need to call you from the ute asking for details."
+    },
+    {
+      "q": "Can I see which deck builds or renovations are at which stage?",
+      "a": "Yes. Jobs are organised by stage: quoted, accepted, scheduled, in progress, complete, or invoiced. You get a clear view of which jobs need follow-up, which are starting next week, and which are ready to invoice. Helps you prioritise and plan your workload."
+    },
+    {
+      "q": "Does the job timeline include client requests and variations?",
+      "a": "Yes. Any notes you add — client change requests, variations to the original deck design, extra cupboards in a kitchen reno — are logged on the job timeline with a timestamp. You and your team can see the full history of what was agreed and when, which helps avoid disputes and keeps everyone on the same page."
+    }
+  ],
+  "otherTrades": []
+}

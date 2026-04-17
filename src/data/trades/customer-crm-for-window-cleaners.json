@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-window-cleaners",
+  "pageTitle": "Customer CRM for Window Cleaners",
+  "metaDescription": "AI-powered customer CRM built for window cleaning businesses. Track every client interaction, automate follow-ups, and manage recurring contracts in one place.",
+  "heroTitle": "Never Lose Track of a Window Cleaning Client Again",
+  "heroSubtitle": "AI-powered CRM that remembers every customer conversation, service history, and recurring schedule—so you can focus on spotless windows, not spreadsheets.",
+  "featuresHeading": "Everything You Need to Manage Window Cleaning Customers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Every Customer Interaction in One Timeline",
+      "desc": "Every phone enquiry, text message, email, and completed job automatically links to the customer record. See the full history of Mrs. Johnson's townhouse cleans or ABC Offices' 12-property contract—who quoted it, when they last booked, what was cleaned, and any special requests. No more digging through call logs or old invoices.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Recurring Contract Management",
+      "desc": "Window cleaning thrives on repeat business. The CRM tracks recurring schedules automatically—monthly office blocks, quarterly storefronts, bi-annual residential cleans. Flags upcoming renewals 30 days out and sends automated reminders to customers. See which contracts are due for price reviews or at risk of cancellation.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Lead Scoring and Follow-Up Automation",
+      "desc": "AI prioritises new enquiries based on job size, property type, and urgency. Commercial multi-storey quotes get higher priority than one-off residential cleans. Automated follow-up sequences nurture leads who requested quotes but haven't booked yet—send a gentle reminder after 3 days, a special offer after 7 days.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Customer Lifetime Value Tracking",
+      "desc": "See which customers are your most valuable. The CRM calculates total revenue per client, average job frequency, and service type mix. A real estate agency with 15 rental properties is worth more long-term than a one-off house clean—your CRM shows you exactly who to prioritise and nurture.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "At-Risk Customer Alerts",
+      "desc": "AI flags customers who haven't booked in their usual timeframe. If a quarterly commercial client hasn't scheduled their spring clean by week 10, you get an alert. Proactive outreach prevents churn and keeps recurring revenue steady. Tag customers with notes about access requirements, preferred crew, or tricky second-storey windows.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Records Build Automatically",
+      "desc": "Every phone call, email enquiry, and text creates or updates a customer record. A property manager calls about three office buildings? One contact record with three property addresses linked. All communications thread back to that record—no manual data entry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Tags Jobs and Service History",
+      "desc": "Completed jobs auto-tag to customer records with service details: internal/external clean, number of windows, special equipment used (water-fed pole, abseiling gear). Next time Mrs. Chen books, you'll see she has high windows that need the extension pole and prefers morning appointments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Recurring Reminders",
+      "desc": "Set a customer's clean frequency (monthly, quarterly, annually) and Sophiie reminds them automatically when it's due. Commercial contracts get invoiced on schedule. Residential clients get a friendly text: 'Hi Sarah, your quarterly window clean is due next week—shall we book you in?'",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review and Prioritise Customers",
+      "desc": "Weekly reports show your top 20 customers by revenue, recent cancellations, and leads that need follow-up. Spot patterns like 'office cleans book 6 weeks in advance but cancel 20% of the time in December'. Adjust your strategy and focus on high-value, reliable clients.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the CRM handle multi-property commercial clients?",
+      "a": "Yes. Link multiple job sites to one master contact record. A property manager with 10 office buildings shows as one customer with 10 service addresses. Track separate schedules, access details, and service histories per property while keeping billing and communication unified."
+    },
+    {
+      "q": "How does it track recurring window cleaning contracts?",
+      "a": "Set each customer's clean frequency (weekly, fortnightly, monthly, quarterly, annually). Sophiie automatically sends reminders when the next clean is due, pre-fills job details from last time, and flags contracts approaching renewal. You can see upcoming recurring revenue in a calendar view."
+    },
+    {
+      "q": "What if I have custom notes about access or equipment for each property?",
+      "a": "Every customer and job site supports unlimited custom fields and notes. Tag properties with access requirements (key safe code, gate entry, dog on premises), preferred crew, or special equipment needed (water-fed pole, safety harness). Notes sync across jobs and appear during scheduling."
+    },
+    {
+      "q": "Does it integrate with my existing accounting software?",
+      "a": "Yes. Sophiie syncs customer records with Xero, MYOB, and QuickBooks. When you complete a job and invoice through Sophiie, it creates the customer in your accounting system (if new) and links payment history back to the CRM. No duplicate data entry between platforms."
+    }
+  ],
+  "otherTrades": []
+}

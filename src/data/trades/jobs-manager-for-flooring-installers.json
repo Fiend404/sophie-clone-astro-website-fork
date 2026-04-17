@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-flooring-installers",
+  "pageTitle": "Jobs Manager for Flooring Installers",
+  "metaDescription": "Track every flooring job from enquiry to completion. Manage installations, site prep, material orders, and team schedules in one place for Australian flooring businesses.",
+  "heroTitle": "Track Every Flooring Job From First Measure to Final Walkthrough",
+  "heroSubtitle": "Stop juggling spreadsheets, notebooks, and phone messages. Sophiie's Jobs Manager gives you one central hub to track site prep, material deliveries, installation progress, and customer sign-offs across all your flooring projects.",
+  "featuresHeading": "Everything You Need to Track Flooring Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job Timeline for Every Flooring Project",
+      "desc": "From initial measure to final walkthrough, every flooring job has its own timeline. Track site prep completion, material orders, subfloor work, installation start/finish, and customer sign-off. Add photos of substrate conditions, pattern matching, or finished work. All notes and updates are time-stamped and accessible to your whole team.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Track Job Stages From Quote to Completion",
+      "desc": "Every flooring job moves through clear stages: quoted → accepted → materials ordered → site prep → installation scheduled → in progress → completed → invoiced. See at a glance which jobs need material deliveries, which are ready to install, and which are waiting on final payment. No more guessing what stage each project is at.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Site-Specific Notes and Photo Library",
+      "desc": "Attach photos of substrate moisture readings, existing floor damage, pattern layouts, or completed installations to each job record. Add notes about floor levelling requirements, acclimation periods, adhesive types, or access restrictions. Your installers arrive on-site with all the context they need, not just an address and a phone number.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Team Task Assignment and Handovers",
+      "desc": "Assign pre-site tasks (measure and quote), prep tasks (screed, level, remove old floor), and installation tasks to specific team members. When one person finishes their part, the next person gets notified with all the job context. No more phone tag or lost handwritten notes when jobs pass between measurers, prep crew, and installers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Material Order Tracking Linked to Jobs",
+      "desc": "Log material orders against each job: timber packs, carpet rolls, vinyl sheets, adhesives, trims. Track delivery dates and quantities received. When materials arrive, mark them off in the job timeline so installers know everything's ready. Reduces site delays from missing or incorrect materials.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Enquiry Creates Job Record",
+      "desc": "Customer calls about timber floor installation. Sophiie captures details and creates a job record with their name, address, floor type, room measurements, and preferred timeframe. Job is automatically set to 'quoted' stage.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Site Visit Notes Added to Timeline",
+      "desc": "You measure the site, take photos of the existing concrete slab, and add notes about moisture levels and required screeding. All details are logged in the job timeline. Quote is sent, and when accepted, job moves to 'materials ordered' stage.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track Installation Progress",
+      "desc": "Materials arrive and are marked off in the system. Job moves to 'installation scheduled'. Your installer checks the job record on-site, sees the substrate notes, and uploads progress photos as they lay each room. Customer can see real-time updates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete and Invoice",
+      "desc": "Installation finished. Customer signs off on final walkthrough. Job moves to 'completed' stage with completion photos attached. Sophiie flags the job as ready to invoice, and you send the final bill from the same job record. Job status updates to 'invoiced'.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I attach floor plan drawings and substrate photos to each job?",
+      "a": "Yes. Each flooring job has a photo and document library. Upload substrate moisture readings, floor plan layouts, product spec sheets, pattern diagrams, or progress photos. Everything stays with the job record so your installers have full context when they arrive on-site."
+    },
+    {
+      "q": "How does job handover work between my measurer and my install crew?",
+      "a": "Assign tasks to specific team members within each job. When your measurer completes the site assessment and adds notes, they mark their task as done. Your install crew gets notified and can see all the prep notes, material requirements, and access details before they head to site. Clean handovers, no lost information."
+    },
+    {
+      "q": "Can I track different types of flooring jobs separately (timber, carpet, vinyl)?",
+      "a": "Yes. Tag each job by floor type and service (supply and install, install only, repairs). Filter your job board by timber installs, carpet jobs, or vinyl work. Makes it easier to schedule similar jobs together and track which services are most profitable."
+    },
+    {
+      "q": "What happens when a customer changes their install date or floor choice?",
+      "a": "Edit the job record with the new details. Add a note to the timeline explaining the change (e.g. 'customer switched from engineered oak to hybrid vinyl'). Update material orders and reschedule installation tasks. The job timeline keeps a full history so you can see what changed and when."
+    }
+  ],
+  "otherTrades": []
+}

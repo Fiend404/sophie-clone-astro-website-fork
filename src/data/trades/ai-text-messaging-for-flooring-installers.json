@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-flooring-installers",
+  "pageTitle": "AI Text Messaging for Flooring Installers",
+  "metaDescription": "Professional SMS automation for flooring installers. Send appointment confirmations, job updates, and quote follow-ups automatically. Keep customers informed every step of the way.",
+  "heroTitle": "Keep Every Flooring Customer Updated With AI Text Messaging",
+  "heroSubtitle": "Professional SMS automation that sends appointment confirmations, on-the-way alerts, and job updates — so your customers always know what's happening with their floor installation.",
+  "featuresHeading": "AI Text Messaging Features Built for Flooring Installers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations for Measure & Install",
+      "desc": "Automatically send SMS confirmations when you book a site measure or installation appointment. Customers get the date, time, and what to expect in a professional message — reduces no-shows by 32% and stops the 'what time are you coming?' texts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Site Arrivals",
+      "desc": "Send automated 'we're 30 minutes away' texts before you arrive for a measure or installation. Perfect for commercial jobs or residential projects where customers need to unlock doors or move furniture. Builds trust and professionalism with every floor job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Ups That Win More Flooring Jobs",
+      "desc": "Automatically follow up on unanswered quotes for timber, vinyl, or carpet installations. AI-suggested messages remind customers about your quote without sounding pushy. Tracks which quotes convert and which need a nudge — helps you close more floor jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Job Update Templates for Delays & Material Arrivals",
+      "desc": "Pre-built SMS templates for common flooring scenarios: material delays, substrate prep taking longer, weather pushing install dates, or flooring stock arriving early. One tap sends a professional update — keeps customers in the loop without phone tag.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Automated Review Requests After Floor Completion",
+      "desc": "Send review requests 2 days after you finish a flooring installation — when the customer is still impressed with their new floors. Builds your Google reviews and word-of-mouth reputation. All messages link back to the job record for tracking.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Measure or Installation",
+      "desc": "When a flooring enquiry comes in (phone, email, or web chat), Sophiie captures the job details — timber floor restoration, vinyl plank install, carpet replacement, or commercial flooring project. The AI creates a customer record and job timeline automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automated SMS Confirmation Goes Out",
+      "desc": "Sophiie instantly sends a professional SMS confirming the appointment: 'Hi Sarah, your site measure for timber floor installation is confirmed for Thursday 10 Feb at 2pm. We'll text 30 mins before we arrive. Reply YES to confirm or call to reschedule.'",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "On-the-Way Alert Before You Arrive",
+      "desc": "30 minutes before your measure or install appointment, Sophiie sends an 'on-the-way' text automatically. For commercial flooring jobs, it tells the site manager you're arriving. For residential work, it reminds them to move furniture or have the area clear.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Follow-Ups, Updates & Review Requests",
+      "desc": "After you send a quote, Sophiie follows up 3 days later with a polite nudge. If material delivery is delayed, tap a template to update the customer. When the floor's complete, Sophiie requests a review. Every message threads back to the customer and job — no lost conversations.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie send SMS updates about material delays or install date changes?",
+      "a": "Yes. You can use pre-built templates for common flooring scenarios (substrate prep delays, material stock arriving late, weather pushing install dates) or create custom messages. One tap sends a professional update to the customer, and it's logged against the job timeline automatically."
+    },
+    {
+      "q": "Does the AI text messaging work for both residential and commercial flooring jobs?",
+      "a": "Absolutely. For residential jobs, Sophiie sends appointment confirmations and on-the-way alerts to homeowners. For commercial projects, it can notify site managers, body corporates, or facility managers. You can customise message tone and content based on job type."
+    },
+    {
+      "q": "Can I see all customer text conversations in one place?",
+      "a": "Yes. Sophiie's unified SMS inbox shows all customer conversations threaded by contact. Every text is linked to the customer record and job timeline, so you can see the full history — from initial enquiry to quote follow-up to post-install review request."
+    },
+    {
+      "q": "Will customers know the texts are automated, or does it look like it's from me?",
+      "a": "Messages come from your business number and use your business name. Customers see professional, personalised texts that match your tone. The AI suggests replies based on context, but you can edit or send manually anytime. It feels like a real conversation, not a bot."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-restoration-services",
+  "pageTitle": "Jobs Manager for Restoration Services",
+  "metaDescription": "Centralised job tracking for restoration businesses. Manage emergency callouts, insurance claims, and multi-stage projects from first contact to final invoice.",
+  "heroTitle": "Track Every Restoration Job from Emergency Call to Final Sign-Off",
+  "heroSubtitle": "Sophiie's Jobs Manager gives restoration businesses complete visibility over emergency callouts, insurance claims, and multi-phase projects. One system tracks everything from water extraction to final repairs.",
+  "featuresHeading": "Everything You Need to Manage Restoration Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Emergency Job Capture with Full Context",
+      "desc": "Every restoration job starts with complete details captured in one place. Log emergency callouts with property type, damage category (water, fire, mould, storm), urgency level, and initial assessment notes. Attach photos of damage, floor plans, and moisture readings directly to the job record. When your team arrives onsite, they see everything logged during the initial call-out—no more arriving blind to a water damage job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Multi-Phase Job Tracking for Complex Restorations",
+      "desc": "Restoration projects have distinct phases—extraction, drying, assessment, repair, reinstatement. Track each phase separately with its own timeline, tasks, and sign-offs. Mark when emergency mitigation is complete, when the insurance scope is approved, when drying equipment is collected, and when final repairs begin. Your team knows exactly what stage every job is in without asking you.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Insurance Documentation and Progress Tracking",
+      "desc": "Build your insurance claim file as the job progresses. Link photos, moisture logs, equipment schedules, and scope variations directly to each job. When the assessor requests documentation, export everything in seconds. Track claim approval status, excess payments, and scope variations all within the job record. No more hunting through emails for the photos the loss adjuster requested three days ago.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Team Handovers Without Information Loss",
+      "desc": "Restoration jobs often span weeks with different crew members rotating through. Every site visit, equipment change, and customer conversation is logged in the job timeline. When Jake finishes the drying phase and hands over to Sarah for repairs, she sees every note, photo, and conversation. The customer never has to repeat themselves, and critical details don't get lost in the handover.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Job Status Visibility Across Your Entire Pipeline",
+      "desc": "See every active restoration job at a glance: which are in emergency response, which are waiting on insurance approval, which have equipment still onsite, which are ready for final sign-off. Filter by damage type, property manager, insurance company, or crew member. Spot bottlenecks before they become problems—like jobs sitting in 'waiting for scope approval' for too long. Your entire operation visible on one screen.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Log Emergency Jobs in Seconds",
+      "desc": "When a property manager calls about a burst pipe, create the job immediately. Capture damage type, location, urgency, and access details. Sophiie creates a timeline and assigns the initial response team automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Update Job Progress from the Field",
+      "desc": "Your crew uploads photos of water damage, logs moisture readings, and marks equipment placement—all from their phones while onsite. Every update appears in the job timeline instantly. The office knows what's happening without chasing phone calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track Each Phase from Mitigation to Completion",
+      "desc": "Move jobs through stages as work progresses: emergency response → drying → assessment → insurance approval → repairs → reinstatement → final sign-off. Each phase has its own checklist and documentation. Nothing gets forgotten.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Export Documentation for Insurance Claims",
+      "desc": "When the assessor requests job records, export the complete timeline with photos, equipment logs, scope variations, and progress notes. Everything organised and professional. Submit claims faster, get paid sooner.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track equipment deployed across multiple restoration jobs?",
+      "a": "Yes. Log equipment (dehumidifiers, air movers, moisture meters) directly in each job record. See which machines are at which properties, when they were deployed, and when they're due for collection. Avoid the 'where's that dehumidifier?' chaos during busy periods."
+    },
+    {
+      "q": "How does the Jobs Manager handle jobs that span weeks or months?",
+      "a": "Long-term restoration projects are tracked in phases, each with its own timeline and task list. You can see at a glance which jobs are in drying, which are waiting on insurance approval, and which are ready for final repairs. The timeline keeps a complete history even if a job runs for three months."
+    },
+    {
+      "q": "Can I attach documents like insurance scope approvals to jobs?",
+      "a": "Absolutely. Upload PDFs, photos, moisture logs, scope documents, and certificates of completion directly to each job. Everything lives in one place, linked to the timeline. When you need to reference the original scope six weeks into a project, it's right there."
+    },
+    {
+      "q": "What if different crew members need to update the same job?",
+      "a": "Every team member can add notes, photos, and status updates from their phone or computer. All updates appear in the job timeline with timestamps and names. When one crew finishes drying and another starts repairs, they see the complete history without asking questions."
+    }
+  ],
+  "otherTrades": []
+}

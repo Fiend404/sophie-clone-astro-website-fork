@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-fencing-contractors",
+  "pageTitle": "Smart Scheduling for Fencing Contractors",
+  "metaDescription": "AI-powered scheduling software for fencing contractors. Drag-and-drop calendar, automated SMS reminders, team coordination, and optimised travel routing between jobs.",
+  "heroTitle": "Schedule More Fencing Jobs Without the Calendar Chaos",
+  "heroSubtitle": "AI-powered scheduling built for fencing contractors. Coordinate crews, manage multiple job sites, send automated reminders, and optimise your travel routes — all from one calendar.",
+  "featuresHeading": "Everything You Need to Run a Tight Schedule",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Drag-and-Drop Job Scheduling",
+      "desc": "Visually manage fence installations, repairs, and quotes across multiple crews. Drag jobs to different days or team members when weather hits or materials are delayed. See your entire schedule at a glance — Colorbond installations, timber repairs, gate automation jobs — all colour-coded and organised by crew availability.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders to Customers",
+      "desc": "Send appointment confirmations and day-before reminders automatically. Customers get an SMS with the date, time window, and what to expect (site access, gate clearance, pet containment). Reduces no-shows by ~32% — critical when you've got a crew and materials ready for a full-day install. Customers can confirm or request reschedule with a simple reply.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team Calendar Management",
+      "desc": "Each crew member has their own calendar linked to the master schedule. Assign fence installs to your experienced team, repairs to apprentices, and quote measurements to whoever's closest. Everyone sees their daily run sheet on their phone. No more morning confusion about who's doing what or which ute has the post driver.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Availability-Based Booking",
+      "desc": "When a customer calls for a fence quote or repair, Sophiie checks your calendar and offers available time slots based on job type and crew capacity. No more playing phone tag to find a time. Customers can book directly into gaps between multi-day installation jobs, and the system accounts for travel time and job prep.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Optimised Travel Routing",
+      "desc": "Schedule jobs geographically to minimise drive time between sites. If you've got three Colorbond installs in the eastern suburbs and a gate repair in the west, the system suggests the most efficient run. Saves fuel, reduces windscreen time, and lets you fit more jobs into a day. Especially valuable when you're quoting multiple properties in the same area.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Jobs Auto-Populate Your Calendar",
+      "desc": "When a customer books a fence installation or repair, it drops straight into your schedule with all job details — address, fence type (Colorbond, timber, glass pool fencing), linear metres, and any site-specific notes (narrow side access, dig permits required). No manual data entry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Assign Jobs to Crews",
+      "desc": "Drag jobs to the right crew based on skills and location. Your senior team handles complex retaining wall fences, apprentices do basic paling repairs. The system accounts for job duration — a 40-metre Colorbond install blocks out two days, a gate hinge fix takes an hour.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Go Out",
+      "desc": "Customers get SMS confirmations when you book them, and a reminder the day before. For multi-day installs, they get an update each morning. Reminds them to secure dogs, unlock gates, and clear the fence line. You get fewer wasted trips and angry neighbours.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Reschedule with a Tap",
+      "desc": "When the forecast shows rain or materials are delayed, drag the job to a new day. Customers automatically get an SMS with the new date. No need to stop work, make calls, or send manual texts. Your schedule stays clean and your crew always knows where they're headed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I schedule multi-day fence installations?",
+      "a": "Absolutely. When you book a large job — say a 60-metre Colorbond fence with two gates — you can block out multiple consecutive days on your calendar. The system treats it as one job with daily progress tracking, so you and your crew know exactly where you're up to each day. Customers get an initial confirmation and optional daily progress updates."
+    },
+    {
+      "q": "What happens if I need to reschedule due to weather?",
+      "a": "Just drag the job to a new date in the calendar. Sophiie automatically sends the customer an SMS notifying them of the change with the new date and time. You can add a quick note ('Forecast shows heavy rain, rescheduled to Thursday') and it's included in the message. No phone calls, no awkward conversations — just a professional update."
+    },
+    {
+      "q": "Can my crew see their daily schedule on their phones?",
+      "a": "Yes. Each crew member gets access to their own calendar view showing their assigned jobs for the day. They see the address, job type (repair, install, quote measure), estimated duration, and any site-specific notes (e.g. 'narrow side access, use small post driver'). Updates happen in real-time, so if you reschedule or reassign a job, they see it immediately."
+    },
+    {
+      "q": "Does it account for travel time between job sites?",
+      "a": "Yes. When you schedule jobs, Sophiie calculates drive time between addresses and suggests the most efficient route. If you've got a fence repair in Penrith at 9am and a quote in Parramatta at 11am, it'll flag if there's not enough buffer time. You can also set your preferred travel radius — some fencing contractors won't drive more than 45 minutes from the yard."
+    }
+  ],
+  "otherTrades": []
+}

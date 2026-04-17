@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-waterproofers",
+  "pageTitle": "Smart Scheduling for Waterproofers",
+  "metaDescription": "AI-powered scheduling software for waterproofing businesses. Drag-and-drop calendar, automated SMS reminders, team scheduling, and optimised job routing. Reduce no-shows by 32%.",
+  "heroTitle": "Smart Scheduling Built for Waterproofing Businesses",
+  "heroSubtitle": "Stop juggling site inspections, multi-day membrane applications, and weather delays across torn paper diaries. Sophiie's AI scheduling optimises your calendar, sends automated customer reminders, and keeps your crew on track—so you can focus on keeping buildings dry.",
+  "featuresHeading": "Everything You Need to Schedule Waterproofing Jobs Efficiently",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Drag-and-Drop Scheduling for Multi-Stage Waterproofing Jobs",
+      "desc": "Easily schedule membrane prep, application, and cure time across multiple days. Drag jobs between team members when weather delays hit, and the system automatically adjusts dependent bookings. Perfect for coordinating balcony waterproofing, wet area membranes, and external envelope treatments that span 2–5 days with mandatory dry times between coats.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders That Cut No-Shows by 32%",
+      "desc": "Send automatic appointment confirmations and 24-hour reminders to property managers, builders, and homeowners. The system tracks cure times and alerts customers when the next application stage is scheduled. Reduces missed site access appointments for balcony jobs, bathroom renovations, and basement waterproofing where locked gates or building access can derail your day.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team Calendar Management with Skill-Based Assignment",
+      "desc": "Assign jobs based on crew certifications—membrane application specialists for complex below-ground work, apprentices for basic torch-on applications. View your whole team's availability at a glance, track who's certified for confined space waterproofing, and balance workload across technicians. Ideal for businesses running concurrent commercial and residential projects.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Weather-Aware Scheduling and Automatic Rescheduling",
+      "desc": "Track weather forecasts and get alerts when rain threatens outdoor membrane applications. The system suggests alternative indoor jobs (bathroom waterproofing, laundry upgrades) when external work is rained out. Automatically reschedule postponed balcony and roof treatments with a single click, and notify customers via SMS about weather delays without picking up the phone.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Optimised Route Planning Between Waterproofing Sites",
+      "desc": "Reduce windscreen time between jobs. The scheduler plots the most efficient route for your crew across multiple sites—basement inspections in the morning, balcony membrane prep mid-day, final sealing checks on the way home. Saves 45–90 minutes per day in travel and cuts fuel costs, especially when you're managing jobs across metro and regional areas.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Sync Your Waterproofing Jobs and Team Availability",
+      "desc": "Import existing jobs from your diary or spreadsheet. Add your crew members, mark their certifications (confined space, heights, membrane brands), and block out leave or training days. The system builds a live calendar showing who's available for what type of waterproofing work and when.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Drag Jobs Into the Calendar Based on Cure Times and Skills",
+      "desc": "Drop site inspections, membrane applications, and final inspections into the schedule. The system respects mandatory dry times between coats and flags conflicts if you accidentally double-book a technician. Assign multi-day balcony jobs to your most experienced crew, and batch bathroom waterproofing for apprentices on the same street to save travel time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated SMS Reminders Go Out to Customers",
+      "desc": "24 hours before the job, customers receive a text confirming the appointment time and crew arrival window. For multi-stage jobs, reminders automatically send before each visit. Customers can reply to reschedule or confirm access—all messages thread back to the job record so nothing gets lost.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Adjust On the Fly When Weather or Access Changes",
+      "desc": "Rain forecast for tomorrow's roof waterproofing? Drag the job to next week and the system sends a reschedule SMS to the customer. Slot an urgent leak repair into the morning by shifting a non-urgent inspection to the afternoon. The calendar recalculates travel times and alerts crew members of changes via text.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the scheduler handle multi-day waterproofing jobs with cure time gaps?",
+      "a": "Yes. You can create a single job with multiple appointment blocks (prep, first coat, second coat, inspection) and set minimum gaps between stages to respect cure times. The system treats each stage as a separate calendar entry but links them to the same job record. Perfect for balcony membranes, wet area treatments, or basement tanking that require 24–72 hour dry periods between applications."
+    },
+    {
+      "q": "Does it integrate with weather forecasts to warn about outdoor waterproofing delays?",
+      "a": "Not directly in the current version, but you can manually check forecasts and use the drag-and-drop rescheduling to move outdoor jobs when rain threatens. The automated SMS feature then notifies customers of the change instantly. Many waterproofers check the Bureau of Meteorology each morning and adjust the day's schedule in under 5 minutes using Sophiie's calendar view."
+    },
+    {
+      "q": "Can I assign jobs based on which membrane systems my crew are trained on?",
+      "a": "Yes. Add custom tags or notes to each team member's profile (e.g. 'Wolfin certified', 'Drizoro specialist', 'Sika trained') and filter the calendar by those skills when assigning complex jobs. This ensures your technician who's certified for polyurethane liquid membranes gets the high-rise balcony job, while standard torch-on work goes to general crew."
+    },
+    {
+      "q": "How does route optimisation work for waterproofing businesses covering large areas?",
+      "a": "When you schedule jobs, the system suggests a sequence based on postcode proximity and appointment times. You can manually reorder if you prefer a different route, or let the system auto-arrange. Most waterproofers save 60+ minutes per day by clustering inspections in one suburb in the morning, then moving to application jobs in the next area without backtracking across town."
+    }
+  ],
+  "otherTrades": []
+}

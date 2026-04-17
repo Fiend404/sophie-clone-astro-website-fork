@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-glaziers",
+  "pageTitle": "Customer CRM for Glaziers",
+  "metaDescription": "AI-powered customer CRM built for glaziers. Track every enquiry, job, and customer interaction in one place. Automated follow-ups and lifetime value tracking.",
+  "heroTitle": "Stop Losing Track of Glazing Customers",
+  "heroSubtitle": "AI-powered CRM that remembers every enquiry, tracks every shopfront, residential window, or commercial glazing job, and never lets a follow-up slip through the cracks.",
+  "featuresHeading": "Everything You Need to Manage Glazing Customers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Every Glazing Enquiry Captured Automatically",
+      "desc": "Whether it's a shopfront repair, residential window replacement, or emergency glass callout, every customer interaction is automatically logged to their record. Phone calls, emails, texts, and job enquiries all flow into one customer timeline so you can see the full history of every body corporate, builder, or homeowner you've worked with.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "AI Lead Scoring for Glazing Businesses",
+      "desc": "Not all enquiries are equal. Sophiie automatically scores leads based on job type, urgency, and customer history. A commercial glazing project for a new development ranks higher than a single window repair, so you know where to focus your time. High-value body corporate accounts and repeat builders are flagged for priority follow-up.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Up Reminders",
+      "desc": "Never miss a follow-up on a shopfront quote or residential glazing enquiry again. Sophiie sends you reminders when quotes haven't been responded to, when it's time to check in on a pending commercial project, or when a customer is due for their annual maintenance. Set custom follow-up sequences for different job types—emergency glass vs planned installations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Customer Lifetime Value Tracking",
+      "desc": "See which customers bring in the most revenue over time. Track which builders send regular shopfront work, which body corporates book annual maintenance, and which homeowners become repeat customers for windows, splashbacks, and mirrors. Identify your most valuable relationships and focus your effort where it counts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "At-Risk Customer Alerts",
+      "desc": "Sophiie flags customers who haven't booked in a while or who didn't proceed with a quote. For glaziers, this might be a body corporate that used to book regular maintenance but hasn't called in 18 months, or a builder who always got quotes but hasn't engaged recently. Re-engage before they move to a competitor.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Every Enquiry Flows to the Customer Record",
+      "desc": "A body corporate manager calls about broken shopfront glass. Sophiie logs the call, captures their details, and creates a customer record with the full conversation history. When they email later about another property, it's all in one place.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Scores and Prioritises Leads",
+      "desc": "A residential customer enquires about a bathroom splashback, while a builder requests a quote for 40 windows in a new development. Sophiie scores the commercial project higher and flags it for urgent follow-up. You tackle the high-value work first.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Follow-Ups Keep Jobs Moving",
+      "desc": "You sent a quote for shopfront glass replacement three days ago. Sophiie reminds you to follow up. You send a quick text via the CRM, the customer books, and the job moves forward. No manual tracking, no lost revenue.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Lifetime Value and Re-Engage",
+      "desc": "Sophiie shows you that a builder has sent you $45k in shopfront work over the past year, while another regular customer hasn't booked since last winter. You reach out to the quiet customer, book a maintenance job, and keep the relationship alive.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does the CRM handle both residential and commercial glazing customers?",
+      "a": "Sophiie automatically tags customers by job type—residential window repairs, commercial shopfronts, body corporate maintenance, builder accounts, etc. You can filter and search by customer type, set different follow-up sequences, and track revenue separately for each segment. Body corporate accounts get flagged for annual maintenance reminders, while one-off residential jobs get standard follow-up sequences."
+    },
+    {
+      "q": "Can I see which body corporates or builders send the most work?",
+      "a": "Yes. Sophiie tracks customer lifetime value and shows you which accounts generate the most revenue over time. You'll see which body corporate managers book regular maintenance, which builders send repeat shopfront projects, and which customers are worth investing extra time in. This helps you focus on high-value relationships and identify at-risk accounts before they drift away."
+    },
+    {
+      "q": "What happens when a customer calls about a previous job?",
+      "a": "Sophiie pulls up their full history instantly—past jobs, quotes, invoices, notes, and conversations. If a homeowner calls about a window you installed six months ago, you can see the job details, what glass was used, and any warranty information without digging through paperwork. All interactions are threaded to the customer record."
+    },
+    {
+      "q": "How does automated follow-up work for glazing quotes?",
+      "a": "When you send a quote for shopfront glass, residential windows, or a commercial project, Sophiie tracks whether the customer responds. If they haven't replied after a set period (you choose—3 days, 1 week, etc.), you get a reminder to follow up. You can set different follow-up sequences for emergency glass repairs vs planned installations. Follow-ups are sent via email or text directly from the CRM, and responses flow back to the customer record."
+    }
+  ],
+  "otherTrades": []
+}

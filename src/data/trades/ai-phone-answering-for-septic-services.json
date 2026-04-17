@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-septic-services",
+  "pageTitle": "AI Phone Answering for Septic Services",
+  "metaDescription": "Never miss another septic emergency call. Sophiie's AI phone answering captures every enquiry 24/7, books pump-outs, and qualifies urgent jobs.",
+  "heroTitle": "Never Miss Another Septic Emergency Call",
+  "heroSubtitle": "AI phone answering that captures every pump-out enquiry, screens urgent overflow issues, and books inspections — even when you're elbow-deep in a tank repair",
+  "featuresHeading": "How AI Phone Answering Works for Your Septic Business",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Call Coverage for Septic Emergencies",
+      "desc": "Sophiie answers every call with a natural Australian voice, day or night. When a property owner calls about a backed-up system or overflowing tank, the AI captures their details, assesses urgency, and books an emergency call-out — even at 2am on a Sunday. You get a notification with all the job info.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Captures Every Pump-Out and Inspection Enquiry",
+      "desc": "Whether it's a routine pump-out, pre-purchase inspection, or system service, Sophiie collects the customer's name, property address, tank type, last service date, and preferred timing. All details are logged and organised so you can quote and schedule without playing phone tag.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Qualifies Urgent vs Routine Jobs",
+      "desc": "Sophiie asks the right questions to triage calls: Is the system backing up? Is there overflow? Is this a routine service or emergency? Urgent jobs are flagged and sent to you immediately. Routine enquiries are captured and scheduled during normal hours, so you can prioritise your day.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Handles Overflow During Peak Seasons",
+      "desc": "Summer and wet weather periods bring a flood of septic calls. Sophiie handles the overflow when you're flat out — answering multiple calls simultaneously, capturing every enquiry, and ensuring no lead slips through. You stay focused on the job at hand.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Screens Spam and Time-Wasters",
+      "desc": "Sophiie filters out telemarketers, sales calls, and non-relevant enquiries before they reach you. Only genuine septic service enquiries come through, saving you time and frustration. The AI politely handles spam calls so you don't have to.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls Your Septic Business",
+      "desc": "A property owner calls about a septic issue — pump-out needed, system inspection, or emergency backup. Sophiie's AI answers immediately with a friendly Australian voice, introducing itself as your office assistant.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Captures Job Details and Urgency",
+      "desc": "Sophiie asks for the customer's name, property address, type of system (septic tank, aerated treatment unit, grease trap), issue description, and urgency. It logs whether it's an emergency overflow, routine pump-out, or inspection enquiry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Books Appointment or Flags Urgent Call-Out",
+      "desc": "For routine jobs, Sophiie checks your calendar availability and books the pump-out or inspection. For emergencies, it flags the call and sends you an immediate notification so you can respond fast. The customer gets confirmation on the spot.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get a Real-Time Job Summary",
+      "desc": "Sophiie sends you a detailed summary via SMS or app notification: customer name, contact details, property address, job type, urgency level, and any special notes. You can follow up, schedule the job, or head straight to the emergency call-out.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI handle emergency septic overflow calls?",
+      "a": "Yes. Sophiie is trained to recognise urgent situations like system backups, overflows, or failing pumps. It captures all critical details and immediately flags the call as an emergency, sending you a real-time notification so you can respond fast and secure the job."
+    },
+    {
+      "q": "What if a customer asks technical questions about septic systems?",
+      "a": "Sophiie can answer common questions using your business's knowledge base — things like pump-out frequency, tank capacity, or inspection processes. For complex technical queries, it offers to have you call the customer back or books a phone consultation at a time that suits you."
+    },
+    {
+      "q": "Does it work for both residential and commercial septic jobs?",
+      "a": "Absolutely. Sophiie handles enquiries for residential septic tanks, commercial grease traps, aerated treatment units, and large-scale pump-outs. It captures the property type and system details so you know exactly what you're walking into before you arrive on-site."
+    },
+    {
+      "q": "Can I customise how the AI answers calls for my septic business?",
+      "a": "Yes. You can set your business greeting, add common FAQs, define your service area, and customise how Sophiie qualifies jobs. You can also adjust the AI's tone and specify which calls should be escalated to you immediately versus logged for follow-up."
+    }
+  ],
+  "otherTrades": []
+}

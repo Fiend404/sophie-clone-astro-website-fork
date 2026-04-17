@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-tilers",
+  "pageTitle": "AI Chatbot for Tilers",
+  "metaDescription": "AI chatbot for tilers that answers website enquiries 24/7, qualifies leads, books jobs, and captures customer details while you're on the tools. Never miss another tiling job.",
+  "heroTitle": "Never Miss a Tiling Enquiry Again",
+  "heroSubtitle": "AI chatbot that answers website visitors 24/7, qualifies bathroom and kitchen tiling jobs, and captures lead details while you're laying tiles",
+  "featuresHeading": "AI Chatbot Built for Tiling Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Website Enquiry Capture",
+      "desc": "Your AI chatbot greets every website visitor instantly, whether they're researching bathroom renovations at midnight or comparing tiling quotes during their lunch break. Captures job details — tile type preferences, room dimensions, substrate condition, timeframe — without you lifting a finger. No more lost leads because you were grouting or couldn't reply to a website form until days later.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Tiling-Specific Lead Qualification",
+      "desc": "The chatbot asks the right questions for tiling work — floor or wall tiles, existing tile removal needed, waterproofing requirements, tile size and material, substrate type. Automatically screens DIY browsers from serious renovation projects. Identifies high-value jobs like full bathroom or kitchen splashback installations versus small repairs, so you prioritise the enquiries that matter.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Instant Answers from Your Knowledge Base",
+      "desc": "The chatbot draws from your business's expertise to answer common tiling questions — \"Do you install underfloor heating?\", \"What's the difference between porcelain and ceramic?\", \"How long does bathroom tiling take?\", \"Do you seal natural stone?\". Visitors get immediate, accurate answers in your voice, building trust before you've even spoken. Updates automatically as you add new services or tile ranges.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Seamless Handoff to You When Needed",
+      "desc": "When a visitor asks about complex custom mosaic work, waterproofing compliance, or wants to discuss specific tile selections, the chatbot knows to loop you in. Sends you a mobile notification with the full conversation history and captured details. You jump in with context, not starting from scratch. The chatbot handles the routine, you handle the specialist conversations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Lead Data Synced to Your CRM",
+      "desc": "Every chatbot conversation automatically creates a customer record with the enquiry details, job type, budget indicators, and urgency. No manual data entry from website forms. Follow up on tiling leads when you finish the current job, with all the context you need. Track which types of chatbot conversations convert best — bathroom renos, outdoor tiling, commercial projects — and refine your approach.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Visitor Lands on Your Tiling Website",
+      "desc": "A homeowner researching bathroom renovations visits your site. The AI chatbot pops up: \"Looking to tile your bathroom, kitchen, or outdoor area? I can help with quotes and availability.\" Friendly, immediate, and focused on tiling services.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Chatbot Qualifies the Tiling Job",
+      "desc": "The visitor types \"need a quote for kitchen splashback\". Chatbot asks: tile type, splashback area size, substrate condition, preferred install date. Answers common questions: \"Yes, we supply and install tiles\" or \"Typical kitchen splashback takes 1–2 days\". Captures name, number, and email.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "You Receive the Qualified Lead",
+      "desc": "While you're tiling a bathroom, your phone pings. The chatbot's captured a kitchen splashback enquiry with all details. You review it between setting tiles, reply via SMS or call them after work. The lead's already qualified — they know your pricing range and availability.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Follow-Up and Book the Job",
+      "desc": "You send a quote and the chatbot tracks it. If they revisit your site, it says \"Hi again! Still thinking about that kitchen splashback? Your quote's ready to go.\" You book the job, and the chatbot updates their customer record. One more renovation secured without you chasing website forms.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot answer technical tiling questions?",
+      "a": "Yes. You train the chatbot with your knowledge base — tile types you work with (porcelain, ceramic, natural stone, mosaic), waterproofing methods, substrate preparation, grouting options, sealing requirements. It answers visitor questions accurately, in your voice. For complex custom work or unusual substrates, it hands off to you."
+    },
+    {
+      "q": "Will the chatbot understand different tiling projects?",
+      "a": "Absolutely. It's trained to recognise bathroom floor and wall tiling, kitchen splashbacks, outdoor porches, laundries, commercial shopfronts, pool surrounds. Asks project-specific questions — e.g. for bathrooms it'll ask about shower recesses and waterproofing, for outdoor areas it asks about slip-resistance and weather exposure."
+    },
+    {
+      "q": "What if someone asks about tile supply or wants to see samples?",
+      "a": "The chatbot can explain your process — whether you supply tiles, work with client-supplied tiles, or recommend tile suppliers. If someone wants to see samples or visit a showroom, it captures their details and lets you arrange that personally. It handles the initial enquiry, you handle the relationship-building."
+    },
+    {
+      "q": "Does the chatbot work after hours when I'm off the tools?",
+      "a": "Yes, 24/7. Homeowners often research renovations at night or weekends. The chatbot captures those enquiries, qualifies the job, and sends you a summary. You follow up the next morning with all the details already gathered. No more Monday mornings playing catch-up with weekend website forms."
+    }
+  ],
+  "otherTrades": []
+}

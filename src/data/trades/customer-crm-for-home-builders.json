@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-home-builders",
+  "pageTitle": "Customer CRM for Home Builders",
+  "metaDescription": "AI-powered customer CRM for home builders. Track every client interaction, manage multi-stage projects, automate follow-ups, and build lasting relationships that drive referrals.",
+  "heroTitle": "Build Stronger Client Relationships with AI-Powered CRM for Home Builders",
+  "heroSubtitle": "Track every interaction across months-long projects. From initial enquiry to final walkthrough, keep your client relationships organised and your pipeline flowing.",
+  "featuresHeading": "Complete Client Relationship Management for Home Builders",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Unified Client Timeline Across Entire Build Lifecycle",
+      "desc": "Every interaction with a client is logged in chronological order on their record. Phone calls about design selections, emails with council approval updates, text messages about concrete pours, site meeting notes, variation requests, and payment confirmations all appear in one timeline. When a client calls six months into the build asking about a conversation from pre-construction, you can pull up the exact details in seconds. Track which stage each client is at: initial enquiry, site assessment, design phase, pre-construction, foundation, frame, lock-up, fit-out, practical completion, or warranty period. Perfect for builders managing 10-15 concurrent projects at different stages.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Lead Scoring for High-Value Residential Projects",
+      "desc": "AI analyses enquiry patterns to score leads based on project value, readiness to proceed, and fit with your business. A prospect with land already purchased, finance pre-approved, and detailed design ideas scores higher than someone just browsing. The system learns from your past successful projects: if dual-storey custom builds on sloping blocks typically convert well for your business, similar enquiries get flagged. Track conversion rates by lead source (referrals, display homes, online enquiries), project type (knockdown-rebuild, custom new build, dual occupancy), and budget range. Focus your time on prospects most likely to sign contracts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Up Sequences for Project Milestones",
+      "desc": "Set up nurture sequences that automatically trigger based on project stage. When a client reaches practical completion, they automatically receive a sequence requesting reviews, explaining the defects liability period, and checking in at 30/60/90 days. Prospects who requested a quote but haven't responded get a follow-up sequence at 3 days, 1 week, and 2 weeks. Clients approaching the end of warranty periods get reminders to report any issues. The system handles the timing and content while you focus on building. Customise sequences for different project types: volume builds vs custom homes, renovations vs new builds.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Client Lifetime Value and Referral Tracking",
+      "desc": "Track total revenue per client including base contract, variations, upgrades, and future projects. The system calculates which clients are your highest value: a $450k initial build plus $85k in variations plus a $120k granny flat two years later shows true relationship value. Flag clients who are likely candidates for extensions, second-storey additions, or investment property builds. Track referral sources and give VIP status to clients who've sent multiple projects your way. Identify patterns: clients in growth corridors often come back for investment properties, knockdown-rebuild clients in established suburbs frequently refer neighbours. Use these insights to focus retention efforts where they matter most.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "At-Risk Client Detection and Relationship Alerts",
+      "desc": "AI monitors communication patterns and flags clients who might be experiencing issues. If a usually responsive client stops replying to emails about selections, hasn't responded to three payment milestone requests, or hasn't visited the site in weeks despite being in an active build phase, the system alerts you. Track sentiment in client communications: increased questions about delays, mentions of issues with trades, or frustrated tone in messages trigger relationship health warnings. Get proactive before small concerns become disputes. The system also reminds you when it's been too long since you personally contacted high-value clients, ensuring you maintain relationships beyond the site supervisor's daily updates.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Automatic Client Record Creation",
+      "desc": "When a new enquiry comes in via phone, email, website, or display home visit, Sophiie creates a client record and logs the initial interaction. All contact details, project requirements (block size, build type, budget range, timeline), and conversation notes are captured. Lead scoring begins immediately based on project readiness indicators.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Every Touchpoint Logged to Client Timeline",
+      "desc": "As you progress from initial meeting through design approval, pre-construction, and active build, every interaction is recorded. Phone calls about colour selections, emails with engineer's reports, texts confirming concrete delivery, site meeting notes about roof pitch changes—all appear on the client's timeline with date stamps and context. No more searching through email threads or trying to remember what was discussed three months ago.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Milestone Follow-Ups",
+      "desc": "The system triggers follow-up sequences based on project stage. When you mark a project as 'practical completion', the client automatically receives a review request, defects liability explanation, and scheduled check-ins. Payment milestone reminders go out automatically. Warranty period ending soon? The client gets a reminder to report any issues. You set the sequences once, they run forever.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Relationship Health Monitoring and Alerts",
+      "desc": "Sophiie tracks communication patterns and alerts you to potential issues. If a client who was engaged during design suddenly stops responding during construction, you get flagged. High-value clients approaching the 2-year mark since project completion get flagged as potential extension/renovation opportunities. Clients who've referred multiple projects get VIP status with reminders to send thank-you gestures. The system helps you maintain relationships that drive your business forward.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does the CRM handle clients across multiple concurrent builds?",
+      "a": "Each client record shows all their projects (current and historical) with separate timelines per build. If you're building a custom home for the Johnsons while also doing their investment property, both projects appear on their record but with distinct timelines, job stages, and communication threads. You can view everything about a client in one place, or drill into individual project details. The system prevents mix-ups like accidentally discussing the wrong site or confusing which variations apply to which build."
+    },
+    {
+      "q": "Can it track communication with clients who prefer different contact methods?",
+      "a": "Absolutely. Some clients prefer phone calls, others want everything via email, some are happy with text updates about site progress. Sophiie logs all communication methods to the same client timeline, so you have complete context regardless of how they contacted you. The system also learns preference patterns: if a client only responds to phone calls, it flags that so your team knows to call rather than email for urgent matters like approval deadlines."
+    },
+    {
+      "q": "How does lead scoring work for building projects where decisions take months?",
+      "a": "The AI considers factors specific to residential construction: Has the client purchased land? Do they have finance approval or are they cash buyers? Have they obtained council approval or are they in early design? What's their timeline—starting construction in 3 months vs still 12 months away? It also learns from your historical data: if clients with architectural plans already completed convert at 65% vs 20% for those without, the system weights accordingly. Scores update as circumstances change—when a client emails to say finance came through, their score jumps automatically."
+    },
+    {
+      "q": "What happens to client records after practical completion?",
+      "a": "Records remain active through the entire warranty period with automated check-ins at key intervals. The system tracks defects liability end dates and reminds clients to report any issues before the period expires. After warranty, clients move to a 'past client' segment but remain in the system for referral tracking, future project opportunities, and relationship maintenance. If a client from three years ago calls about an extension, you can instantly pull up their entire build history, preferences, and past communications."
+    }
+  ],
+  "otherTrades": []
+}

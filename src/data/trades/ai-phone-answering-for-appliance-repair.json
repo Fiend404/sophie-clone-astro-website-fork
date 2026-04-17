@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-appliance-repair",
+  "pageTitle": "AI Phone Answering for Appliance Repair",
+  "metaDescription": "Never miss another appliance repair call. Sophiie's AI phone answering captures every lead, books jobs 24/7, and handles after-hours emergencies while you're on the tools.",
+  "heroTitle": "Never Miss a Fridge, Washer, or Dryer Call Again",
+  "heroSubtitle": "AI phone answering built for appliance repair businesses. Sophiie captures every lead, books jobs into your calendar, and handles after-hours emergencies while you're fixing machines.",
+  "featuresHeading": "AI Phone Answering Built for Appliance Repair Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Answer Every Emergency Call, Even at Midnight",
+      "desc": "When a customer's fridge stops working or their washing machine floods, they need help now. Sophiie answers calls 24/7 with a natural Australian voice, captures the appliance type, fault description, and urgency level, then immediately notifies you. No more missed emergency callouts that go to competitors.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Capture Every Detail About the Faulty Appliance",
+      "desc": "Sophiie asks callers intelligent questions to gather the information you need: appliance brand and model, fault symptoms, error codes, how long it's been broken, and whether it's under warranty. All details are captured in writing and sent to you instantly, so you arrive prepared with the right parts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Book Jobs Straight Into Your Calendar",
+      "desc": "When a caller needs an appliance repair, Sophiie checks your real-time availability and books the appointment on the spot. Customers get instant confirmation via SMS, and you see the job in your calendar with all appliance details, customer contact info, and service address. No double-handling, no missed bookings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Handle Call Overflow During Peak Periods",
+      "desc": "Summer heatwaves and holiday periods mean air conditioner and refrigeration emergencies flood in. Sophiie handles unlimited simultaneous calls, so every customer gets answered even when you're overwhelmed. Your reputation stays intact, and you capture every revenue opportunity without hiring extra office staff.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Screen Spam and Prioritise Genuine Repairs",
+      "desc": "Sophiie instantly identifies and filters robocalls, telemarketers, and time-wasters. Genuine appliance repair enquiries get escalated to you with a full summary of the fault, urgency, and customer details. You only see calls worth your time, and spam never interrupts you while you're elbow-deep in a dishwasher repair.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls About a Broken Appliance",
+      "desc": "A customer's washing machine won't drain, or their oven won't heat. They call your number and Sophiie answers immediately with your business name. The AI greets them professionally and asks what appliance needs repair.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Captures Appliance and Fault Details",
+      "desc": "The AI asks targeted questions: appliance type, brand, model, fault symptoms, error codes, and how urgent the repair is. For example, a leaking dishwasher gets flagged as urgent, while a noisy dryer is logged as routine. All details are recorded accurately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Job Gets Booked Into Your Calendar",
+      "desc": "Sophiie checks your available time slots and offers the customer a booking. Once confirmed, the appointment goes straight into your calendar with all appliance details, customer name, number, address, and fault description. The customer receives an SMS confirmation instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get a Real-Time Job Summary",
+      "desc": "Sophiie sends you an instant notification with the full call summary: customer details, appliance information, fault description, urgency level, and booked time slot. You see exactly what parts you might need and can prepare before arriving onsite.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle calls about different appliance types?",
+      "a": "Yes. Sophiie is trained to handle enquiries about fridges, freezers, washing machines, dryers, dishwashers, ovens, stoves, rangehoods, microwaves, and air conditioners. The AI asks relevant questions for each appliance type and captures fault details specific to the machine in question."
+    },
+    {
+      "q": "What happens if a customer has a genuine emergency after hours?",
+      "a": "Sophiie answers the call, captures all details about the emergency (e.g., leaking fridge, smoking oven), and immediately notifies you via SMS or phone escalation if you've enabled urgent alerts. You decide whether to respond straight away or book them for first thing the next morning."
+    },
+    {
+      "q": "Can Sophiie capture appliance model numbers and error codes?",
+      "a": "Absolutely. The AI asks customers to provide the appliance brand, model number (often found on a label inside the door or on the back), and any error codes displayed. This information is captured in writing and sent to you, so you know what parts to bring before you arrive."
+    },
+    {
+      "q": "How does Sophiie handle warranty enquiries?",
+      "a": "Sophiie can ask whether the appliance is still under manufacturer or extended warranty. If yes, it captures the warranty details and purchase date. You can configure Sophiie to explain your warranty repair process or direct customers to the manufacturer if appropriate."
+    }
+  ],
+  "otherTrades": []
+}

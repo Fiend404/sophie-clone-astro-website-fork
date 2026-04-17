@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-carpenters",
+  "pageTitle": "AI Quotes for Carpenters",
+  "metaDescription": "Generate professional carpentry quotes instantly with AI. Automated follow-ups, customisable templates for decks, pergolas, kitchens & more. Win more jobs, faster.",
+  "heroTitle": "Professional Carpentry Quotes in Minutes, Not Hours",
+  "heroSubtitle": "AI-powered quoting system that turns job enquiries into polished quotes instantly. Customised templates for decks, pergolas, renovations, and custom joinery. Automated follow-ups so you never lose a job to slow quotes.",
+  "featuresHeading": "Everything You Need to Quote Carpentry Jobs Faster",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Specific Quote Templates for Every Carpentry Service",
+      "desc": "Pre-built templates for decking, pergolas, kitchen renovations, custom joinery, framework, timber repairs, and more. Each template includes your standard labour rates, material markups, and scope breakdowns. Sophiie auto-selects the right template based on the job type captured during enquiries, then populates measurements, timelines, and line items instantly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Quote Generation from Customer Enquiries",
+      "desc": "When a customer calls or emails about a deck rebuild or kitchen fit-out, Sophiie captures all the job details—dimensions, timber preferences, timeframe, access constraints. The AI instantly generates a professional quote with itemised costs, T&Cs, and your ABN. No more spending evenings writing up quotes after a day on the tools.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Quote Follow-Ups That Convert",
+      "desc": "Sophiie tracks every quote sent and automatically follows up with customers who haven't responded. Sends gentle reminders at 3 days, 7 days, and 14 days. Customise follow-up messaging for different job types—a $40k renovation needs a different touch than a $2k pergola repair. Quote follow-ups increase acceptance rates by 28% on average.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "See which quotes convert to booked jobs and which don't. Track conversion rates by job type (are deck quotes converting better than renovation quotes?), quote value, and response time. Identify where you're losing jobs—too expensive, too slow, or scope mismatch—and adjust your pricing or templates accordingly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Line Items and Pricing Rules",
+      "desc": "Set your own labour rates per hour, material markups, travel charges, and optional extras (staining, sealing, permits). Add conditional pricing—e.g. hardwood deck quotes include timber grade options, kitchen quotes include hardware allowances. Update pricing across all templates in one place when your supplier costs change.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Carpentry Quote Templates",
+      "desc": "Create templates for your core services—decking, pergolas, kitchen fit-outs, framework, custom joinery. Add your standard labour rates, material costs, and scope descriptions. Takes 20 minutes to set up, then quotes generate automatically forever.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Captures Job Details from Enquiries",
+      "desc": "When a customer calls or emails about a deck replacement, Sophiie asks the right questions—size, timber type, existing structure removal, access. All details are logged and the appropriate quote template is selected automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Generates and Sends Professional Quotes",
+      "desc": "Sophiie populates the template with job-specific details, calculates totals, adds your T&Cs and ABN, and emails a PDF quote to the customer within minutes. You review and approve before it goes out, or set it to auto-send for standard jobs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Ups and Conversion Tracking",
+      "desc": "Sophiie follows up with customers who haven't responded, tracks which quotes turn into booked jobs, and flags opportunities to improve your pricing or templates. You see exactly which jobs you're winning and which you're losing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I customise quotes for different carpentry services like decks vs. kitchens?",
+      "a": "Absolutely. You create separate templates for each service type—decking, pergolas, renovations, custom joinery, framework, etc. Each template has its own line items, pricing rules, and scope descriptions. Sophiie auto-selects the right template based on the job type, then you can adjust individual quotes as needed before sending."
+    },
+    {
+      "q": "How does the AI know what to include in a carpentry quote?",
+      "a": "When a customer enquires, Sophiie captures all the job details—dimensions, materials, access constraints, timeframe. It matches those details to your pre-built templates and populates the quote with accurate line items and pricing. You can review every quote before it goes out, or approve standard jobs automatically."
+    },
+    {
+      "q": "What happens if a customer doesn't respond to my quote?",
+      "a": "Sophiie automatically sends follow-up messages at 3, 7, and 14 days. You customise the tone and messaging for different job values—a $40k renovation follow-up is more personalised than a $1.5k repair. Follow-ups increase quote acceptance by 28% on average because customers often just forget to reply."
+    },
+    {
+      "q": "Can I track which types of carpentry jobs convert best from quotes?",
+      "a": "Yes. Sophiie tracks conversion rates by job type (e.g. deck quotes vs. kitchen quotes), quote value, and response time. You'll see exactly where you're winning work and where you're losing it—too expensive, too slow, or wrong scope. Use that data to adjust pricing or improve your templates."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-painters",
+  "pageTitle": "AI Quotes for Painters",
+  "metaDescription": "AI-powered quoting software for painters. Generate professional quotes instantly, automate follow-ups, and track conversion rates. Purpose-built for Australian painting businesses.",
+  "heroTitle": "Turn More Painting Enquiries Into Booked Jobs",
+  "heroSubtitle": "AI-powered quoting software that creates professional quotes in minutes, follows up automatically, and helps you win more work without the admin burden.",
+  "featuresHeading": "AI Quoting Built for Painting Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Quote Generation for All Painting Jobs",
+      "desc": "Create detailed quotes for interior repaints, exterior weatherboards, deck staining, or commercial projects in minutes. Sophiie captures job specifics — room dimensions, surface types, prep work needed, paint quality preferences — and generates itemised quotes with labour, materials, and surface preparation clearly broken down. Customise pricing per job type so your interior residential quotes look different from commercial exterior quotes.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Quote Follow-Ups That Win Work",
+      "desc": "Most painting quotes go unanswered because you're too busy on site to chase them. Sophiie automatically sends friendly follow-up messages 2 days, 5 days, and 7 days after sending a quote. Tracks who's opened it, who's gone cold, and who needs a gentle nudge. Painters using automated follow-ups see 40% more quotes convert to booked jobs without lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Quote-to-Job Conversion by Service Type",
+      "desc": "See which painting services have the highest quote acceptance rates. Are your interior repaints converting at 65% but exterior jobs only 35%? Is deck staining more profitable than fence painting? Sophiie shows you conversion rates by job type, suburb, and quote value so you can focus on the work that actually books.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Customisable Templates for Every Paint Job",
+      "desc": "Build quote templates for common jobs — 3-bedroom interior repaint, weatherboard exterior, deck restoration, commercial office refresh. Include standard surface prep, undercoat, topcoat, cleanup, and warranty terms. Add photos of past projects, colour consultation notes, and paint brand recommendations. Each quote looks polished and professional, even when you're covered in Dulux Low Sheen.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Mobile Quoting From the Job Site",
+      "desc": "Generate and send quotes while you're still at the customer's house. Walk through the rooms, measure up, note the ceiling cracks and trim condition, then send a detailed quote before you leave. Customers love the speed, and you're more likely to win the job when you quote on the spot. All quote data syncs instantly so your office admin or partner can see what's been sent.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Job Details During Enquiry",
+      "desc": "When a customer calls or messages about a paint job, Sophiie records all the details: property type, number of rooms, interior or exterior, current paint condition, surface prep needed, preferred paint quality, timeline, and budget. All this flows directly into the quoting system so you're not scrambling for notes later.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Generate Professional Quote in Minutes",
+      "desc": "Select the relevant quote template (interior repaint, exterior weatherboard, deck stain, etc), adjust pricing for the specific job size and complexity, add any custom line items (ceiling repairs, lead paint testing, colour consultation), and review. Sophiie auto-calculates labour hours based on square meterage and surface type. Send the quote via email or SMS with one tap.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Follow-Ups Keep You Top of Mind",
+      "desc": "Sophiie tracks every quote sent and automatically follows up if the customer hasn't responded. Day 2: 'Just checking if you had any questions about the quote for your Hawthorn interior repaint.' Day 5: 'We have availability next week if you'd like to lock in a start date.' Day 7: Final nudge. You're not chasing quotes manually — Sophiie does it while you're on the brushes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Convert Accepted Quotes Into Scheduled Jobs",
+      "desc": "When a customer accepts a quote, Sophiie automatically creates a job record, books it into your calendar, sends appointment confirmation, and triggers prep reminders (order paint, confirm access, check weather forecast). The quote amount flows through to invoicing when the job's done. No double handling, no lost paperwork.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I create separate quote templates for interior and exterior painting?",
+      "a": "Yes. You can build unlimited templates for different job types — interior repaints, exterior weatherboards, deck staining, fence painting, commercial fit-outs, heritage restoration, etc. Each template includes customisable line items, labour rates, material markups, and terms specific to that service. For example, your exterior quote might include scaffolding and weatherproofing, while your interior template focuses on wall prep and trim work."
+    },
+    {
+      "q": "How does Sophiie calculate painting quotes based on room size or surface area?",
+      "a": "You set up pricing rules based on square meterage, room count, or linear metres (for fences/decks). For example: interior walls at $X per sqm, ceilings at $Y per sqm, trim at $Z per linear metre. Sophiie applies these rates automatically when you input job dimensions. You can override any line item for tricky jobs (high ceilings, lead paint, intricate heritage details). The system learns your pricing patterns over time."
+    },
+    {
+      "q": "What happens if a customer doesn't respond to my painting quote?",
+      "a": "Sophiie sends automated follow-up messages on Day 2, Day 5, and Day 7 after the quote is sent. Each message is friendly and non-pushy: 'Just checking if you had questions' or 'We have a gap next week if you're ready to book.' If they still don't respond, the quote is marked as 'Cold' and you can manually decide whether to send a final offer or move on. You'll see open rates and engagement in the dashboard."
+    },
+    {
+      "q": "Can I include photos of past painting projects in my quotes?",
+      "a": "Absolutely. Upload photos of completed interior repaints, exterior transformations, deck restorations, or colour consultations to your quote templates. Customers love seeing before-and-after shots of similar jobs. You can also attach paint colour swatches, product data sheets (Dulux, Taubmans, Wattyl), and warranty documents. Everything's branded with your business logo and ABN."
+    }
+  ],
+  "otherTrades": []
+}

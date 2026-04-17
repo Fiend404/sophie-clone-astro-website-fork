@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-restoration-services",
+  "pageTitle": "AI Text Messaging for Restoration Services",
+  "metaDescription": "AI text messaging for restoration services. Automate SMS updates for water damage, fire restoration, and mould jobs. Keep clients and adjusters informed.",
+  "heroTitle": "Keep Restoration Clients Informed with AI Text Messaging",
+  "heroSubtitle": "Automated SMS updates for every stage of water damage, fire, and mould restoration jobs. From emergency response to final walkthrough, Sophiie keeps your clients in the loop without constant manual messaging.",
+  "featuresHeading": "AI Text Messaging Built for Restoration Work",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Emergency Job Status Updates via SMS",
+      "desc": "Send automated text updates during critical restoration stages. When you arrive on-site for water extraction, begin structural drying, or complete moisture testing, Sophiie sends status SMS to property owners and insurance adjusters. Pre-built templates for emergency response, containment setup, equipment placement, and daily progress reports keep all stakeholders informed without phone tag during time-sensitive restoration work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Insurance and Adjuster Communication Threading",
+      "desc": "Every SMS with property owners, insurance adjusters, and restoration coordinators threads back to the job record. When an adjuster requests moisture readings or a homeowner asks about equipment noise, all messages appear in the unified inbox with full context. Sophiie suggests replies based on your restoration protocols, documentation requirements, and previous similar claims, ensuring consistent communication across complex multi-party restoration projects.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Equipment Monitoring and Access Alerts",
+      "desc": "Automated SMS reminders for daily equipment checks, dehumidifier monitoring, and site access requirements. When technicians need property access for moisture readings, air mover repositioning, or odour control, Sophiie sends appointment confirmations and 30-minute 'on-the-way' texts. For multi-day drying jobs, sends daily check-in confirmations and equipment status updates so property owners know when to expect your team and what to prepare.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Post-Restoration Follow-Up Sequences",
+      "desc": "After final walkthrough and job completion, Sophiie sends automated follow-up texts at 24 hours, 7 days, and 30 days to check for recurring moisture issues, air quality concerns, or additional restoration needs. Includes review requests for satisfied clients and documentation reminders for insurance paperwork. Tracks response rates and flags any concerning replies about odours, dampness, or structural issues for immediate technician review.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Template Library for Common Restoration Scenarios",
+      "desc": "Pre-built SMS templates for water damage response, fire restoration protocols, mould remediation procedures, and structural drying timelines. Customise templates for different loss types, property sizes, and insurance carrier requirements. Sophiie learns your restoration language and automatically suggests appropriate responses for common questions about drying times, equipment placement, temporary relocation, and restoration timelines based on your company's typical project workflows.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Restoration Business Number",
+      "desc": "Link your existing business mobile or get a new dedicated number for client SMS communication. Sophiie's unified inbox captures all text conversations with property owners, adjusters, and emergency contacts. Set up your team access so project managers, technicians, and office staff can view and respond to messages with full job context and restoration timeline visibility.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Build Your Restoration SMS Templates",
+      "desc": "Create message templates for each restoration stage: emergency response arrival, containment setup complete, daily drying progress, moisture readings, odour control updates, and final clearance. Include templates for common questions about insurance documentation, temporary housing, equipment noise, drying timelines, and post-restoration care. Sophiie uses these templates to suggest contextually appropriate replies based on the job type and current restoration phase.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automate Job Milestone Notifications",
+      "desc": "Set triggers to send SMS updates when job status changes: when technicians dispatch for emergency response, arrive on-site, complete water extraction, begin structural drying, take daily moisture readings, or finish final clearance testing. Property owners and adjusters receive real-time updates without manual texting. For multi-day drying jobs, schedule daily equipment check-in confirmations and progress reports to maintain communication consistency.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage All Conversations in One Thread",
+      "desc": "View every text conversation linked to each restoration job. When an adjuster requests additional photos, a property owner asks about drying time, or an emergency contact needs access details, all messages appear in context with job notes, equipment logs, and moisture readings. Your team sees full conversation history before replying, ensuring consistent communication across shift changes, technician handoffs, and multi-week restoration projects.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie send moisture reading updates to insurance adjusters automatically?",
+      "a": "Yes. When your technicians log daily moisture readings in the job timeline, Sophiie can automatically send formatted SMS updates to the assigned insurance adjuster with current readings, target levels, and estimated drying completion. You control which milestones trigger adjuster notifications and can customise the message format to match specific insurance carrier documentation requirements."
+    },
+    {
+      "q": "How does SMS threading work for multi-party restoration jobs?",
+      "a": "Every text conversation with property owners, tenants, adjusters, and emergency contacts threads back to the specific restoration job record. When multiple people text about the same water damage project, all messages appear in the unified inbox with clear sender identification. Your team sees the complete conversation history across all parties, preventing miscommunication during complex insurance claims and multi-stakeholder restoration projects."
+    },
+    {
+      "q": "Can I set up automated check-in reminders for multi-day drying jobs?",
+      "a": "Absolutely. For structural drying, mould remediation, or any multi-day restoration work, Sophiie sends automated SMS confirmations before each scheduled equipment check. Property owners receive appointment reminders and 'technician on the way' alerts so they know when to provide access. You can schedule daily, twice-daily, or custom interval check-in notifications based on the restoration protocol and drying timeline for each job type."
+    },
+    {
+      "q": "Does Sophiie handle after-hours emergency SMS enquiries for restoration work?",
+      "a": "Yes. When someone texts your restoration business outside normal hours about emergency water damage, fire damage, or urgent mould concerns, Sophiie sends an immediate automated response acknowledging the emergency, confirming receipt of their details, and providing your emergency response protocol. Critical messages can trigger priority notifications to your on-call technician, and all emergency enquiry details are captured in the jobs manager for immediate dispatch when your emergency response team is available."
+    }
+  ],
+  "otherTrades": []
+}

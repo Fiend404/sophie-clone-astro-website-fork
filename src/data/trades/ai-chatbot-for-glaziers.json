@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-glaziers",
+  "pageTitle": "AI Chatbot for Glaziers",
+  "metaDescription": "24/7 AI chatbot for glazier websites. Answers customer questions, captures glass repair enquiries, and books jobs while you're on the tools. Never miss a lead again.",
+  "heroTitle": "Never Miss a Glass Repair Enquiry — Even When You're Fitting Windows",
+  "heroSubtitle": "Your AI chatbot captures leads, answers questions about glass types, and books emergency repairs 24/7 while you're hands-on with installations.",
+  "featuresHeading": "What Sophiie's AI Chatbot Does for Glaziers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Lead Capture for Glass Jobs",
+      "desc": "Your chatbot greets every website visitor and asks how it can help. Whether it's a broken window, custom mirror order, or commercial glazing enquiry, it collects their name, number, address, and job details — even when you're on the tools or after hours. Every lead is saved to your CRM automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Answers Glazier-Specific Questions Instantly",
+      "desc": "Powered by your knowledge base, the chatbot answers common questions: 'Do you do toughened glass splashbacks?', 'How long for a shower screen replacement?', 'What's your call-out fee for emergency glass repair?' Visitors get instant answers without waiting for you to finish a job and call back.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Books Jobs Directly from Your Website",
+      "desc": "The chatbot integrates with your calendar and can book jobs on the spot. A homeowner wants a quote for a frameless shower screen? The bot checks your availability, offers time slots, and confirms the booking — no back-and-forth emails or missed calls.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Hands Off to You When It Needs Human Input",
+      "desc": "For complex enquiries — custom leadlight repair, large commercial glazing quotes, or unusual glass specifications — the chatbot captures all the details and flags the conversation for your attention. You jump in only when your expertise is required, not for basic FAQs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Learns Your Glazing Services and Tone",
+      "desc": "You train the chatbot with your pricing structure, service area, glass types you work with (toughened, laminated, low-E, acoustic), and how you talk to customers. It sounds like your business — professional, helpful, and knowledgeable about glazing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add the Widget to Your Website",
+      "desc": "Drop Sophiie's chatbot code into your glazing website (works with any platform — WordPress, Wix, Squarespace, custom builds). It appears as a chat bubble in the corner, ready to greet visitors.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train It on Your Glazing Services",
+      "desc": "Upload your service list, pricing guides, FAQs, and common job types (shower screens, splashbacks, window replacements, emergency repairs). The AI learns what you offer and how you charge.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Visitors Chat, AI Responds",
+      "desc": "When someone lands on your site and asks 'Do you do pool fencing glass?' or 'How much for a shower screen in Campbelltown?', the chatbot answers instantly using your knowledge base. If they're ready to book, it offers available time slots.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get Qualified Leads and Bookings",
+      "desc": "The chatbot logs every conversation, saves lead details to your CRM, and books confirmed jobs into your calendar. You see a notification: 'New shower screen quote requested for Penrith, customer prefers Thursday.' You just show up and do the work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot handle emergency glass repair enquiries?",
+      "a": "Yes. The chatbot can identify urgent jobs (broken windows, smashed doors, shopfront damage) and either book an immediate call-out if you're available, or capture all details and send you an instant alert so you can respond within minutes."
+    },
+    {
+      "q": "What if someone asks about a custom job I need to quote in person?",
+      "a": "The chatbot captures the job details, photos if the visitor uploads them, and offers to book a site visit. It doesn't give a price for complex work — it just gets you the lead and the appointment. You quote when you're on-site."
+    },
+    {
+      "q": "Does it know the difference between toughened, laminated, and low-E glass?",
+      "a": "Absolutely. You teach the chatbot your product knowledge during setup. It can explain the benefits of each glass type, recommend options based on the customer's needs (safety, noise reduction, energy efficiency), and guide them toward the right service."
+    },
+    {
+      "q": "Will it work if I only do commercial glazing, not residential?",
+      "a": "Yes. You configure the chatbot to focus on your niche — whether that's shopfronts, office partitions, balustrades, or large-scale commercial glass installations. It qualifies leads based on your criteria and filters out time-wasters asking for small residential jobs if that's not what you do."
+    }
+  ],
+  "otherTrades": []
+}

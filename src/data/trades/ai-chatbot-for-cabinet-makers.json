@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-cabinet-makers",
+  "pageTitle": "AI Chatbot for Cabinet Makers",
+  "metaDescription": "AI chatbot for cabinet makers that answers website enquiries 24/7, captures custom joinery leads, and books consultations. Never miss a project while you're in the workshop.",
+  "heroTitle": "Never Miss a Custom Joinery Enquiry Again",
+  "heroSubtitle": "AI chatbot that answers website questions, captures project details, and books consultations 24/7 — while you're in the workshop or on-site",
+  "featuresHeading": "AI Chatbot Features Built for Cabinet Makers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Answers Custom Joinery Questions Instantly",
+      "desc": "Your AI chatbot answers visitor questions about timber options, benchtop materials, finish selections, hardware choices, and typical lead times. It references your knowledge base of past projects, material specs, and pricing frameworks to give accurate answers about custom kitchen, wardrobe, bathroom vanity, and commercial fit-out work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Captures Detailed Project Requirements",
+      "desc": "The chatbot guides website visitors through project details specific to cabinet making — room dimensions, style preferences (contemporary, traditional, shaker), budget range, timeline expectations, and whether it's new construction or renovation. Every enquiry is logged with complete context, so you know exactly what the client wants before you respond.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Books Consultations and Site Measure Appointments",
+      "desc": "Your chatbot checks your availability and books initial consultations or site measure appointments directly into your calendar. It sends automated SMS confirmations with your workshop address or confirms the site visit location. Clients can select times that suit them, reducing the back-and-forth and filling your calendar with qualified leads.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Pre-Qualifies Projects Based on Your Criteria",
+      "desc": "Configure your chatbot to ask qualifying questions — minimum budget, location range, project timeline, whether they have building approval. It can gracefully redirect enquiries outside your service area or budget range, saving you time on projects that aren't a good fit. Only qualified leads land in your inbox.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Trained on Your Portfolio and Capabilities",
+      "desc": "Upload photos of completed kitchens, wardrobes, commercial projects, and specialty joinery. The chatbot references your portfolio when answering questions, shares examples of similar work you've done, and explains your fabrication capabilities. It speaks in your brand voice and knows your specialisations — whether that's high-end residential, commercial fit-outs, or heritage restoration.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Upload Your Cabinet Making Knowledge Base",
+      "desc": "Add your standard material options, finish selections, hardware catalogues, typical lead times, and FAQ answers. Upload photos of completed projects organised by type — kitchens, wardrobes, bathrooms, laundries, commercial work. The AI learns your capabilities, style range, and how you communicate with clients.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Configure Qualification and Booking Rules",
+      "desc": "Set your service area, minimum project values, and availability for consultations. Define the questions your chatbot asks to pre-qualify enquiries — budget range, project scope, timeline, whether they own the property or need landlord approval. Connect your calendar for automated consultation bookings.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Install the Widget on Your Website",
+      "desc": "Add one line of code to your website, or use the no-code WordPress/Wix/Squarespace plugin. The chatbot appears in the corner of every page, ready to engage visitors browsing your portfolio, reading your blog, or checking your services. It's branded to match your website design and business tone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review Enquiries and Booked Consultations",
+      "desc": "Every morning, check your dashboard for new enquiries captured overnight or while you were fabricating. Each conversation shows exactly what the client asked, their project details, and their contact information. Booked consultations appear in your calendar with full context. Follow up on high-value leads first, or let Sophiie send automated follow-up messages.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot show examples of my past kitchen and wardrobe projects?",
+      "a": "Yes. Upload photos of completed projects and tag them by type (kitchens, wardrobes, bathrooms, commercial). When a visitor asks about similar work, the chatbot can reference specific examples from your portfolio and explain what materials, finishes, or design features were used. It helps prospects visualise your capabilities and style range."
+    },
+    {
+      "q": "How does the chatbot handle technical questions about materials and finishes?",
+      "a": "You provide the chatbot with your standard material specs — timber species, benchtop options (stone, laminate, timber), finish types (polyurethane, oil, paint), hardware catalogues, and typical construction methods. When a visitor asks about durability, maintenance, or cost differences, the chatbot answers based on your knowledge base. Complex or unusual requests are flagged for you to follow up personally."
+    },
+    {
+      "q": "What if someone asks about a custom project outside my usual scope?",
+      "a": "The chatbot can handle off-script questions by acknowledging the enquiry and offering to pass it to you for review. You can train it on your boundaries — for example, 'we specialise in residential kitchens and wardrobes, but can refer you to a commercial joinery specialist' — so it sets appropriate expectations. Every unusual enquiry is logged for you to assess."
+    },
+    {
+      "q": "Can the chatbot pre-qualify leads based on budget and location?",
+      "a": "Absolutely. Configure your chatbot to ask budget range, project location, and timeline early in the conversation. If someone's budget is below your minimum or they're outside your service area, the chatbot can politely explain your criteria and suggest they contact you if their situation changes. This saves you time reviewing enquiries that aren't a fit, so you focus on high-value custom joinery projects."
+    }
+  ],
+  "otherTrades": []
+}

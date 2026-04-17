@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-locksmiths",
+  "pageTitle": "Customer CRM for Locksmiths",
+  "metaDescription": "AI-powered customer CRM for locksmiths. Track every interaction, manage leads, automate follow-ups, and build lasting customer relationships in one centralised system.",
+  "heroTitle": "Never Lose Track of a Customer Again",
+  "heroSubtitle": "AI-powered CRM built for locksmith businesses. Every call, job, and interaction in one place — so you can focus on security, not spreadsheets.",
+  "featuresHeading": "Everything You Need to Manage Locksmith Customer Relationships",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Customer History at Your Fingertips",
+      "desc": "Every emergency lockout, rekey job, master key system installation, and safe service is automatically logged against the customer record. See the full timeline — when they first called, what properties you've serviced, which keys you've cut, and every conversation your team has had. No more asking 'have we done work for this customer before?' while you're standing at their door.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "AI-Powered Lead Scoring for Locksmith Enquiries",
+      "desc": "Not all locksmith enquiries are created equal. Sophiie's CRM automatically scores leads based on job type, urgency, property type, and past interactions. Emergency lockouts score high. Commercial security system enquiries get flagged for priority follow-up. Tyre-kickers asking for free quotes on ten properties get deprioritised. Focus your energy where it counts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Up Reminders That Actually Work",
+      "desc": "Stop losing commercial rekey jobs because you forgot to follow up a quote from three weeks ago. Sophiie tracks every open quote, unanswered enquiry, and maintenance reminder automatically. Set follow-up rules: chase master key system quotes after 48 hours, send annual lock maintenance reminders to commercial clients, nudge residential customers about security upgrades. The CRM does the remembering so you don't have to.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Track Customer Lifetime Value by Property Type",
+      "desc": "See which customers are worth the most over time — and which ones only call when they're locked out at 2am. The CRM tracks total revenue per customer, average job value, and repeat rate. Identify your best commercial clients (body corporates, property managers, facility managers) and at-risk accounts who haven't called in 18 months. Build loyalty programs around your most valuable relationships.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Unified Communication Thread Per Customer",
+      "desc": "Every call, SMS, email, and job note linked to one customer record. When a property manager emails about a tenant lockout, when your apprentice takes a call about a faulty lock, when you text a quote for a deadbolt upgrade — it all threads back to the same contact. No more hunting through your phone, email, and notebook to piece together a customer's history. Everything in one place.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Record Created Automatically",
+      "desc": "The moment someone calls, emails, or texts about a lock job, Sophiie creates or updates their customer record. Name, number, property address, and job type captured instantly — even if you're on the tools and can't answer. No manual data entry, no lost details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Every Interaction Logged Against the Record",
+      "desc": "Emergency lockout at 11pm? Logged. Quote sent for commercial door hardware upgrade? Logged. Follow-up call about master key system installation? Logged. The CRM builds a complete timeline of every touchpoint with that customer, across all channels and team members.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Flags Follow-Ups and At-Risk Customers",
+      "desc": "Sophiie monitors your customer base and surfaces the actions that matter. 'This commercial client hasn't booked their annual lock audit — send a reminder.' 'This quote for a restricted key system is 5 days old — follow up today.' 'This body corporate hasn't called in 2 years — time to check in.' Never miss a revenue opportunity or let a good relationship go cold.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Lifetime Value and Relationship Insights",
+      "desc": "See which customers are your bread and butter — the property managers with 50 units, the facility managers who call monthly, the commercial clients who upgrade their security every year. Use these insights to prioritise service, tailor your communication, and grow the accounts that matter most to your locksmith business.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the CRM track different properties for the same customer?",
+      "a": "Yes. Property managers, body corporates, and landlords often have multiple properties. Sophiie's CRM links all properties to the main customer record so you can see the full relationship — which units you've rekeyed, which buildings have master key systems, and which sites are due for lock maintenance."
+    },
+    {
+      "q": "How does lead scoring work for locksmith enquiries?",
+      "a": "Sophiie scores leads based on job type, urgency, property type, and whether they're a repeat customer. Emergency lockouts score high. Commercial security upgrades score high. Vague enquiries with no follow-through score low. You can customise the scoring rules to match what drives revenue in your locksmith business."
+    },
+    {
+      "q": "Does the CRM integrate with my existing tools?",
+      "a": "Yes. Sophiie integrates with Xero, MYOB, and QuickBooks for accounting, and syncs with Google Calendar and Outlook. All customer data, jobs, and invoices flow between systems automatically — no duplicate data entry, no manual exports."
+    },
+    {
+      "q": "Can I set up automated nurture sequences for locksmith customers?",
+      "a": "Absolutely. Set up automated sequences for different customer types: annual lock maintenance reminders for commercial clients, security upgrade follow-ups for residential customers, check-ins for property managers you haven't heard from in 6 months. The CRM sends the right message at the right time, automatically."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-concreters",
+  "pageTitle": "AI Phone Answering for Concreters",
+  "metaDescription": "Never miss a concreting enquiry again. Sophiie's AI phone answering handles calls 24/7, captures job details, books site visits, and screens spam.",
+  "heroTitle": "Never Miss Another Concreting Job While You're On Site",
+  "heroSubtitle": "Sophiie's AI phone answering service handles every call 24/7—capturing leads, booking site inspections, and filtering spam—while you focus on finishing pours and managing crews.",
+  "featuresHeading": "AI Phone Answering Built for Concreting Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Call Answering for Concreting Enquiries",
+      "desc": "Sophiie answers every call in a natural Australian voice, day or night. Whether it's a homeowner calling at 7pm about a new driveway or a builder ringing Saturday morning for a warehouse slab quote, Sophiie greets them professionally, captures their details, and books them in—even when you're mid-pour or finishing a footpath.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Captures Critical Job Details Instantly",
+      "desc": "Sophiie asks the right questions for concreting work: project type (driveway, patio, slab, footpath, pool surround), approximate size and access, finish preference (exposed aggregate, plain, coloured, stamped), timing urgency, and site location. You get a complete summary texted to you immediately—no more chasing vague voicemails.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Books Site Inspections While You Work",
+      "desc": "Sophiie checks your calendar availability and books site visits on the spot. Customers get instant confirmation via SMS, and you get a calendar alert with the lead details attached. No double-handling, no back-and-forth texts trying to find a time that works.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Filters Spam and Time-Wasters Automatically",
+      "desc": "Sophiie screens out marketing calls, wrong numbers, and enquiries outside your service area. It politely redirects non-urgent general questions and only flags genuine leads that match your criteria. You only hear about real jobs worth quoting.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Handles Overflow During Busy Season",
+      "desc": "When you're running three crews across multiple pours in summer, your phone rings non-stop. Sophiie handles the overflow so every enquiry gets answered immediately while you focus on supervising formwork, concrete delivery schedules, and quality control on active sites.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Call Comes In",
+      "desc": "A homeowner calls enquiring about a new exposed aggregate driveway. You're onsite levelling formwork for a slab pour. Sophiie answers instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Captures Job Details",
+      "desc": "Sophiie asks about project type, driveway size, access for the mixer truck, preferred finish, and when they'd like the work done. The caller feels heard and professionally handled.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Site Visit Gets Booked",
+      "desc": "Sophiie checks your calendar and offers two available slots this week. The customer picks Thursday 10am. Sophiie sends them an SMS confirmation and adds the appointment to your diary with all the details attached.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get a Real-Time Summary",
+      "desc": "You receive a text: 'New lead: Sarah M, 45m² exposed agg driveway, good truck access, wants start mid-Dec. Site visit booked Thu 10am.' You're prepped before you even finish the current pour.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle technical questions about concrete finishes and specifications?",
+      "a": "Sophiie is trained on your service offerings and can explain the difference between exposed aggregate, plain concrete, coloured, and stamped finishes at a basic level. For detailed technical questions about PSI ratings, curing times, or engineered slabs, Sophiie will capture the enquiry details and flag it for you to follow up with a proper technical discussion during the site visit."
+    },
+    {
+      "q": "What if someone calls about an urgent repair or cracked slab?",
+      "a": "Sophiie captures the urgency level during every call. If a caller mentions an urgent issue like a cracked driveway, subsidence, or safety concern, Sophiie prioritises the enquiry and sends you an immediate alert. You can configure Sophiie to offer emergency callback windows or redirect urgent calls directly to your mobile during business hours."
+    },
+    {
+      "q": "Does Sophiie understand different concreting job types?",
+      "a": "Yes. Sophiie is trained to recognise driveways, patios, pool surrounds, house slabs, shed slabs, pathways, footpaths, warehouse floors, and decorative concrete work. It asks follow-up questions relevant to each job type—like access for a concrete truck, existing surface removal, or finish preferences—so you get the context you need before the site visit."
+    },
+    {
+      "q": "Can Sophiie give rough price estimates over the phone?",
+      "a": "Sophiie doesn't quote prices (concreting costs vary too much based on site conditions, access, prep work, and finish type). Instead, it explains that pricing requires a site inspection, captures all the job details, and books the customer in for a free quote visit. This positions you as thorough and professional, not a cheap phone quote service."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-concreters",
+  "pageTitle": "Smart Scheduling for Concreters",
+  "metaDescription": "AI-powered scheduling software for concreting businesses. Automated job booking, SMS reminders, team calendar management, and optimised travel routing between pours.",
+  "heroTitle": "Schedule Concrete Pours with Zero Double-Bookings",
+  "heroSubtitle": "AI-powered scheduling software that manages your concrete jobs, coordinates teams, and sends automated reminders—so you never lose time to scheduling chaos.",
+  "featuresHeading": "Everything You Need to Schedule Concrete Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Drag-and-Drop Job Rescheduling",
+      "desc": "Rain in the forecast? Drag the pour to next week. Customer needs to move? Drop it into the next available slot. Sophiie updates the crew, adjusts the pump truck booking, and notifies the customer instantly—no phone tag, no confusion.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders to Customers",
+      "desc": "Sophiie sends reminder texts to your customers 48 hours and 24 hours before the pour, confirming the time and what they need to prepare. No-shows drop by 32% because customers actually remember and prepare for the job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team Calendar Coordination",
+      "desc": "See who's available when. Assign crew members to specific pours, track certifications (white card, confined spaces), and avoid double-booking your best finisher. Everyone knows where they need to be and what time they're starting.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Route Optimisation Between Pours",
+      "desc": "Sophiie looks at your weekly schedule and suggests the most efficient job order based on location. Batch driveways in the same suburb, schedule slabs near each other, and cut your drive time (and fuel costs) by up to 25%.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Weather-Aware Scheduling",
+      "desc": "Sophiie monitors the forecast for your job locations and flags pours at risk from rain. You get a notification two days out, giving you time to reschedule before the crew shows up to a wet site with a load of ready-mix.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Concrete Job",
+      "desc": "A customer calls wanting a driveway pour. Sophiie checks your availability, considers crew capacity and weather forecast, and books the job into the first suitable slot. The customer gets an SMS confirmation straight away.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Assigns Crew and Resources",
+      "desc": "The pour needs two labourers and a finisher. Sophiie checks who's available, assigns the team, and adds the pump truck booking to the timeline. Everyone gets a calendar invite with the job address and site notes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Everyone Aligned",
+      "desc": "48 hours before the pour, the customer gets an SMS reminder to clear the area and have water access ready. 24 hours out, the crew gets a notification with the start time and site details. No one forgets, no one's surprised.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Reschedule in Seconds When Needed",
+      "desc": "Rain forecast hits the day before. You drag the pour to Friday, and Sophiie automatically updates the customer, crew, and pump truck supplier. What used to take an hour of phone calls now takes 30 seconds.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle multi-day pours or staged concrete jobs?",
+      "a": "Yes. Commercial slabs, multi-level pours, and jobs requiring formwork then concrete then finishing can all be scheduled as multi-stage jobs. Each stage gets its own calendar block, crew assignment, and reminder sequence."
+    },
+    {
+      "q": "What happens if I need to reschedule a pour last-minute?",
+      "a": "Drag the job to a new date and Sophiie automatically notifies the customer, updates the crew calendars, and flags any resource conflicts (like pump truck availability). The whole process takes under a minute."
+    },
+    {
+      "q": "Does Sophiie integrate with my pump truck supplier's calendar?",
+      "a": "Not directly, but you can add pump truck bookings as calendar events within each job. Sophiie tracks these alongside crew assignments so you can see all dependencies in one view."
+    },
+    {
+      "q": "How does route optimisation work for concreting jobs?",
+      "a": "Sophiie looks at the addresses of all scheduled pours for the week and suggests grouping jobs by suburb or region. You're shown the optimised order, and can drag jobs into that sequence to minimise drive time between sites."
+    }
+  ],
+  "otherTrades": []
+}

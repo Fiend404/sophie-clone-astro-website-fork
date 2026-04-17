@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-insulation-installers",
+  "pageTitle": "Jobs Manager for Insulation Installers",
+  "metaDescription": "Track every insulation job from enquiry to completion. Centralised job management for insulation installers with timelines, photos, R-values, and team handovers.",
+  "heroTitle": "Track Every Insulation Job From First Call to Final Sign-Off",
+  "heroSubtitle": "Stop losing job details in texts and notebooks. Sophiie's Jobs Manager gives insulation installers one place to track quotes, site photos, R-value specs, and team progress across ceiling, wall, and underfloor jobs.",
+  "featuresHeading": "Jobs Manager Built for Insulation Work",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job Timelines with Site Photos and R-Value Specs",
+      "desc": "Every insulation job gets a timeline tracking enquiry, quote, material order, install date, and compliance certificate. Attach photos of roof access, existing insulation, hazards, and completed batts. Record R-value requirements, thickness, and coverage area per zone. Teams see full job history before arriving on-site—no more guessing what the customer asked for or what the pre-inspection crew found.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Track Multi-Stage Jobs Across Pre-Inspection, Install, and Certification",
+      "desc": "Insulation jobs often span days or weeks: pre-inspection to check roof access and existing insulation, install day for batts or blow-in, then compliance certificate once settled. Jobs Manager tracks each stage with notes, photos, and task assignments. The install crew sees what the inspector flagged (asbestos, wet framing, electrical hazards). The certifier sees coverage area and R-values installed. Clean handovers between stages—no details lost.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Variation Tracking for Scope Changes and Add-Ons",
+      "desc": "Customer decides mid-job to add wall batts, upgrade ceiling thickness, or insulate the garage. Jobs Manager logs variations with date, new materials needed, and updated pricing. The install crew sees the change in the job file before they arrive. Office admin tracks which variations are approved versus quoted. No more installing extra work that never got invoiced or arguing about what was agreed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Material and Coverage Notes Linked to Each Job",
+      "desc": "Record which product was quoted (polyester batts, glasswool, reflective foil, blow-in cellulose), R-value, thickness, and coverage area. Attach supplier invoices and material specs to the job file. Track whether batts arrived on time or if substitutions were needed. Install crews see exactly what's been ordered and what's on the ute before they start. Reduces trips back to the warehouse or installing wrong product.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Compliance and Safety Documentation in the Job File",
+      "desc": "Attach asbestos reports, electrical hazard photos, roof safety checklists, and completed compliance certificates to each insulation job. Track whether installer training cards and insurance docs are current. When council or customer asks for proof of compliant install, pull the job file with R-value photos, coverage measurements, and signed certificate. Everything in one place—no more digging through filing cabinets or email.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer calls about ceiling insulation—job created instantly",
+      "desc": "Sophiie captures the enquiry: 3-bedroom house in Brisbane, wants R4.0 ceiling batts, roof access via manhole in hallway. A job card is created with customer details, address, and insulation type. You see it in your Jobs Manager pipeline under 'New Enquiries' with a timeline showing date and call summary.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Pre-inspection crew adds photos and site notes",
+      "desc": "Your inspector visits, takes photos of roof space, existing batts (partial R1.5 coverage), and flags electrical wiring near manhole. They add notes to the job timeline: 'Need 2 extra packs for gaps, recommend foil underlay in hot zones, customer storing boxes in roof—clear before install.' Office sees the update and adjusts material order. Install crew reads notes before arriving.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Install day—crew updates job status and attaches completion photos",
+      "desc": "Install crew marks the job 'In Progress' when they arrive. Mid-job, customer asks to add wall batts in the main bedroom. Crew logs the variation in the job file: '+8m² wall batts R2.5, additional $420.' At completion, they upload photos of installed ceiling batts, coverage area, and R-value stapled to joists. Job moves to 'Complete—Awaiting Certificate.'",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Compliance certificate issued and job closed",
+      "desc": "You generate the compliance certificate with install date, R-values, coverage area, and installer details pulled from the job file. Attach the PDF to the job timeline. Customer receives a copy via email. Job status changes to 'Certificate Issued.' Six months later, customer calls asking for a copy—you pull the job file and resend in 30 seconds. No digging through paperwork.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track different insulation types and R-values per job?",
+      "a": "Yes. Each job card has custom fields for insulation product (batts, blow-in, reflective foil), R-value, thickness, and coverage area. You can track ceiling, wall, and underfloor sections separately with different specs. Photos and material invoices attach to the job timeline so your crew knows exactly what to install and where."
+    },
+    {
+      "q": "How do I handle jobs that need pre-inspection, install, and certification over multiple weeks?",
+      "a": "Jobs Manager tracks multi-stage jobs with task assignments and status updates. Pre-inspection crew adds photos and notes to the timeline. Install crew sees those notes when the job moves to 'Scheduled for Install.' Certifier sees coverage photos and R-values when they issue the compliance certificate. Each stage is logged with date, who did it, and what was found. Clean handovers—no details lost between visits."
+    },
+    {
+      "q": "What if the customer changes the scope mid-job—more rooms, thicker batts, add wall insulation?",
+      "a": "Log variations directly in the job file. Record what changed (e.g. 'add 12m² wall batts R2.5 to bedrooms 2 and 3'), updated pricing, and approval status. The install crew sees the variation in real time. Office admin tracks which add-ons are approved versus still quoted. When you invoice, variations are already documented with date and agreement—no disputes over what was included."
+    },
+    {
+      "q": "Can I attach asbestos reports, electrical hazard photos, and compliance certificates to each job?",
+      "a": "Absolutely. Upload documents and photos directly to the job timeline. Asbestos inspection reports, photos of roof damage or electrical wiring near insulation zones, safety checklists, and completed compliance certificates all attach to the job card. When council or customer requests proof of compliant install, you pull the job file with all documentation in one place. No more filing cabinets or lost paperwork."
+    }
+  ],
+  "otherTrades": []
+}

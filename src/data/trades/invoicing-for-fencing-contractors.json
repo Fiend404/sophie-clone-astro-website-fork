@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-fencing-contractors",
+  "pageTitle": "Invoicing for Fencing Contractors",
+  "metaDescription": "Automated invoicing software for fencing contractors. Create professional invoices, track payments, send reminders, and integrate with Xero.",
+  "heroTitle": "Get Paid Faster with Automated Invoicing for Fencing Contractors",
+  "heroSubtitle": "Professional invoices sent the moment you finish a job. Automated payment reminders, Xero integration, and real-time cash flow tracking — all built for Australian fencing businesses.",
+  "featuresHeading": "Everything You Need to Invoice Fencing Jobs Faster",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Invoice Generation from Completed Jobs",
+      "desc": "The moment you mark a fence installation or repair as complete in Sophiie, a professional invoice is automatically generated with all job details — materials used, labour hours, gate installations, and extras. No more recreating job details from memory or digging through photos to remember what you quoted. Line items are pulled directly from the job record, including any variations approved during the install. Send invoices from site via your phone, or let Sophiie send them automatically. Includes your logo, ABN, payment terms, and bank details on every invoice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders for Overdue Invoices",
+      "desc": "Sophiie tracks every invoice and automatically sends polite payment reminders when invoices hit their due date. First reminder at 7 days, follow-ups at 14 and 30 days — fully customisable to your preference. Reminders include a payment link and copy of the original invoice. No more awkward phone calls or remembering who owes you money. The system flags chronically late payers and tracks average days to payment per customer. You'll know immediately which residential clients pay on time and which commercial projects need tighter payment terms.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Xero and MYOB Integration for Fencing Businesses",
+      "desc": "Every invoice Sophiie generates syncs directly into Xero, MYOB, or QuickBooks. No double-entry, no manual uploads, no reconciliation headaches at BAS time. When a customer pays, the payment is recorded in both systems automatically. Your accountant sees real-time data without you sending spreadsheets. Track profitability per job type — which fence styles and materials deliver the best margins, which suburbs have the highest-value projects, and where you're spending too much time for too little return. GST is calculated automatically on every invoice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job and Customer",
+      "desc": "See exactly where your money is at any moment. Sophiie tracks outstanding invoices, upcoming payment due dates, and average payment cycles for each customer. Filter by job type (Colorbond installs, pool fencing, rural fencing), by customer (residential vs. commercial), or by time period. Know how much cash you'll have available next week before you commit to a big materials order. Identify slow-paying customers before you accept their next job. Track which fence styles are most profitable after accounting for materials, labour, and payment delays.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates for Fence Types",
+      "desc": "Different fence jobs need different invoice formats. Create templates for standard Colorbond installs, pool fencing compliance work, rural post-and-rail jobs, and repairs. Each template includes the right line items, payment terms, and job-specific notes. Add photos of the completed fence directly to the invoice — especially useful for insurance work or council compliance jobs. Include payment options (bank transfer, card payment link, cash) and late payment terms. Your brand, your terms, zero manual formatting every time you invoice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Mark Fence Job as Complete",
+      "desc": "You've finished installing 40 metres of Colorbond, hung the gates, and cleaned up. Open Sophiie on your phone and mark the job as complete. The system pulls all job details — materials used, labour hours, any variations — from the job record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Generated and Sent Automatically",
+      "desc": "Sophiie generates a professional invoice with your logo, ABN, and payment terms. The customer receives it via email within minutes, with a link to pay by card or bank transfer. The invoice syncs to Xero automatically. You're already on the way to your next job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Payment Reminders",
+      "desc": "If the customer hasn't paid by the due date, Sophiie sends a polite reminder with the invoice attached. Follow-up reminders go out at 14 and 30 days if needed. You get notified when payment is received. No chasing, no awkward calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Cash Flow and Profitability",
+      "desc": "Check your Sophiie dashboard to see which invoices are outstanding, which customers are slow payers, and which fence types deliver the best profit margins. All data syncs with your accounting software for BAS and tax time. Make smarter decisions about which jobs to take.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle different invoice types for residential and commercial fencing jobs?",
+      "a": "Yes. You can create separate invoice templates for residential Colorbond installs, commercial projects, pool fencing, rural fencing, and repair work. Each template includes job-specific line items, payment terms, and notes. Commercial invoices can include purchase order numbers and longer payment terms, while residential jobs can default to 7-day payment."
+    },
+    {
+      "q": "Does Sophiie integrate with Xero for Australian fencing businesses?",
+      "a": "Absolutely. Every invoice Sophiie generates syncs directly into Xero, MYOB, or QuickBooks. GST is calculated automatically, payments are recorded when received, and your accountant has real-time access to all invoicing data. No double-entry, no end-of-month reconciliation nightmares. Everything is ready for BAS lodgement."
+    },
+    {
+      "q": "How do automated payment reminders work for overdue fencing invoices?",
+      "a": "Sophiie tracks every invoice due date. When an invoice isn't paid on time, it sends a polite reminder email with a copy of the invoice and payment link. You control the reminder schedule — typically 7, 14, and 30 days overdue. The system flags chronic late payers so you can adjust payment terms or require deposits before starting their next fence job."
+    },
+    {
+      "q": "Can I add photos of the completed fence to the invoice?",
+      "a": "Yes. Attach job photos directly to invoices — especially useful for insurance work, compliance jobs, or when customers need proof of completed pool fencing for council approval. Photos are pulled from the job record or uploaded on the spot. Helps reduce payment disputes and shows the quality of your work."
+    }
+  ],
+  "otherTrades": []
+}

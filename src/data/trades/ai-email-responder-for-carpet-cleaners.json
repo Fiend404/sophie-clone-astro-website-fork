@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-carpet-cleaners",
+  "pageTitle": "AI Email Responder for Carpet Cleaners",
+  "metaDescription": "Sophiie's AI email responder automatically handles customer enquiries, confirms bookings, and answers FAQs for carpet cleaning businesses. Save hours daily.",
+  "heroTitle": "Stop Spending Hours in Your Inbox",
+  "heroSubtitle": "Sophiie's AI email responder handles customer enquiries, confirms bookings, and answers common questions automatically—so you can focus on cleaning carpets, not emails.",
+  "featuresHeading": "How Sophiie's AI Email Responder Works for Carpet Cleaners",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Replies to Common Enquiries",
+      "desc": "Sophiie automatically responds to emails asking about carpet cleaning prices, pet stain removal, scotchguard treatment, commercial rates, and availability. The AI learns your pricing structure and service offerings, so customers get accurate answers immediately—even when you're mid-job or after hours.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations",
+      "desc": "When a customer books a carpet cleaning appointment via email, Sophiie sends instant confirmations with job details, arrival time windows, preparation instructions (move furniture, vacuum first, etc.), and what to expect. Follow-up reminders go out automatically 24 hours before the job to reduce no-shows.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "FAQ Handling with Your Knowledge Base",
+      "desc": "Sophiie answers repetitive questions about drying times, what stains you can remove, whether you service commercial properties, tile and grout cleaning, upholstery services, and more. The AI uses your business's knowledge base and tone of voice, so responses sound like they came from you—not a bot.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Attachment Library for Common Documents",
+      "desc": "Sophiie can automatically attach care instructions, pricing guides, before-and-after photos, or commercial carpet maintenance schedules to emails. No more hunting for files or copy-pasting the same information. The AI knows which document to send based on the customer's enquiry.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Smart Routing for Complex Enquiries",
+      "desc": "When an email involves unusual stains, large commercial jobs, insurance claims, or warranty issues, Sophiie flags it and routes it to you for a personalised response. You only handle emails that genuinely need your expertise—everything else is answered automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Sends an Enquiry Email",
+      "desc": "A homeowner emails asking about pricing for three bedrooms and a lounge, or a property manager enquires about commercial rates for an office building. The email lands in your business inbox as usual.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Analyses the Enquiry",
+      "desc": "The AI reads the email and identifies what the customer needs: pricing, availability, service details, stain removal advice, or booking confirmation. It checks your knowledge base for the right information and determines whether it can respond automatically or needs to flag you.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Sends a Professional Reply",
+      "desc": "Within minutes, Sophiie replies with accurate pricing, answers their questions about drying times or pet stains, confirms available time slots, and attaches relevant documents like care instructions or before-and-after photos. The tone matches your brand—friendly, professional, helpful.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Review and Focus on Real Work",
+      "desc": "Sophiie logs every email interaction in the customer's CRM record. You get a daily summary of AI-handled emails and only jump in when complex queries need your personal touch. Your inbox becomes manageable, and customers love the fast response times.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle pricing enquiries for different carpet cleaning services?",
+      "a": "Yes. Sophiie learns your pricing structure for standard carpet cleaning, pet stain removal, scotchguard treatment, tile and grout, upholstery, and commercial rates. When customers email asking for quotes, the AI provides accurate pricing based on room count, square meterage, or service type. You can update pricing in your knowledge base anytime, and Sophiie instantly uses the new rates."
+    },
+    {
+      "q": "What if a customer asks about a stubborn stain or unusual situation?",
+      "a": "Sophiie knows when an enquiry is outside standard FAQ territory—like wine stains on antique rugs, flood damage, or insurance claims. It flags these emails and routes them to you for a personal response. You only deal with complex situations that need your expertise, while the AI handles everything routine."
+    },
+    {
+      "q": "Does the AI send booking confirmations and reminders automatically?",
+      "a": "Absolutely. When a customer books via email (or you manually add a job), Sophiie sends an instant confirmation with job details, arrival window, preparation instructions, and what to expect. It also sends automated reminders 24 hours before the appointment, which has helped our carpet cleaning customers cut no-shows by around 30%."
+    },
+    {
+      "q": "Can I attach documents like care instructions or before-and-after photos?",
+      "a": "Yes. Sophiie has an attachment library where you store common documents—carpet care guides, stain removal tips, pricing sheets, before-and-after galleries, commercial maintenance schedules, etc. The AI knows which document to attach based on the customer's enquiry. For example, if someone asks about post-cleaning care, Sophiie automatically includes your care instruction PDF."
+    }
+  ],
+  "otherTrades": []
+}

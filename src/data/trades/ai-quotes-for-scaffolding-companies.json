@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-scaffolding-companies",
+  "pageTitle": "AI Quotes for Scaffolding Companies",
+  "metaDescription": "Generate professional scaffolding quotes instantly with AI. Automated follow-ups, customisable templates, and conversion tracking for scaffolding businesses.",
+  "heroTitle": "AI-Powered Quoting for Scaffolding Companies",
+  "heroSubtitle": "Stop losing jobs to slow quotes. Generate professional scaffolding quotes in minutes, follow up automatically, and win more work without the admin burden.",
+  "featuresHeading": "AI Quoting Features Built for Scaffolding Companies",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Custom Templates for Every Scaffolding Job Type",
+      "desc": "Pre-built quoting templates for residential scaffolding, commercial builds, industrial maintenance, stairwell access, facade work, and edge protection systems. Each template includes scaffolding-specific line items, safety compliance notes, erection and dismantle costs, and hire period calculations. Adjust heights, bay configurations, load classes, and access requirements with a few clicks. Your quotes always reflect current rates and regulatory requirements.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Quote Generation from Job Details",
+      "desc": "Sophiie's AI captures all essential job information during enquiry calls or emails—site address, build height, access constraints, scaffold type needed, hire duration, and special requirements like cantilever or suspended systems. The system automatically generates a detailed quote with material quantities, labour costs, transport fees, and compliance documentation. No more back-and-forth emails or hours spent calculating bay counts and load ratings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Up Sequences",
+      "desc": "Set it and forget it. When a scaffolding quote is sent, Sophiie automatically schedules follow-up messages at 3 days, 7 days, and 14 days if the customer hasn't responded. Each follow-up is personalised with the job details and includes a direct link to accept the quote online. Reduce quote abandonment and keep your pipeline moving without manual reminder emails or phone tag.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Real-Time Quote-to-Job Conversion Tracking",
+      "desc": "See which quotes convert and which don't. Track acceptance rates by job type, project size, customer segment, and quote turnaround time. Identify patterns—maybe your residential quotes convert at 65% but commercial quotes sit at 42%. Use these insights to refine pricing, adjust templates, or change how you present multi-level or long-hire quotes. Every quote becomes a data point to improve your win rate.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Mobile-Optimised Quote Approval",
+      "desc": "Your customers are on site, not at a desk. Every quote Sophiie sends is mobile-friendly with a one-click approval button. Customers can view scaffolding diagrams, bay layouts, safety notes, and pricing breakdowns on their phone, then accept and sign digitally without printing or scanning. Faster approvals mean you can schedule erection crews sooner and lock in the work before competitors respond.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Job Requirements",
+      "desc": "When a builder or project manager calls for a scaffold quote, Sophiie's AI asks the right questions: site location, building height, access type (internal/external), scaffold class, hire period, and special needs like stairwell access or propping. All details are logged instantly into the quoting system.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Generates the Quote",
+      "desc": "Sophiie matches the job details to your scaffolding templates—residential, commercial, or industrial. It calculates bay quantities, labour hours for erection and dismantle, transport costs, and safety equipment. The quote includes compliance notes, load class specifications, and your terms. Generated in under 2 minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send and Auto-Follow-Up",
+      "desc": "The quote is emailed or texted to the customer with a mobile-friendly view and digital acceptance button. If they don't respond in 3 days, Sophiie sends a friendly nudge. Another at 7 days. And a final check-in at 14 days. You never lose a quote in the shuffle.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Conversions and Refine",
+      "desc": "When a quote is accepted, it converts to a job in your system—ready for scheduling, crew allocation, and invoicing. Track which quotes win and which don't. Adjust pricing, templates, or follow-up timing based on real data. Improve your conversion rate month over month.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie calculate scaffold quantities for complex jobs like multi-level facades or cantilever systems?",
+      "a": "Yes. You define the calculation rules in your templates—bay heights, widths, load classes, and special components like cantilever beams or tie-in systems. Sophiie uses these rules to auto-calculate quantities based on the building height and access type captured during the enquiry. For highly complex jobs (e.g., curved facades or suspended scaffold), you can review and adjust the quote before sending."
+    },
+    {
+      "q": "How do I handle quotes for long-term hire or projects where the timeline is uncertain?",
+      "a": "Sophiie's quoting templates support flexible hire periods. You can set daily, weekly, or monthly rates, and include clauses for hire extensions or early returns. If a project timeline changes, you can update the quote and resend it with a note—Sophiie tracks all versions so you have a clear audit trail of what was quoted and when."
+    },
+    {
+      "q": "Can I send quotes with diagrams or photos of the scaffold setup?",
+      "a": "Absolutely. You can attach standard scaffold layout diagrams, safety checklists, or site-specific photos to any quote. These attachments are stored in Sophiie's document library and can be added to templates or individual quotes. Customers receive a complete package—pricing, compliance notes, and visuals—all in one mobile-friendly email."
+    },
+    {
+      "q": "What happens if a customer wants to negotiate the price or change the scope after receiving the quote?",
+      "a": "Sophiie logs all quote enquiries and customer replies in the job timeline. If a customer emails or calls to negotiate, your team sees the full conversation history. You can quickly generate a revised quote with updated pricing or scope, and Sophiie will track both versions. The automated follow-ups pause when you're actively negotiating, so you're not spamming the customer."
+    }
+  ],
+  "otherTrades": []
+}

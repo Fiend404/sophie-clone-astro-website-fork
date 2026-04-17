@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-security-system-installers",
+  "pageTitle": "AI Text Messaging for Security System Installers",
+  "metaDescription": "Automated SMS messaging for security installers. Send appointment confirmations, job updates, quote follow-ups and review requests. All messages linked to customer records.",
+  "heroTitle": "Never Miss a Customer Message Again",
+  "heroSubtitle": "Sophiie's AI text messaging keeps your security installation clients updated from quote to completion — while you're on the tools.",
+  "featuresHeading": "AI Text Messaging Built for Security Installation Workflows",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations",
+      "desc": "Sophiie automatically sends SMS confirmations when site surveys, installations, or service calls are booked. Customers get appointment details, your arrival window, and what to prepare (access codes, gate remotes, alarm passwords) — reducing no-shows and site access delays.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way and Job Update Alerts",
+      "desc": "Send automated 'on my way' texts 30 minutes before arrival, and instant updates when installations run longer than expected or parts are delayed. Keeps clients informed during multi-day CCTV or alarm system installations without you manually typing messages from your ute.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Up Sequences",
+      "desc": "Sophiie automatically follows up on unanswered quotes for security camera packages, alarm monitoring upgrades, or access control systems. Gentle SMS reminders at 3 days, 7 days, and 14 days keep your quotes top-of-mind without pestering clients or requiring manual tracking.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Review Requests After System Commissioning",
+      "desc": "Once a security system installation is marked complete and tested, Sophiie sends a personalised SMS asking for a Google review. Automated timing (24 hours after job completion) catches clients when they're happy with their new cameras or alarm — boosting your online reputation effortlessly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Unified Inbox with Customer History",
+      "desc": "All SMS conversations thread back to the customer record and job timeline. See every message sent about a specific CCTV upgrade, alarm service call, or access control project in one place. AI-suggested replies help your team respond fast, even when you're the only one on the tools.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books Site Survey",
+      "desc": "A client calls or enquires online about CCTV cameras for their warehouse. Sophiie books the site survey and instantly sends an SMS confirmation with date, time, and what you'll need to access the property (gate codes, roller door remotes, alarm details).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Quote Sent, Auto Follow-Ups Start",
+      "desc": "After the site survey, you send a quote for 8 cameras, NVR, and installation. Sophiie logs it and schedules SMS follow-ups. If the client doesn't respond in 3 days, they get a friendly 'just checking in' text. No manual chasing required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Installation Day Reminders",
+      "desc": "Client accepts the quote. Installation is scheduled for next Tuesday. Sophiie sends an appointment reminder 2 days before, then an 'on my way' text 30 minutes before you arrive. If you're running late (traffic, previous job overran), send a quick update via the unified inbox.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Job Complete, Review Request Sent",
+      "desc": "You finish installing the cameras, test the system, and walk the client through the app. Mark the job complete in Sophiie. 24 hours later, the client gets an automated SMS: 'How did we do? Leave us a Google review!' More 5-star reviews = more security installation leads.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie send texts with alarm codes or gate access details?",
+      "a": "Yes. You can set up automated appointment confirmation messages that include access instructions (gate codes, alarm passwords, roller door remotes, or where to find the main panel). Sophiie pulls this info from the job notes or customer record, keeping sensitive details organised and secure."
+    },
+    {
+      "q": "What happens if a client replies to an automated text while I'm on-site?",
+      "a": "All replies land in Sophiie's unified inbox, threaded with the customer and job history. You (or your team) get a notification and can respond when convenient. Sophiie can also suggest AI-generated replies based on the conversation context, speeding up response time."
+    },
+    {
+      "q": "Can I customise quote follow-up messages for different system types?",
+      "a": "Absolutely. You can create SMS templates for CCTV quotes, alarm system upgrades, access control projects, intercom installations, etc. Sophiie uses the right template based on the job type, so follow-ups feel personalised and relevant to what the client enquired about."
+    },
+    {
+      "q": "Does Sophiie handle review requests for commercial security jobs too?",
+      "a": "Yes. Review request timing and wording can be tailored for residential or commercial clients. For larger commercial projects (multi-camera systems, integrated access control), you might delay the review request until after a final walkthrough or training session — Sophiie automates it either way."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-junk-removal",
+  "pageTitle": "Smart Scheduling for Junk Removal",
+  "metaDescription": "AI-powered scheduling software for junk removal businesses. Optimise routes, reduce no-shows by 32%, and manage your team's calendar from one place. Australian-built for tradies.",
+  "heroTitle": "Stop Playing Calendar Tetris with Junk Removal Jobs",
+  "heroSubtitle": "AI-powered scheduling that optimises your routes, sends automated reminders, and keeps your team on track—so you spend less time juggling bookings and more time clearing jobs.",
+  "featuresHeading": "Smart Scheduling Built for Junk Removal Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Route-Optimised Job Scheduling",
+      "desc": "Sophiie's AI analyses job locations and automatically suggests the most efficient run order for your day. Group pickups by area, minimise travel time between jobs, and reduce fuel costs. Drag-and-drop to adjust on the fly when a customer reschedules or you finish early.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders That Cut No-Shows by 32%",
+      "desc": "Customers get automatic text reminders 24 hours before their pickup, with another alert when your truck is 30 minutes away. They can confirm, reschedule, or add items to the job—all via SMS. No more turning up to locked gates or empty properties.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team Calendar Management",
+      "desc": "See your entire crew's schedule in one place. Assign jobs to specific trucks or teams based on capacity and location. Each driver gets their daily run sheet automatically, with addresses, customer notes, and estimated load sizes. No more morning briefings or crossed wires.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Availability-Based Booking",
+      "desc": "Customers can book pickups online or via phone based on your actual availability. Sophiie knows your truck capacity, crew schedules, and preferred service areas—so it only offers slots you can actually fulfil. No more overbooking or turning work away unnecessarily.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Drag-and-Drop Rescheduling",
+      "desc": "When a customer needs to move their pickup or a job runs long, just drag the booking to a new slot. Sophiie updates the customer automatically, alerts your crew, and re-optimises the rest of your day's route. Takes 10 seconds instead of 10 phone calls.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books or Enquires",
+      "desc": "A customer calls, texts, or books online for a couch removal next Thursday. Sophiie checks your calendar and truck availability, then locks in a 2-hour window that fits your route.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Route Gets Optimised Automatically",
+      "desc": "Sophiie groups Thursday's pickups by suburb and arranges them in the most fuel-efficient order. Your morning run starts in the north, works south, then finishes near the tip—no backtracking.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Get Reminder Texts",
+      "desc": "Wednesday evening, the customer gets an SMS: 'Hi, your junk removal is booked for tomorrow 10–12pm. Reply YES to confirm or call us to reschedule.' On Thursday morning, they get a 30-minute heads-up when your truck is nearby.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Your Crew Works Off the Schedule",
+      "desc": "Your driver opens Sophiie on their phone and sees the full run sheet—addresses, customer names, estimated load sizes, and any access notes ('side gate code 1234'). Job done, they mark it complete and Sophiie updates the job record automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle same-day or emergency junk removals?",
+      "a": "Yes. Sophiie shows you available slots in real-time, including same-day openings. If a customer calls for an urgent pickup, the AI checks your current route and suggests where to slot them in with minimal disruption. You approve the change and the customer gets an instant confirmation."
+    },
+    {
+      "q": "What happens if a customer adds more items on the day?",
+      "a": "Your driver can update the job notes in Sophiie's mobile app while on-site. If the extra load means the job will run over, Sophiie alerts you and suggests which later jobs might need rescheduling. It can send updated arrival times to affected customers automatically."
+    },
+    {
+      "q": "How does route optimisation work with multiple trucks?",
+      "a": "Sophiie treats each truck as a separate calendar and optimises routes independently. If you run two trucks covering different areas, it assigns jobs based on location and capacity. You can also manually move jobs between trucks if needed—the route recalculates instantly."
+    },
+    {
+      "q": "Can customers reschedule their own pickups without calling?",
+      "a": "Yes. The reminder SMS includes a link where customers can reschedule to another available slot. Sophiie updates your calendar, re-optimises the route, and notifies your team. You only get involved if they want to change the scope of the job or cancel entirely."
+    }
+  ],
+  "otherTrades": []
+}

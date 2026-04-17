@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-insulation-installers",
+  "pageTitle": "Smart Scheduling for Insulation Installers",
+  "metaDescription": "AI-powered scheduling software for insulation installers. Optimise job routing, reduce no-shows by 32%, and manage crew calendars effortlessly.",
+  "heroTitle": "Smart Scheduling Software Built for Insulation Installers",
+  "heroSubtitle": "Stop juggling spreadsheets and missed appointments. Sophiie's AI-powered scheduling optimises your crew calendar, cuts travel time between jobs, and sends automated reminders so customers actually show up.",
+  "featuresHeading": "Everything You Need to Schedule Smarter",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Drag-and-Drop Job Scheduling",
+      "desc": "Visually manage your insulation jobs across multiple crews. Drag appointments between installers, reschedule weather-delayed jobs instantly, and colour-code by job type—ceiling batts, wall cavity, underfloor, or acoustic. See your entire week at a glance and adjust on the fly when a commercial job runs over or a residential customer cancels.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders to Customers",
+      "desc": "Sophiie sends appointment confirmations and day-before reminders automatically—reducing no-shows by around 32%. Customers get an SMS with the appointment time, crew lead name, and what to prepare (clear access to roof space, move furniture, etc.). You can customise templates for new builds vs retrofit jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team Calendar Management",
+      "desc": "Each installer has their own calendar showing assigned jobs, travel time, and equipment needs. Mark crew availability for the week, block out time for quoting site visits, and flag who's certified for commercial work. Everyone sees updates in real-time—no more double-checking who's where via group text.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Availability-Based Booking",
+      "desc": "When a customer calls or books online, Sophiie only shows available time slots based on crew capacity, travel zones, and job duration estimates. A ceiling batt install gets a 3-hour block; a full-house retrofit gets a full day. Prevents overbooking and ensures you're not promising same-day service when the diary's full.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Route Optimisation Between Jobs",
+      "desc": "Sophiie analyses job locations and suggests the most efficient order to minimise drive time. Schedule all your northern suburbs jobs Monday, western suburbs Tuesday—cutting fuel costs and letting your crew finish more installs per day. Especially valuable when you're handling a mix of new construction sites and retrofit homes across the city.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Calendar",
+      "desc": "Sync your existing Google or Outlook calendar (or start fresh). Add your crew members, set their working hours, and mark any specialty skills—like who's trained for spray foam or underfloor work. Sophiie maps out availability instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Book Jobs by Location and Type",
+      "desc": "When a customer books (via phone, email, or your website), Sophiie checks crew availability, suggests the nearest installer, and estimates travel time. You pick the slot—Sophiie adds it to the calendar, colour-coded by insulation type (batts, loose-fill, reflective, acoustic, etc.).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send Automated Reminders",
+      "desc": "Sophiie texts the customer a confirmation immediately, then a reminder the day before with arrival window and prep instructions (e.g., 'Please clear access to your roof manhole'). You can also send an 'on-the-way' SMS when your crew leaves the previous job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Adjust and Optimise Daily",
+      "desc": "Drag-and-drop to reschedule if weather delays a job or a customer asks to move their appointment. Sophiie recalculates travel time and sends updated SMS alerts. At the end of each week, review route efficiency and crew utilisation to keep improving your schedule.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle scheduling for both residential and commercial insulation jobs?",
+      "a": "Yes. You can set different default durations and crew requirements for resi vs commercial work. For example, a standard ceiling batt job might be 3 hours with one installer, while a multi-storey commercial fit-out could be a full day with two crew members. Sophiie checks availability and equipment needs before confirming the booking."
+    },
+    {
+      "q": "How does route optimisation work when jobs are spread across different suburbs?",
+      "a": "Sophiie analyses the postcodes of your scheduled jobs and suggests grouping them by zone to minimise drive time. You can drag jobs to reorder them, and Sophiie recalculates the route. Many insulation businesses save 30–60 minutes per day per crew by batching jobs geographically instead of bouncing around the city."
+    },
+    {
+      "q": "What happens if a customer doesn't respond to the SMS reminder?",
+      "a": "Sophiie sends the reminder 24 hours before the appointment. If there's no reply and you're worried about a no-show, you can set a follow-up workflow—like a second SMS in the morning or a quick call. The goal is to catch cancellations early so you can fill that slot with another job."
+    },
+    {
+      "q": "Can I block out time for quoting, equipment maintenance, or training days?",
+      "a": "Absolutely. You can create 'unavailable' blocks on any crew member's calendar for site visits, servicing your blower, or attending a product training. Sophiie won't offer those time slots to customers, and you'll see at a glance when your team is fully booked vs when they have gaps to fill."
+    }
+  ],
+  "otherTrades": []
+}

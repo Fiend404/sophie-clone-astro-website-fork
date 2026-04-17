@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-carpet-cleaners",
+  "pageTitle": "Customer CRM for Carpet Cleaners",
+  "metaDescription": "AI-powered customer CRM for carpet cleaning businesses. Track every interaction, automate follow-ups, and grow lifetime value for Australian carpet cleaners.",
+  "heroTitle": "Never Lose Track of a Customer Again",
+  "heroSubtitle": "AI-powered CRM that remembers every job, tracks maintenance schedules, and turns one-off carpet cleans into loyal, recurring customers",
+  "featuresHeading": "AI-Powered Customer Management Built for Carpet Cleaners",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Customer History at Your Fingertips",
+      "desc": "Every job, phone call, text message, and email automatically links to the customer record. Know instantly what rooms were cleaned, which stains needed special treatment, if they have pets, and when they're due for their next clean. No more asking repeat customers the same questions twice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Follow-Up Reminders for Recurring Revenue",
+      "desc": "Set automatic reminders based on customer type. Residential carpets every 6-12 months, commercial offices every 3 months, rental properties at end-of-lease. Sophiie reminds you to reach out before customers book a competitor, turning one-off jobs into predictable recurring revenue.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Lead Scoring and Priority Flagging",
+      "desc": "AI automatically identifies your most valuable customers—the property managers with 20 rental properties, the office buildings with quarterly contracts, the homeowners who book every year. Flags at-risk accounts when response rates drop or maintenance windows are missed, so you can act before losing them.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Customer Lifetime Value Tracking",
+      "desc": "See exactly how much revenue each customer has generated over time. Identify which customer segments are most profitable—end-of-lease renters, commercial contracts, or residential maintenance clients. Make smarter decisions about where to focus your marketing and which services to promote.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Job Notes and Treatment Records",
+      "desc": "Document every detail that matters: stubborn red wine stain in the dining room, pet urine treatment in bedroom two, Scotchgard applied to lounge, customer prefers eco-friendly products. Next time you or your team visit, you're prepared with the right gear and can deliver consistent, personalised service.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Records Build Automatically",
+      "desc": "Every phone call, text, and job creates or updates the customer record. No manual data entry. When Mrs Chen calls about her lounge suite, Sophiie pulls up her full history: last cleaned 8 months ago, prefers morning appointments, paid on time, lives in a pet-friendly home.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Suggests Follow-Ups Based on Patterns",
+      "desc": "After completing an end-of-lease clean, Sophiie flags the property manager for outreach in 3 months when the next tenant moves in. Residential customers get a reminder 10 months after their last clean. Commercial clients are flagged 2 weeks before their quarterly maintenance is due.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Nurture Sequences Keep You Top of Mind",
+      "desc": "Set up automated SMS or email sequences for different customer types. Send carpet care tips to residential customers, seasonal cleaning reminders to offices, or pre-summer specials to past customers. Sophiie handles the outreach while you're out on jobs, keeping your calendar full.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Spot Risks and Opportunities Instantly",
+      "desc": "Dashboard shows which high-value customers haven't booked in 6+ months, which leads haven't responded to quotes, and which customer segments are growing fastest. Make data-driven decisions about pricing, services, and where to spend your marketing budget.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does the CRM track maintenance cycles for commercial carpet cleaning contracts?",
+      "a": "You set the frequency when you log the customer (e.g. quarterly deep clean for office buildings). Sophiie automatically flags the customer record 2-3 weeks before the next clean is due, prompting you to reach out and book them in. For residential customers, you can set annual or bi-annual reminders. All maintenance schedules appear in your dashboard so you never miss a recurring revenue opportunity."
+    },
+    {
+      "q": "Can I record which rooms were cleaned and what treatments were used?",
+      "a": "Yes. Each job record includes a notes section where you can document exactly what was done: 'Lounge and hallway steam cleaned, bedroom 2 treated for pet urine, Scotchgard applied to all areas, customer requested eco-friendly detergent.' Next time you visit, you and your team can see the full history and deliver consistent service without asking the customer to repeat themselves."
+    },
+    {
+      "q": "Does it work for both residential and commercial carpet cleaning customers?",
+      "a": "Absolutely. Tag customers as 'residential', 'commercial', 'real estate/rental', or 'strata'. Each type can have different follow-up schedules and automated sequences. Property managers might get monthly check-ins, homeowners get annual maintenance reminders, and commercial offices get quarterly contract renewals. The CRM adapts to how your business actually works."
+    },
+    {
+      "q": "How does lead scoring help me prioritise high-value customers?",
+      "a": "Sophiie's AI looks at job frequency, average invoice value, and response rates to score customers. A property manager with 15 rental properties who books you every month scores higher than a one-off residential customer. High-value customers appear at the top of your dashboard, and you get alerts if they go quiet or miss a scheduled clean, so you can reach out before they switch to a competitor."
+    }
+  ],
+  "otherTrades": []
+}

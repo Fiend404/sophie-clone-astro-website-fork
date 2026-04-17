@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-insulation-installers",
+  "pageTitle": "AI Quotes for Insulation Installers",
+  "metaDescription": "Generate professional insulation quotes instantly with AI. Automated follow-ups, conversion tracking, and customisable templates for Australian insulation installers.",
+  "heroTitle": "Send Professional Insulation Quotes in Minutes, Not Hours",
+  "heroSubtitle": "AI-powered quoting that captures every job detail—ceiling batts, wall insulation, underfloor, or commercial projects—and turns them into accurate, professional quotes your customers actually respond to.",
+  "featuresHeading": "AI Quoting Built for Insulation Installers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Specific Quote Templates for Every Insulation Type",
+      "desc": "Pre-built templates for ceiling batts (polyester, glasswool, earthwool), wall cavity insulation, underfloor, commercial, and retrofits. Include R-value specs, square metreage, material costs, labour rates, and access difficulty multipliers. Sophiie auto-populates pricing based on job type captured during the enquiry call or site visit notes.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Quote Generation from Job Details",
+      "desc": "Whether the enquiry comes from a phone call, email, or site inspection, Sophiie pulls the job details—property type, insulation area, existing insulation condition, access constraints—and generates a detailed quote in under 2 minutes. Add photos from the roof space or wall cavities directly to the quote PDF.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Ups That Don't Feel Robotic",
+      "desc": "Sophiie sends the quote immediately, then follows up at 3 days, 7 days, and 14 days if there's no response. Each message references the specific job (\"your ceiling insulation quote for the Kellyville property\") and adjusts tone based on job size. You can approve or edit messages before they send.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "See exactly which quotes convert and which don't. Track conversion rates by job type (ceiling vs wall vs underfloor), property type (residential vs commercial), quote value, and time-to-follow-up. Identify your most profitable job categories and adjust pricing templates accordingly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Quote Variations and Upsell Options",
+      "desc": "Offer tiered quotes in one send—economy (standard polyester batts), mid-tier (earthwool with better R-value), and premium (acoustic + thermal package). Include optional extras like vapour barriers, roof ventilation, or asbestos removal coordination. Customers pick the option that fits their budget, increasing acceptance rates.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Job Details",
+      "desc": "Customer calls about ceiling insulation for their 180m² home in Penrith. Sophiie's AI phone answering captures the property type, desired R-value, existing insulation condition, roof access, and timeline. Or you complete a site inspection and add measurements, photos, and notes via the mobile app.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Generates the Quote",
+      "desc": "Based on your pre-set ceiling insulation template, Sophiie calculates material costs (180m² × earthwool R6.0 batts), labour (standard access = 6 hours × your rate), and includes photos from the roof inspection. Quote is ready in under 2 minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send and Track",
+      "desc": "Quote is emailed to the customer as a professional PDF. You can see when they open it, how long they spend reading it, and whether they forward it (price shopping signal). If they don't respond in 3 days, Sophiie sends a friendly nudge asking if they have questions.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Convert or Learn",
+      "desc": "Customer accepts the mid-tier option (R5.0 instead of R6.0). Sophiie books the install date and moves the job to your schedule. If they decline, Sophiie logs the reason (if given) and you adjust future quotes. Over time, your conversion rate climbs from 32% to 48%.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie quote complex jobs like wall cavity retrofits or commercial insulation?",
+      "a": "Yes. You set up templates for each job type with custom pricing rules. For wall cavity retrofits, include access difficulty multipliers (brick veneer vs weatherboard), asbestos testing requirements, and material variations (polyester vs rockwool). For commercial jobs, add per-m² rates for large areas and stage-based pricing. Sophiie applies the right template based on job details."
+    },
+    {
+      "q": "How does Sophiie handle pricing for different insulation materials and R-values?",
+      "a": "Your templates include material libraries with current supplier costs. When quoting, Sophiie references your pricing for polyester batts R2.5–R6.0, glasswool, earthwool, reflective foil, and bulk insulation. If a customer asks for a specific R-value during the call, Sophiie pulls the correct pricing automatically. You update material costs once in your settings, and all future quotes reflect the change."
+    },
+    {
+      "q": "What if a customer wants to negotiate or ask for variations after receiving the quote?",
+      "a": "Sophiie flags quote responses (email replies or phone calls) and notifies you immediately. You can send a revised quote with a single click—adjust the R-value, remove the vapour barrier, or offer a payment plan. All quote versions are tracked in the job timeline so you know exactly what was agreed upon."
+    },
+    {
+      "q": "Does Sophiie integrate with my accounting software for quote-to-invoice workflow?",
+      "a": "Yes. When a customer accepts a quote, Sophiie syncs it to Xero, MYOB, or QuickBooks as a draft invoice. Once the insulation install is complete, you convert it to a final invoice with a single click. All pricing, materials, and labour hours carry over from the original quote, eliminating double-entry."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-irrigation-installers",
+  "pageTitle": "Smart Scheduling for Irrigation Installers",
+  "metaDescription": "AI-powered scheduling software for irrigation installers. Manage install calendars, optimise travel routes, reduce no-shows with automated SMS, and keep your team on track.",
+  "heroTitle": "Stop Juggling Install Schedules in Your Head",
+  "heroSubtitle": "Sophiie's smart scheduling keeps your irrigation install calendar organised, optimises travel between jobs, and sends automated reminders so customers are ready when you arrive.",
+  "featuresHeading": "Smart scheduling built for irrigation installers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "AI-optimised install calendar",
+      "desc": "Schedule residential system installs, commercial controller upgrades, and seasonal maintenance windows on a visual calendar. Sophiie groups jobs by suburb to minimise drive time and suggests optimal install sequences based on crew availability and equipment needs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS reminders for install prep",
+      "desc": "Send automatic reminders to customers 48 hours before install: 'Please ensure trenches are dug, water supply is accessible, and someone is home.' Reduces wasted trips by 32% because sites are actually ready when you arrive.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team calendar sync and job assignments",
+      "desc": "Assign install jobs to specific crew members. Each installer sees their daily schedule on their phone with job address, install type (drip system, pop-up sprinklers, controller), required materials, and site notes. No more 'what's the next job?' texts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Drag-and-drop rescheduling for weather delays",
+      "desc": "Rain forecast on install day? Drag the job to the next available slot. Sophiie automatically notifies the customer and updates your crew's schedule. No double-handling or forgotten call-backs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Travel time optimisation between jobs",
+      "desc": "Sophiie calculates drive time between install sites and suggests the most efficient route through your daily job list. Book a Kellyville drip system, Rouse Hill sprinkler upgrade, and Bella Vista maintenance call in sequence instead of criss-crossing the Hills district.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Book install jobs into the calendar",
+      "desc": "New residential irrigation install comes in? Add it to your schedule with job type (drip, sprinkler, full system), install duration, and required crew. Sophiie suggests available slots and flags scheduling conflicts.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie optimises your weekly schedule",
+      "desc": "At the start of each week, Sophiie analyses your install bookings and suggests the most efficient job order: cluster Baulkham Hills installs on Monday, Norwest jobs on Tuesday, Castle Hill on Wednesday. Reduces drive time by up to 40%.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated reminders keep customers ready",
+      "desc": "Two days before install, customers get an SMS: 'Your irrigation system install is booked for Thursday 8am. Please ensure trenches are dug and water supply is accessible.' Day-of reminder: 'We'll be there in 2 hours.'",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Crew sees their schedule and job details",
+      "desc": "Your installers open their phone each morning and see the day's jobs with addresses, install types, equipment lists, and site photos. Finish one job, check the next address — no waiting for you to text them between valve replacements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I block out time for large commercial installs?",
+      "a": "Yes. Create multi-day install blocks for shopping centre irrigation systems or sports field upgrades. Sophiie reserves the time, assigns the full crew, and prevents smaller jobs from fragmenting your schedule."
+    },
+    {
+      "q": "How does Sophiie handle weather delays?",
+      "a": "When you reschedule an install due to rain, Sophiie automatically notifies the customer by SMS, updates your crew's calendar, and suggests the next available slot based on soil dry-out time and your existing bookings."
+    },
+    {
+      "q": "Can I prioritise urgent repairs over scheduled installs?",
+      "a": "Absolutely. Mark a job as urgent (burst mainline, failed controller) and Sophiie suggests gaps in your install schedule or flags which install could be rescheduled with minimal disruption. Customers get notified automatically."
+    },
+    {
+      "q": "Does it integrate with my existing job management system?",
+      "a": "Sophiie is a complete job and scheduling platform, so most irrigation installers replace their old system entirely. We can import your existing job list and customer database during onboarding so you don't lose historical data."
+    }
+  ],
+  "otherTrades": []
+}

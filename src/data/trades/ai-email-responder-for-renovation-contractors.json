@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-renovation-contractors",
+  "pageTitle": "AI Email Responder for Renovation Contractors",
+  "metaDescription": "Sophiie's AI email responder handles renovation enquiries, scope changes, and client questions 24/7. Auto-reply to emails with your business knowledge and tone.",
+  "heroTitle": "Never miss another renovation enquiry while you're on site",
+  "heroSubtitle": "Sophiie's AI email responder handles client enquiries, scope questions, and project updates automatically—so you can focus on delivering quality renovations, not inbox management.",
+  "featuresHeading": "Everything you need to automate renovation email correspondence",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Smart enquiry responses 24/7",
+      "desc": "When a homeowner emails about a kitchen reno or bathroom extension, Sophiie replies immediately with your services, typical project timelines, and next steps. Qualifies leads by asking about budget, scope, and timeframe before you spend time on a site visit.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Project-specific knowledge base",
+      "desc": "Sophiie draws on your renovation documentation—standard scope of works, fixture catalogues, colour palettes, material lead times—to answer client questions accurately. Knows which suppliers you use, typical demo timelines, and how you handle variations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Instant attachment library access",
+      "desc": "Client asks for the tile selection guide or the electrical layout? Sophiie sends the right PDF instantly from your organised attachment library. No more searching old emails or utes for the latest fixture catalogue.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Handles scope change enquiries",
+      "desc": "When clients email mid-project asking 'can we upgrade the benchtop?' or 'what if we extend the deck?', Sophiie provides initial guidance based on your variation process, flags it for your review, and keeps the conversation professional while you assess feasibility.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Your tone, your business voice",
+      "desc": "Sophiie learns how you communicate—whether you're formal and detailed or friendly and concise. Every email response matches your brand voice, so clients never suspect it's AI. Routes complex or sensitive matters to you with full context.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect your email inbox",
+      "desc": "Link your business email to Sophiie in under 5 minutes. Works with Gmail, Outlook, or any professional email service. No complicated setup or IT knowledge required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train Sophiie on your renovation process",
+      "desc": "Upload your standard scope documents, fixture catalogues, pricing guides, and common FAQs. Tell Sophiie about your typical project timelines, areas you service, and how you handle enquiries. She learns your business in days.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie responds automatically",
+      "desc": "When enquiries arrive—bathroom reno questions, scope clarifications, fixture selections—Sophiie replies instantly using your knowledge base and tone. Confirms project details, answers common questions, sends relevant attachments, and books consultations.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You handle the complex stuff",
+      "desc": "Sophiie flags emails that need your expertise—custom design requests, structural concerns, budget negotiations—and provides full conversation context. You focus on high-value decisions while Sophiie handles routine correspondence.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will clients know it's AI responding to their renovation enquiry?",
+      "a": "Not unless you tell them. Sophiie learns your communication style—how you greet clients, explain scopes, discuss timelines—and mirrors it exactly. Most renovation contractors find clients actually prefer the faster, more consistent responses compared to waiting days for a reply."
+    },
+    {
+      "q": "What if a client emails about a complex scope change mid-project?",
+      "a": "Sophiie recognises when an enquiry needs your expertise—structural changes, major variations, budget negotiations—and immediately flags it for your review while sending a professional 'looking into this for you' holding response. You get full email context and can reply with one tap. Simple questions like fixture availability or timeline confirmations? Sophiie handles those automatically."
+    },
+    {
+      "q": "How does Sophiie access my renovation project documents and catalogues?",
+      "a": "You upload your standard documents once—scope templates, fixture catalogues, colour selections, council requirements—to Sophiie's attachment library. She indexes everything and can instantly attach the right PDF when clients ask. Update your tile range? Upload the new catalogue and Sophiie uses it from that point forward."
+    },
+    {
+      "q": "Can Sophiie handle emails about multiple renovation projects at once?",
+      "a": "Absolutely. Sophiie tracks which client is asking about which project—the Smiths' bathroom reno vs the Jones' kitchen extension—and responds with project-specific information. All emails thread back to the correct job record, so you have full conversation history when you need to jump in."
+    }
+  ],
+  "otherTrades": []
+}

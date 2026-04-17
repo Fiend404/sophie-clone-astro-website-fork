@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-cleaning-services",
+  "pageTitle": "Jobs Manager for Cleaning Services",
+  "metaDescription": "Centralised job tracking for cleaning businesses. Manage domestic cleans, commercial contracts, and specialist jobs from enquiry to invoice with Sophiie's Jobs Manager.",
+  "heroTitle": "Never Lose Track of Another Cleaning Job",
+  "heroSubtitle": "Sophiie's Jobs Manager gives cleaning businesses one place to track every domestic clean, commercial contract, and specialist job from first enquiry through to final invoice.",
+  "featuresHeading": "Everything You Need to Manage Cleaning Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Track Every Cleaning Job Stage",
+      "desc": "See exactly where each job sits in your workflow—quoted, accepted, scheduled, in progress, complete, or invoiced. Know which end-of-lease cleans are awaiting final inspection, which commercial contracts need re-quoting, and which domestic cleans are ready for invoicing. No more searching through texts or notebooks to find job status.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Job Timelines with Notes and Photos",
+      "desc": "Every job has a full timeline showing all interactions, notes, and photos. Document pre-clean site conditions, capture damage before carpet cleaning starts, or record before-and-after shots for chimney cleaning. Add notes about client preferences, access codes, or special requirements that your team needs for repeat visits.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Clean Team Handovers",
+      "desc": "When one cleaner starts a job and another finishes it, or when you're managing multiple teams across different sites, handovers need to be seamless. The Jobs Manager shows assigned staff, completed tasks, and outstanding items so teams know exactly what's been done and what's left. Ideal for large commercial cleans or multi-day projects.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Job-Specific Task Assignments",
+      "desc": "Assign specific tasks within each job—windows, carpets, kitchens, bathrooms—and track completion. Perfect for commercial cleaning contracts where different team members handle different areas, or for specialist jobs like chimney cleaning where pre-work safety checks must be completed before the main service.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Link Jobs to Customer History",
+      "desc": "Every job connects to the customer's full history—past cleans, service preferences, property access details, and payment patterns. See that a client's last three end-of-lease cleans were in March, or that a commercial account always needs extra carpet shampooing in high-traffic areas. Build better service continuity across repeat bookings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Enquiry Becomes a Job",
+      "desc": "When a customer calls about a domestic clean, commercial contract, or specialist service like chimney cleaning, Sophiie creates a job record automatically. All details—property type, square metreage, service requirements, preferred date—populate the job timeline immediately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Track Job Progress in Real-Time",
+      "desc": "As your team moves through the job—arriving on site, completing rooms, documenting issues, finishing the clean—they update the job status from their phone. You see exactly where each job sits without chasing team members for updates. Clients receive progress notifications automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Document Work with Photos and Notes",
+      "desc": "Capture before-and-after photos for every job—essential for end-of-lease cleans and chimney cleaning where proof of work quality matters. Add notes about client property conditions, special requests, or follow-up requirements. Everything stays with the job record for future reference.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete and Hand Over to Invoicing",
+      "desc": "When the job's finished and the client signs off, mark it complete in the Jobs Manager. The job automatically flows to invoicing with all service details, materials used, and time on site. No re-entering information or lost paperwork between job completion and getting paid.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track different types of cleaning jobs separately?",
+      "a": "Yes. The Jobs Manager handles domestic cleans, commercial contracts, end-of-lease cleans, carpet cleaning, window cleaning, and specialist services like chimney cleaning as distinct job types. You can filter your job list by service type, see which job types generate the most revenue, and track how long different clean types take your team to complete."
+    },
+    {
+      "q": "How does the Jobs Manager help with commercial cleaning contracts?",
+      "a": "Commercial contracts often involve recurring visits, multiple team members, and detailed task lists. The Jobs Manager tracks each visit as a separate job instance linked to the master contract. You can see completion history, assign specific areas to different cleaners, and ensure consistent service quality across all visits. Task assignments let you document which team member cleaned which zones."
+    },
+    {
+      "q": "Can my cleaning team update job status from their phones?",
+      "a": "Absolutely. Your team can access the Jobs Manager from any device. They mark tasks complete, upload photos, add notes about client requests or property issues, and update job status in real-time. You see progress without calling or texting for updates, and clients receive automated notifications when jobs move to different stages."
+    },
+    {
+      "q": "What happens to job information after the clean is finished?",
+      "a": "Completed jobs remain in the system indefinitely, linked to the customer record. You can review past job notes, photos, and service details when a client books again. This is especially valuable for repeat commercial accounts or customers who book regular domestic cleans—your team knows exactly what was done last time, any special requirements, and how long the job typically takes."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-tilers",
+  "pageTitle": "AI Email Responder for Tilers",
+  "metaDescription": "AI-powered email management for tiling businesses. Automatically respond to customer enquiries, confirm bookings, answer FAQs, and manage your inbox 24/7 while you're on the tools.",
+  "heroTitle": "Never Miss Another Tiling Enquiry While You're on the Job",
+  "heroSubtitle": "AI-powered email responder that handles customer enquiries, confirms bookings, answers common questions, and keeps your inbox organised — so you can focus on laying tiles, not typing replies.",
+  "featuresHeading": "Everything Your Tiling Business Needs from Email Automation",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Responses to Tiling Enquiries",
+      "desc": "When customers email asking about bathroom retiling, shower waterproofing, splashback installation, or floor tiling, Sophiie replies immediately with accurate information based on your services, pricing structure, and availability. Includes details about tile supply, preparation work, and typical project timelines specific to tiling jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations and Project Details",
+      "desc": "Sends professional confirmation emails when customers book tiling work, including appointment times, site address, what to prepare before you arrive, and links to tile selection guides or waterproofing specifications. Automatically attaches care instructions for different tile types (porcelain, ceramic, natural stone, mosaic).",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "FAQ Knowledge Base for Tiling Businesses",
+      "desc": "Answers recurring questions about grout types, waterproofing requirements, tile adhesive options, slip ratings for wet areas, underfloor heating compatibility, and tile cutting techniques. Draws from your customised knowledge base to match your specific tiling expertise and service offerings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Document Library for Technical Specifications",
+      "desc": "Automatically sends relevant attachments like waterproofing warranties, tile care guides, grout colour charts, slip rating certifications, and installation standards for natural stone or porcelain. Customers receive the right technical information without you having to dig through files on your phone between jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Smart Routing for Complex Tiling Queries",
+      "desc": "When customers ask detailed questions about heritage tile matching, complex pattern layouts, structural issues, or custom mosaic work that need your expertise, Sophiie flags the email and routes it to you with context. You handle the jobs that need a tiler's eye, while AI manages the routine correspondence.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Enquiry Arrives",
+      "desc": "A homeowner emails asking about retiling their bathroom, including details about current tile condition, shower waterproofing concerns, and preferred tile style. Sophiie receives the enquiry the moment it hits your inbox.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Analyses the Email Content",
+      "desc": "Sophiie reads the enquiry, identifies it's about bathroom tiling with waterproofing, checks your knowledge base for relevant information about your bathroom tiling process, pricing structure, availability, and waterproofing compliance standards.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Professional Reply Sent Instantly",
+      "desc": "Within seconds, the customer receives a detailed response covering your bathroom tiling services, waterproofing methodology, typical project timeline, tile selection process, and a link to book an on-site measure and quote. Includes attached bathroom tiling care guide.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Review and Take Over When Needed",
+      "desc": "You're notified of the enquiry and AI response. If the customer replies with complex questions about structural concerns or custom mosaic designs, Sophiie flags it for your personal attention. Simple follow-ups about availability or grout colours are handled automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie answer technical questions about tile types and installation methods?",
+      "a": "Yes. You customise Sophiie's knowledge base with information about the tile types you work with (porcelain, ceramic, natural stone, mosaic, glass), your installation methods, waterproofing systems, grout options, and adhesive choices. Sophiie uses this to answer customer questions accurately. For highly technical queries about structural issues or complex pattern layouts, it routes the email to you."
+    },
+    {
+      "q": "What if a customer emails about a specific tile they saw in a magazine or online?",
+      "a": "Sophiie can respond with general information about sourcing specialty tiles, your tile supply partnerships, and the process for matching or replicating specific looks. For exact tile matching or custom work, it flags the email for your personal review so you can assess the image and provide expert advice on availability and suitability."
+    },
+    {
+      "q": "Does it work with attachments like bathroom floor plans or tile inspiration photos?",
+      "a": "Yes. When customers send attachments, Sophiie acknowledges receipt and can provide general guidance based on the email content. Complex attachments requiring detailed assessment (like heritage tile photos needing matching, or floor plans with tricky layouts) are flagged for you to review personally, ensuring technical accuracy."
+    },
+    {
+      "q": "Can it send care instructions for different tile materials after a job?",
+      "a": "Absolutely. You upload care guides for different tile types (natural stone sealing, porcelain maintenance, grout cleaning for mosaic, slip-resistant tile care) to your document library. After completing a job, Sophiie automatically sends the relevant care instructions based on the tiles installed, ensuring customers know how to maintain their investment."
+    }
+  ],
+  "otherTrades": []
+}

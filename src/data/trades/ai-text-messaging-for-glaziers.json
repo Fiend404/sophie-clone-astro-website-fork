@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-glaziers",
+  "pageTitle": "AI Text Messaging for Glaziers | Sophiie",
+  "metaDescription": "Professional SMS automation for glaziers. Send appointment confirmations, on-the-way alerts, quote follow-ups and review requests. Unified inbox with AI-suggested replies.",
+  "heroTitle": "Never Miss a Message with AI Text Messaging for Glaziers",
+  "heroSubtitle": "Professional SMS automation that keeps your glazier business connected. Send appointment confirmations, on-the-way alerts, and follow-ups while you're on the tools.",
+  "featuresHeading": "Smart SMS Tools Built for Glazier Workflows",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations for Glass Jobs",
+      "desc": "Send professional SMS confirmations the moment a shower screen installation, window replacement, or mirror fitting is booked. Reduces no-shows by reminding customers 24 hours before their glazing appointment. All confirmations include job details, arrival window, and your business contact.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Glass Installation",
+      "desc": "Automatically notify customers when you're heading to their splashback installation, emergency glass repair, or shopfront maintenance. Includes estimated arrival time and technician details. Customers appreciate the transparency, especially for urgent broken window repairs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Unified Inbox Threaded to Customer Records",
+      "desc": "Every SMS conversation links directly to the customer's job timeline and history. See all messages about a frameless shower install in one place. No more scrolling through your phone to find that text about the custom mirror dimensions from three weeks ago.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote Follow-Up SMS Automation",
+      "desc": "Send automated follow-ups on unanswered quotes for balustrade glass, office partitions, or residential window replacements. Sophiie tracks which quotes need a nudge and sends professional reminders without you lifting a finger. Converts more quotes to booked jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI-Suggested Replies and Templates",
+      "desc": "Get smart reply suggestions based on the customer's message and your glazing business's tone. Pre-built templates for common scenarios: 'Running 10 mins late', 'Quote ready for your pool fence glass', 'Invoice attached for your shopfront repair'. Respond faster while maintaining professionalism.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Sophiie Captures the Enquiry",
+      "desc": "A customer texts asking about a cracked shower screen replacement. Sophiie logs the enquiry, captures their details (property type, glass dimensions, urgency), and threads it to their customer record. You see the full context instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automated Confirmation Sent",
+      "desc": "Once you book the shower screen job into Sophiie's calendar, an SMS confirmation goes out automatically. The customer receives the date, time window, job type, and your contact details. No manual typing required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "On-the-Way Alert Before Arrival",
+      "desc": "When you mark the job as 'travelling', Sophiie sends an 'on-the-way' SMS with your ETA. The customer knows you're coming, which is especially important for commercial glass repairs where site access needs coordinating. Reduces confusion and waiting time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Follow-Up and Review Request",
+      "desc": "After the shower screen install is marked complete, Sophiie sends a follow-up SMS thanking the customer and requesting a Google review. You can also trigger quote follow-ups for that balustrade job you quoted last week. All threaded back to the customer record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie send SMS reminders for different types of glazing jobs?",
+      "a": "Yes. Sophiie customises appointment confirmations based on job type—whether it's a shower screen installation, emergency window repair, commercial shopfront glass, mirror fitting, or balustrade work. Each SMS includes relevant job details and arrival windows specific to the work you're doing."
+    },
+    {
+      "q": "How does the unified inbox help with multiple glass jobs running at once?",
+      "a": "Every SMS thread links to the customer record and job timeline. If you're juggling a frameless shower install, an office partition quote, and a broken window repair, all messages are organised by customer and job. You'll never lose track of which conversation relates to which glass project."
+    },
+    {
+      "q": "Can I use SMS templates for common glazing scenarios?",
+      "a": "Absolutely. Create templates for recurring messages like 'Quote ready for your pool fence glass', 'Delayed due to custom glass delivery', or 'Invoice for your splashback installation'. Sophiie also suggests AI-generated replies based on the customer's message and your business's tone, saving you typing time between jobs."
+    },
+    {
+      "q": "Does Sophiie automatically follow up on unanswered quotes for glass work?",
+      "a": "Yes. Sophiie tracks which quotes haven't been responded to—whether it's a shower screen, mirror, balustrade, or shopfront glass quote—and sends professional follow-up SMS messages at intervals you set. This keeps your quote pipeline moving without manual chasing, helping convert more enquiries into booked glazing jobs."
+    }
+  ],
+  "otherTrades": []
+}

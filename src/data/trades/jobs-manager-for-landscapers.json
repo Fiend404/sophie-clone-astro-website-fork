@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-landscapers",
+  "pageTitle": "Jobs Manager for Landscapers",
+  "metaDescription": "Track every landscaping job from enquiry to invoice. Centralised work order management, photo timelines, and team handovers for lawn care businesses.",
+  "heroTitle": "Track Every Landscaping Job From Enquiry to Invoice",
+  "heroSubtitle": "Sophiie's Jobs Manager gives landscapers a centralised system to manage every job—from the first enquiry through to final payment. Stop losing track of maintenance schedules, installation timelines, and team assignments.",
+  "featuresHeading": "Everything You Need to Manage Landscaping Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Visual Job Timelines for Every Landscaping Project",
+      "desc": "Each job gets its own timeline showing the complete history—initial site visit notes, design concepts, material orders, installation progress, maintenance schedules, and client sign-off. Perfect for tracking multi-stage projects like garden installations, turf laying, irrigation systems, and ongoing lawn care contracts. Upload before-and-after photos directly to the job record so your team always knows what's been done.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Track Job Stages From Quote to Completion",
+      "desc": "Move jobs through clear stages: quoted → accepted → scheduled → in progress → complete → invoiced. Know exactly where every landscaping project sits—whether it's a one-off hedge trim, a full backyard renovation, or a seasonal lawn care contract. Flag jobs waiting on council approval, material delivery, or weather windows. Perfect for managing both reactive maintenance and planned installations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team Handovers That Actually Work",
+      "desc": "When your crew leader or apprentice takes over a job, they see everything in one place—site access notes, client preferences, equipment required, progress photos, and any issues flagged by the last visit. No more radio calls asking 'what's the story with this one?' Assign tasks to specific team members and track who's responsible for each stage of the job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Job Notes and Photos in One Place",
+      "desc": "Capture site conditions, soil quality, existing plant health, irrigation issues, or access restrictions directly on the job record. Upload photos of problem areas, completed work, or materials used. When a client asks 'what fertiliser did you use last spring?'—you've got the answer in seconds. All notes are timestamped and searchable across your entire job history.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Recurring Maintenance Job Tracking",
+      "desc": "Set up recurring jobs for regular lawn mowing, fertilising, pruning, and garden maintenance clients. Each visit logs automatically as a new job entry on the same customer record. Track seasonal work patterns, flag properties that need extra attention, and ensure your maintenance contracts never slip through the cracks. Perfect for building predictable monthly revenue.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Enquiry Becomes a Job Record",
+      "desc": "When a customer calls about a garden makeover, retaining wall, or lawn care contract, Sophiie creates a job record with all the details—property address, job type, urgency, and any site-specific notes like 'steep block' or 'dog in yard'. The job enters your pipeline at the 'quoted' stage.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Track Progress Through Every Stage",
+      "desc": "Move the job from 'quoted' to 'accepted' once the client says yes. Schedule it on your calendar, assign it to a crew, and update the status to 'in progress' when work starts. Upload photos of the site before, during, and after. Add notes about materials used, hours worked, or any variations to the original scope.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Hand Over Jobs Cleanly Between Team Members",
+      "desc": "When your lead landscaper finishes the hardscaping and hands over to the planting crew, they update the job timeline with what's done and what's next. The new team member opens the job on their phone and sees exactly where things are up to—no phone tag, no guesswork. Task assignments keep everyone accountable.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete and Archive With Full History",
+      "desc": "Mark the job 'complete' when it's finished. The full job history—timeline, photos, notes, materials, time spent—stays on the customer record. When they call back six months later asking about that sprinkler system you installed, you've got the complete work order history at your fingertips.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track both one-off landscaping projects and recurring lawn care contracts?",
+      "a": "Yes. One-off jobs like retaining walls, turf installation, or garden makeovers move through the standard job stages (quoted → in progress → complete). Recurring maintenance contracts (mowing, fertilising, seasonal pruning) are set up as repeating jobs—each visit logs as a new entry on the same customer record, so you build a complete service history over time."
+    },
+    {
+      "q": "How do I keep track of multi-stage landscaping projects?",
+      "a": "Each job has a visual timeline where you log every stage—site assessment, design sign-off, earthworks, hardscaping, planting, irrigation install, final clean-up. Add photos and notes at each stage. Assign tasks to different crew members (e.g. excavator operator, planting crew, irrigation tech) and track who's responsible for what. The timeline shows the complete project history in one place."
+    },
+    {
+      "q": "Can my team update job progress from their phones on site?",
+      "a": "Absolutely. Your crew can open the job on their mobile, upload photos of completed work or site issues, add notes about materials used or time spent, and update the job status. Everything syncs back to the central job record in real-time. Perfect for keeping the office in the loop when you're out on the tools all day."
+    },
+    {
+      "q": "Does the Jobs Manager replace my current landscaping work order template?",
+      "a": "Yes. Instead of printed work order forms or spreadsheets, every job becomes a digital record with all the details—client info, site address, job type, progress notes, photos, materials, and status. You can still export or print job summaries if needed, but the live system means everyone sees the same up-to-date information without chasing paperwork."
+    }
+  ],
+  "otherTrades": []
+}

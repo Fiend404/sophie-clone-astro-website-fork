@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-bricklayers",
+  "pageTitle": "Smart Scheduling for Bricklayers",
+  "metaDescription": "AI-powered scheduling software for bricklayers. Manage jobs, coordinate teams, optimise travel time, and reduce no-shows with automated SMS reminders.",
+  "heroTitle": "Stop Juggling Jobs on Scraps of Paper",
+  "heroSubtitle": "AI-powered scheduling that organises your bricklaying jobs, coordinates your team, and keeps customers in the loop—so you can focus on laying bricks, not chasing schedules.",
+  "featuresHeading": "Everything You Need to Schedule Smarter",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Team Calendar Coordination",
+      "desc": "Manage blocklayers, labourers, and apprentices across multiple job sites. Each team member sees their daily schedule on their phone, knows which site they're heading to, and what materials they need. Assign specific tasks—footings, first course, cavity walls, face brickwork—and track who's where in real time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Weather-Proof Rescheduling",
+      "desc": "Bricklaying stops when it rains. Drag-and-drop jobs to new dates in seconds, and Sophiie automatically sends SMS updates to customers and team members. No more scrambling on wet mornings trying to contact everyone by phone. The system suggests the next available slot based on team availability and site readiness.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Job Sequencing by Location",
+      "desc": "Schedule jobs based on postcode and site proximity to minimise drive time between sites. The system highlights when you have multiple jobs in the same suburb or along the same route, so you can knock out two or three sites in a day without criss-crossing town. Saves fuel, saves time, fits more jobs into each week.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Automated Customer Reminders",
+      "desc": "Sophiie sends SMS reminders 24 hours before each job, confirming the date, time, and what the customer needs to have ready (access to site, cleared work area, materials on hand). No-shows drop by ~32%, and customers appreciate the professionalism. Includes 'on-the-way' alerts when you're heading to site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Availability-Based Booking",
+      "desc": "See your free slots at a glance when quoting new jobs. Block out time for large projects (brick veneer house, garden wall, boundary fence), and Sophiie prevents double-bookings. Set buffer time for mortar prep, site clean-up, and travel. Your calendar becomes the single source of truth for what you can and can't take on.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add Jobs to Your Calendar",
+      "desc": "When you quote a retaining wall, garden bed, or house facade, add it straight to Sophiie's calendar. Include job type (brickwork, blockwork, stonework), estimated duration, site address, and which team members you need. The system checks availability and flags any clashes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Assign Team and Sequence Jobs",
+      "desc": "Drag jobs into the best sequence based on location, team availability, and site readiness. Assign your blocklayer to the extension footings, your apprentice to the boundary wall, and yourself to the feature brickwork. Sophiie suggests the most efficient route through the week's jobs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Everyone Informed",
+      "desc": "Sophiie sends SMS reminders to customers the day before you arrive, and alerts your team about tomorrow's schedule. If rain forces a reschedule, drag the job to a new date and Sophiie notifies everyone instantly. No more playing phone tag on wet mornings.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Progress and Adjust on the Fly",
+      "desc": "As jobs progress, update the calendar with actual start and finish times. If a wall takes longer than expected or materials are delayed, reschedule the next job with a tap. Your whole team sees the updated schedule in real time, and customers get automatic notifications if times shift.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I reschedule jobs quickly when weather stops play?",
+      "a": "Yes. Drag the job to a new date and Sophiie sends SMS updates to the customer and your team automatically. You can reschedule multiple jobs in under a minute, and the system suggests the next available slots based on team availability and site readiness."
+    },
+    {
+      "q": "How does job sequencing save me time?",
+      "a": "Sophiie maps your jobs by postcode and highlights when you have multiple sites in the same area. Schedule them back-to-back to minimise drive time. Over a week, this can save hours of windscreen time and let you fit an extra job or two into your schedule."
+    },
+    {
+      "q": "Can my team see the schedule on their phones?",
+      "a": "Absolutely. Each team member gets a login and sees their assigned jobs, site addresses, job notes, and start times. They can mark jobs as started or complete, upload photos, and add notes—all visible to you in real time. No more morning phone calls asking 'where am I going today?'"
+    },
+    {
+      "q": "What if a job runs over and pushes out the rest of the week?",
+      "a": "Drag the affected jobs to new slots, and Sophiie automatically notifies customers of the updated times. You can also set buffer time between jobs to absorb minor delays without cascading through your whole schedule. The system learns typical job durations and suggests realistic timeframes."
+    }
+  ],
+  "otherTrades": []
+}

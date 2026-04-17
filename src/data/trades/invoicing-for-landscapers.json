@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-landscapers",
+  "pageTitle": "Invoicing for Landscapers",
+  "metaDescription": "Automated invoicing software for landscaping businesses. Send professional invoices, track payments, automate reminders, and integrate with Xero. Get paid faster.",
+  "heroTitle": "Get Paid Faster for Every Landscaping Job",
+  "heroSubtitle": "Sophiie creates professional invoices the moment a job wraps, sends automated payment reminders, and tracks your cash flow — so you spend less time chasing payments and more time on the tools.",
+  "featuresHeading": "Everything You Need to Get Paid Faster",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Invoice Creation from Completed Jobs",
+      "desc": "Sophiie generates professional invoices the moment you mark a landscaping job complete. Whether it's lawn maintenance, garden installations, irrigation work, or hardscaping projects, every line item, material cost, and labour hour flows directly from your job record into a polished invoice. No manual data entry, no missed charges, no formatting headaches.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Payment Reminders That Actually Work",
+      "desc": "Stop chasing late payments manually. Sophiie sends friendly, automated reminders before invoices are due, on the due date, and at intervals after. Landscaping businesses using automated reminders report 40% faster payment times. Reminders are personalised with customer name, job details, and payment links — no generic template spam.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Real-Time Cash Flow Tracking by Job and Customer",
+      "desc": "See exactly where your money is at any moment. Track outstanding invoices by customer, job type (maintenance contracts vs one-off installs), or time period. Filter by overdue, paid, or pending. Know which customers are reliable payers and which need closer follow-up. Perfect for managing seasonal cash flow in landscaping.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Seamless Xero, MYOB, and QuickBooks Integration",
+      "desc": "Sophiie syncs invoices directly with your accounting software. No double-entry, no reconciliation headaches at tax time. Your landscaping revenue, GST, and job costs flow straight into Xero or MYOB, ready for your accountant. BAS prep becomes a breeze when every invoice is already logged and categorised.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates for Different Services",
+      "desc": "Set up separate invoice templates for ongoing maintenance contracts, one-off garden makeovers, turf installation, tree work, or irrigation jobs. Each template can include specific line items, payment terms, and branding. Sophiie auto-selects the right template based on job type, so every invoice looks professional and accurate without manual tweaking.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Completion Triggers Invoice",
+      "desc": "When you mark a landscaping job as complete in Sophiie, the system instantly pulls all job details — materials used, labour hours, equipment hire, travel costs — and generates a draft invoice. You review it on your phone or laptop, adjust if needed, and hit send. The customer receives a professional PDF invoice with payment link within minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automated Reminders Keep Payments on Track",
+      "desc": "Sophiie sends the first friendly reminder three days before the due date, a second on the due date, and a third seven days after if unpaid. Each reminder includes a direct payment link. You can customise reminder timing and tone per customer. High-value commercial clients might get more formal reminders; regular residential customers get a lighter touch.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track Payments and Follow Up Overdue Invoices",
+      "desc": "Your Sophiie dashboard shows all outstanding invoices in real time. Filter by overdue, due this week, or paid. Click into any invoice to see payment history, reminder logs, and customer contact details. For stubborn overdue accounts, Sophiie flags them for manual follow-up and can escalate reminder frequency or tone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Sync with Xero and Export Reports",
+      "desc": "All invoices sync to your Xero or MYOB account automatically. At month-end, export cash flow reports, aged receivables, or revenue by job type. Use these reports to spot trends — like which customers always pay late, or which service lines are most profitable. Your accountant gets clean data at BAS time with zero manual reconciliation.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice for ongoing maintenance contracts separately from one-off jobs?",
+      "a": "Absolutely. Sophiie lets you set up recurring invoices for weekly or monthly maintenance contracts, while one-off landscaping projects (installs, makeovers, tree work) get invoiced individually. Each invoice type can have different payment terms, line items, and templates. You can track contract revenue vs project revenue separately in your cash flow reports."
+    },
+    {
+      "q": "What happens if a customer disputes an invoice for materials or hours worked?",
+      "a": "Sophiie links every invoice back to the original job record, which includes photos, time logs, material receipts, and notes. If a customer queries a charge, you can pull up the full job timeline to show exactly what was done and when. You can adjust the invoice, add notes, and resend it — all tracked in the customer's record. This transparency reduces disputes and speeds up resolution."
+    },
+    {
+      "q": "Does Sophiie handle GST and integrate with my accountant's software?",
+      "a": "Yes. Sophiie automatically calculates GST on all invoices and syncs them to Xero, MYOB, or QuickBooks. Your accountant gets clean, categorised data for BAS reporting. You can also export invoices as CSV or PDF for manual handover. Sophiie tracks GST collected by job, customer, or time period, making tax time far less painful."
+    },
+    {
+      "q": "How do payment reminders work for commercial landscaping clients vs residential?",
+      "a": "You can customise reminder schedules and tone per customer or customer type. Commercial clients might get formal reminders with longer payment terms (30 days), while residential customers get friendlier language and tighter follow-up (7 days). Sophiie tracks which reminder templates work best and flags customers who consistently need extra nudges."
+    }
+  ],
+  "otherTrades": []
+}

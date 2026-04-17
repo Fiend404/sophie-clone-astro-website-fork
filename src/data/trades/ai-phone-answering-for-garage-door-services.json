@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-garage-door-services",
+  "pageTitle": "AI Phone Answering for Garage Door Services | Sophiie.ai",
+  "metaDescription": "Never miss garage door emergencies with Sophiie's virtual receptionist. AI phone answering that captures leads, books jobs 24/7, and handles after-hours calls.",
+  "heroTitle": "Never Miss a Garage Door Emergency Again",
+  "heroSubtitle": "Sophiie's AI phone answering acts as your garage door virtual receptionist, capturing every spring replacement, opener repair, and urgent callout — even when you're mid-install or after hours.",
+  "featuresHeading": "AI Phone Answering Built for Garage Door Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Emergency Call Coverage",
+      "desc": "When someone's garage door won't close at 10pm or a spring snaps on Saturday morning, Sophiie answers immediately. Your AI receptionist captures the urgency level, location, door type (roller, sectional, tilt), and whether it's residential or commercial — then sends you a text summary so you can prioritise the broken spring over the routine service.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Intelligent Lead Qualification for Garage Door Jobs",
+      "desc": "Not every call is a paying job. Sophiie asks targeted questions — door brand (B&D, Merlin, Gliderol), issue type (won't open, off track, noisy, remote not working), and whether they need same-day service. It screens out tyre-kickers asking for free quotes on jobs they'll DIY, and flags genuine emergencies like broken torsion springs or doors stuck open overnight.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Handles Overflow During Peak Periods",
+      "desc": "Storm season, heatwaves causing metal expansion, or end-of-financial-year rushes — when call volumes spike, Sophiie answers every enquiry while you're up a ladder replacing a panel or tensioning springs. No more missed opportunities because you were on another job or had your phone on silent in the workshop.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Books Appointments Directly Into Your Calendar",
+      "desc": "When a customer needs a roller door motor replacement or a safety sensor fix, Sophiie checks your availability and books the job — no back-and-forth. It knows how long different garage door jobs take (spring replacement vs full door install) and leaves buffer time for travel between suburbs. Customers get instant confirmation, you get a pre-filled job card.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Spam and Competitor Call Filtering",
+      "desc": "Sophiie identifies and blocks marketing calls, offshore scammers pretending to be door suppliers, and competitors fishing for your pricing. It politely handles genuine wrong numbers (people looking for garage door retailers instead of repair) and redirects supplier delivery calls to your workshop line — so your phone only rings for real jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls About Garage Door Problem",
+      "desc": "A homeowner's sectional door won't close or a business's roller shutter is stuck open. They call your number at 7am, lunchtime, or 9pm. Sophiie answers instantly with your business name and a natural greeting, ready to help.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Captures Job Details and Urgency",
+      "desc": "Sophiie asks: What type of door? What's the issue? Is it an emergency or can it wait? Residential or commercial? It records the door brand, symptoms (grinding noise, won't stay up, remote issues), and whether they need same-day attendance — all in a structured format.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Appointment Booked, Customer Confirmed",
+      "desc": "For routine jobs, Sophiie offers available time slots based on your calendar. For emergencies, it confirms you'll call back within 30 minutes. The customer gets an SMS confirmation with the appointment time, your business details, and what to expect.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get a Job Summary and Lead Record",
+      "desc": "A text or app notification lands: \"New job: Broken torsion spring, double garage, Northside — customer needs same-day. Ph: 0412 XXX. Booked 2pm.\" The full call transcript, customer details, and job type are logged in your system. You show up prepared with the right springs and tools.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle emergency garage door calls after hours?",
+      "a": "Yes. Sophiie answers every call 24/7, including late-night emergencies when someone's door won't close and their home security is compromised. It captures the urgency, location, and issue type, then sends you an instant notification so you can decide whether to attend immediately or schedule for first thing in the morning. For broken springs, doors off tracks, or security issues, most garage door businesses set Sophiie to flag these as urgent and SMS the owner straight away."
+    },
+    {
+      "q": "Does the AI understand different garage door brands and issues?",
+      "a": "Absolutely. You train Sophiie on the common brands you service (B&D, Merlin, Gliderol, Centurion, Panel Lift) and typical issues — broken springs, motor failures, off-track rollers, remote problems, bent panels, noisy operation. It asks the right follow-up questions based on the symptom. For example, if someone says \"the door won't open,\" Sophiie will ask if the motor is running, if they've checked the remote battery, and whether it's completely stuck or opening partway."
+    },
+    {
+      "q": "What happens if a customer has a complex or unusual garage door problem?",
+      "a": "Sophiie captures all the details the customer can provide — door type, age, symptoms, photos if they text them through — and logs it as a callback required. You'll receive the enquiry details and can ring them back to discuss further. The AI doesn't guess or make promises it can't keep. For rare issues like custom-built heritage doors or commercial high-cycle shutters, it's honest: \"I'll have our technician call you back within the hour to discuss the best approach.\""
+    },
+    {
+      "q": "Can Sophiie book jobs around travel time between garage door service areas?",
+      "a": "Yes. You set your service areas (e.g. Northern Beaches, Inner West, Blacktown) and typical travel times. Sophiie factors this in when offering appointment slots. If you're booked in Penrith at 10am and someone in Parramatta calls for a 10:30am job, Sophiie won't offer that slot — it'll suggest 11:30am or later, giving you realistic travel time. This prevents the nightmare of double-bookings across opposite sides of Sydney."
+    }
+  ],
+  "otherTrades": []
+}

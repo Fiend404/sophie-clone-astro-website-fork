@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-restoration-services",
+  "pageTitle": "Smart Scheduling for Restoration Services",
+  "metaDescription": "AI-powered scheduling software for restoration businesses. Optimise jobs, reduce no-shows, and manage emergency response teams with intelligent calendar management.",
+  "heroTitle": "Smart Scheduling Built for Restoration Emergencies",
+  "heroSubtitle": "Coordinate urgent water damage, fire restoration, and mould remediation jobs with AI-powered scheduling that handles 24/7 emergencies, multi-crew dispatch, and customer updates automatically.",
+  "featuresHeading": "Scheduling features built for restoration chaos",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Emergency Priority Scheduling",
+      "desc": "Urgent water damage and fire restoration jobs automatically jump the queue. AI routes emergency callouts to the nearest available crew with the right equipment, updates existing appointments when emergencies disrupt the schedule, and notifies affected customers with rescheduling options within minutes.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Multi-Stage Project Scheduling",
+      "desc": "Restoration jobs span days or weeks across extraction, drying, remediation, and rebuild phases. Sophiie auto-schedules follow-up visits based on moisture readings and insurance requirements, assigns specialised crews for each phase, and tracks equipment deployment across all active sites so dehumidifiers and air movers are where they need to be.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Geographic Route Optimisation",
+      "desc": "Restoration crews often service multiple sites in one day—water extraction in the morning, mould assessment at lunch, equipment pickup in the afternoon. The scheduler minimises drive time by clustering jobs geographically, flags when a crew member is nearby a waiting job, and adjusts routes in real-time when emergency callouts change the plan.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Automated Customer Updates",
+      "desc": "Restoration customers are stressed and need constant reassurance. Sophiie sends automatic SMS confirmations when jobs are scheduled, 'on-the-way' alerts 30 minutes before arrival, and proactive updates if emergency callouts cause delays. No-shows drop ~32% when customers receive timely reminders about moisture check appointments and rebuild phase visits.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Crew Availability & Skill Matching",
+      "desc": "Not every technician handles asbestos removal or biohazard cleanup. The scheduler tracks crew certifications, assigns jobs based on required skills, and prevents double-booking when a water damage job runs long into the next appointment. Drag-and-drop rescheduling when an emergency pulls a crew off a planned job, with automatic customer notifications.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Calendar Syncs With Emergency Calls",
+      "desc": "When a water damage emergency comes in at 11pm, Sophiie's scheduling AI instantly checks crew availability, identifies the closest technician with extraction equipment, and books the callout. No manual calendar hunting at midnight—the job's scheduled before you hang up.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Multi-Day Projects Auto-Schedule Follow-Ups",
+      "desc": "After initial water extraction, Sophiie schedules moisture checks for day 2, dehumidification adjustments for day 4, and final clearance testing for day 7. Each phase assigns the right crew and equipment, tracking the entire restoration timeline so nothing falls through during multi-week projects.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Get Real-Time ETAs",
+      "desc": "When your crew finishes a mould assessment early or an emergency delays them, Sophiie automatically texts the next customer with an updated arrival time. Proactive communication reduces callback volume by 40% and keeps anxious property owners informed during stressful restoration situations.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Schedule Adjusts to Emergencies",
+      "desc": "Fire restoration emergency at 2pm disrupts your afternoon rebuild appointments. Drag the emergency job into the calendar, and Sophiie instantly reschedules affected customers, suggests alternative time slots based on crew availability, and sends notifications. Your schedule adapts to restoration chaos without hours of phone tag.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does the scheduler handle urgent water damage or fire restoration callouts?",
+      "a": "Emergency jobs get priority routing. When an urgent callout comes in, Sophiie checks real-time crew availability, identifies technicians with the right equipment (extraction pumps, air movers, PPE), and schedules the nearest available responder. Existing appointments automatically shift if needed, and affected customers receive immediate rescheduling options via SMS—all within minutes of the emergency call."
+    },
+    {
+      "q": "Can the system track multi-stage restoration projects across weeks?",
+      "a": "Yes. Restoration jobs typically run through extraction, drying, remediation, and rebuild phases over days or weeks. Sophiie schedules each phase based on moisture readings and insurance timelines, assigns specialised crews per stage (water techs vs. rebuild carpenters), and tracks equipment deployment so dehumidifiers and air scrubbers are scheduled for pickup when drying completes. The entire project timeline lives in one view."
+    },
+    {
+      "q": "Does it optimise routes when crews service multiple sites per day?",
+      "a": "Absolutely. Restoration crews often hit 3–5 sites daily—equipment checks, moisture readings, new emergencies. The scheduler clusters jobs geographically to minimise drive time, flags when a technician is nearby a waiting appointment, and re-routes in real-time when an emergency disrupts the plan. Saves 4–6 hours per week in windscreen time across multi-site days."
+    },
+    {
+      "q": "What happens when a job runs long and delays the next appointment?",
+      "a": "If a mould remediation runs 90 minutes over, Sophiie detects the delay via the mobile app and automatically texts the next customer with a revised ETA. You can approve the message or manually adjust. The system suggests rescheduling options if the delay's too long, preventing no-shows and frustrated customers waiting for crews that are stuck on a complex asbestos removal."
+    }
+  ],
+  "otherTrades": []
+}

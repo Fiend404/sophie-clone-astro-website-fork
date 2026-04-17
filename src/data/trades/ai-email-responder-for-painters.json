@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-painters",
+  "pageTitle": "AI Email Responder for Painters",
+  "metaDescription": "AI-powered email management for painting businesses. Automatically reply to customer enquiries, confirm bookings, and handle common questions 24/7 while you're on the job.",
+  "heroTitle": "Never Miss Another Email Enquiry While You're Up The Ladder",
+  "heroSubtitle": "Sophiie's AI Email Responder handles customer emails 24/7, automatically replying to quote requests, job enquiries, and colour consultations while you focus on delivering quality paintwork.",
+  "featuresHeading": "AI-Powered Email Management Built for Painters",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Replies to Painting Enquiries",
+      "desc": "Sophiie automatically responds to customer emails about interior painting, exterior jobs, colour consultations, and specialty finishes. The AI understands painting-specific questions about surface prep, paint types, and timeframes, providing accurate information from your knowledge base. Customers receive professional responses within minutes, not days, keeping you competitive against painters who reply faster.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Document Library for Colour Charts and Specs",
+      "desc": "Upload your commonly sent attachments like paint brand colour charts, warranty information, surface preparation guides, and finish samples. When customers email asking about colour options or paint specifications, Sophiie automatically attaches the relevant documents to its reply. No more digging through your phone for that Dulux colour chart PDF while you're up a ladder.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations and Job Updates",
+      "desc": "When customers email to confirm their painting appointment or ask about job progress, Sophiie sends professional confirmations with all the details they need. It can update clients on prep work schedules, weather delays affecting exterior painting, or completion timelines, using information from your job records. Customers stay informed without constant back-and-forth emails.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "FAQ Responses for Common Painting Questions",
+      "desc": "Your customers ask the same questions repeatedly: 'How long does exterior painting take?', 'Do you supply the paint?', 'Can you match this colour from a photo?', 'What's your rate for a three-bedroom house?'. Sophiie learns your standard answers and automatically replies to these FAQs, saving you hours of repetitive typing. Complex or unusual questions get flagged for your personal attention.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Your Tone, Your Brand Voice",
+      "desc": "Sophiie adapts to your communication style, whether you're casual and friendly or formal and detailed. Train the AI with examples of your previous emails, and it will mirror your approach to customer service. Every automated reply sounds like it came from you, maintaining the personal touch that sets your painting business apart from bigger, impersonal competitors.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Email",
+      "desc": "Link your business email account to Sophiie in under 5 minutes. The AI monitors your inbox for new messages and learns from your existing email patterns and customer interactions.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Build Your Painting Knowledge Base",
+      "desc": "Upload information about your services, rates, paint brands, typical project timelines, and frequently asked questions. Add documents like colour charts, warranty info, and surface prep guides to your attachment library.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Handles Incoming Emails",
+      "desc": "When customers email about painting quotes, colour consultations, or job availability, Sophiie instantly replies with relevant information from your knowledge base. It confirms bookings, answers common questions, and attaches helpful documents automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Handle Only What Matters",
+      "desc": "Complex enquiries, specific colour matching requests, or detailed project discussions get flagged for your personal attention. You receive a summary of all AI-handled emails, so you're always across customer conversations without drowning in routine replies.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle specific painting questions like colour matching or surface prep?",
+      "a": "Yes. You train Sophiie with your knowledge about different paint finishes, surface preparation methods, and common painting scenarios. When customers ask about matching a specific colour from a photo or what prep work is needed for weatherboard, Sophiie provides answers based on your expertise. Complex technical questions that need your professional judgement get routed to you for personal response."
+    },
+    {
+      "q": "What happens when customers email about urgent repaints or last-minute jobs?",
+      "a": "Sophiie recognises urgency indicators in emails and can prioritise these enquiries. It will acknowledge the urgent request immediately, provide your standard response for rush jobs (including any premium rates), and flag the email for your immediate attention. Customers appreciate the instant acknowledgement, and you can follow up personally as soon as you're off the tools."
+    },
+    {
+      "q": "Can I still reply to emails myself when I want to?",
+      "a": "Absolutely. Sophiie works alongside you, not instead of you. You can jump into any email conversation at any time, and Sophiie will step back. Many painters use Sophiie to handle routine enquiries and initial responses, then personally take over for detailed quotes or relationship-building with high-value clients. You stay in complete control."
+    },
+    {
+      "q": "How does Sophiie know what paint brands and products I use?",
+      "a": "During setup, you provide information about your preferred paint suppliers, brands you work with (Dulux, Taubmans, British Paints, etc.), and typical product recommendations for different job types. When customers ask about paint specifications or brand options, Sophiie references this information in its replies. You can update your product preferences anytime as your supplier relationships change."
+    }
+  ],
+  "otherTrades": []
+}

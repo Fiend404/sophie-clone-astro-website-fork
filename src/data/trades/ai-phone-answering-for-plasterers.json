@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-plasterers",
+  "pageTitle": "AI Phone Answering for Plasterers",
+  "metaDescription": "AI phone answering for plasterers. Never miss another job enquiry. Sophiie answers calls 24/7, captures job details, and books appointments while you're on the tools.",
+  "heroTitle": "Never Miss Another Plastering Job While You're on the Trowel",
+  "heroSubtitle": "AI phone answering that captures every enquiry, books jobs, and handles calls 24/7 — so you can focus on delivering perfect finishes, not chasing your phone.",
+  "featuresHeading": "AI Phone Answering Built for Plastering Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Call Answering for Plastering Enquiries",
+      "desc": "Sophiie picks up every call, day or night, weekend or public holiday. Greets callers professionally, confirms it's a plastering enquiry, and captures exactly what they need — whether it's a ceiling repair, new construction plastering, or heritage cornice restoration. You'll never lose another job to a competitor who answered first.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Captures Job Details While You're on the Tools",
+      "desc": "The AI asks callers the right questions: internal or external plastering? New build or renovation? Size of the area? Timeframe? Urgency level? All details are captured in real-time and sent straight to you as a structured summary — no more trying to decipher rushed voicemails covered in background noise.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Books Appointments Directly Into Your Calendar",
+      "desc": "Sophiie checks your availability and books site inspections or quote appointments on the spot. Sends SMS confirmations to customers immediately. No back-and-forth, no double-bookings, no gaps in your schedule because you forgot to follow up.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Screens Spam and Non-Urgent Calls",
+      "desc": "The AI identifies marketing calls, wrong numbers, and tyre kickers automatically. Real job enquiries get prioritised and escalated. You only get interrupted for genuine opportunities or true emergencies — like a ceiling that's just come down.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Handles Overflow During Peak Periods",
+      "desc": "When you're juggling multiple jobs and the phone won't stop ringing, Sophiie takes the overflow. Every caller gets a professional response, every enquiry is captured, and nothing slips through. Perfect for storm damage surges or end-of-financial-year renovation rushes.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Call Comes In",
+      "desc": "A homeowner calls about cracked ceilings, or a builder needs a quote for a new unit block. Sophiie answers immediately with your business name and a professional greeting.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Captures Job Details",
+      "desc": "Sophiie asks targeted questions: What type of plastering work? Interior walls or ceilings? Plasterboard or traditional wet plaster? New or repair work? Timeframe and urgency? Caller's contact details and preferred callback times.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Books Appointment or Sends Summary",
+      "desc": "If it's a quote request, Sophiie books a site visit into your calendar. If it's an enquiry needing your input, you get an instant SMS and email summary with all the details. The customer gets a confirmation message immediately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Follow Up When It Suits",
+      "desc": "Finish your current job without interruption, then review the captured details and confirm the appointment. All caller information is stored in your system — no scraps of paper, no missed callbacks, no lost opportunities.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI understand plastering terminology?",
+      "a": "Yes. Sophiie is trained on trade-specific language and understands the difference between skimming, rendering, cornice work, wet plastering, plasterboard installation, patching, and ceiling repairs. You can customise the AI's knowledge base with your specific services and terminology."
+    },
+    {
+      "q": "What happens if a caller has an urgent ceiling collapse or water damage?",
+      "a": "Sophiie recognises urgency keywords and escalates genuine emergencies immediately. You'll receive an urgent notification (SMS + call if needed), and the AI will communicate realistic response times to the caller based on your availability settings."
+    },
+    {
+      "q": "Can it handle calls from builders and commercial clients?",
+      "a": "Absolutely. Sophiie captures details for both residential and commercial enquiries. For commercial work, it collects project scope, tender deadlines, site access details, and contacts for the project manager or builder — everything you need to quote properly."
+    },
+    {
+      "q": "Does it work during dust-heavy renovations when I can't touch my phone?",
+      "a": "That's exactly what it's built for. You can stay on the tools all day — whether you're sanding, mixing compound, or working overhead — and Sophiie handles every incoming call. You review captured enquiries at the end of the day or during smoko, all cleaned up and organised."
+    }
+  ],
+  "otherTrades": []
+}

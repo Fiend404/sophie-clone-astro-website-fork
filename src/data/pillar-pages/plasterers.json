@@ -1,0 +1,92 @@
+{
+  "slug": "plasterers",
+  "pageTitle": "AI for Plasterers | Sophiie AI Office Manager",
+  "metaDescription": "AI-powered office manager for plasterers. Answer calls 24/7, manage jobs, book quotes, and automate admin so you can focus on the tools. Built for Australian plastering businesses.",
+  "heroTitle": "Stop Missing Calls While You're on the Trowel",
+  "heroSubtitle": "Sophiie is the AI office manager that runs your plastering business while you're on site — answering calls, booking jobs, and keeping customers happy 24/7.",
+  "features": [
+    {
+      "title": "Never Miss a Plastering Job Again",
+      "desc": "Sophiie answers every call while you're skimming, rendering, or running between sites. She captures job details, asks about square metres and project type, and sends you a text summary instantly. After-hours enquiries get handled professionally, not sent to voicemail where they call your competitor instead.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Scheduling for Plastering Crews",
+      "desc": "Coordinate your team across patch-and-paint jobs, full interior renders, and external cladding projects without the calendar chaos. Sophiie books quotes and site inspections into available slots, sends SMS reminders to reduce no-shows, and handles last-minute reschedules when weather or material delays hit.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Every Job From Quote to Clean-Up",
+      "desc": "Each plastering project gets a digital timeline — quote sent, materials ordered, prep work done, render applied, photos uploaded, final invoice. Your team can see job notes and progress without a dozen phone calls, and you always know which jobs are ready for final coat and which are waiting on builders.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified Messaging for All Your Customers",
+      "desc": "All your texts, emails, and call notes in one place, threaded by customer and job. Send quote follow-ups, confirm start dates, and answer questions about drying times or colour matching without juggling multiple apps. Sophiie drafts replies using your business knowledge so responses stay consistent.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Website Chatbot That Books Plastering Quotes",
+      "desc": "Visitors to your site can describe their job, upload photos of damaged walls, and book a site inspection time — all through Sophiie's chat widget. She asks the right questions about cornice work, ceiling repairs, or external rendering to qualify the lead before it hits your phone.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    },
+    {
+      "title": "Train Sophiie on Your Plastering Business",
+      "desc": "Upload your standard rates for internal walls versus external render, typical turnaround times for patch jobs, and preferred suppliers for different plaster types. Sophiie learns your pricing structure, service area across suburbs, and how you talk to customers — then applies it to every interaction automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Business Details",
+      "desc": "Tell Sophiie about your plastering services — interior, exterior, cornice, rendering — your service area, typical job sizes, and team availability. Link your existing calendar and phone number so everything flows into one system from day one.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Upload Your Pricing and Processes",
+      "desc": "Add your quote templates for different job types, material preferences, and common customer questions about drying times or finish options. Sophiie learns how you structure estimates and what details you need before quoting a render or repair job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Starts Answering Your Calls",
+      "desc": "Forward your business line to Sophiie or use her as overflow when you're on the tools. She greets callers professionally, captures job details like wall area and substrate type, books site inspections, and texts you a summary instantly. You stay focused on your current job while she handles the phones.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Jobs and Keep Growing",
+      "desc": "Track each plastering project from quote to completion, send invoices when the job's done, and follow up on outstanding payments. Sophiie learns from every interaction, getting smarter about your business and freeing you to take on more work without hiring admin staff.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with the software I already use?",
+      "a": "Yes. Sophiie syncs with popular Australian business tools like Xero, MYOB, QuickBooks, Google Calendar, and ServiceM8. If you're using trade-specific software, we can usually connect via API or Zapier. Your existing calendar, contacts, and accounting data flow into Sophiie without manual re-entry."
+    },
+    {
+      "q": "How much does Sophiie cost for a plastering business?",
+      "a": "Sophiie costs around $300 AUD per month — less than hiring a part-time receptionist or call answering service. There's no lock-in contract, and you can cancel anytime. Most plasterers find they pay for Sophiie within the first few jobs they book that would've otherwise gone to voicemail."
+    },
+    {
+      "q": "How long does it take to set up Sophiie for my plastering business?",
+      "a": "Most plasterers are up and running within 30 minutes. You connect your phone number, add your service details and pricing info, then forward calls to Sophiie. She starts answering immediately. Fine-tuning her responses and uploading job templates can happen over the first week as you see what customers ask about most."
+    },
+    {
+      "q": "Can Sophiie handle after-hours calls for urgent plastering jobs?",
+      "a": "Absolutely. Sophiie answers calls 24/7, including evenings and weekends when emergency repairs come through from burst pipes or storm damage. She captures the customer's details, assesses urgency, and texts you a summary immediately if it's critical. For non-urgent enquiries, she books them into your calendar for follow-up the next business day."
+    },
+    {
+      "q": "How does Sophiie book site inspections and quotes into my calendar?",
+      "a": "Sophiie checks your calendar availability in real-time and offers customers open time slots. She asks about their location, job type, and preferred dates, then books the site inspection directly. Customers get an automated SMS confirmation with the appointment details, and you get a text summary of what the job involves before you arrive."
+    },
+    {
+      "q": "Can Sophiie handle technical questions about plastering products and techniques?",
+      "a": "Sophiie handles common customer questions based on the knowledge you give her — drying times, colour matching, internal versus external render, cornice styles, and substrate prep. For highly technical or unusual queries, she'll capture the question and flag it for you to answer personally, ensuring customers always get accurate information."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "bricklayers",
+  "pageTitle": "AI for Bricklayers | Sophiie AI Office Manager",
+  "metaDescription": "AI-powered office manager for bricklaying businesses. Answer calls 24/7, manage jobs, schedule crews, and automate quotes. Built for Australian bricklayers.",
+  "heroTitle": "Your AI Office Manager for Bricklaying",
+  "heroSubtitle": "Sophiie answers calls, books jobs, manages your crew schedule, and handles admin—so you can focus on laying bricks, not chasing paperwork.",
+  "features": [
+    {
+      "title": "Never Miss Another Job Enquiry",
+      "desc": "Sophiie answers every call 24/7, even when you're on-site pointing up a wall or measuring a new slab. She captures job details—retaining wall, house extension, brick veneer—and books appointments straight into your calendar. No more lost leads because you were covered in mortar dust.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Scheduling for Crews and Jobs",
+      "desc": "Coordinate bricklayers, labourers, and scaffold teams across multiple sites. Sophiie optimises your schedule based on job size, material delivery times, and weather forecasts. Automated SMS reminders reduce no-shows by 32%, so your crew isn't left waiting at an empty site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Every Job from Quote to Completion",
+      "desc": "Manage each bricklaying project through one timeline—from initial site measure to final pointing. Upload photos of foundations, track brick deliveries, log crew notes, and update clients on progress. Perfect for handing over jobs between crew leaders or managing multiple developments at once.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified Messaging Inbox",
+      "desc": "All your customer SMS, emails, and enquiries in one place. Sophiie sends automated 'on our way' texts when your crew leaves the yard, confirms brick deliveries, and follows up on quotes. Every message threads back to the job record, so you always have context.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI Chatbot on Your Website",
+      "desc": "Capture leads while you're laying courses. Your website widget answers questions about brick types, pricing estimates, and availability. It books site inspections straight into your calendar and collects project details—all before you've even finished the first lift.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    },
+    {
+      "title": "Train Sophiie to Sound Like You",
+      "desc": "Customise Sophiie's responses with your preferred brick suppliers (Boral, PGH, Austral), typical job types, and pricing brackets. She learns your business—whether you specialise in heritage restoration, new builds, or commercial blockwork—and answers customer questions accordingly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Calendar and Phone",
+      "desc": "Link your existing calendar (Google, Outlook, ServiceM8) and forward your business number to Sophiie. Setup takes about 15 minutes—no complex integrations or IT headaches. She's ready to answer calls the same day.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Teach Sophiie Your Services",
+      "desc": "Tell Sophiie about your bricklaying services—residential, commercial, retaining walls, repairs, heritage work. Add your standard rates, typical job durations, and preferred brick suppliers. She'll use this to answer customer questions and qualify leads accurately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Set Your Availability",
+      "desc": "Configure your working hours, crew availability, and booking buffer times. Sophiie only books site inspections and jobs when you're actually available. She'll handle after-hours calls and book them into your next open slot automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Go Live and Focus on the Work",
+      "desc": "Sophiie takes over your phone, emails, and website enquiries from day one. You'll receive real-time notifications for urgent jobs and end-of-day summaries for everything else. Your crew stays on the tools while Sophiie handles the office.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with my existing CRM or calendar?",
+      "a": "Yes. Sophiie connects with Google Calendar, Outlook, ServiceM8, Xero, MYOB, and QuickBooks. If you're using something else, we offer Zapier integration or custom API connections for most Australian trade software platforms."
+    },
+    {
+      "q": "How much does Sophiie cost for a bricklaying business?",
+      "a": "Sophiie costs approximately $300 AUD per month for unlimited calls, messages, and users. No lock-in contracts, no per-call charges, and no hidden fees. Most bricklayers recover this cost by capturing just one extra job per month that would have otherwise gone to voicemail."
+    },
+    {
+      "q": "How long does setup take?",
+      "a": "Most bricklaying businesses are fully operational within 24 hours. Initial setup takes about 15–20 minutes to connect your phone and calendar. You can customise Sophiie's knowledge base and service offerings over the first week as you refine what works best."
+    },
+    {
+      "q": "Can Sophiie handle after-hours emergency calls?",
+      "a": "Absolutely. Sophiie answers 24/7, including weekends and public holidays. She'll assess urgency—collapsed retaining wall versus routine quote request—and notify you immediately for genuine emergencies via SMS. Non-urgent enquiries are captured and scheduled for your next available slot."
+    },
+    {
+      "q": "Will Sophiie book site inspections into my calendar automatically?",
+      "a": "Yes. When a customer calls for a quote, Sophiie checks your availability, offers suitable time slots, and books the site inspection directly into your calendar. She sends confirmation SMS to the customer and blocks out appropriate travel time based on the job location."
+    },
+    {
+      "q": "Can Sophiie handle commercial bricklaying enquiries differently from residential?",
+      "a": "Definitely. You can train Sophiie to recognise project types—residential extensions, commercial developments, heritage restoration—and adjust her responses accordingly. She can route large commercial enquiries to you for personal follow-up while automatically quoting straightforward residential repairs."
+    }
+  ],
+  "otherTrades": []
+}

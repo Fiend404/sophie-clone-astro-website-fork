@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-cleaning-services",
+  "pageTitle": "AI Text Messaging for Cleaning Services",
+  "metaDescription": "Automated SMS messaging for cleaning businesses. Send appointment confirmations, on-the-way alerts, quote follow-ups, and review requests. All messages thread to customer records.",
+  "heroTitle": "Never Miss a Message with Your Cleaning Business",
+  "heroSubtitle": "Automated text messaging that confirms bookings, sends arrival alerts, follows up on quotes, and requests reviews — all while you're scrubbing, vacuuming, and delivering spotless results.",
+  "featuresHeading": "Everything You Need to Communicate Professionally",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations",
+      "desc": "Send professional SMS confirmations the moment a cleaning is booked. Clients receive job date, time, service type, and cleaner details automatically. Reduce no-shows by up to 32% with timely reminders sent 24 hours before scheduled cleans. Templates customised for residential, commercial, end-of-lease, and deep cleaning appointments.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Clients",
+      "desc": "Automatically notify clients when your team is en route to their property. Triggered by calendar proximity or manual send, these texts reduce anxious 'where are you?' calls and keep clients informed. Include estimated arrival time, cleaner name, and contact details. Perfect for commercial cleaners managing multiple sites or residential teams moving between homes.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Up Sequences",
+      "desc": "Never let a cleaning quote go cold. Sophiie sends automated follow-up texts at intervals you set — 2 days, 5 days, 1 week after sending the quote. Each message is personalised with the client's name, quoted service, and a simple 'yes/no' response option. Tracks quote status in real-time and flags hot leads for personal outreach.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Review and Referral Requests",
+      "desc": "Send review requests automatically after each completed clean. Messages go out 2–4 hours post-job with direct links to Google, Facebook, or your preferred review platform. Includes customisable templates for different service types — a deep clean review ask looks different from an end-of-lease one. Increase 5-star reviews and referrals without manual chasing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Unified Messaging Inbox with Customer Threading",
+      "desc": "All client texts — enquiries, replies, questions, confirmations — land in one inbox threaded by customer. Every message links to the customer record and job timeline, so your team sees full context before replying. AI suggests responses based on your business tone and knowledge base. Send templates for common queries: rescheduling, product questions, extra services, invoicing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Messaging Number",
+      "desc": "Link your existing business mobile or use a dedicated Sophiie SMS number. All inbound and outbound texts flow through the unified inbox, threaded by customer and job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Build Your Message Templates",
+      "desc": "Create text templates for appointment confirmations, on-the-way alerts, quote follow-ups, review requests, and common client questions. Sophiie pre-fills customer names, job details, and times automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Set Automation Triggers",
+      "desc": "Choose when messages send: booking confirmation (instant), appointment reminder (24 hours before), on-the-way alert (15 mins before arrival), quote follow-up (2/5/7 days), review request (2 hours post-job). Sophiie handles the rest.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Reply from Anywhere with AI Assist",
+      "desc": "Client texts appear in the unified inbox with AI-suggested replies. Respond in seconds while on-site or let Sophiie auto-reply to simple queries. All messages thread to the customer record and job timeline for full context.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I customise message templates for different cleaning services?",
+      "a": "Absolutely. Create separate templates for residential cleans, commercial contracts, end-of-lease, carpet cleaning, window cleaning, and deep cleans. Each template auto-fills customer name, service type, date, time, and cleaner details. You can adjust tone, length, and included details per service."
+    },
+    {
+      "q": "How do on-the-way alerts work for cleaning teams?",
+      "a": "Sophiie sends automated 'on-the-way' texts when a cleaner or team is en route to a job. You can trigger these manually or set them to auto-send based on calendar proximity (e.g. 15 minutes before scheduled start). Messages include estimated arrival time, cleaner name, and contact number. Perfect for commercial cleaners managing multiple sites or residential teams moving between homes."
+    },
+    {
+      "q": "What happens when a client replies to an automated message?",
+      "a": "All client replies land in Sophiie's unified inbox, threaded by customer. You'll see the full conversation history, linked job details, and customer record. Sophiie suggests AI-powered replies based on your business tone and knowledge base, or you can respond manually. No messages get lost, and your team always has context before replying."
+    },
+    {
+      "q": "Can Sophiie send review requests after each clean?",
+      "a": "Yes. Set review requests to send automatically 2–4 hours after a job is marked complete. Messages include a direct link to your Google Business Profile, Facebook page, or other review platform. You can customise the message per service type — a deep clean review ask differs from a regular fortnightly clean. Tracks which clients have been asked and flags low responses for manual follow-up."
+    }
+  ],
+  "otherTrades": []
+}

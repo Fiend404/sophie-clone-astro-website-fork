@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-security-system-installers",
+  "pageTitle": "AI Chatbot for Security System Installers",
+  "metaDescription": "AI chatbot that answers security system enquiries 24/7, qualifies leads, books site assessments, and captures job details. Purpose-built for Australian security installers.",
+  "heroTitle": "Never Miss a Security System Enquiry Again",
+  "heroSubtitle": "AI-powered website chatbot that answers visitor questions, qualifies leads, and books site assessments 24/7 — even when you're on the tools installing alarm systems or CCTV cameras.",
+  "featuresHeading": "AI Chatbot Features for Security System Installers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Instant Responses to Security System Questions",
+      "desc": "Your chatbot answers visitor questions about alarm system types, camera resolution and coverage, monitoring options, NBN compatibility, smart home integration, and wireless vs wired installations — even at 11pm when homeowners are researching after a break-in scare. No more lost leads because someone couldn't wait until business hours.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Lead Qualification Before You Lift a Finger",
+      "desc": "The chatbot asks qualifying questions specific to security installations: residential or commercial property, number of entry points and windows, existing system or new installation, budget range, required features (cameras, motion sensors, glass break detectors), and service location. You only get enquiries worth your time — no tyre-kickers or out-of-area requests.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Direct Site Assessment Booking",
+      "desc": "When a visitor is ready for a free security assessment, the chatbot shows your real-time availability and books them in immediately — no phone tag, no waiting for callbacks. Captures property address, preferred assessment time, and specific concerns (recent break-ins, insurance requirements, high-value items) so you arrive prepared.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Smart Handoff to Your Team When Needed",
+      "desc": "For complex enquiries about integrated security solutions, commercial access control, or custom CCTV network designs, the chatbot seamlessly hands off to you with full conversation context. You see exactly what the customer asked and what information they've already received, so you continue the conversation without repeating questions.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Powered by Your Security Expertise",
+      "desc": "Train the chatbot with your knowledge base: system brands you install (Bosch, Hikvision, Dahua), monitoring service options, typical pricing ranges, areas you service, compliance requirements (AS2201.1), and your preferred system configurations. The bot speaks with your expertise and maintains your business's tone — professional, reassuring, and security-focused.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add the Chatbot to Your Website",
+      "desc": "Install Sophiie's chatbot widget on your website in minutes. Configure it with your service areas, system types (alarm, CCTV, access control, intercom), typical installation timeframes, and availability for site assessments. Upload FAQs about monitoring fees, warranty coverage, and system features.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Visitors Get Instant Answers",
+      "desc": "A homeowner lands on your site at 9pm researching alarm systems after a neighbour's break-in. The chatbot greets them, answers questions about wireless vs hardwired systems, pet-immune motion sensors, and monthly monitoring costs. The visitor gets immediate, helpful responses instead of leaving to check competitors.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Qualified Leads and Bookings Come Through",
+      "desc": "The chatbot qualifies the enquiry (3-bedroom house, no existing system, wants cameras + alarm, in your service area) and offers to book a free security assessment. The customer selects Thursday 10am from your available slots. You receive a notification with full details: property type, security concerns, system preferences, and confirmed appointment.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Follow Up with Pre-Qualified Prospects",
+      "desc": "Arrive at the site assessment with context: you know they want 4 outdoor cameras covering driveway and perimeter, internal alarm sensors on all entry points, and smartphone app control. You quote confidently on systems that match their needs. For enquiries that weren't ready to book, you follow up knowing their exact requirements and budget range.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot handle technical questions about specific alarm systems and cameras?",
+      "a": "Yes. You train the chatbot with information about the security systems you install — panel types, camera specifications (resolution, night vision range, weatherproofing), sensor options, and monitoring capabilities. The bot answers questions about wireless vs hardwired systems, smart home integration (Alexa, Google Home), NBN compatibility, and feature comparisons. For highly technical or custom commercial security enquiries, it hands off to you with full context."
+    },
+    {
+      "q": "How does the chatbot qualify security system leads?",
+      "a": "The chatbot asks targeted questions relevant to security installations: property type (residential/commercial), property size and layout, existing system or new installation, required components (alarm, cameras, access control, intercom), specific security concerns (recent break-ins, high-value items, insurance requirements), budget range, and service location. This ensures you only spend time on enquiries that match your services and service areas."
+    },
+    {
+      "q": "What happens when someone wants a quote for a complex commercial system?",
+      "a": "The chatbot captures detailed information about the commercial property (building size, number of entry points, required coverage areas, existing infrastructure) and either books a site assessment or creates a detailed enquiry with all specifications. For multi-site security solutions or integrated access control systems requiring custom design, the bot explains that you'll need to conduct a security audit and hands off the conversation to your team with full context."
+    },
+    {
+      "q": "Can the chatbot book site assessments into my calendar?",
+      "a": "Absolutely. When a visitor is ready for a free security assessment, the chatbot shows your available time slots and books them directly into your calendar. It captures the property address, preferred assessment time, security concerns, and system requirements. You receive an immediate notification with all details, and the customer gets an automated confirmation with appointment details and what to expect during the assessment."
+    }
+  ],
+  "otherTrades": []
+}

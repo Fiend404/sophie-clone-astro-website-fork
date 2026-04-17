@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-roofers",
+  "pageTitle": "AI Email Responder for Roofers",
+  "metaDescription": "Sophiie's AI Email Responder handles customer enquiries, confirms bookings, and answers roofing questions 24/7. Never miss an email lead again.",
+  "heroTitle": "Never Miss an Email Enquiry Again",
+  "heroSubtitle": "Sophiie's AI Email Responder handles roofing enquiries, confirms bookings, and answers customer questions automatically—even when you're on the roof.",
+  "featuresHeading": "AI Email Responder Built for Roofing Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Responses to Roofing Enquiries",
+      "desc": "Sophiie reads incoming emails and replies immediately with relevant information from your roofing knowledge base. When someone asks about re-roofing costs, roof restoration timelines, or emergency leak repairs, they get a professional answer within minutes—not hours or days. The AI captures their contact details, roof type, job urgency, and any photos they've attached, then creates a customer record and notifies you for follow-up. Homeowners get the information they need instantly, and you don't lose leads to faster competitors.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Routing for Complex Roofing Questions",
+      "desc": "Not every email needs automation. Sophiie's AI recognises when an enquiry involves complex scenarios—insurance claims, structural issues, council approval questions, or commercial roof specs—and routes those emails to the right person on your team. Simple questions like \"Do you service the Northern Beaches?\" or \"What's the warranty on Colorbond roofing?\" get answered automatically. Technical queries about roof pitch calculations or load-bearing requirements go straight to your qualified estimator with context and priority flagged.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Roofing Document Library at Your Fingertips",
+      "desc": "Stop hunting through folders for the same PDF you sent last week. Sophiie's AI Email Responder connects to your attachment library of common roofing documents—warranty certificates, insurance claim guides, roof maintenance checklists, Colorbond colour charts, product spec sheets, and safety compliance documents. When a customer asks about warranty coverage or material options, Sophiie attaches the relevant document automatically. Your knowledge base stays current, and customers get professional, consistent information every time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Matches Your Roofing Business Tone",
+      "desc": "Every roofing business has its own voice—whether you're a premium restoration specialist or a fast-turnaround repair crew. Sophiie learns your communication style from previous emails and adjusts its responses to match. If you typically start with \"G'day\" and sign off with \"Cheers,\" Sophiie does too. If you prefer formal language for insurance work and casual for residential repairs, the AI adapts per customer type. Your automated emails sound like they came from you, not a generic template.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Confirms Appointments and Sends Reminders",
+      "desc": "When you book a roof inspection or quote appointment, Sophiie sends an automated confirmation email with date, time, address, and what the customer should prepare (photos of damage, insurance policy number, property access details). It follows up with a reminder the day before, reducing no-shows. If the customer needs to reschedule, they can reply to the email and Sophiie handles the back-and-forth, updating your calendar and notifying you of the change. You save hours of email tennis over simple appointment coordination.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Sends Roofing Enquiry",
+      "desc": "A homeowner emails asking about roof restoration costs for their tile roof or emergency repair for a leak after last night's storm. They might include photos of damaged tiles, rusted valleys, or water stains on the ceiling. The email hits your inbox at 7pm while you're packing up from a job site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Reads and Responds Instantly",
+      "desc": "Within 2 minutes, Sophiie reads the email, identifies it as a roof restoration enquiry, and sends a professional reply with typical timelines, a ballpark price range for tile roof restoration, and next steps for a free inspection. If photos were attached, Sophiie acknowledges them and notes any visible issues (missing tiles, rust, debris). The customer gets immediate acknowledgement instead of waiting until tomorrow morning.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Creates Customer Record and Notifies You",
+      "desc": "Sophiie extracts the customer's name, email, phone number, address, roof type, and job details from the conversation. It creates a customer record in your CRM, attaches the photos, logs the enquiry timeline, and sends you a notification: \"New roof restoration enquiry – Tile roof, Mosman, photos attached, responded with standard info.\" You review it when you're back at your desk, already knowing what the customer needs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Handles Follow-Ups and Confirmation",
+      "desc": "You reply with a quote or book an inspection appointment. Sophiie automatically sends a confirmation email with appointment details, what the customer should prepare (roof access, photos of interior damage if any), and a calendar invite. The day before, it sends a reminder. If the customer has follow-up questions about warranty or insurance claims, Sophiie answers from your knowledge base or routes to you if it's technical. Your inbox stays organised, every conversation threads to the customer record, and nothing slips through.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle emails with photos of roof damage?",
+      "a": "Yes. When customers attach photos of leaks, missing tiles, rusted flashings, or storm damage, Sophiie acknowledges the attachments in its reply and saves them to the customer record. If the photos show obvious urgent issues (large holes, structural damage), Sophiie can flag the enquiry as high-priority and notify you immediately. The AI doesn't assess technical roof problems—that's your expertise—but it ensures photos are captured, organised, and referenced in follow-up conversations."
+    },
+    {
+      "q": "What if an email asks about something specific to my roofing business, like our Colorbond colour range or insurance claim process?",
+      "a": "Sophiie's AI learns from your roofing business knowledge base—the information you provide about services, materials, processes, and policies. If you've told Sophiie you offer 15 Colorbond colours and stock colour charts, it includes that in replies. If you have a standard insurance claim process, Sophiie explains it and attaches your insurance guide PDF. The more you teach Sophiie about your roofing business, the more accurate and helpful its responses become. You control what information it shares."
+    },
+    {
+      "q": "Will Sophiie reply to supplier emails or council approval documents by mistake?",
+      "a": "No. Sophiie recognises the difference between customer enquiries and business correspondence. Emails from tile suppliers, Colorbond distributors, council planners, or insurance assessors are flagged as internal/supplier communication and routed to you without automated replies. Only customer-facing enquiries—quote requests, booking confirmations, FAQ questions—get AI responses. You can also whitelist or blacklist specific email addresses to fine-tune routing."
+    },
+    {
+      "q": "What happens if a customer asks a technical roofing question Sophiie can't answer?",
+      "a": "If an enquiry involves complex technical details—roof pitch calculations, structural load requirements, specific council regulations, or unusual materials—Sophiie recognises its limits and routes the email to you with a note: \"Technical question flagged for manual review.\" It sends the customer a brief acknowledgement (\"Thanks for your enquiry, our roofing specialist will reply within 24 hours\") so they know they haven't been ignored. You handle the technical reply, and Sophiie learns from your response for similar future questions."
+    }
+  ],
+  "otherTrades": []
+}

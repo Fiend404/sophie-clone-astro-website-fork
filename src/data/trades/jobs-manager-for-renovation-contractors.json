@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-renovation-contractors",
+  "pageTitle": "Jobs Manager for Renovation Contractors",
+  "metaDescription": "Centralised job tracking for renovation contractors. Manage kitchen, bathroom, and extension projects from enquiry to invoice with timeline tracking and team handovers.",
+  "heroTitle": "Track Every Renovation Job From Demo to Completion",
+  "heroSubtitle": "Stop losing track of bathroom renos, kitchen installs, and extension projects across scattered spreadsheets and text messages. Sophiie's Jobs Manager gives renovation contractors one central place to manage every job stage, team task, and client update.",
+  "featuresHeading": "Complete Job Tracking for Complex Renovation Projects",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Job Timeline for Multi-Stage Renovations",
+      "desc": "Every renovation job gets a visual timeline showing every stage from demolition to final fix. Track when the sparky signed off on rough-in, when waterproofing passed inspection, and when the client approved the splashback. All notes, photos, and status updates in one chronological feed so your whole team knows exactly where each project stands.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Photo Documentation Linked to Job Stages",
+      "desc": "Attach before, during, and after photos directly to each job stage. Document waterproofing membrane installation, electrical rough-in, tile layout approval, and final finish. When the client asks \"what did we agree on for the vanity?\" you pull up the photo from three weeks ago in two taps. Perfect for warranty claims and defect tracking.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Assign Tasks to Subcontractors and Team Members",
+      "desc": "Break complex renovation jobs into tasks assigned to specific trades. Plumber gets notified when the frame is ready for rough-in. Tiler sees when waterproofing is certified. Painter knows when plastering is complete. Everyone works from the same job sheet, no double-handling or missed handovers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Track Job Stages: Quoted → In Progress → Complete → Invoiced",
+      "desc": "See at a glance which renovation projects are waiting on client approval, which are in demo, which are ready for final fix, and which need invoicing. Sort by stage, trade type, or suburb. Spot bottlenecks before they delay handover dates. Know exactly which jobs are invoice-ready so you don't leave money on the table.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Client Communication History Per Job",
+      "desc": "Every call, text, email, and in-person note logged against the job record. When the homeowner rings about the splashback colour they chose two months ago, you see the entire conversation history. When they dispute the extra cost for the shower niche, you pull up the message where they approved the variation.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "New Renovation Job Created from First Enquiry",
+      "desc": "Client calls about a kitchen and bathroom reno. Sophiie captures the details and creates a job record with enquiry notes, property address, and initial scope. Job timeline starts tracking from day one.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Job Moves Through Renovation Stages",
+      "desc": "Quote accepted → demolition scheduled → rough-in plumbing → electrical first fix → waterproofing → tiling → plastering → painting → final fix. Each stage marked complete with photos and sign-off notes. Your whole team sees the current status.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Tasks Assigned to Trades and Updated Live",
+      "desc": "You assign waterproofing to your tiler, vanity install to your chippy, final plumbing to your plumber. They mark tasks complete from their phone. You see progress without chasing phone calls. Client sees updates via automated SMS.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Job Completed, Ready to Invoice",
+      "desc": "Final inspection passed, client happy, job marked complete. Sophiie flags it as invoice-ready with all variation costs and extras already documented. You generate the final invoice with full job history attached. Payment tracked until close-out.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track variation costs and scope changes per renovation job?",
+      "a": "Yes. Every variation, product upgrade, or scope change is logged as a note on the job timeline with date stamp and cost impact. When the client decides they want underfloor heating added mid-project, you document it with their approval and updated pricing. At invoice time, you've got a complete audit trail of every change."
+    },
+    {
+      "q": "How do subcontractors update job progress if they don't work for me full-time?",
+      "a": "You can give subbies limited access to just their assigned tasks on specific jobs. Your tiler logs in, sees the two bathrooms they're working on, marks waterproofing complete, uploads photos. They don't see your quotes, other jobs, or client details. You control exactly what each subcontractor can see and update."
+    },
+    {
+      "q": "What if a renovation job has multiple rooms or areas being done in different stages?",
+      "a": "You can break a single job into sub-jobs or areas (e.g. Kitchen, Main Bathroom, Ensuite, Laundry). Each area tracks its own timeline and stage. Perfect for whole-home renos or multi-room projects where one area might be complete while another's still in demo. You see the big picture and the detail."
+    },
+    {
+      "q": "Can I see which renovation jobs are stalled or waiting on client decisions?",
+      "a": "Absolutely. Jobs stuck in \"quoted\" for more than 7 days surface as follow-up reminders. Jobs marked \"waiting on client approval\" or \"permit pending\" show up in a separate view. You can filter by stage, suburb, or time in current stage. Spot bottlenecks before they blow out your schedule."
+    }
+  ],
+  "otherTrades": []
+}

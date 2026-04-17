@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-window-cleaners",
+  "pageTitle": "Invoicing for Window Cleaners",
+  "metaDescription": "Automated invoicing software for window cleaning businesses. Create professional invoices, track payments, send automated reminders, and integrate with Xero and MYOB.",
+  "heroTitle": "Get Paid Faster with Automated Invoicing for Window Cleaners",
+  "heroSubtitle": "Stop chasing payments and spending hours on paperwork. Sophiie creates professional invoices the moment you finish a job, sends automated reminders, and tracks every dollar—so you can focus on cleaning windows, not managing admin.",
+  "featuresHeading": "Invoicing Features Built for Window Cleaning Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Invoicing After Every Job",
+      "desc": "The moment you mark a window cleaning job as complete—whether it's a weekly commercial clean or a one-off residential job—Sophiie automatically generates a professional invoice tied to that job. All your service details, pricing, and ABN are included. No more sitting in the ute at the end of the day typing up invoices. It's done before you've even packed away your squeegee.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends polite, professional payment reminders automatically when invoices are overdue. You choose the schedule—3 days, 7 days, 14 days—and Sophiie handles the follow-up. No more awkward phone calls or wondering if you should chase a client. The system tracks every invoice status and keeps nudging until you're paid. Perfect for managing recurring commercial accounts and one-off residential customers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Seamless Accounting Integration",
+      "desc": "Sophiie integrates directly with Xero, MYOB, and QuickBooks. Every invoice you create flows straight into your accounting software—no double-entry, no manual exports, no reconciliation headaches at BAS time. Your bookkeeper gets clean, organised records, and you get real-time visibility of your cashflow without lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Track Cash Flow by Customer and Job Type",
+      "desc": "See exactly which customers are paying on time, which jobs are most profitable, and where your cashflow sits at any moment. Sophiie breaks down your invoicing data by customer, job type (storefront, high-rise, residential, gutter cleaning), and time period. You'll spot patterns—like which commercial accounts pay within 7 days and which stretch to 30—and make smarter decisions about pricing and payment terms.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Professional Invoices with Your Branding",
+      "desc": "Every invoice Sophiie sends includes your logo, ABN, payment terms, and bank details. Customise templates for different job types—one template for commercial window cleaning contracts, another for residential one-offs. Clients get a polished, professional invoice by email the moment the job's done. You look organised and trustworthy, and clients are more likely to pay promptly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete a Job in the Field",
+      "desc": "You finish cleaning the windows at a shopfront or home. In Sophiie's Jobs Manager, you mark the job as complete. That's it—invoicing starts automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Created and Sent Instantly",
+      "desc": "Sophiie pulls the job details—customer name, service type, agreed price—and generates a branded invoice. It's emailed to the customer within seconds. No typing, no templates, no manual sending.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Payments On Track",
+      "desc": "If the invoice isn't paid by the due date, Sophiie sends friendly reminders on your chosen schedule. You don't chase—Sophiie does. When payment arrives, the invoice is marked as paid and synced to your accounting software.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Every Dollar Without the Spreadsheets",
+      "desc": "Your dashboard shows outstanding invoices, overdue amounts, and cashflow by customer or job type. You know exactly where you stand financially, and your accountant gets clean records for BAS and tax time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle recurring invoices for my regular commercial window cleaning clients?",
+      "a": "Yes. If you have weekly, fortnightly, or monthly commercial contracts—like cleaning a shopping centre, office building, or retail strip—Sophiie can generate and send recurring invoices automatically. You set the frequency and pricing once, and invoices go out on schedule without you touching them. It's perfect for managing steady commercial income."
+    },
+    {
+      "q": "Does Sophiie integrate with my existing accounting software?",
+      "a": "Absolutely. Sophiie integrates with Xero, MYOB, and QuickBooks. Every invoice created in Sophiie syncs directly to your accounting platform, so you don't have to enter data twice. Your bookkeeper gets clean records, and BAS time is painless."
+    },
+    {
+      "q": "What if a customer disputes an invoice or wants a copy resent?",
+      "a": "Sophiie keeps a full history of every invoice sent, including timestamps and payment status. If a customer says they didn't receive it, you can resend it with one click. If there's a dispute, you can update the invoice, add notes, and track the resolution in the customer's record. Everything's documented."
+    },
+    {
+      "q": "Can I customise invoices for different types of window cleaning jobs?",
+      "a": "Yes. You can create custom invoice templates for different services—storefront cleaning, high-rise window cleaning, gutter cleaning, solar panel cleaning. Each template can have different line items, pricing structures, and payment terms. Your invoices match the job type and look professional every time."
+    }
+  ],
+  "otherTrades": []
+}

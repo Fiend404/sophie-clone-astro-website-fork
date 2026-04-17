@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-plumbers",
+  "pageTitle": "AI Chatbot for Plumbers",
+  "metaDescription": "Turn website visitors into booked jobs with Sophiie's AI chatbot for plumbers. Answers questions, captures leads, and books appointments 24/7—even when you're on the tools.",
+  "heroTitle": "Never Miss Another Website Enquiry—Even When You're Under a Sink",
+  "heroSubtitle": "Sophiie's AI chatbot for plumbers answers visitor questions, captures job details, and books appointments straight from your website—24/7, no missed leads.",
+  "featuresHeading": "Why Plumbers Choose Sophiie's AI Chatbot",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Instant Responses to Plumbing Enquiries",
+      "desc": "Your chatbot answers visitor questions about blocked drains, leaking taps, gas fitting, hot water repairs, and pricing—immediately. No more lost leads because someone visited your site at 9pm on a Saturday and got no response. The AI knows your services, service areas, and can explain the difference between a emergency callout and a standard booking.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Lead Capture for Plumbing Jobs",
+      "desc": "The chatbot collects the details that matter for plumbing work: customer name, address, phone number, job type (leak, blockage, installation, inspection), urgency level, and any photos of the problem. It qualifies leads by asking about property type, whether it's residential or commercial, and if it's covered by insurance. Every conversation is saved to the customer record.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Direct Appointment Booking from Your Website",
+      "desc": "Customers can book jobs without calling or filling out forms. The chatbot checks your availability, offers time slots for non-urgent work, and books emergency callouts immediately. It handles reschedules, confirms appointments via SMS, and updates your calendar in real-time. Perfect for routine maintenance, installation quotes, and scheduled repairs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Plumbing Knowledge Base That Answers FAQs",
+      "desc": "Train the chatbot on your specific services, pricing structure, and common plumbing scenarios. It can explain why a hot water system might be leaking, what causes blocked drains, whether a job needs a licensed plumber, and your warranty terms. Visitors get accurate answers without waiting for you to finish a job and call them back.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Seamless Handoff When Human Help is Needed",
+      "desc": "Complex jobs, insurance claims, or technical questions the chatbot can't handle? It smoothly hands off to you with a full conversation summary. You see exactly what the customer needs before you even pick up the phone. The chatbot flags urgent issues (burst pipes, gas leaks) and can trigger immediate notifications to your mobile.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add the Chatbot Widget to Your Plumbing Website",
+      "desc": "Copy a single line of code into your website—takes about 2 minutes. The chatbot appears in the bottom corner of every page. Customise the greeting, colour scheme, and initial message to match your plumbing business branding. No developer needed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train It on Your Plumbing Services and Pricing",
+      "desc": "Upload your service list, common job types (blocked toilets, gas installations, backflow testing), service areas, and pricing guides. The AI learns your business so it can answer questions accurately. Add FAQs about emergency callout fees, payment terms, and licensing. Update anytime as your services change.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Visitors Chat, Chatbot Captures Leads and Books Jobs",
+      "desc": "When someone lands on your website needing a plumber, they start chatting immediately. The chatbot asks qualifying questions, explains your services, provides rough pricing, and books available time slots. Emergency jobs get flagged for immediate attention. All details flow into Sophiie's Jobs Manager automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get Notifications and Follow Up on Qualified Leads",
+      "desc": "Receive instant notifications when a lead comes through the chatbot—with full conversation history, job details, and urgency level. High-priority jobs (burst pipes, no hot water) are flagged red. You call back knowing exactly what the customer needs, with a job already created and appointment slot held in your calendar.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot handle emergency plumbing enquiries?",
+      "a": "Yes. The chatbot can identify urgent situations like burst pipes, gas leaks, or no hot water, and flag them for immediate attention. It can explain your emergency callout process, fees, and estimated response times. For critical jobs, it sends you an instant notification with the customer's details and issue summary so you can call back straight away."
+    },
+    {
+      "q": "What if a customer asks a question the chatbot doesn't know?",
+      "a": "The chatbot will politely hand off to you with a message like 'Let me connect you with our team for that specific question.' You'll get a notification with the full conversation history, so you know exactly what they've asked. You can also review chatbot conversations and add new answers to the knowledge base so it learns over time."
+    },
+    {
+      "q": "Can customers upload photos of plumbing problems through the chatbot?",
+      "a": "Absolutely. The chatbot can request photos of leaks, blocked drains, hot water systems, or any visible plumbing issue. Images are attached to the job record automatically, so you can assess the problem before you even arrive on site. This helps you bring the right tools and parts, saving time and return trips."
+    },
+    {
+      "q": "Does the chatbot integrate with my existing plumbing website?",
+      "a": "Yes. Sophiie's chatbot works with any website platform—WordPress, Wix, Squarespace, custom-built sites, you name it. It's a simple embed code that takes minutes to install. The chatbot syncs with Sophiie's Jobs Manager and calendar, so every lead and booking flows straight into your existing workflow without double-handling."
+    }
+  ],
+  "otherTrades": []
+}

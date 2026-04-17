@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-concreters",
+  "pageTitle": "AI Email Responder for Concreters",
+  "metaDescription": "AI email responder for concreters handles customer enquiries, confirms bookings, and answers FAQs automatically. Save hours every week on inbox management.",
+  "heroTitle": "Stop Drowning in Emails—Let AI Handle Your Concreting Enquiries",
+  "heroSubtitle": "Sophiie's AI Email Responder answers customer emails instantly, confirms slab bookings, sends specifications, and routes urgent queries to you—so you can stay on the tools instead of chained to your inbox.",
+  "featuresHeading": "How AI Email Responder Works for Concreters",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Replies to Concreting Enquiries",
+      "desc": "AI responds within seconds to emails asking about driveway quotes, slab thickness, curing times, or availability. It answers common questions using your business's knowledge base—concrete mix specs, typical project timelines, service areas—so customers get accurate information immediately, even when you're on site with the screed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations and Spec Sharing",
+      "desc": "When a customer emails to confirm a slab pour or requests reinforcement specs, Sophiie automatically sends confirmation details, attaches relevant documents (concrete mix designs, AS 3600 compliance notes, site prep checklists), and updates your calendar. No more manually searching for attachments or copying/pasting the same info fifty times.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Smart Routing for Complex or Urgent Queries",
+      "desc": "AI recognises when an email needs human attention—custom formwork design, structural engineering questions, emergency repairs, council permit issues—and routes it directly to you or your foreman with a priority flag. Simple FAQs get answered instantly; complex jobs get your personal touch.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Document Library for Concrete Specs and Guides",
+      "desc": "Upload your standard documents once—concrete mix ratios, curing instructions, warranty terms, council-compliant AS 3600 spec sheets, site prep checklists—and Sophiie automatically attaches the right files when customers ask. No more digging through folders or sending the wrong version.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Consistent Tone and Brand Voice",
+      "desc": "Sophiie learns your communication style—friendly but professional, technical but clear—and replies to every email in your voice. Customers get the same quality response whether it's 8am or 8pm, whether you're on the screeding deck or stuck in a concrete truck queue.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Upload Your Concreting Knowledge Base",
+      "desc": "Add your standard responses, concrete specs, service area details, typical project timelines, and common FAQs. Upload documents like mix designs, AS 3600 compliance notes, site prep checklists, and warranty terms. Sophiie uses this to answer customer emails accurately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Email Inbox",
+      "desc": "Link your business email (Gmail, Outlook, or custom domain). Sophiie monitors incoming messages in real-time. You stay in control—review AI responses before they send, or let Sophiie handle routine enquiries automatically while you focus on finishing that driveway pour.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Responds to Customer Emails Instantly",
+      "desc": "When a customer emails asking about slab thickness, quote turnaround, or concrete curing time, Sophiie drafts a reply using your knowledge base, attaches relevant spec sheets, and sends it within seconds. Complex queries (custom formwork, structural questions) are flagged and routed to you with context.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track and Refine Over Time",
+      "desc": "Review AI response performance in the dashboard. See which FAQs get asked most, refine your knowledge base, update document templates, and adjust routing rules. Sophiie gets smarter the more you use it—learning your business's nuances and improving response accuracy week by week.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will customers know they're talking to AI?",
+      "a": "Sophiie's responses are natural and conversational—most customers assume they're emailing your office admin. For complex or custom queries (like engineered slab designs or unusual site conditions), Sophiie flags the email and routes it to you, so customers always get human expertise when they need it."
+    },
+    {
+      "q": "Can it handle technical concreting questions like mix specs or AS 3600 compliance?",
+      "a": "Yes. You upload your standard concrete mix designs, reinforcement schedules, AS 3600 compliance notes, and typical project specs into Sophiie's knowledge base. When customers ask technical questions, Sophiie references these documents and provides accurate, professional answers. For highly custom engineering queries, it routes to you."
+    },
+    {
+      "q": "What if I want to review emails before Sophiie sends them?",
+      "a": "You can set Sophiie to draft-only mode, where it prepares responses for your approval before sending. Or let it auto-respond to routine FAQs (\"What areas do you cover?\", \"How long does concrete take to cure?\") while flagging complex queries for manual review. You stay in full control."
+    },
+    {
+      "q": "How does it know which documents to attach—like soil test requirements or mix design sheets?",
+      "a": "Sophiie uses keywords and context from the customer's email. If they ask about residential slab specs, it attaches your standard residential mix design. If they mention council permits, it sends your compliance checklist. You tag documents once during setup, and Sophiie handles the rest automatically."
+    }
+  ],
+  "otherTrades": []
+}

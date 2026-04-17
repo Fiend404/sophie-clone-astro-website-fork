@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-handyman-services",
+  "pageTitle": "Jobs Manager for Handyman Services | Sophiie.ai",
+  "metaDescription": "Handyman software that tracks every job from enquiry to invoice. Centralised work order management, photo timelines, and task assignments. Built for Australian handyman services.",
+  "heroTitle": "Track Every Handyman Job from First Call to Final Invoice",
+  "heroSubtitle": "Stop losing track of odd jobs, follow-ups, and site photos. Sophiie's Jobs Manager gives handyman services one place to manage every repair, installation, and maintenance job — no spreadsheets, no missed details.",
+  "featuresHeading": "Handyman Software That Keeps Every Job on Track",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "One Job Timeline for Every Repair, Install, and Maintenance Task",
+      "desc": "Each handyman job gets its own timeline — from initial enquiry through to invoiced and paid. Add notes about what the customer wants fixed, materials needed, access details (gate codes, key locations), and special requests. Whether it's a leaky tap, fence repair, or flat-pack furniture assembly, everything lives in one job record. No more digging through texts or notebooks.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Attach Photos, Measurements, and Site Notes to Each Job",
+      "desc": "Take before/after photos, damage evidence, and measurements directly in the job record. Snap a pic of the broken door handle, the wall that needs patching, or the cabinet you're installing. All photos and notes stay with the job forever — no more hunting through your camera roll when a customer queries your work three months later.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Job Status from Quoted to Complete",
+      "desc": "See exactly where each handyman job sits: quoted, accepted, scheduled, in progress, complete, or invoiced. Filter your job list by status to see what's urgent, what's waiting on materials, and what's ready to invoice. Perfect for managing the mix of small repairs and larger projects that make up a typical handyman services workload.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Handover Jobs Cleanly When You're Offsite or Bring In Help",
+      "desc": "When your offsider, apprentice, or subcontractor finishes a job you started, they can pull up the full job record on their phone. They'll see what work's been done, what materials are on site, what's still left to complete, and any customer preferences. No more back-and-forth phone calls asking \"what did you already do?\" — just clean handovers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Flag Urgent Jobs and Track Follow-Up Tasks",
+      "desc": "Mark high-priority jobs (burst pipe, broken lock, urgent repairs) so they stand out in your job list. Set follow-up reminders for jobs waiting on parts, customer approval, or warranty checks. Sophiie keeps you organised even when you're juggling ten different handyman jobs across multiple suburbs in one day.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls About a Repair — Job Record Created Instantly",
+      "desc": "Customer rings about a leaky outdoor tap and some gutter repairs. Sophiie captures the details and creates a job record with the customer's name, number, job description, and urgency. The job sits in your pipeline as \"quoted\" until you send them a price.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "You Accept the Job and Add Site Notes",
+      "desc": "Customer accepts your quote. You update the job status to \"accepted\" and add notes: gate code, dog in backyard, bring replacement tap washer. When you're on the way, you've got everything you need in the job record on your phone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Take Photos and Update Progress Onsite",
+      "desc": "You arrive, snap a before photo of the leaky tap, fix it, then take an after photo. You add a note: \"Replaced tap washer, tested — no leaks. Gutter cleared, resealed join at downpipe.\" Everything's timestamped and stored in the job timeline. Customer can see the work you did if they ever ask.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Mark the Job Complete and Link to Invoice",
+      "desc": "Job's done. You mark it \"complete\" in Sophiie. The system links the job to the invoice you send. Three months later when the customer queries the charge, you pull up the job record and show them the timestamped photos, notes, and exactly what was agreed. No arguments, no missing paperwork.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I create a handyman work order template for common jobs?",
+      "a": "Yes. You can set up job templates for your most common handyman services — tap repairs, fence fixes, door installations, gutter cleans, flat-pack assembly, etc. Each template pre-fills the job description, typical materials, estimated time, and any standard notes. When a customer books a job that matches a template, you just select it and customise the details. Saves you typing the same job info over and over."
+    },
+    {
+      "q": "What if I'm managing multiple small jobs in one day across different suburbs?",
+      "a": "Sophiie's Jobs Manager shows you all active jobs in one list. You can filter by status (scheduled, in progress), location, or urgency. Each job has its own record, so even if you're doing three tap repairs, a deck stain, and a door hang in one day, you track materials, photos, and notes separately. No job details get mixed up, and you can update each one from your phone as you go."
+    },
+    {
+      "q": "How do job photos and notes help with warranty or dispute situations?",
+      "a": "Every photo you take is timestamped and stored in the job record. If a customer claims you damaged something, didn't complete work, or agreed to a different scope, you pull up the job timeline and show them the before/after photos, your notes from the day, and what was agreed in the original enquiry. It's saved handyman businesses from bogus complaints and no-pay disputes more times than we can count."
+    },
+    {
+      "q": "Can I track materials used per job so I know what to re-stock?",
+      "a": "Yes. You can add material notes to each job (e.g. \"used 2x door hinges, 1x paint sample, silicone tube\"). Over time you'll see patterns in what you use most often. Some handyman services use this to keep a standard kit in the ute and know when to re-order common parts like tap washers, screws, or sealant. The job timeline gives you a running record of materials per job type."
+    }
+  ],
+  "otherTrades": []
+}

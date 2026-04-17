@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-carpenters",
+  "pageTitle": "AI Text Messaging for Carpenters",
+  "metaDescription": "AI text messaging for carpenter businesses. Automated appointment confirmations, job updates, quote follow-ups, and review requests in one inbox.",
+  "heroTitle": "Text Your Customers Back Instantly, Every Time",
+  "heroSubtitle": "Stop losing carpentry jobs because you couldn't text back fast enough. Sophiie's AI messaging keeps customers updated from quote to completion—automatically.",
+  "featuresHeading": "Everything You Need to Text Customers Like a Pro",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment and Job Confirmations",
+      "desc": "Every time you book a carpentry job—kitchen install, deck build, door hanging, pergola construction—Sophiie automatically sends the customer a text confirmation with date, time, and scope. Customers reply with questions or changes, and Sophiie routes them to you with context. No more \"Did we confirm Tuesday?\" calls mid-job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way and Job Update Alerts",
+      "desc": "Sophiie sends \"We're 20 minutes away\" texts automatically when you head to site, so customers aren't waiting around wondering when you'll arrive. Send progress updates mid-job (\"Framing complete, starting cladding tomorrow\") with a tap. Keeps customers in the loop without you typing novels on a dusty phone.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Ups That Actually Happen",
+      "desc": "Sent a quote for a custom wardrobe or timber deck? Sophiie automatically follows up 2 days later if the customer hasn't replied. \"Hi Sarah, just checking if you had any questions about the deck quote?\" No more forgetting to chase quotes because you were on the tools all week. Converts 30% more quotes to jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified Inbox Across All Message Channels",
+      "desc": "All customer texts, Facebook messages, and SMS replies land in one threaded inbox. Every message links back to the customer record and job timeline, so you see the full conversation history instantly. No more jumping between apps or losing track of who asked what about which verandah job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Templates and AI-Suggested Replies for Common Scenarios",
+      "desc": "Save message templates for common carpentry scenarios: \"Running 15 mins late\", \"Materials delayed, new start date [X]\", \"Job complete, invoice attached\". Sophiie suggests replies based on the customer's message context. Tap to send or edit. Cuts your texting time by 80%.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Carpentry Job",
+      "desc": "Whether they book via phone, website, or email, Sophiie logs the job (e.g. custom deck build) and immediately sends an automated SMS confirmation with date, time, and job details. Customer replies with a question about timber types—Sophiie flags it for you to answer.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "You Head to Site",
+      "desc": "Tap \"On the way\" in Sophiie before you leave the last job. Customer gets an auto-text: \"James is 20 minutes away from your Bondi property.\" You arrive to an unlocked gate and a customer who's home ready, not at the shops wondering when you'll show up.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Job Progress Updates and Quote Follow-Ups",
+      "desc": "Mid-job, you send a quick update via template: \"Framing complete, starting decking boards tomorrow.\" For quoted jobs, Sophiie auto-follows up 48 hours later if no reply. Customer texts back \"Let's go ahead\"—Sophiie logs it and prompts you to schedule the start date.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Job Complete, Review Request Sent",
+      "desc": "You mark the pergola job as complete in Sophiie. Customer gets an auto-text: \"Job complete! Your invoice is attached. If you're happy with our work, we'd love a Google review [link].\" 40% of customers leave a review when asked via text—builds your reputation while you're already onto the next frame-up.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie send photos of the carpentry work in progress?",
+      "a": "Yes. You can attach photos to outgoing texts via the Sophiie app—perfect for showing a customer the finished deck framing before you start laying boards, or confirming custom joinery details before final install. All photos attach to the job timeline automatically."
+    },
+    {
+      "q": "What if a customer asks a technical question about timber specs or building code?",
+      "a": "Sophiie flags technical or complex questions for you to answer personally. You'll get a notification with the customer's message and job context, so you can reply with the right answer. Sophiie handles routine updates and confirmations—you handle the carpentry expertise."
+    },
+    {
+      "q": "Can I set up custom templates for different carpentry job types?",
+      "a": "Absolutely. Create templates for deck builds, kitchen installs, door replacements, pergola construction, etc. Include job-specific details like material delivery timelines or weatherproofing steps. Sophiie suggests the right template based on the job type logged in the system."
+    },
+    {
+      "q": "Does Sophiie work if customers prefer calling over texting?",
+      "a": "Yes. Sophiie's AI phone answering captures call details and can offer to send a text confirmation after the call. Many carpenters find that younger customers prefer texts, while older customers call—Sophiie handles both channels and threads everything back to one customer record."
+    }
+  ],
+  "otherTrades": []
+}

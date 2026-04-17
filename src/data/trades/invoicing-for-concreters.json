@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-concreters",
+  "pageTitle": "Invoicing for Concreters",
+  "metaDescription": "Automated invoicing software for concreting businesses. Send professional invoices, track payments, and integrate with Xero. Built for Australian concreters.",
+  "heroTitle": "Get Paid Faster for Every Concrete Job",
+  "heroSubtitle": "Automated invoicing that turns completed slabs, driveways, and foundations into cash in your account. No more chasing payments or manually tracking what's owed.",
+  "featuresHeading": "Invoicing Features Built for Concreters",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Invoices Auto-Generated from Completed Jobs",
+      "desc": "As soon as a job is marked complete—whether it's a residential driveway, commercial slab, or decorative concrete finish—Sophiie generates a professional invoice with all job details, materials used, labour hours, and GST. No manual data entry required.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders and Follow-Ups",
+      "desc": "Set it and forget it. Sophiie sends polite payment reminders at intervals you choose—7 days after invoice, 14 days for gentle nudge, 30 days for overdue. Reduces average payment time by 40% without awkward phone calls.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Real-Time Cash Flow Tracking by Job Type",
+      "desc": "Dashboard shows exactly what's outstanding across all your concreting work—residential driveways, shed slabs, industrial flooring, exposed aggregate. Filter by job type, customer, or date range to see where your cash is tied up.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Direct Integration with Xero, MYOB, and QuickBooks",
+      "desc": "Every invoice syncs automatically to your accounting software. No duplicate entry, no reconciliation headaches at BAS time. Your accountant gets clean data showing concrete materials, labour, and equipment hire all categorised correctly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates for Concreting Work",
+      "desc": "Professional templates that include your ABN, logo, and payment terms. Add line items for cubic metres poured, m² finished, materials (concrete, rebar, mesh), equipment hire, and finishing work. Looks polished every time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Marked Complete, Invoice Auto-Created",
+      "desc": "You finish pouring and finishing a 120m² driveway. Mark the job complete in Sophiie. The system pulls job details—materials used (8m³ concrete, mesh, sealer), labour hours, equipment hire—and generates an invoice instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Sent to Customer Immediately",
+      "desc": "Sophiie emails the invoice to the customer while you're still packing up the tools. Professional PDF with your branding, itemised costs, payment details, and due date. Customer gets it while the job is fresh in their mind.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Payments on Track",
+      "desc": "If payment doesn't arrive within 7 days, Sophiie sends a friendly reminder. Another at 14 days. Overdue notice at 30 days. All polite, all automatic. You never have to chase—payments arrive 40% faster on average.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Cash Flow Across All Concrete Jobs",
+      "desc": "Your dashboard shows $47k outstanding across 12 jobs—5 driveways, 4 slabs, 3 commercial pours. See which jobs are paid, which are overdue, and forecast when cash will hit your account. Filter by residential vs commercial to spot patterns.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I include materials like concrete, rebar, and mesh on invoices?",
+      "a": "Yes. Sophiie's invoice templates let you add line items for all materials—cubic metres of concrete, kilos of rebar, square metres of mesh, bags of cement, sealers, and any equipment hire. Each item can have its own rate and quantity, all calculated with GST."
+    },
+    {
+      "q": "Does it integrate with my Xero accounting?",
+      "a": "Absolutely. Every invoice created in Sophiie syncs directly to Xero, MYOB, or QuickBooks. Your accountant gets clean, categorised data for concrete materials, labour, and equipment. Makes BAS reporting straightforward and eliminates double data entry."
+    },
+    {
+      "q": "What if a customer wants to pay in stages for a big slab job?",
+      "a": "You can create progress invoices tied to job milestones—deposit on booking, invoice after formwork and rebar, final invoice after pour and finish. Sophiie tracks each stage payment against the total job value so you always know what's outstanding."
+    },
+    {
+      "q": "Can I customise payment terms for different types of concrete work?",
+      "a": "Yes. Set different payment terms by job type—residential driveways might be 7 days, commercial slabs 30 days, government jobs 60 days. Sophiie adjusts reminder schedules automatically based on the terms you've set for each customer or job category."
+    }
+  ],
+  "otherTrades": []
+}

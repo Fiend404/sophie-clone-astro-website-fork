@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-pool-services",
+  "pageTitle": "Jobs Manager for Pool Services",
+  "metaDescription": "Track every pool maintenance job from enquiry to completion. Sophiie's Jobs Manager centralises schedules, chemical logs, and equipment notes for pool businesses.",
+  "heroTitle": "Never lose track of a pool service job again",
+  "heroSubtitle": "Sophiie's Jobs Manager centralises every maintenance schedule, chemical treatment, equipment repair, and customer note in one timeline—from first enquiry to final invoice.",
+  "featuresHeading": "Everything you need to track pool service jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete job timelines for every pool",
+      "desc": "Each pool service job gets its own timeline tracking routine cleans, chemical balancing, filter changes, and equipment repairs. Log water test results, upload photos of algae issues or pump damage, and note chlorine dosages. When you return for the next scheduled clean, everything's documented—no more guessing what chemicals you used last visit or when the filter cartridge was last replaced.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Track recurring maintenance cycles",
+      "desc": "Pool maintenance runs on cycles—weekly cleans, monthly chemical checks, quarterly equipment services. Jobs Manager tracks where each customer sits in their service cycle. Flag upcoming filter backwashes, salt cell cleanings, or seasonal pool openings/closings. See at a glance which pools need acid washing, which are due for pump inspections, and which customers are overdue for their regular clean.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Handover jobs between pool technicians",
+      "desc": "When one tech is sick or on holidays, another can pick up their route without missing a beat. Every pool's service history, chemical preferences, equipment quirks, and access notes are documented in the job timeline. Note that the Smith pool needs extra chlorine in summer, the Jones pool has a temperamental pump, or the Browns keep the gate key under the mat. Clean handovers mean consistent service quality.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Equipment repair job tracking",
+      "desc": "When a pool pump fails or a chlorinator stops working, the job moves from routine maintenance to equipment repair. Track the diagnosis, parts ordered, supplier details, and installation timeline in one place. Link before-and-after photos, record equipment serial numbers, and attach warranty documents. When the customer asks \"when did we replace that pump?\", you'll have the answer in seconds.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Job status visibility across your team",
+      "desc": "See every job's status at a glance: routine maintenance scheduled, chemical treatment in progress, equipment repair waiting on parts, or job completed and ready for invoicing. No more WhatsApp threads asking \"did you finish the Henderson pool?\" or \"what's the status on that pump replacement?\". Everyone knows what's happening with every pool on your books, in real time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "New pool enquiry creates a job",
+      "desc": "When a new pool service enquiry comes in—whether by phone, email, or your website—a job is created automatically. It captures the pool type (concrete, fibreglass, vinyl), size, equipment (chlorinator, pump, filter type), and any specific concerns like green water or equipment failure. The job timeline starts tracking from that first contact.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Log service visits and chemical treatments",
+      "desc": "After each pool clean, your tech logs what was done: skimmed leaves, vacuumed, backwashed filter, balanced pH, added chlorine. Upload photos of water clarity, equipment condition, or problem areas. Record chemical readings (pH, chlorine, alkalinity) and dosages used. Every visit becomes part of the job's permanent service history.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track equipment repairs through to completion",
+      "desc": "When a pump needs replacing or a chlorinator fails, the job status changes to equipment repair. Log the diagnosis, quote the customer, track parts ordering, and schedule the installation. Attach supplier invoices, equipment manuals, and warranty info. When the repair's done, update the job to complete and generate the invoice—all within the same job timeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review job history before each visit",
+      "desc": "Before heading to a pool, your tech checks the job timeline: last chemical readings, recent equipment notes, customer preferences, and access instructions. They know exactly what to expect and what needs doing. No more arriving onsite and realising you forgot the pool had a salt system or that the filter was due for a deep clean this visit.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track different pool types and equipment in Jobs Manager?",
+      "a": "Yes. Each pool's job record includes custom fields for pool type (concrete, fibreglass, vinyl, above-ground), equipment details (pump model, filter type, chlorinator brand, heating system), and service requirements. You can log different chemical treatments, maintenance schedules, and equipment quirks for each pool. This means your spa pools, salt pools, and standard chlorine pools all get tracked appropriately with their specific needs documented."
+    },
+    {
+      "q": "How does Jobs Manager handle recurring pool maintenance?",
+      "a": "Recurring jobs (weekly cleans, monthly chemical balances, quarterly equipment checks) are tracked with their service cycle status. Jobs Manager shows you which pools are due for their next clean, which are overdue, and which have upcoming seasonal services like pool opening or closing. Each recurring visit adds to the job timeline, building a complete service history over months and years."
+    },
+    {
+      "q": "Can I attach water test results and equipment photos to jobs?",
+      "a": "Absolutely. Every job timeline supports photo uploads and note attachments. Snap a photo of algae growth, a faulty pump, or crystal-clear water after treatment. Log chemical test results (pH, chlorine, alkalinity, stabiliser levels) directly in the job notes. When you return for the next service or the customer queries past work, you've got visual proof and detailed records of exactly what was done."
+    },
+    {
+      "q": "What happens when a routine clean turns into an equipment repair?",
+      "a": "The job status updates seamlessly. Start with a routine maintenance job, discover a pump failure during the visit, and change the status to equipment repair. Add diagnostic notes, create a quote for parts and labour, and track the repair through to completion—all within the same job timeline. The customer sees one continuous job history, not separate disconnected records for maintenance and repairs."
+    }
+  ],
+  "otherTrades": []
+}

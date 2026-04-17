@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-carpet-cleaners",
+  "pageTitle": "Smart Scheduling for Carpet Cleaners",
+  "metaDescription": "AI-powered scheduling software for carpet cleaning businesses. Automated booking, SMS reminders, route optimisation, and team calendar management. Reduce no-shows by 32%.",
+  "heroTitle": "Smart Scheduling Software Built for Carpet Cleaning Businesses",
+  "heroSubtitle": "Stop juggling bookings in your head. Sophiie's AI-powered scheduling manages your calendar, optimises travel routes between jobs, and sends automatic reminders so customers actually show up.",
+  "featuresHeading": "Everything You Need to Schedule Smarter",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Availability-Based Booking Across Multiple Crews",
+      "desc": "Sophiie checks your team calendar in real time and only offers customers slots when you're actually available. If crew one is doing a 4-hour restaurant clean and crew two is booked for upholstery work, the system knows which slots are open for domestic jobs. No more double-bookings or manual cross-checking.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Route Optimisation Between Jobs",
+      "desc": "The system maps your bookings geographically and suggests the most efficient order. If you've got three jobs in the western suburbs and two in the east, it'll schedule them to minimise drive time. Works with morning-only commercial cleans and afternoon domestic windows to maximise your day rate.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated SMS Reminders That Cut No-Shows by 32%",
+      "desc": "Sophiie sends appointment confirmations and reminders automatically — 24 hours before, then 2 hours before the job. Customers get the tech's name, arrival window, and a link to reschedule if needed. You'll spend less time chasing people and more time cleaning carpets.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Drag-and-Drop Rescheduling When Jobs Run Late",
+      "desc": "Pet stains took longer than expected? Simply drag the next job to a new time slot, and Sophiie automatically texts the customer with the updated arrival time. The system tracks buffer time for equipment setup, dry time between rooms, and travel so you can reschedule without overlapping jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Job-Type Specific Scheduling Rules",
+      "desc": "Tell Sophiie how long different jobs take — 2 hours for a 3-bedroom house, 4 hours for an end-of-lease, 6 hours for a restaurant. It'll automatically block the right amount of calendar time, factor in equipment setup and dry time, and suggest appropriate time slots based on job type.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Your Availability and Job Types",
+      "desc": "Tell Sophiie your working hours, crew schedules, and how long each type of job takes (domestic clean, commercial, flood restoration, upholstery). The system learns your travel times between common suburbs and your preferred booking windows.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Customers Book Into Available Slots",
+      "desc": "When a customer calls, messages, or books online, Sophiie checks your calendar and only offers times that actually work. It factors in drive time from your previous job, equipment requirements, and whether you've got the right crew available.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Customers on Track",
+      "desc": "Sophiie sends confirmation texts immediately after booking, then reminder messages 24 hours and 2 hours before the appointment. Customers get your tech's name, arrival window, and a direct link to reschedule if something comes up.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Drag-and-Drop When Things Change",
+      "desc": "Job running late? Emergency flood call? Just drag bookings to new slots in the calendar. Sophiie updates the affected customers automatically and adjusts the rest of your day to keep things running smoothly. No manual texting or phone tag.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can it handle different job durations for domestic vs commercial cleans?",
+      "a": "Yes. You set the standard duration for each job type — 2 hours for a 3-bed house, 4 hours for an end-of-lease, 6+ hours for a restaurant or office. Sophiie blocks the right amount of time automatically and won't overbook your calendar. You can adjust individual jobs if needed (e.g. heavily soiled carpets or pet stain treatment)."
+    },
+    {
+      "q": "Does it optimise routes between jobs to reduce drive time?",
+      "a": "Absolutely. The system maps your bookings and suggests the most efficient sequence to minimise driving. If you've got three jobs in the Hills and two in the Inner West, it'll group them geographically. This works especially well when you've got a mix of morning commercial cleans and afternoon domestic jobs."
+    },
+    {
+      "q": "What happens if a flood restoration job comes in and I need to reshuffle?",
+      "a": "Drag the emergency job into your calendar and Sophiie will show you which existing bookings overlap. You can then drag those jobs to new slots, and the system automatically sends update texts to affected customers with the new time. It's designed for the chaos of urgent call-outs."
+    },
+    {
+      "q": "Can I manage multiple crews with different equipment and availability?",
+      "a": "Yes. Set up separate calendars for each crew or tech, define which equipment they have (truck-mount vs portable, upholstery tools, tile cleaning gear), and Sophiie will only book jobs they're equipped to handle. You get a combined view of all crews or can filter by individual team members."
+    }
+  ],
+  "otherTrades": []
+}
