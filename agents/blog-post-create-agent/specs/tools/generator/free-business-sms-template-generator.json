@@ -1,0 +1,84 @@
+{
+  "title": "Business SMS Template Generator",
+  "icon": "📱",
+  "inputs": [
+    {
+      "id": "businessName",
+      "label": "Business name",
+      "type": "text",
+      "default": "Dave's Plumbing",
+      "placeholder": "Your business name",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "customerName",
+      "label": "Customer first name",
+      "type": "text",
+      "default": "Sarah",
+      "placeholder": "e.g. Sarah",
+      "options": null,
+      "hint": "Personalised texts get 29% higher engagement."
+    },
+    {
+      "id": "serviceType",
+      "label": "Service / job type",
+      "type": "text",
+      "default": "hot water service",
+      "placeholder": "e.g. hot water service",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "appointmentTime",
+      "label": "Appointment day & time",
+      "type": "text",
+      "default": "tomorrow at 8am",
+      "placeholder": "e.g. tomorrow at 8am",
+      "options": null,
+      "hint": "Used in reminders and confirmations."
+    },
+    {
+      "id": "contactNumber",
+      "label": "Business phone number",
+      "type": "text",
+      "default": "0400 123 456",
+      "placeholder": "e.g. 0400 123 456",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "reviewLink",
+      "label": "Review / booking link",
+      "type": "text",
+      "default": "sophiie.ai/review",
+      "placeholder": "https://...",
+      "options": null,
+      "hint": "Short link used in review requests and follow-ups."
+    }
+  ],
+  "templates": [
+    {
+      "id": "appointmentReminder",
+      "label": "24-hr Reminder",
+      "text": "Hi {{customerName}}, reminder from {{businessName}}: we're booked to do your {{serviceType}} {{appointmentTime}}. Reply YES to confirm or CHANGE to reschedule. Questions? Call {{contactNumber}}. Reply STOP to opt out."
+    },
+    {
+      "id": "onTheWay",
+      "label": "On the Way",
+      "text": "Hi {{customerName}}, {{businessName}} here — we're on the way to you now for your {{serviceType}}, ETA {{appointmentTime}}. Please ensure access is clear. Any issues, call {{contactNumber}}. Reply STOP to opt out."
+    },
+    {
+      "id": "quoteFollowUp",
+      "label": "Quote Follow-Up",
+      "text": "Hi {{customerName}}, just following up on your {{serviceType}} quote from {{businessName}}. Ready to lock it in? Reply YES and we'll book you in for {{appointmentTime}}, or call {{contactNumber}} with any questions. Reply STOP to opt out."
+    },
+    {
+      "id": "reviewRequest",
+      "label": "Review Request",
+      "text": "Hi {{customerName}}, thanks for choosing {{businessName}} for your {{serviceType}}! If we did a great job, we'd really appreciate a quick review: {{reviewLink}}. Any issues, call {{contactNumber}} and we'll make it right. Reply STOP to opt out."
+    }
+  ],
+  "output_label": "Your SMS template",
+  "notes": "Templates are drawn from the article's 'Automated Text Message Examples' and 'Trades and Home Services' sections, following the structure rules (business name, purpose, details, clear CTA) and Spam Act 2003 opt-out requirement outlined in the compliance step."
+}

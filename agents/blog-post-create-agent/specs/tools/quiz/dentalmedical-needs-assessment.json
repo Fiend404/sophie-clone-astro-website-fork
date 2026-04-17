@@ -1,0 +1,122 @@
+{
+  "title": "Dental & Medical Practice Phone Solution Needs Assessment",
+  "icon": "🦷",
+  "intro": "Answer 5 quick questions to find out whether your practice needs an AI receptionist, human answering service, hybrid model, or just an after-hours top-up.",
+  "questions": [
+    {
+      "id": "callVolume",
+      "text": "How many inbound calls does your practice receive per month?",
+      "options": [
+        {
+          "label": "Under 100",
+          "score": 1
+        },
+        {
+          "label": "100-300",
+          "score": 3
+        },
+        {
+          "label": "300+",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "afterHoursDemand",
+      "text": "What percentage of your calls arrive outside business hours?",
+      "options": [
+        {
+          "label": "Under 10%",
+          "score": 1
+        },
+        {
+          "label": "10-30%",
+          "score": 3
+        },
+        {
+          "label": "30% or more",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "missedCallRate",
+      "text": "What percentage of calls currently go to voicemail or are abandoned?",
+      "options": [
+        {
+          "label": "Under 10%",
+          "score": 1
+        },
+        {
+          "label": "10-25%",
+          "score": 3
+        },
+        {
+          "label": "25% or more",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "noShowRate",
+      "text": "What is your current appointment no-show rate?",
+      "options": [
+        {
+          "label": "Under 5%",
+          "score": 1
+        },
+        {
+          "label": "5-15%",
+          "score": 3
+        },
+        {
+          "label": "15% or more",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "frontDeskBottleneck",
+      "text": "During peak hours, does your receptionist miss calls because they're busy with in-person patients?",
+      "options": [
+        {
+          "label": "Rarely",
+          "score": 1
+        },
+        {
+          "label": "Sometimes",
+          "score": 3
+        },
+        {
+          "label": "Frequently",
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "thresholds": [
+    {
+      "min": 5,
+      "max": 10,
+      "tier": "Front desk is coping",
+      "recommendation": "Your current front desk handles demand well. Consider a low-cost after-hours AI service for weekend and evening coverage so you don't lose emergency or new-patient calls.",
+      "tone": "success"
+    },
+    {
+      "min": 11,
+      "max": 18,
+      "tier": "Strong fit for AI virtual receptionist",
+      "recommendation": "You're losing patients to missed calls and no-shows. An AI virtual medical receptionist at $200-400/month will capture missed calls and cut no-shows with automated SMS reminders — typically paying for itself within the first month.",
+      "tone": "primary"
+    },
+    {
+      "min": 19,
+      "max": 25,
+      "tier": "Urgent: hybrid solution needed",
+      "recommendation": "Your practice has outgrown single-receptionist coverage and is leaking significant revenue. Deploy a hybrid AI + human answering solution this month to handle routine calls automatically while humans manage complex triage and anxious patients.",
+      "tone": "warning"
+    }
+  ],
+  "result_label": "Your practice phone-solution fit score",
+  "notes": "Questions map directly to the five-factor needs assessment in the article's 'Take Our Free Dental and Medical Needs Assessment' section. Score bands align with the article's three-tier recommendation model (under/middle/over)."
+}

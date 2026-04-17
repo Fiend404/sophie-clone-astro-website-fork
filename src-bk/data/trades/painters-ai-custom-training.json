@@ -1,0 +1,158 @@
+{
+  "slug": "ai-custom-training/painters",
+  "pageTitle": "AI Custom Training for Painters | Teach Sophiie Your Business | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai custom training helps painters businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Custom Training for Painters",
+  "heroSubtitle": "Teach Sophiie Your Painters Business — Services, Pricing, FAQs, and Local Knowledge",
+  "featuresHeading": "Why Painters Businesses Choose AI Custom Training",
+  "features": [
+    {
+      "title": "Train AI on Your Painting Services and Specialties",
+      "desc": "Upload your full service range — interior, exterior, commercial, roof painting, deck staining, wallpaper removal, and specialty finishes. Include which property types you specialise in — residential, multi-storey, heritage, or new builds — so Sophiie promotes your strengths to every caller.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-custom-training/1.png"
+    },
+    {
+      "title": "Teach Sophiie Your Quoting Process and Price Indicators",
+      "desc": "Feed in your per-room rates, per-square-metre exterior pricing, roof painting costs, and preparation work charges. Sophiie gives callers realistic budget ranges based on the scope they describe and explains your quoting process — inspect, measure, then detailed quote.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-custom-training/2.png"
+    },
+    {
+      "title": "Load Painting Terminology and Finish Knowledge",
+      "desc": "Sophiie learns prep work stages, undercoat vs topcoat, cutting in, spray vs roller application, and finish types — so she captures accurate job specifications and communicates professionally with interior designers, builders, and homeowners.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-custom-training/3.png"
+    },
+    {
+      "title": "Train on Your Service Area and Crew Availability",
+      "desc": "Add your suburb coverage, crew capacity, lead times for different job sizes, and seasonal demand patterns. Sophiie <a href=\"/trade/painters/ai-appointment-booking\">books quote inspections</a> based on your crew availability and location — keeping your schedule tight and efficient.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-custom-training/4.png"
+    },
+    {
+      "title": "Embed Lead Paint Safety and Colour Consultation Services",
+      "desc": "Load your lead paint identification protocols, pre-1970 home safety procedures, colour consultation offerings, and premium paint brand knowledge. Sophiie flags lead paint risks for older homes and upsells colour consultations — adding value before the quote.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-custom-training/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Upload Your Painting Business Knowledge",
+      "desc": "Add your services, pricing indicators, paint brands, safety protocols, suburb coverage, and crew capacity. Sophiie absorbs everything in minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Test AI Responses for Painting Enquiries",
+      "desc": "Simulate calls — interior repaint quotes, exterior weatherboard painting, commercial office repaints, colour consultation requests. Refine until accurate.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Deploy Trained AI on All Customer Channels",
+      "desc": "Activate on phone, web chat, and SMS. Every painting enquiry gets an instant response with your real services, pricing, and availability.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Update for New Services and Seasonal Pricing",
+      "desc": "Add specialty finishes, adjust pricing for peak season, or update paint brand options from the dashboard. Changes apply immediately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Custom Training for Painters: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "What can I train Sophiie to know about my painting business?",
+      "a": "Your services, pricing by room and square metre, prep work process, paint brand preferences, colour consultation offerings, suburb coverage, crew capacity, and lead paint safety protocols."
+    },
+    {
+      "q": "Can Sophiie give callers painting cost estimates?",
+      "a": "Yes. She asks about the scope — number of rooms, exterior square metres, condition — and provides realistic budget ranges based on your pricing, then books a quote inspection for the detailed proposal."
+    },
+    {
+      "q": "How does custom training help painters get more jobs?",
+      "a": "Sophiie <a href=\"/trade/painters/ai-receptionist\">answers every call</a> instantly with your pricing, explains your quoting process, and books inspections — converting enquiries into booked quotes while your crew is on-site painting."
+    },
+    {
+      "q": "Can the AI flag lead paint risks for older homes?",
+      "a": "Absolutely. Train her on pre-1970 identification and she asks the right questions about home age, then explains your safe lead paint removal process if applicable."
+    },
+    {
+      "q": "How fast can I set up AI training for a painting company?",
+      "a": "Under an hour. Upload your services, pricing, and specialties, <a href=\"/trade/painters/ai-call-handling\">test sample calls</a>, adjust responses, and go live."
+    },
+    {
+      "q": "Can Sophiie promote colour consultation services?",
+      "a": "Yes. She mentions your colour consultation offering to callers who seem undecided, explaining the benefits and booking the consultation alongside the quote inspection."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-chatbot/painters",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+      "alt": "Painters",
+      "title": "AI Chatbot for Painters",
+      "description": "Discover how Sophiie's ai chatbot helps painters businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/painters",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+      "alt": "Painters",
+      "title": "AI Receptionist for Painters",
+      "description": "Discover how Sophiie's ai receptionist helps painters businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/painters",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+      "alt": "Painters",
+      "title": "AI CRM for Painters",
+      "description": "Discover how Sophiie's ai crm helps painters businesses work smarter."
+    },
+    {
+      "href": "/services/ai-custom-training/drywall-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/drywall-repair/hero.png",
+      "alt": "Drywall Repair",
+      "title": "AI Custom Training for Drywall Repair",
+      "description": "See how drywall repair businesses use Sophiie's ai custom training."
+    },
+    {
+      "href": "/services/ai-custom-training/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI Custom Training for Handyman Services",
+      "description": "See how handyman services businesses use Sophiie's ai custom training."
+    },
+    {
+      "href": "/services/ai-custom-training/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Custom Training for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai custom training."
+    },
+    {
+      "href": "/services/ai-custom-training/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Custom Training for Deck Builders",
+      "description": "See how deck builders businesses use Sophiie's ai custom training."
+    },
+    {
+      "href": "/services/ai-custom-training/roofers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+      "alt": "Roofers",
+      "title": "AI Custom Training for Roofers",
+      "description": "See how roofers businesses use Sophiie's ai custom training."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/painters/phone.png",
+  "seo": {
+    "primary_keyword": "ai custom training for painters",
+    "secondary_keywords": [
+      "ai custom training for painters",
+      "custom ai for painters",
+      "train ai for painters business"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

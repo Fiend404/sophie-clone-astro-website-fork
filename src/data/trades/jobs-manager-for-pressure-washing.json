@@ -1,0 +1,167 @@
+{
+  "slug": "jobs-manager-for-pressure-washing",
+  "pageTitle": "Jobs Manager for Pressure Washing | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's Jobs Manager centralises every pressure washing job from enquiry to invoice. Track driveways, roofs, decks, and commercial sites in one place.",
+  "heroTitle": "Jobs Manager Built for Pressure Washing Businesses",
+  "heroSubtitle": "Track every driveway, roof, deck, and commercial job from first enquiry to final payment—no more lost notes or forgotten follow-ups.",
+  "featuresHeading": "Why choose Jobs Manager for Pressure Washing?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/sec-image.jpg",
+  "features": [
+    {
+      "title": "Track Every Surface Type and Job Stage",
+      "desc": "Pressure washing businesses juggle driveways, roofs, decks, patios, fences, and commercial facades—each with different surface types, cleaning methods, and turnaround times. Sophiie's Jobs Manager creates a dedicated record for every job, logging surface material (concrete, timber, tile, render), square metreage, access notes, and treatment requirements. Jobs move through custom stages: quoted → scheduled → pre-treatment → cleaning → post-rinse → invoiced. You see exactly where each job sits, what's been done, and what's next—no more flipping through notebooks or lost sticky notes.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-5.jpg"
+    },
+    {
+      "title": "Job Timelines with Photos and Site Notes",
+      "desc": "Before-and-after photos are critical for pressure washing—they prove results, prevent disputes, and help you price future jobs accurately. Every job in Sophiie has a visual timeline where you attach photos, add site notes (e.g. 'fragile pavers—low pressure only', 'council permit required'), and log completion milestones. Your team can see prep instructions before arrival, and customers receive progress updates automatically. When a client queries their quote six months later, you pull up the original photos and notes in seconds—not scrambling through your phone's camera roll.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-3.jpg"
+    },
+    {
+      "title": "Handle Multi-Day and Recurring Jobs Cleanly",
+      "desc": "Large commercial jobs (shopping centre car parks, warehouse exteriors, strata complexes) often span multiple days or require recurring service contracts. Sophiie's Jobs Manager links related visits under one master job record, so you track total hours, materials used, and revenue per contract—not per visit. Set up recurring jobs (e.g. monthly driveway cleans for a property manager) and Sophiie auto-generates the next scheduled visit, sends reminders, and updates the job status after each completion. You stay on top of contract renewals and avoid double-booking crews.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-office.jpg"
+    },
+    {
+      "title": "Crew Handover and Task Assignment",
+      "desc": "If you run multiple crews or subcontract work, job handover gets messy fast. Sophiie's Jobs Manager lets you assign jobs to specific crew members, flag special equipment needs (surface cleaner, extension wand, chemical injector), and leave handover notes visible to the whole team. The job timeline shows who did what and when—so if a customer calls about a missed section or rework, you know exactly which crew was on site and what was agreed. No more 'mate said he did it' confusion or blaming the wrong person.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-msg.jpg"
+    },
+    {
+      "title": "Link Jobs to Quotes and Invoices Automatically",
+      "desc": "Every pressure washing enquiry starts as a potential job. When Sophiie captures a lead (via phone, email, or web chat), it creates a job record and links any quote sent. Once the customer accepts, the job moves to 'scheduled' and syncs with your calendar. After completion, the job status triggers invoice generation—Sophiie pulls the quoted price, adds any extras you logged (e.g. additional square metres, gutter clean), and sends the invoice with before/after photos attached. You track which jobs are paid, which are overdue, and which quotes went cold—all from one screen.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Sophiie Creates a Job Record from Every Enquiry",
+      "desc": "A homeowner calls asking for a driveway and patio clean. Sophiie answers, captures their address, surface types, and preferred timing, then creates a job record in Jobs Manager. You see the enquiry in your dashboard within seconds—complete with photos the customer texted through and Sophiie's site access notes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "You Quote, Schedule, and Assign the Job",
+      "desc": "You review the job details, send a quote via Sophiie (which links automatically to the job record), and once accepted, drag the job into your calendar. Sophiie assigns it to Crew A, flags that they'll need the surface cleaner attachment, and sends an SMS confirmation to the customer with arrival window and crew photo.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Crew Logs Progress and Uploads Photos On-Site",
+      "desc": "Your crew arrives, takes before photos, and uploads them to the job timeline via the Sophiie mobile app. Midway through, they discover moss on the patio that needs chemical treatment—they add a note and photo, and you approve the extra charge remotely. After completion, they upload after photos and mark the job 'complete'.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Sophiie Invoices and Tracks Payment",
+      "desc": "Once the job is marked complete, Sophiie generates an invoice with the original quote price plus the approved extra, attaches the before/after photos, and emails it to the customer. The job record updates to 'invoiced', and Sophiie tracks payment status. If unpaid after 7 days, Sophiie sends a polite reminder. You see total revenue, outstanding invoices, and job profitability—all tied back to the original enquiry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track different surface types and cleaning methods per job?",
+      "a": "Yes. Each job record in Sophiie's Jobs Manager lets you log surface material (concrete, timber, tile, pavers, render), square metreage, pressure settings, chemical treatments, and special access requirements. You can create custom fields for things like 'hot water required' or 'two-pass clean', so your crew knows exactly what's needed before arrival. Job templates speed up quoting for repeat surface types (e.g. standard driveway vs. delicate sandstone patio)."
+    },
+    {
+      "q": "How does Jobs Manager handle multi-day commercial jobs?",
+      "a": "Large jobs (shopping centres, strata complexes, warehouse exteriors) are logged as a single master job with multiple scheduled visits. Each day's work gets its own timeline entry—you track hours, materials, and progress photos per visit, but invoice and report on the total contract value. Sophiie auto-schedules recurring visits for maintenance contracts (e.g. monthly cleans) and sends reminders before each visit. You see total contract profitability and renewal dates in one view."
+    },
+    {
+      "q": "Can I attach before-and-after photos to job records?",
+      "a": "Absolutely. Sophiie's Jobs Manager includes unlimited photo storage per job. Your crew uploads before photos on arrival (via mobile app or SMS), adds during-work shots if issues arise (moss, staining, damaged surfaces), and uploads after photos on completion. Photos are timestamped and tied to the job timeline, so you can prove work quality, justify extra charges, and reference them for future quotes. Customers receive before/after comparisons with their invoice automatically."
+    },
+    {
+      "q": "Does Jobs Manager integrate with my accounting software?",
+      "a": "Yes. Sophiie integrates with Xero, MYOB, and QuickBooks Online. When a job is marked complete and invoiced, Sophiie syncs the invoice, payment status, and job expenses to your accounting platform automatically—so your BAS and tax records stay accurate without double-entry. You can also export job reports (profitability per surface type, crew performance, materials cost) as CSV for custom analysis or your accountant's review."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Fencing Businesses",
+      "title": "Jobs Manager Built for Fencing Businesses",
+      "description": "Track every fence installation, repair, and maintenance job from enquiry to completion with Sophiie's intelligent Jobs Manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Flooring Businesses",
+      "title": "Jobs Manager Built for Flooring Businesses",
+      "description": "Track every installation from measure-up to final walkthrough—no more juggling spreadsheets, texts, and paper dockets."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-roofing",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Roofing Businesses",
+      "title": "Jobs Manager Built for Roofing Businesses",
+      "description": "Track every job from first enquiry to final invoice with Sophiie's AI-powered Jobs Manager designed for roofing contractors."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Appliance Repair Businesses",
+      "title": "Jobs Manager Built for Appliance Repair Businesses",
+      "description": "Track every fridge, washer, and dishwasher repair from first call to final invoice with Sophiie's AI-powered jobs manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-arborist",
+      "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Arborist & Tree Service Businesses",
+      "title": "Jobs Manager Built for Arborist & Tree Service Businesses",
+      "description": "Track every tree removal, pruning job, and stump grind from enquiry to invoice with Sophiie's AI-powered Jobs Manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Auto Detailing Businesses",
+      "title": "Jobs Manager Built for Auto Detailing Businesses",
+      "description": "Track every vehicle detail, polish, ceramic coating, and correction job from first call to final payment — all in one place."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Concrete & Paving Businesses",
+      "title": "Jobs Manager Built for Concrete & Paving Businesses",
+      "description": "Track every slab, driveway, and patio job from enquiry to final pour with Sophiie's AI-powered Jobs Manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-painting",
+      "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Painting Contractors",
+      "title": "Jobs Manager Built for Painting Contractors",
+      "description": "Track every prep, coat, and finish stage with AI-powered job timelines that keep your crew in sync and customers informed."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-pool-service",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-service/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Pool Service Professionals",
+      "title": "Jobs Manager Built for Pool Service Professionals",
+      "description": "Track every maintenance visit, chemical treatment, and repair from first call to final invoice—all in one centralised system."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-solar",
+      "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Solar Installers",
+      "title": "Jobs Manager Built for Solar Installers",
+      "description": "Track every solar job from first enquiry to final invoice with Sophiie's AI-powered job management system."
+    },
+    {
+      "href": "/industries-why-sophiies/pressure-washing-app",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Pressure Washing App",
+      "title": "Pressure Washing App",
+      "description": "24/7 AI Office Manager for Pressure Washing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/pressure-washing-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "Pressure Washing Business Software",
+      "title": "Pressure Washing Business Software",
+      "description": "24/7 AI Office Manager for Pressure Washing Companies"
+    }
+  ]
+}

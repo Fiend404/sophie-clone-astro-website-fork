@@ -1,0 +1,157 @@
+{
+  "slug": "ai-appointment-booking/carpet-cleaners",
+  "pageTitle": "AI Appointment Booking for Carpet Cleaners | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps carpet cleaners businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Carpet Cleaners",
+  "heroSubtitle": "Let Customers Book Carpet Cleaning Online in Under 60 Seconds",
+  "featuresHeading": "Why Carpet Cleaning Businesses Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Residential and Commercial Carpet Cleaning",
+      "desc": "Tenants rushing to get their bond back, parents dealing with a red wine spill, office managers planning a quarterly deep clean — they all want to book now, not <a href=\"/trade/carpet-cleaners/ai-call-handling\">leave a voicemail</a>. Sophiie lets customers select the number of rooms, carpet type, add-ons like stain treatment or deodorising, and lock in the next available slot.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Calendar Sync with Room-Count-Based Scheduling",
+      "desc": "A 2-bedroom unit takes 90 minutes. A 5-bedroom house with stairs takes half a day. Sophiie calculates job duration based on the room count and add-ons the customer selects, syncs with your <a href=\"/trade/carpet-cleaners/ai-calendar-management\">Google Calendar</a> or ServiceM8, and only shows slots where you genuinely have capacity. No more arriving to find a bigger job than expected.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated SMS Reminders with Pre-Clean Instructions",
+      "desc": "Customers receive instant confirmation with their appointment time, technician name, and preparation checklist — vacuum first, move small furniture, note any specific stains. A 24-hour reminder ensures the home is ready and the customer is present. No-shows drop dramatically.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Cancellation Recovery via Waitlist",
+      "desc": "End-of-lease cleaning cancellations happen constantly as settlement dates shift. Sophiie's waitlist automatically fills the gap by offering the slot to the next waiting customer via SMS. Your daily revenue stays consistent even when individual bookings shuffle.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Recurring Appointments for Commercial and Strata Clients",
+      "desc": "Office buildings, medical centres, and strata properties need carpet cleaning on a regular schedule. Sophiie manages fortnightly, monthly, or quarterly recurring bookings, sends reminders to the facility manager, and tracks service history. You build reliable recurring revenue.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Carpet Cleaning Services",
+      "desc": "Add service types, room-count pricing, add-on options, service areas, and availability. Sophiie builds a booking calendar based on your real-world capacity.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Add the Booking Widget to Your Website",
+      "desc": "Embed the widget on your site or share a direct link. Customers see live availability and can book without creating an account or making a phone call.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Get Instant Confirmation",
+      "desc": "The customer selects rooms, picks add-ons, chooses a time, and receives SMS confirmation with pre-clean instructions. You get a job summary pushed to your phone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Your Cleaning Schedule Effortlessly",
+      "desc": "View all bookings, reschedules, and recurring clients in one dashboard. Sophiie handles all reminders, cancellations, and waitlist backfilling automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Carpet Cleaners: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for carpet cleaners?",
+      "a": "Customers visit your booking widget, select the number of rooms and any add-ons, choose an available time slot, and confirm. They get instant SMS confirmation; you get a full job summary with all the details."
+    },
+    {
+      "q": "Can it calculate job duration based on room count?",
+      "a": "Yes. You configure duration estimates per room count and add-on type. A 3-room clean might be 2 hours; a full house with stain treatment might be 5. Sophiie blocks the right calendar time automatically."
+    },
+    {
+      "q": "How does it help with end-of-lease bookings?",
+      "a": "End-of-lease cleans are time-sensitive and cancellation-prone. Sophiie's waitlist fills any cancelled slots instantly, and automated reminders ensure tenants are prepared on the day. Your schedule stays full through settlement season."
+    },
+    {
+      "q": "Can I manage recurring commercial cleaning contracts?",
+      "a": "Absolutely. Set up fortnightly, monthly, or quarterly intervals for offices, medical centres, or strata properties. Sophiie schedules each visit, sends reminders, and tracks completed work."
+    },
+    {
+      "q": "Does it integrate with my calendar?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, ServiceM8, and other scheduling tools. Your availability updates in real time across all platforms."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Sophiie starts from a fraction of the cost of a part-time <a href=\"/trade/carpet-cleaners/ai-receptionist\">receptionist</a>, with no lock-in contracts. Try it free and scale as your business grows."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Calendar Management for Carpet Cleaners",
+      "description": "Discover how Sophiie's ai calendar management helps carpet cleaners businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Call Handling for Carpet Cleaners",
+      "description": "Discover how Sophiie's ai call handling helps carpet cleaners businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Receptionist for Carpet Cleaners",
+      "description": "Discover how Sophiie's ai receptionist helps carpet cleaners businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/air-duct-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/air-duct-cleaning/hero.png",
+      "alt": "Air Duct Cleaning",
+      "title": "AI Appointment Booking for Air Duct Cleaning",
+      "description": "See how air duct cleaning businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/window-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/hero.png",
+      "alt": "Window Cleaners",
+      "title": "AI Appointment Booking for Window Cleaners",
+      "description": "See how window cleaners businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Appointment Booking for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/cleaning-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/hero.png",
+      "alt": "Cleaning Services",
+      "title": "AI Appointment Booking for Cleaning Services",
+      "description": "See how cleaning services businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/water-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/water-damage-restoration/hero.png",
+      "alt": "Water Damage Restoration",
+      "title": "AI Appointment Booking for Water Damage Restoration",
+      "description": "See how water damage restoration businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/phone.png",
+  "seo": {
+    "primary_keyword": "ai appointment booking for carpet cleaners",
+    "secondary_keywords": [
+      "online booking for carpet cleaners",
+      "ai scheduling for carpet cleaners"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

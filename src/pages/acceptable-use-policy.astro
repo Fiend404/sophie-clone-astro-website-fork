@@ -1,6 +1,8 @@
 ---
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import SEO from '../components/SEO.astro';
+import Tracking from '../components/Tracking.astro';
 ---
 
 <!DOCTYPE html>
@@ -8,8 +10,11 @@ import Footer from '../components/Footer.astro';
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>Acceptable Use Policy | Sophiie AI</title>
-    <meta name="description" content="Our Acceptable Use Policy outlines guidelines for responsible use of Sophiie AI's virtual receptionist platform, including data handling, security requirements, and prohibited activities."/>
+    <SEO
+        title="Acceptable Use Policy | Sophiie AI"
+        description="Guidelines for responsible use of Sophiie AI's virtual receptionist platform, including data handling, security requirements, and prohibited activities."
+    />
+    <Tracking />
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>

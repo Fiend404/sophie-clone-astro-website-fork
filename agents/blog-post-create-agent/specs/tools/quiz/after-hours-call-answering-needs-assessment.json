@@ -1,0 +1,171 @@
+{
+  "title": "After-Hours Call Answering Needs Assessment",
+  "icon": "🌙",
+  "intro": "Six quick questions to reveal whether your business needs after-hours call answering — and how much revenue you're losing every month to voicemail.",
+  "questions": [
+    {
+      "id": "afterHoursVolume",
+      "text": "How many calls does your business receive outside 9am-5pm on a typical weekday?",
+      "options": [
+        {
+          "label": "0-1 calls",
+          "score": 1
+        },
+        {
+          "label": "2-4 calls",
+          "score": 3
+        },
+        {
+          "label": "5-9 calls",
+          "score": 5
+        },
+        {
+          "label": "10+ calls",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "avgJobValue",
+      "text": "What is your average revenue per job or customer engagement?",
+      "options": [
+        {
+          "label": "Under $100",
+          "score": 1
+        },
+        {
+          "label": "$100-$200",
+          "score": 3
+        },
+        {
+          "label": "$200-$500",
+          "score": 5
+        },
+        {
+          "label": "$500+",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "competitors",
+      "text": "Do your direct competitors offer after-hours answering or advertise 24/7 availability?",
+      "options": [
+        {
+          "label": "No, none of them do",
+          "score": 1
+        },
+        {
+          "label": "A few do",
+          "score": 3
+        },
+        {
+          "label": "Most of them do",
+          "score": 5
+        },
+        {
+          "label": "Nearly all of them do",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "paidAds",
+      "text": "Do you run paid ads (Google, Facebook, Instagram) that generate calls after hours?",
+      "options": [
+        {
+          "label": "No paid advertising",
+          "score": 0
+        },
+        {
+          "label": "Yes, but I pause ads after hours",
+          "score": 2
+        },
+        {
+          "label": "Yes, ads run 24/7 with low after-hours volume",
+          "score": 4
+        },
+        {
+          "label": "Yes, ads run 24/7 and drive significant after-hours calls",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "urgency",
+      "text": "How often do your customers call with time-sensitive or urgent needs?",
+      "options": [
+        {
+          "label": "Rarely — most enquiries can wait",
+          "score": 1
+        },
+        {
+          "label": "Sometimes — a mix of urgent and non-urgent",
+          "score": 3
+        },
+        {
+          "label": "Often — most callers want it solved today",
+          "score": 5
+        },
+        {
+          "label": "Almost always — I'm in an emergency trade",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "currentSetup",
+      "text": "What happens when a customer calls your business after 5pm today?",
+      "options": [
+        {
+          "label": "I answer personally 24/7",
+          "score": 0
+        },
+        {
+          "label": "A live answering service or staff member picks up",
+          "score": 1
+        },
+        {
+          "label": "Calls go to voicemail with a basic greeting",
+          "score": 5
+        },
+        {
+          "label": "Calls ring out or go unanswered entirely",
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "thresholds": [
+    {
+      "min": 3,
+      "max": 12,
+      "tier": "Low need",
+      "recommendation": "Your after-hours call volume and job economics don't justify a paid answering service yet. Set up an enhanced voicemail greeting and automatic missed-call SMS, and reassess in 6 months.",
+      "tone": "success"
+    },
+    {
+      "min": 13,
+      "max": 22,
+      "tier": "Moderate need",
+      "recommendation": "You're losing meaningful revenue after hours. Start with a basic answering service or entry-level AI platform for message capture and forwarding — no long-term contract required.",
+      "tone": "primary"
+    },
+    {
+      "min": 23,
+      "max": 30,
+      "tier": "High need",
+      "recommendation": "Message-taking isn't enough — you need a service that books appointments in real time. Choose a premium live receptionist with calendar access or an AI platform with scheduling integration.",
+      "tone": "primary"
+    },
+    {
+      "min": 31,
+      "max": 42,
+      "tier": "Critical need",
+      "recommendation": "You're haemorrhaging revenue to competitors every night. Deploy a full 24/7 AI solution this month with booking, SMS confirmations, and zero after-hours surcharges — flat-fee AI beats per-minute human services at your volume.",
+      "tone": "warning"
+    }
+  ],
+  "result_label": "Your after-hours answering need score",
+  "notes": "Six questions map directly to the article's six assessment factors: after-hours call volume, average job value, competitive landscape, paid ad activity, urgency factor, and current setup. Threshold bands (low / moderate / high / critical) mirror the article's service-tier recommendations for scores 13-22, 23-30, and 31-38, with a sub-13 'low need' tier added for businesses that don't yet qualify."
+}

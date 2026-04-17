@@ -1,0 +1,45 @@
+---
+export interface Props {
+  id: string;
+  label: string;
+  value: number;
+  min: number;
+  max: number;
+  step?: number;
+  suffix?: string;
+}
+const { id, label, value, min, max, step = 1, suffix = "" } = Astro.props;
+---
+
+<div class="flex flex-col gap-1 text-sm text-[#4b5563]">
+  <div class="flex justify-between items-baseline">
+    <label class="font-medium text-[#182230]" for={id}>{label}</label>
+    <span
+      id={`${id}-readout`}
+      class="text-sm font-semibold text-[#36a5e1]"
+    >{value}{suffix}</span>
+  </div>
+  <input
+    id={id}
+    type="range"
+    value={value}
+    min={min}
+    max={max}
+    step={step}
+    class="w-full h-2 rounded-full appearance-none bg-[#e5e7eb] accent-[#36a5e1] cursor-pointer"
+  />
+  <div class="flex justify-between text-xs text-[#9ca3af]">
+    <span>{min}{suffix}</span>
+    <span>{max}{suffix}</span>
+  </div>
+</div>
+
+<script is:inline define:vars={{ id, suffix }}>
+  const el = document.getElementById(id);
+  const out = document.getElementById(`${id}-readout`);
+  if (el && out) {
+    el.addEventListener("input", () => {
+      out.textContent = el.value + (suffix || "");
+    });
+  }
+</script>

@@ -1,0 +1,41 @@
+---
+export interface Props {
+  id: string;
+  label: string;
+  value: number | string;
+  min?: number;
+  max?: number;
+  step?: number;
+  prefix?: string;   // e.g. "$"
+  suffix?: string;   // e.g. "calls/mo"
+  hint?: string;
+}
+const { id, label, value, min, max, step = 1, prefix, suffix, hint } = Astro.props;
+---
+
+<label class="flex flex-col gap-1 text-sm text-[#4b5563]" for={id}>
+  <span class="font-medium text-[#182230]">{label}</span>
+  <div class="relative flex items-center">
+    {prefix && (
+      <span class="absolute left-3 text-[#9ca3af] text-sm pointer-events-none">{prefix}</span>
+    )}
+    <input
+      id={id}
+      type="number"
+      value={value}
+      min={min}
+      max={max}
+      step={step}
+      class:list={[
+        "w-full border border-[#e5e7eb] rounded-lg py-2 text-[#101828]",
+        "bg-white focus:outline-none focus:border-[#36a5e1] focus:ring-2 focus:ring-[#36a5e1]/20",
+        prefix ? "pl-7" : "pl-3",
+        suffix ? "pr-24" : "pr-3",
+      ]}
+    />
+    {suffix && (
+      <span class="absolute right-3 text-[#9ca3af] text-xs pointer-events-none">{suffix}</span>
+    )}
+  </div>
+  {hint && <span class="text-xs text-[#9ca3af]">{hint}</span>}
+</label>

@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-04-17T07:51:47.710176",
+  "total_urls": 177,
+  "saved": 176,
+  "failed_count": 1,
+  "failed": {
+    "/services/job-manager": 404
+  },
+  "sources": {
+    "sitemap": 167,
+    "crawl_discovered": 10
+  }
+}

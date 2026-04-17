@@ -1,0 +1,389 @@
+---
+// Auto-generated from specs/tools/quiz/ai-voice-agent-readiness-assessment.json
+// Quiz notes: Questions map to the article's 6 readiness dimensions (call volume, patterns, tools, workflow, team buy-in, budget) and the 3-tier recommendation model (Build / Prepare / Deploy).
+import ToolCard from "./_shared/ToolCard.astro";
+
+const title = "AI Voice Agent Readiness Assessment";
+const description = "Find out if your business is ready for an AI voice agent. This free assessment scores your call volume, workflow complexity, and automation potential \u2014 then tells you exactly where to start.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83d\udcde">
+  <p class="text-sm text-[#4b5563] mb-6">Score your business across 6 readiness dimensions to find out whether to deploy an AI voice agent now, prepare first, or build foundations.</p>
+
+  <div class="flex flex-col gap-5">
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">1</span>
+        How many inbound calls does your business receive per week?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Fewer than 10</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>10-20</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>21-50</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>More than 50</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">2</span>
+        How often do you miss calls because you're busy or after-hours?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCalls"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Rarely - we catch almost everything</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCalls"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>A few per week</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCalls"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>5+ missed calls every week</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCalls"
+            value=7
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Daily - voicemail is always full</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">3</span>
+        Do most calls follow 3-5 predictable categories (enquiries, bookings, rescheduling, info)?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callPatterns"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>No - every call is different</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callPatterns"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Somewhat - maybe half fit patterns</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callPatterns"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes - 75%+ of calls follow clear patterns</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">4</span>
+        Do you use a digital calendar (Google Calendar, Outlook, Calendly) for bookings?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="digitalCalendar"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>No - paper diary or nothing formal</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="digitalCalendar"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Sort of - digital but not kept current</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="digitalCalendar"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes - live digital calendar, always accurate</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">5</span>
+        Are your services, pricing ranges, and service areas clearly defined?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="servicesDefined"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>No - varies case by case</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="servicesDefined"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Partially documented</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="servicesDefined"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes - clear service list a receptionist could recite</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">6</span>
+        How much time do you spend each week on phone admin (returning calls, confirmations, data entry)?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="phoneAdmin"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Less than 1 hour</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="phoneAdmin"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>1-2 hours</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="phoneAdmin"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>3-5 hours</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="phoneAdmin"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>More than 5 hours</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">7</span>
+        How would your team react to AI handling routine calls?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="teamBuyIn"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Resistant - sees it as a threat</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="teamBuyIn"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Neutral - would need convincing</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="teamBuyIn"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Welcoming - they want the admin off their plate</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">8</span>
+        Do you have $100-400/month budgeted for phone answering or reception?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="budget"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>No budget available</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="budget"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Could stretch to it if ROI is clear</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="budget"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes - already spending on reception or missed revenue</span>
+        </label>
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="mt-6 p-5 bg-white rounded-xl border border-[#e5e7eb]">
+    <div class="flex items-baseline justify-between mb-2">
+      <div class="text-sm text-[#4b5563]">Your AI voice agent readiness score</div>
+      <div class="text-sm text-[#9ca3af]">
+        <span id="quiz-answered">0</span>/8 answered
+      </div>
+    </div>
+    <div class="flex items-baseline gap-2">
+      <div id="quiz-score" class="text-[40px] font-bold leading-none text-[#36a5e1]">0</div>
+      <div class="text-sm text-[#9ca3af]">points</div>
+    </div>
+    <div id="quiz-tier" class="mt-3 text-base font-semibold text-[#101828]">—</div>
+    <div id="quiz-recommendation" class="mt-1 text-sm text-[#4b5563] leading-6">
+      Select an option above to begin.
+    </div>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var QUESTION_IDS = ["callVolume", "missedCalls", "callPatterns", "digitalCalendar", "servicesDefined", "phoneAdmin", "teamBuyIn", "budget"];
+      var THRESHOLDS = [{"min": 0, "max": 13, "tier": "Build foundations first", "recommendation": "You'll benefit from AI voice eventually, but not yet. Set up a digital calendar, define your service catalogue, and build call volume - then revisit in 3-6 months.", "tone": "success"}, {"min": 14, "max": 28, "tier": "Prepare and deploy", "recommendation": "You're close but have 1-2 gaps - usually calendar hygiene or service definitions. Fix those in 1-2 weeks, then deploy to start capturing the calls you're currently losing.", "tone": "primary"}, {"min": 29, "max": 42, "tier": "Deploy now", "recommendation": "Your volume, workflows, and tools are ready. You're losing revenue to missed calls and wasting hours on admin that AI resolves in seconds - deploy this month, starting with your highest-volume call type.", "tone": "warning"}];
+      var TONE_TEXT = {
+        primary: "#36a5e1",
+        success: "#10b981",
+        warning: "#f59e0b"
+      };
+
+      var compute = function () {
+        var total = 0;
+        var answered = 0;
+        QUESTION_IDS.forEach(function (qid) {
+          var nodes = document.querySelectorAll('input[name="' + qid + '"]:checked');
+          if (nodes.length) {
+            total += parseInt(nodes[0].value, 10) || 0;
+            answered += 1;
+          }
+        });
+        var scoreEl = document.getElementById("quiz-score");
+        var ansEl = document.getElementById("quiz-answered");
+        var tierEl = document.getElementById("quiz-tier");
+        var recEl = document.getElementById("quiz-recommendation");
+        if (scoreEl) scoreEl.textContent = total;
+        if (ansEl) ansEl.textContent = answered;
+        if (answered === 0) {
+          if (tierEl) tierEl.textContent = "—";
+          if (recEl) recEl.textContent = "Select an option above to begin.";
+          if (scoreEl) scoreEl.style.color = TONE_TEXT.primary;
+          return;
+        }
+        var match = THRESHOLDS.find(function (t) { return total >= t.min && total <= t.max; });
+        if (!match) match = THRESHOLDS[THRESHOLDS.length - 1];
+        var color = TONE_TEXT[match.tone] || TONE_TEXT.primary;
+        if (scoreEl) scoreEl.style.color = color;
+        if (tierEl) {
+          tierEl.textContent = match.tier;
+          tierEl.style.color = color;
+        }
+        if (recEl) recEl.textContent = match.recommendation;
+      };
+
+      document.querySelectorAll(".quiz-radio").forEach(function (el) {
+        el.addEventListener("change", compute);
+      });
+      compute();
+    })();
+  </script>
+</ToolCard>

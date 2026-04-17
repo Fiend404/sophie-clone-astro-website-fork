@@ -1,0 +1,167 @@
+{
+  "slug": "invoicing-for-flooring",
+  "pageTitle": "Invoicing for Flooring | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoicing for flooring contractors automates invoice creation, payment tracking, and follow-ups. Integrate with Xero, MYOB, and QuickBooks.",
+  "heroTitle": "AI-Powered Invoicing for Flooring Contractors",
+  "heroSubtitle": "Sophiie automates your invoicing workflow from job completion to payment, so you spend less time chasing money and more time laying floors.",
+  "featuresHeading": "Why choose Invoicing for Flooring?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
+  "features": [
+    {
+      "title": "Job-Linked Invoice Generation",
+      "desc": "Sophiie automatically generates professional invoices tied to each flooring job as soon as work is marked complete. Whether it's residential carpet installation, commercial vinyl laying, or timber floor refinishing, all labour hours, materials used, and agreed pricing flow directly into the invoice. No more manual data entry or spreadsheet hunting. Customise templates for different job types—retail fit-outs, insurance restoration work, or standard residential installs—and send invoices in seconds. Every invoice includes ABN, payment terms, and itemised breakdowns that meet Australian tax requirements.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Flooring contractors often wait weeks for payment, especially on larger commercial projects. Sophiie sends automated follow-up reminders at intervals you set—7 days, 14 days, and overdue notices—so you don't have to chase clients manually. SMS and email reminders are personalised with the customer's name, job details, and outstanding balance. Sophiie tracks which clients pay on time and flags repeat late payers, helping you make smarter decisions about deposit requirements and payment terms for future jobs. Reduce your average payment cycle and improve cash flow without awkward phone calls.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Integration",
+      "desc": "Sophiie syncs invoices directly with Xero, MYOB, and QuickBooks, so your accounting records stay up-to-date without double handling. Every invoice, payment, and adjustment flows through to your accounting software automatically. Come BAS time, all your flooring income is already categorised and reconciled. No more manual entry errors or missing invoices. Your accountant gets clean data, and you save hours every quarter. Whether you're running a solo flooring operation or managing a crew, Sophiie keeps your books audit-ready and GST compliant without the admin headache.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg"
+    },
+    {
+      "title": "Real-Time Cash Flow Tracking",
+      "desc": "See exactly where your money is at any moment. Sophiie's invoicing dashboard shows outstanding invoices, overdue amounts, and paid jobs in real time. Break down cash flow by job type, customer, or time period to spot trends—like which types of flooring work pay fastest or which clients consistently delay. Track deposits, progress payments, and final balances for multi-stage jobs like commercial refits. Know when to order materials, hire subbies, or invest in new equipment based on actual incoming cash, not guesswork. Sophiie helps flooring contractors manage working capital with clarity and confidence.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates for Flooring",
+      "desc": "Every flooring job is different, and your invoices should reflect that. Sophiie lets you create custom invoice templates for carpet installation, vinyl plank laying, timber floor sanding, epoxy coatings, and more. Include line items for underlay, adhesives, levelling compounds, travel charges, and waste disposal. Add photos of completed work, material brand references, and warranty terms directly on the invoice. Use different templates for residential, commercial, and insurance work. Your branding, logo, and tone stay consistent across every invoice, reinforcing professionalism and trust with clients while meeting Australian Consumer Law documentation standards.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Completion Triggers Invoice",
+      "desc": "When your flooring crew marks a job as complete in Sophiie's Jobs Manager, the AI automatically generates an invoice using the agreed quote and any variations logged during the job. All materials, labour hours, and additional charges are pulled in without manual entry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Send Invoice from the Job Site",
+      "desc": "Review the invoice on your phone, add any final notes or photos of the finished floor, and send it to the customer via email or SMS while still on site. The customer gets a professional PDF with payment options, and you're not stuck doing paperwork back at the office.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Follow-Ups Handle Reminders",
+      "desc": "If payment isn't received by the due date, Sophiie sends polite reminders automatically. You can customise the schedule and tone, and Sophiie tracks which clients need a nudge versus those who pay on time. No more awkward follow-up calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Payment Syncs to Your Accounting Software",
+      "desc": "When the customer pays, Sophiie records the payment and syncs it to Xero, MYOB, or QuickBooks. Your cash flow dashboard updates in real time, and your books stay accurate without double entry. Come BAS time, everything's already reconciled.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle progress invoicing for large flooring projects?",
+      "a": "Yes. For multi-stage jobs like commercial fit-outs or large residential installs, Sophiie lets you create milestone invoices tied to job stages—deposit, underlay and prep, laying, and final completion. Each invoice is linked to the same customer record and job timeline, so you can track partial payments and outstanding balances across the project lifecycle. Automated reminders ensure each stage gets paid on time."
+    },
+    {
+      "q": "Does Sophiie integrate with Australian accounting software?",
+      "a": "Absolutely. Sophiie syncs with Xero, MYOB, and QuickBooks Online. Every invoice, payment, and adjustment flows through automatically, so your accounting records stay current without manual data entry. GST, ABN, and BAS reporting requirements are handled seamlessly, and your accountant gets clean, reconciled data come tax time."
+    },
+    {
+      "q": "Can I customise invoices for different flooring services?",
+      "a": "Yes. Sophiie supports multiple invoice templates for carpet, vinyl, timber, epoxy, and other flooring types. You can customise line items, add material brands, include photos of the finished work, and adjust payment terms per job type. Whether you're invoicing a quick repair or a full commercial refit, your invoices look professional and match the scope of work."
+    },
+    {
+      "q": "How does Sophiie reduce late payments for flooring contractors?",
+      "a": "Sophiie sends automated payment reminders via SMS and email at intervals you choose. Clients get polite nudges with job details and a payment link, so they can't forget or ignore the invoice. Sophiie also flags repeat late payers, helping you adjust deposit policies or payment terms for future jobs. Most flooring contractors see payment cycles shorten by 30–40% with consistent automated follow-ups."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/invoicing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI-Powered Invoicing for Appliance Repair Businesses",
+      "title": "AI-Powered Invoicing for Appliance Repair Businesses",
+      "description": "Get paid faster with automated invoicing that creates, sends, and tracks every job from your ute to the bank."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Business Software",
+      "title": "Flooring Business Software",
+      "description": "24/7 AI Office Manager for Flooring Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Business Software",
+      "title": "Flooring Business Software",
+      "description": "24/7 AI Office Manager for Flooring Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Business Software",
+      "title": "Flooring Business Software",
+      "description": "24/7 AI Office Manager for Flooring Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-locksmith",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Get Paid Faster with AI-Powered Invoicing for Locksmiths",
+      "title": "Get Paid Faster with AI-Powered Invoicing for Locksmiths",
+      "description": "Sophiie automates your invoicing from job completion to payment, so you spend less time chasing money and more time on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-painting",
+      "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+      "alt": "Get Paid Faster with AI-Powered Invoicing for Painters",
+      "title": "Get Paid Faster with AI-Powered Invoicing for Painters",
+      "description": "Sophiie generates professional invoices from completed jobs, automates payment reminders, and syncs with your accounting software—so you spend less time chasing money and more time on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/carpenter-invoicing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "Carpenter Invoicing Software",
+      "title": "Carpenter Invoicing Software",
+      "description": "24/7 AI Office Manager for Carpenters"
+    },
+    {
+      "href": "/industries-why-sophiies/commercial-flooring-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Commercial Flooring Software",
+      "title": "Commercial Flooring Software",
+      "description": "24/7 AI Office Manager for Commercial Flooring Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring-contractor-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Contractor Software",
+      "title": "Flooring Contractor Software",
+      "description": "24/7 AI Office Manager for Flooring Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring-crm",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring CRM",
+      "title": "Flooring CRM",
+      "description": "24/7 AI Office Manager for Flooring Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring-estimating-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Estimating Software",
+      "title": "Flooring Estimating Software",
+      "description": "24/7 AI Office Manager for Flooring Contractors"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring-inventory-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Inventory Software",
+      "title": "Flooring Inventory Software",
+      "description": "24/7 AI Office Manager for Flooring Companies"
+    }
+  ]
+}

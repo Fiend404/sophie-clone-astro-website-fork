@@ -1,0 +1,104 @@
+---
+// Auto-generated from specs/tools/real-estate-lead-response-calculator.json
+// Generator notes: Formula from 'How to Calculate Your Lead Response Cost' section: Monthly leads x (Target conversion - Current conversion) x Average commission. Baselines from worked example: 80 leads/month, 4% current conversion, 10% target, $8,000 commission = $38,400/month gap. AI cost of $300-400/mo from FAQ 'How much revenue do slow response times cost'.
+// Formula: (monthlyLeads * (targetConversion/100) * avgCommission) - (monthlyLeads * (currentConversion/100) * avgCommission) - sophieeCost
+import ToolCard from "./_shared/ToolCard.astro";
+import NumberInput from "./_shared/NumberInput.astro";
+import Slider from "./_shared/Slider.astro";
+import ResultPanel from "./_shared/ResultPanel.astro";
+
+const title = "Real Estate Lead Response Revenue Calculator";
+const description = "Calculate how much revenue your agency loses to slow lead response times. Use our free calculator to see the dollar impact of speed to lead on your real estate conversion rates.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83c\udfe1">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+    <NumberInput
+      id="monthlyLeads"
+      label="Monthly leads"
+      value={80.0} min={0.0} max={2000.0} step={5.0} suffix="leads" hint="Worked example uses 80 leads/month"
+    />
+    <NumberInput
+      id="avgCommission"
+      label="Average commission per deal"
+      value={8000.0} min={0.0} max={100000.0} step={500.0} prefix="$" hint="Article baseline is $8,000"
+    />
+    <Slider
+      id="currentConversion"
+      label="Current conversion rate"
+      value={4.0}
+      min={1.0}
+      max={20.0}
+      step={1.0}
+      suffix="%"
+    />
+    <Slider
+      id="targetConversion"
+      label="Target conversion rate (sub-5-min response)"
+      value={10.0}
+      min={1.0}
+      max={20.0}
+      step={1.0}
+      suffix="%"
+    />
+    <NumberInput
+      id="sophieeCost"
+      label="AI receptionist monthly cost"
+      value={400.0} min={0.0} max={2000.0} step={50.0} prefix="$" suffix="/mo" hint="Sophiie costs $300-400/month"
+    />
+  </div>
+
+  <ResultPanel
+    id="tool-result"
+    label="Monthly revenue recovered"
+    initial="–"
+    tone="primary"
+    sublabel="Net of AI receptionist subscription \u2014 multiply by 12 for annual impact"
+  />
+
+  <script is:inline>
+    (function () {
+      var IDS = ["monthlyLeads", "avgCommission", "currentConversion", "targetConversion", "sophieeCost"];
+      var fmt = {
+        money:   function (n) { return '$' + Math.round(Math.max(0, n)).toLocaleString(); },
+        percent: function (n) { return (Math.round(Math.max(0, n) * 10) / 10).toFixed(1) + '%'; },
+        number:  function (n) { return Math.round(Math.max(0, n)).toLocaleString(); },
+        hours:   function (n) { return (Math.round(Math.max(0, n) * 10) / 10) + ' hrs'; },
+        days:    function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' days'; },
+        calls:   function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' calls'; }
+      };
+      var getNum = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return 0;
+        var v = parseFloat(el.value);
+        return isFinite(v) ? v : 0;
+      };
+      var compute = function () {
+        var monthlyLeads = getNum("monthlyLeads");
+        var avgCommission = getNum("avgCommission");
+        var currentConversion = getNum("currentConversion");
+        var targetConversion = getNum("targetConversion");
+        var sophieeCost = getNum("sophieeCost");
+        var result;
+        try {
+          result = ((monthlyLeads * (targetConversion/100) * avgCommission) - (monthlyLeads * (currentConversion/100) * avgCommission) - sophieeCost);
+          if (!isFinite(result)) result = 0;
+        } catch (e) {
+          result = 0;
+        }
+        var out = document.getElementById('tool-result');
+        if (out) out.textContent = fmt["money"](result);
+      };
+      IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', compute);
+      });
+      // Defer initial compute so inputs are ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', compute);
+      } else {
+        compute();
+      }
+    })();
+  </script>
+</ToolCard>

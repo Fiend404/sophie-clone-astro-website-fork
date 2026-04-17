@@ -1,0 +1,74 @@
+{
+  "title": "Missed Call Revenue Loss Calculator",
+  "icon": "📞",
+  "inputs": [
+    {
+      "id": "dailyCalls",
+      "label": "Daily inbound calls",
+      "type": "number",
+      "default": 15.0,
+      "min": 1.0,
+      "max": 200.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "calls/day",
+      "hint": "Typical: 5-10 solo, 10-25 small team, 25-50+ established"
+    },
+    {
+      "id": "missRate",
+      "label": "Miss rate",
+      "type": "slider",
+      "default": 23.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Australian trades average is 23%; sole traders often 40-60%"
+    },
+    {
+      "id": "avgJobValue",
+      "label": "Average job value",
+      "type": "number",
+      "default": 400.0,
+      "min": 0.0,
+      "max": 100000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": "Plumbers $250-500, electricians $300-600, HVAC $400-800"
+    },
+    {
+      "id": "conversionRate",
+      "label": "Phone-to-booking conversion rate",
+      "type": "slider",
+      "default": 35.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "30-40% is typical for trades businesses"
+    },
+    {
+      "id": "workingDays",
+      "label": "Working days per month",
+      "type": "number",
+      "default": 22.0,
+      "min": 1.0,
+      "max": 31.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "days",
+      "hint": null
+    }
+  ],
+  "formula": "dailyCalls * (missRate/100) * workingDays * avgJobValue * (conversionRate/100)",
+  "result": {
+    "label": "Monthly revenue lost to missed calls",
+    "format": "money",
+    "tone": "warning",
+    "sublabel": "Revenue walking out the door each month — recoverable with a missed call solution"
+  },
+  "notes": "Formula taken directly from article: 'Monthly Revenue Loss = Daily Calls x Miss Rate x Working Days x Job Value x Conversion Rate' (section: How the Missed Call Revenue Loss Calculator Works). Defaults: 15 calls/day and $400 job value from opening paragraph plumber example; 23% miss rate is the stated Australian trades average; 35% conversion rate is the stated trades baseline; 22 working days from the FAQ example '15 calls/day x 25% x 22 days x $400 x 35% = $11,550/month'."
+}

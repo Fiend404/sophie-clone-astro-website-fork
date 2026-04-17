@@ -1,0 +1,188 @@
+{
+  "title": "AI Voice Agent Readiness Assessment",
+  "icon": "📞",
+  "intro": "Score your business across 6 readiness dimensions to find out whether to deploy an AI voice agent now, prepare first, or build foundations.",
+  "questions": [
+    {
+      "id": "callVolume",
+      "text": "How many inbound calls does your business receive per week?",
+      "options": [
+        {
+          "label": "Fewer than 10",
+          "score": 0
+        },
+        {
+          "label": "10-20",
+          "score": 2
+        },
+        {
+          "label": "21-50",
+          "score": 4
+        },
+        {
+          "label": "More than 50",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "missedCalls",
+      "text": "How often do you miss calls because you're busy or after-hours?",
+      "options": [
+        {
+          "label": "Rarely - we catch almost everything",
+          "score": 0
+        },
+        {
+          "label": "A few per week",
+          "score": 3
+        },
+        {
+          "label": "5+ missed calls every week",
+          "score": 5
+        },
+        {
+          "label": "Daily - voicemail is always full",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "callPatterns",
+      "text": "Do most calls follow 3-5 predictable categories (enquiries, bookings, rescheduling, info)?",
+      "options": [
+        {
+          "label": "No - every call is different",
+          "score": 0
+        },
+        {
+          "label": "Somewhat - maybe half fit patterns",
+          "score": 2
+        },
+        {
+          "label": "Yes - 75%+ of calls follow clear patterns",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "digitalCalendar",
+      "text": "Do you use a digital calendar (Google Calendar, Outlook, Calendly) for bookings?",
+      "options": [
+        {
+          "label": "No - paper diary or nothing formal",
+          "score": 0
+        },
+        {
+          "label": "Sort of - digital but not kept current",
+          "score": 2
+        },
+        {
+          "label": "Yes - live digital calendar, always accurate",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "servicesDefined",
+      "text": "Are your services, pricing ranges, and service areas clearly defined?",
+      "options": [
+        {
+          "label": "No - varies case by case",
+          "score": 0
+        },
+        {
+          "label": "Partially documented",
+          "score": 2
+        },
+        {
+          "label": "Yes - clear service list a receptionist could recite",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "phoneAdmin",
+      "text": "How much time do you spend each week on phone admin (returning calls, confirmations, data entry)?",
+      "options": [
+        {
+          "label": "Less than 1 hour",
+          "score": 0
+        },
+        {
+          "label": "1-2 hours",
+          "score": 2
+        },
+        {
+          "label": "3-5 hours",
+          "score": 4
+        },
+        {
+          "label": "More than 5 hours",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "teamBuyIn",
+      "text": "How would your team react to AI handling routine calls?",
+      "options": [
+        {
+          "label": "Resistant - sees it as a threat",
+          "score": 0
+        },
+        {
+          "label": "Neutral - would need convincing",
+          "score": 2
+        },
+        {
+          "label": "Welcoming - they want the admin off their plate",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "budget",
+      "text": "Do you have $100-400/month budgeted for phone answering or reception?",
+      "options": [
+        {
+          "label": "No budget available",
+          "score": 0
+        },
+        {
+          "label": "Could stretch to it if ROI is clear",
+          "score": 2
+        },
+        {
+          "label": "Yes - already spending on reception or missed revenue",
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "thresholds": [
+    {
+      "min": 0,
+      "max": 13,
+      "tier": "Build foundations first",
+      "recommendation": "You'll benefit from AI voice eventually, but not yet. Set up a digital calendar, define your service catalogue, and build call volume - then revisit in 3-6 months.",
+      "tone": "success"
+    },
+    {
+      "min": 14,
+      "max": 28,
+      "tier": "Prepare and deploy",
+      "recommendation": "You're close but have 1-2 gaps - usually calendar hygiene or service definitions. Fix those in 1-2 weeks, then deploy to start capturing the calls you're currently losing.",
+      "tone": "primary"
+    },
+    {
+      "min": 29,
+      "max": 42,
+      "tier": "Deploy now",
+      "recommendation": "Your volume, workflows, and tools are ready. You're losing revenue to missed calls and wasting hours on admin that AI resolves in seconds - deploy this month, starting with your highest-volume call type.",
+      "tone": "warning"
+    }
+  ],
+  "result_label": "Your AI voice agent readiness score",
+  "notes": "Questions map to the article's 6 readiness dimensions (call volume, patterns, tools, workflow, team buy-in, budget) and the 3-tier recommendation model (Build / Prepare / Deploy)."
+}

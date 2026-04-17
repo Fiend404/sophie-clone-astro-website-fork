@@ -1,0 +1,167 @@
+{
+  "slug": "ai-text-messaging-for-hvac",
+  "pageTitle": "AI Text Messaging for HVAC | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's AI Text Messaging handles appointment confirmations, job updates, and customer enquiries for HVAC businesses 24/7. Never miss a message.",
+  "heroTitle": "AI Text Messaging for HVAC Businesses",
+  "heroSubtitle": "Let Sophiie handle your SMS conversations while you focus on installations, repairs, and servicing air conditioning systems.",
+  "featuresHeading": "Why choose AI Text Messaging for HVAC?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations and Reminders",
+      "desc": "Sophiie automatically sends SMS confirmations when customers book a service call, routine maintenance, or emergency repair. Reminder messages go out 24 hours and 2 hours before the appointment, reducing no-shows by up to 32%. Customers receive the technician's name, estimated arrival window, and a direct reply option. If they need to reschedule, Sophiie handles the conversation and updates your calendar instantly. This eliminates the back-and-forth texting that eats into your day, especially during peak summer cooling season when appointment volume spikes.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts and Real-Time Job Updates",
+      "desc": "Sophiie sends automated 'on-the-way' texts when your technician leaves the previous job, giving customers a 15-30 minute heads-up. During the job, you can quickly log notes or photo updates via the Jobs Manager, and Sophiie will text the customer with progress reports if the repair takes longer than expected or if additional parts are needed. This keeps customers informed without constant phone calls, and it's especially valuable for commercial HVAC clients who need to coordinate access or notify building management. All messages thread back to the job record for full visibility.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
+    },
+    {
+      "title": "After-Hours Enquiry Capture and Triage",
+      "desc": "When a text comes in after hours or while you're on a job, Sophiie responds instantly to capture the customer's details, urgency level, and system type (split system, ducted, commercial chillers). It asks qualifying questions like 'Is your air con blowing warm air or not turning on at all?' and 'Do you need emergency service tonight or can this wait until morning?' High-urgency breakdowns are flagged for immediate callback, while routine service requests are logged for follow-up the next business day. This ensures you never lose emergency work to competitors who answer faster, while avoiding unnecessary after-hours callouts for non-urgent issues.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg"
+    },
+    {
+      "title": "Quote Follow-Ups and Conversion Tracking",
+      "desc": "After sending a quote for a new ducted system installation, split system replacement, or commercial maintenance contract, Sophiie automatically follows up via SMS at 3 days and 7 days if the customer hasn't responded. The messages are conversational and non-pushy, asking if they have questions about the quote or need clarification on rebates, energy ratings, or payment terms. When a customer texts back to accept, Sophiie confirms the booking and logs the conversion in your CRM. This automated nurture sequence turns more quotes into jobs without you having to manually chase every lead.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg"
+    },
+    {
+      "title": "Review Requests and Customer Feedback Collection",
+      "desc": "Within 24 hours of completing a job, Sophiie sends a thank-you text asking for a Google review or feedback. The message includes a direct link to your Google Business Profile and a friendly prompt like 'How did we do with your air con service today?' Positive reviews boost your local SEO and bring in more leads, while any negative feedback is flagged privately so you can address it before it becomes a public review. For commercial clients, Sophiie can send a satisfaction survey instead of a public review request, keeping professional relationships smooth and ensuring repeat contract renewals.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Texts Your Business Number",
+      "desc": "A customer sends an SMS to your business line asking about availability for an air con service, emergency repair, or new system quote. Sophiie receives the message instantly and begins the conversation, whether it's 9am on a Tuesday or 9pm on Saturday night.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Responds and Captures Job Details",
+      "desc": "Sophiie replies within seconds, asking the customer for their name, address, system type (ducted, split, commercial), and urgency. It handles common questions like pricing, availability, and service area using your business's knowledge base. If the customer needs emergency cooling or heating, Sophiie flags the enquiry for immediate attention.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Booking Confirmation and Reminders Sent Automatically",
+      "desc": "Once you approve the booking or Sophiie schedules it based on your availability settings, the customer receives an SMS confirmation with date, time window, technician name, and job details. Reminder texts go out 24 hours and 2 hours before the appointment, drastically reducing no-shows and last-minute cancellations.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Post-Job Follow-Up and Review Collection",
+      "desc": "After you complete the job and mark it as done in the Jobs Manager, Sophiie sends a thank-you text asking for a Google review or feedback. All messages thread back to the customer record and job timeline, so you have a complete history of every SMS conversation tied to that client and project.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle emergency HVAC enquiries via text after hours?",
+      "a": "Yes. Sophiie responds to SMS enquiries 24/7, capturing the customer's details, system type, and urgency level. If someone texts about a broken air conditioner on a 40-degree day or a heating failure overnight, Sophiie flags it as high-urgency and logs it for immediate callback. You can set rules for what qualifies as an emergency (e.g. no cooling in summer, no heating in winter, commercial refrigeration down) versus routine service that can wait until morning. This ensures you capture emergency work without being woken up for non-urgent requests like 'Can you come next week for a service?'"
+    },
+    {
+      "q": "Does Sophiie integrate with my existing HVAC business phone number?",
+      "a": "Yes. Sophiie works with your current business number — no need to change the number on your van signage, Google Business Profile, or advertising. SMS messages to that number are routed through Sophiie's unified messaging inbox, and you can view and reply to any conversation from your dashboard. If you prefer, you can also set up call forwarding so Sophiie answers voice calls to the same number, giving you a complete AI receptionist and messaging solution under one phone line."
+    },
+    {
+      "q": "Can Sophiie send photos or attachments via text to HVAC customers?",
+      "a": "Yes. If you need to send a photo of a faulty component, a diagram of a duct layout, or a PDF quote, you can attach it in the messaging inbox and Sophiie will deliver it via MMS or a secure link. This is especially useful for showing customers why a part needs replacing (e.g. a corroded condenser coil or clogged filter) or sending before-and-after photos of a duct cleaning job. Customers can also text photos back to you, which Sophiie automatically attaches to the job record in the Jobs Manager."
+    },
+    {
+      "q": "How does Sophiie handle appointment rescheduling via text?",
+      "a": "If a customer replies to a reminder text saying they need to reschedule, Sophiie can offer available time slots based on your calendar availability. The customer picks a new time, and Sophiie updates the booking instantly. You receive a notification of the change, but you don't have to stop mid-job to text back and forth. For complex rescheduling (e.g. large commercial projects with multiple site visits), Sophiie can hand off to you with a summary of the customer's request, ensuring nothing slips through the cracks."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-carpentry",
+      "img": "https://sophie-trade-images.b-cdn.net/carpentry/trade-banner.jpg",
+      "alt": "AI Text Messaging for Carpentry Businesses",
+      "title": "AI Text Messaging for Carpentry Businesses",
+      "description": "Let Sophiie handle your SMS communication so you can focus on delivering quality carpentry work."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "AI Text Messaging for Fencing Businesses",
+      "title": "AI Text Messaging for Fencing Businesses",
+      "description": "Sophiie's AI Text Messaging responds to customer texts instantly, books jobs, follows up on quotes, and keeps clients updated—so you can focus on building fences."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Text Messaging for Flooring Businesses",
+      "title": "AI Text Messaging for Flooring Businesses",
+      "description": "Never miss a customer message again with Sophiie's AI-powered SMS that handles enquiries, confirmations, and follow-ups 24/7."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-locksmith",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Text Messaging for Locksmith Businesses",
+      "title": "AI Text Messaging for Locksmith Businesses",
+      "description": "Let Sophiie handle every customer text message with intelligent, instant responses that book jobs and keep clients informed around the clock."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-painting",
+      "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+      "alt": "AI Text Messaging for Painting Businesses",
+      "title": "AI Text Messaging for Painting Businesses",
+      "description": "Sophiie's AI-powered messaging keeps your painting customers informed with automated quotes, job confirmations, and reminders — no manual typing required."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-pool-service",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-service/trade-banner.jpg",
+      "alt": "AI Text Messaging for Pool Service Businesses",
+      "title": "AI Text Messaging for Pool Service Businesses",
+      "description": "Sophiie's AI-powered SMS platform handles customer messages, appointment confirmations, and service updates automatically—so you can focus on keeping pools crystal clear."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-roofing",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI Text Messaging for Roofing Businesses",
+      "title": "AI Text Messaging for Roofing Businesses",
+      "description": "Never miss another customer text while you're on the roof — Sophiie's AI handles SMS conversations, appointment confirmations, and follow-ups automatically."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Text Messaging for Appliance Repair Businesses",
+      "title": "AI Text Messaging for Appliance Repair Businesses",
+      "description": "Sophiie's intelligent SMS system keeps customers informed with automated appointment confirmations, part arrival updates, and service reminders—so you can focus on fixing appliances, not replying to texts all day."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Text Messaging for Auto Detailing Businesses",
+      "title": "AI Text Messaging for Auto Detailing Businesses",
+      "description": "Sophiie's AI Text Messaging manages every customer conversation, from booking enquiries to service reminders, so you can focus on detailing vehicles."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI Text Messaging for Concrete & Paving Businesses",
+      "title": "AI Text Messaging for Concrete & Paving Businesses",
+      "description": "Sophiie's AI text messaging keeps your customers informed from quote to completion—automatically sending job confirmations, weather delays, pour schedules, and curing reminders while you're on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-electrical",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "AI Text Messaging for Electrical Contractors",
+      "title": "AI Text Messaging for Electrical Contractors",
+      "description": "Keep every client in the loop with automated SMS that handles appointment confirmations, job updates, and follow-ups while you're on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-junk-removal",
+      "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
+      "alt": "AI Text Messaging for Junk Removal Businesses",
+      "title": "AI Text Messaging for Junk Removal Businesses",
+      "description": "Sophiie's AI-powered SMS system handles customer messages 24/7, automates booking confirmations, sends on-the-way alerts, and manages follow-ups so you can focus on clearing loads."
+    }
+  ]
+}

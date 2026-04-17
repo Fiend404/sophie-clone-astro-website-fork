@@ -71,12 +71,97 @@
     },
     {
       "q": "Is this software suitable for small flooring contractors or only large commercial operations?",
-      "a": "Yes. Sophiie scales with you \u2014 whether you're a solo flooring installer or managing multiple commercial crews, there's no minimum team size."
+      "a": "Yes. Sophiie scales with you — whether you're a solo flooring installer or managing multiple commercial crews, there's no minimum team size."
     },
     {
       "q": "Can the AI handle changes to estimates when measurements or material choices change?",
       "a": "Yes. Sophiie updates quotes instantly when specifications change, recalculating costs and resending revised estimates to clients without manual rework."
     }
   ],
-  "otherTrades": []
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/commercial-flooring-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Commercial Flooring Software",
+      "title": "Commercial Flooring Software",
+      "description": "24/7 AI Office Manager for Commercial Flooring Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring-estimating-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Estimating Software",
+      "title": "Flooring Estimating Software",
+      "description": "24/7 AI Office Manager for Flooring Contractors"
+    },
+    {
+      "href": "/industries-why-sophiies/retail-flooring-estimating-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Retail Flooring Estimating Software",
+      "title": "Retail Flooring Estimating Software",
+      "description": "24/7 AI Office Manager for Flooring Retailers"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Business Software",
+      "title": "Flooring Business Software",
+      "description": "24/7 AI Office Manager for Flooring Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Business Software",
+      "title": "Flooring Business Software",
+      "description": "24/7 AI Office Manager for Flooring Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Business Software",
+      "title": "Flooring Business Software",
+      "description": "24/7 AI Office Manager for Flooring Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/carpentry-estimating-software",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "Carpentry Estimating Software",
+      "title": "Carpentry Estimating Software",
+      "description": "24/7 AI Office Manager for Carpenters"
+    },
+    {
+      "href": "/industries-why-sophiies/commercial-cleaning-services-software",
+      "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+      "alt": "Commercial Cleaning Services Software",
+      "title": "Commercial Cleaning Services Software",
+      "description": "24/7 AI Office Manager for Commercial Cleaning Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/estimating-software-for-electricians",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "Estimating Software for Electricians",
+      "title": "Estimating Software for Electricians",
+      "description": "24/7 AI Office Manager for Electrical Contractors"
+    },
+    {
+      "href": "/industries-why-sophiies/estimating-software-for-landscapers",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "Estimating Software for Landscapers",
+      "title": "Estimating Software for Landscapers",
+      "description": "24/7 AI Office Manager for Landscaping Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/estimating-software-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "Estimating Software for Painters",
+      "title": "Estimating Software for Painters",
+      "description": "24/7 AI Office Manager for Painting Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/estimating-software-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "Estimating Software for Plumbers",
+      "title": "Estimating Software for Plumbers",
+      "description": "24/7 AI Office Manager for Plumbing Companies"
+    }
+  ]
 }

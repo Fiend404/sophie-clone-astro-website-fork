@@ -1,0 +1,166 @@
+{
+  "slug": "ai-appointment-booking/plumbers",
+  "pageTitle": "AI Appointment Booking for Plumbers | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps plumbers businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Plumbers",
+  "heroSubtitle": "Let Customers Book Plumbing Jobs Online — Emergencies and Scheduled Work",
+  "featuresHeading": "Why Plumbers Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Every Plumbing Job",
+      "desc": "A burst pipe at midnight, a blocked drain on Sunday morning, a hot water system quote on Tuesday — customers want to book immediately. Sophiie lets them select the job type — emergency leak, blocked drain, hot water replacement, tap repair, gas fitting — and lock in the <a href=\"/trade/plumbers/ai-calendar-management\">next available slot</a>. You capture every lead while you're elbow-deep in a pipe.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Calendar Sync with Emergency Priority Slots",
+      "desc": "<a href=\"/trade/plumbers/ai-call-handling\">Emergency callouts</a> need same-day response. Standard jobs can be scheduled days ahead. Sophiie manages both — priority emergency slots that override scheduled work, and standard bookings with travel time buffers between suburbs. Your day flows without chaos.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated SMS Confirmations and Reminders",
+      "desc": "Customers receive <a href=\"/trade/plumbers/ai-receptionist\">instant SMS</a> with the plumber's name, ETA window, and preparation notes — locate the water main shutoff, clear under-sink access, note the hot water system brand. A 24-hour reminder for scheduled work, plus real-time updates for emergency callouts.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/plumbers/3.png"
+    },
+    {
+      "title": "No-Show Recovery and Waitlist",
+      "desc": "When a customer cancels their tap replacement, the slot goes to the next waitlisted customer via SMS. During peak winter (hot water failures) and storm season (flooding and leaks), your schedule stays fully packed.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/plumbers/4.png"
+    },
+    {
+      "title": "Recurring Maintenance for Strata and Commercial",
+      "desc": "Strata buildings need annual backflow prevention testing. Commercial kitchens need grease trap servicing. Rental properties need periodic compliance checks. Sophiie schedules recurring visits, sends reminders, and tracks compliance. Steady revenue alongside emergency callouts.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/plumbers/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Plumbing Services",
+      "desc": "Add job types — emergency, blocked drain, hot water, gas, maintenance — with durations, priority levels, and service areas.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Embed the Booking Widget",
+      "desc": "Drop it on your website or Google Business Profile. Customers select their issue, see live availability, and book in under 60 seconds.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Get ETA",
+      "desc": "They select the job, enter the address, pick a slot, and get instant SMS with the plumber's ETA. You get a complete job brief.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Your Job Pipeline",
+      "desc": "View emergency queue, scheduled work, recurring contracts, and waitlist from one dashboard. Sophiie handles all communication.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Plumbers: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for plumbers?",
+      "a": "Customers select their plumbing issue from your online widget, choose an available slot, and confirm. Emergency requests get priority queuing. They receive instant SMS; you get a complete job brief."
+    },
+    {
+      "q": "Can it handle emergency plumbing callouts?",
+      "a": "Yes. Emergency job types — burst pipes, gas leaks, sewage backflows — get priority slots. Sophiie can override scheduled work for genuine emergencies and provide real-time ETA updates."
+    },
+    {
+      "q": "Does it factor in travel time?",
+      "a": "Absolutely. Sophiie adds travel buffers between appointments based on suburb distances so customers get realistic arrival windows."
+    },
+    {
+      "q": "Can I set up recurring compliance work?",
+      "a": "Yes. Schedule annual backflow testing, grease trap servicing, and rental compliance checks. Sophiie sends reminders and tracks completion."
+    },
+    {
+      "q": "Does it integrate with ServiceM8?",
+      "a": "Sophiie syncs with ServiceM8, Google Calendar, Outlook, Xero, and other plumbing trade apps via direct integration or Zapier."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Sophiie starts from a fraction of a part-time receptionist's cost with no lock-in. Try it free."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Calendar Management for Plumbers",
+      "description": "Discover how Sophiie's ai calendar management helps plumbers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Call Handling for Plumbers",
+      "description": "Discover how Sophiie's ai call handling helps plumbers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Receptionist for Plumbers",
+      "description": "Discover how Sophiie's ai receptionist helps plumbers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Appointment Booking for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI Appointment Booking for Handyman Services",
+      "description": "See how handyman services businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/water-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/water-damage-restoration/hero.png",
+      "alt": "Water Damage Restoration",
+      "title": "AI Appointment Booking for Water Damage Restoration",
+      "description": "See how water damage restoration businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/mold-remediation",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/mold-remediation/hero.png",
+      "alt": "Mold Remediation",
+      "title": "AI Appointment Booking for Mold Remediation",
+      "description": "See how mold remediation businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/sewer-drain-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/sewer-drain-cleaning/hero.png",
+      "alt": "Sewer Drain Cleaning",
+      "title": "AI Appointment Booking for Sewer Drain Cleaning",
+      "description": "See how sewer drain cleaning businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/phone.png",
+  "seo": {
+    "primary_keyword": "ai appointment scheduling for plumbers",
+    "secondary_keywords": [
+      "plumbers booking software",
+      "plumbers appointment scheduling software",
+      "online booking plumbers wyong",
+      "ai scheduling for plumbers",
+      "online booking plumbers wyong nsw",
+      "booking software for plumbers",
+      "plumbers alexandria va online booking",
+      "ai appointment booking for plumbing companies",
+      "ai voice agents for plumbers scheduling",
+      "ai appointment booking for plumbers",
+      "online booking for plumbers"
+    ],
+    "total_sv": 95,
+    "keyword_count": 10
+  }
+}

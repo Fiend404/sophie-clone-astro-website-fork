@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/outdoor-lighting",
+  "pageTitle": "AI Calendar Management for Outdoor Lighting | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps outdoor lighting businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Outdoor Lighting",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Outdoor Lighting",
+  "featuresHeading": "Why Outdoor Lighting Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "Project Pipeline from Design to Installation",
+      "desc": "Every outdoor lighting job starts with a site survey, moves through design and approval, then materials ordering, and finally installation. Sophiie manages this pipeline on one calendar — <a href=\"/trade/outdoor-lighting/ai-appointment-booking\">scheduling site visits</a>, tracking design sign-offs, triggering material orders, and booking installation crews when everything is ready to go.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Weather-Dependent Installation Scheduling",
+      "desc": "Outdoor electrical work cannot proceed in rain. Sophiie monitors weather forecasts and automatically reschedules installation days affected by wet weather. It moves design consultations, indoor prep work, and warehouse tasks into rain days so your team stays productive.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Installer Dispatch by Electrical Licence and Specialisation",
+      "desc": "Low-voltage landscape lighting, mains-powered security systems, and decorative festoon installations require different qualifications. Sophiie matches each job to an installer with the right licence level and experience, ensuring compliance and quality on every project.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Material Delivery Coordination with Install Dates",
+      "desc": "Fixtures, transformers, and cabling need to arrive before installation day. Sophiie ties material orders to project timelines, sends order reminders to suppliers, and only confirms installation dates when materials are confirmed in stock or delivered.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Route Optimisation for Site Surveys and Service Calls",
+      "desc": "Site surveys, warranty service calls, and quick fixture replacements can be clustered by area. Sophiie plans efficient routes for your non-installation days, maximising the number of site visits and <a href=\"/trade/outdoor-lighting/ai-call-handling\">service calls</a> your team can complete.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Lighting Services and Installer Profiles",
+      "desc": "Add your service types, installer licences and specialisations, material suppliers, and coverage areas. Set up project phase templates and duration estimates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Enquiry Pipeline and Calendar",
+      "desc": "Link your phone, website, and existing calendar. Sophiie imports your project pipeline and starts managing the design-to-installation workflow.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Manages Pipeline, Schedules Installs, Coordinates Materials",
+      "desc": "Sophiie tracks projects from site survey to completion, schedules installations when materials and weather align, and dispatches qualified installers to every job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Project Progress and Installation Capacity",
+      "desc": "Monitor your project pipeline, installation schedule, material status, and installer utilisation from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Outdoor Lighting: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling work for outdoor lighting businesses?",
+      "a": "Sophiie manages your full <a href=\"/trade/outdoor-lighting/ai-crm\">project pipeline</a> from site survey through design approval, material ordering, and installation scheduling. It coordinates weather, installer qualifications, and material deliveries on one calendar."
+    },
+    {
+      "q": "Can it adjust schedules when weather cancels installation days?",
+      "a": "Yes. Sophiie monitors forecasts and reschedules outdoor installation work automatically. Indoor tasks and design work are moved into wet weather days to keep your team productive."
+    },
+    {
+      "q": "Does it match installers to jobs based on licence requirements?",
+      "a": "Absolutely. Low-voltage, mains-powered, and decorative installations each require specific qualifications. Sophiie only assigns installers who hold the right licence for each project type."
+    },
+    {
+      "q": "Can it coordinate material deliveries with installation dates?",
+      "a": "Yes. Material orders are tied to project timelines. Installation dates are only confirmed when materials are in stock or delivery is confirmed. Sophiie sends order reminders to suppliers."
+    },
+    {
+      "q": "Does it handle site surveys and service calls efficiently?",
+      "a": "Yes. Non-installation tasks like site surveys and warranty calls are clustered by area with optimised routing to maximise daily productivity."
+    },
+    {
+      "q": "How far ahead can I plan my installation schedule?",
+      "a": "As far as you need. Sophiie manages your forward pipeline and shows installer availability weeks or months ahead, so you can commit to installation dates with confidence."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Appointment Booking for Outdoor Lighting",
+      "description": "Discover how Sophiie's ai appointment booking helps outdoor lighting businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI CRM for Outdoor Lighting",
+      "description": "Discover how Sophiie's ai crm helps outdoor lighting businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Billing for Outdoor Lighting",
+      "description": "Discover how Sophiie's ai billing helps outdoor lighting businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/landscapers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+      "alt": "Landscapers",
+      "title": "AI Calendar Management for Landscapers",
+      "description": "See how landscapers businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Calendar Management for Deck Builders",
+      "description": "See how deck builders businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Calendar Management for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI Calendar Management for Lawn Care",
+      "description": "See how lawn care businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI Calendar Management for Pool Services",
+      "description": "See how pool services businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for outdoor lighting",
+    "secondary_keywords": [
+      "ai calendar management for outdoor lighting",
+      "ai scheduling for outdoor lighting",
+      "job dispatch for outdoor lighting"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

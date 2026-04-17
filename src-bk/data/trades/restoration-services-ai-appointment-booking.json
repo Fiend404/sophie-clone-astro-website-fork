@@ -1,0 +1,157 @@
+{
+  "slug": "ai-appointment-booking/restoration-services",
+  "pageTitle": "AI Appointment Booking for Restoration Services | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps restoration services businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Restoration Services",
+  "heroSubtitle": "Online Booking for Property Restoration Assessments and Emergency Response",
+  "featuresHeading": "Why Restoration Service Companies Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Emergency Restoration Assessments",
+      "desc": "When a property suffers flood, fire, or storm damage, the owner needs a restoration specialist booked within hours — not days. Sophiie lets them <a href=\"/trade/restoration-services/ai-chatbot\">describe the damage type</a>, enter the address, note insurance details, and book an emergency assessment. You capture every urgent lead even when your crews are deployed.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Multi-Phase Restoration Project Scheduling",
+      "desc": "Restoration projects follow strict sequences — assessment, make-safe, drying and dehumidification, cleaning, rebuild, and final inspection. Sophiie manages the entire pipeline with correct phase durations, drying intervals, and resource allocation across multiple concurrent projects.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated Updates for All Stakeholders",
+      "desc": "Property owners, tenants, insurance adjusters, and project managers all need updates. Sophiie sends SMS notifications at each phase — assessment completed, drying underway, rebuild scheduled — keeping everyone informed without your admin team making dozens of calls.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Surge Capacity Waitlist for Natural Disasters",
+      "desc": "Floods, cyclones, and bushfires create overnight demand surges. Sophiie's waitlist captures every enquiry, prioritises by damage severity, and fills capacity as it becomes available. No lead is lost during the most critical response period.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Follow-Up Inspection Scheduling",
+      "desc": "Post-restoration properties need follow-up inspections for insurance sign-off and warranty compliance. Sophiie <a href=\"/trade/restoration-services/ai-calendar-management\">schedules 30, 60, and 90-day inspections automatically</a>, sends reminders, and tracks completion. Documentation stays current without manual effort.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Restoration Services",
+      "desc": "Add damage types — flood, fire, storm, mould — with assessment durations, phase sequences, and crew requirements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Share Your Booking Link",
+      "desc": "Embed on your website, share with insurance partners, and link from emergency service directories.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book an Assessment",
+      "desc": "They describe the damage, enter insurance details, pick a slot, and get SMS confirmation. You get a detailed assessment brief.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Multi-Phase Projects",
+      "desc": "View active restorations, phase schedules, crew assignments, and follow-up inspections from one dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Restoration Services: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for restoration services?",
+      "a": "Property owners describe the damage, enter insurance details, and book an assessment from your live calendar. They get SMS confirmation; you get a detailed brief."
+    },
+    {
+      "q": "Can it handle multi-phase restoration projects?",
+      "a": "Yes. Sophiie manages the full sequence — assessment, make-safe, drying, cleaning, rebuild, inspection — with correct intervals and resource allocation."
+    },
+    {
+      "q": "How does it handle natural disaster surges?",
+      "a": "The waitlist <a href=\"/trade/restoration-services/ai-receptionist\">captures all enquiries</a> and prioritises by severity. As capacity frees up, the most urgent cases are served first."
+    },
+    {
+      "q": "Can insurance adjusters receive updates?",
+      "a": "Yes. Add insurer contacts to project notifications. They receive updates at each phase without manual communication."
+    },
+    {
+      "q": "Does it schedule follow-up inspections?",
+      "a": "Absolutely. 30, 60, and 90-day post-restoration inspections are scheduled automatically with reminders."
+    },
+    {
+      "q": "Does it integrate with my tools?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, and restoration management platforms via Zapier or direct API."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/restoration-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/hero.png",
+      "alt": "Restoration Services",
+      "title": "AI Calendar Management for Restoration Services",
+      "description": "Discover how Sophiie's ai calendar management helps restoration services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/restoration-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/hero.png",
+      "alt": "Restoration Services",
+      "title": "AI Call Handling for Restoration Services",
+      "description": "Discover how Sophiie's ai call handling helps restoration services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/restoration-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/hero.png",
+      "alt": "Restoration Services",
+      "title": "AI Receptionist for Restoration Services",
+      "description": "Discover how Sophiie's ai receptionist helps restoration services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/fire-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/fire-damage-restoration/hero.png",
+      "alt": "Fire Damage Restoration",
+      "title": "AI Appointment Booking for Fire Damage Restoration",
+      "description": "See how fire damage restoration businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/water-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/water-damage-restoration/hero.png",
+      "alt": "Water Damage Restoration",
+      "title": "AI Appointment Booking for Water Damage Restoration",
+      "description": "See how water damage restoration businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/mold-remediation",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/mold-remediation/hero.png",
+      "alt": "Mold Remediation",
+      "title": "AI Appointment Booking for Mold Remediation",
+      "description": "See how mold remediation businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Appointment Booking for Carpet Cleaners",
+      "description": "See how carpet cleaners businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/drywall-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/drywall-repair/hero.png",
+      "alt": "Drywall Repair",
+      "title": "AI Appointment Booking for Drywall Repair",
+      "description": "See how drywall repair businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/phone.png",
+  "seo": {
+    "primary_keyword": "ai appointment booking for restoration services",
+    "secondary_keywords": [
+      "online booking for restoration services",
+      "ai scheduling for restoration services"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

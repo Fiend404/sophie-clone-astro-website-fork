@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/arborists",
+  "pageTitle": "AI Calendar Management for Arborists | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps arborists businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Arborists",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Arborists",
+  "featuresHeading": "Why Arborists Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "AI Crew Dispatch for Tree Service Jobs",
+      "desc": "A residential prune needs two arborists and a chipper. A commercial removal needs a crane operator, ground crew, and traffic management. Sophiie assigns the right crew configuration for every job based on tree size, access conditions, equipment requirements, and council permit status — without your office manager spending an hour <a href=\"/trade/arborists/ai-call-handling\">on the phone</a> each morning.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Weather-Aware Scheduling for Arborist Operations",
+      "desc": "High winds cancel crane work. Heavy rain makes climbing dangerous. Sophiie monitors BOM weather forecasts for your service area and automatically flags at-risk jobs, suggests <a href=\"/trade/arborists/ai-appointment-booking\">reschedule dates</a>, and notifies affected customers. It reshuffles ground-safe work into wet weather days so your crews stay productive even when conditions change.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Multi-Day Job Tracking and Equipment Allocation",
+      "desc": "Large tree removals and land clearing projects span multiple days. Sophiie tracks job progress across sessions, reserves equipment and crew for continuation days, and prevents double-booking your crane or elevated work platform. Each crew member sees their multi-day commitment on their calendar alongside single-day jobs.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Route Optimisation Across Suburban and Rural Sites",
+      "desc": "Arborist jobs range from suburban backyards to rural acreage properties. Sophiie plans daily routes accounting for travel time with trailers, site access restrictions, and equipment drop-off logistics. It clusters nearby jobs together and schedules rural properties on dedicated run days to maximise productivity.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Council Permit and Compliance Calendar Integration",
+      "desc": "Many tree removals require council approval before work can start. Sophiie tracks permit application dates, approval status, and expiry windows. Jobs stay in a holding queue until permits are confirmed, then automatically slot into your schedule when approval comes through — no manual chasing required.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Tree Services, Crews, and Equipment",
+      "desc": "Add your service types, crew profiles, equipment inventory, certifications, and coverage areas. Set rules for crane jobs, permit-required work, and emergency callouts.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Booking and Calendar Systems",
+      "desc": "Link your phone, website booking form, and existing calendars. Sophiie imports your current schedule and starts managing new enquiries immediately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Dispatches Crews and Optimises Daily Routes",
+      "desc": "Sophiie assigns crews based on job requirements, checks weather forecasts, sequences jobs by location, and pushes the daily plan to every team member with real-time updates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Jobs, Equipment, and Crew Utilisation",
+      "desc": "Monitor job completion, equipment availability, crew hours, and revenue from the Sophiie dashboard. Plan ahead for multi-day projects and fill calendar gaps.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Arborists: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling work for arborist businesses?",
+      "a": "Sophiie automates crew dispatch by matching job requirements — tree size, equipment needs, permit status, and site access — to available arborists and gear. It optimises daily routes, adjusts for weather, and syncs everything in real time across your team."
+    },
+    {
+      "q": "Can Sophiie handle multi-day tree removal projects?",
+      "a": "Yes. Multi-day jobs are tracked across sessions with crew and equipment reserved for continuation days. The AI prevents double-booking your crane or EWP while still scheduling single-day jobs around the larger project."
+    },
+    {
+      "q": "How does weather affect the AI scheduling?",
+      "a": "Sophiie monitors BOM forecasts and flags jobs at risk from high winds, storms, or heavy rain. It suggests rescheduling dangerous work and moves ground-safe tasks into wet weather days so your crews stay productive."
+    },
+    {
+      "q": "Does it track council permits and approval timelines?",
+      "a": "Yes. You log permit applications in Sophiie and the AI holds those jobs until approval is confirmed. When a permit comes through, the job automatically moves into your available schedule."
+    },
+    {
+      "q": "Can I schedule different crew sizes for different job types?",
+      "a": "Absolutely. You configure crew templates for each service — two-person prune crews, four-person removal crews with crane operator — and Sophiie assigns the right team automatically."
+    },
+    {
+      "q": "What about emergency storm damage callouts?",
+      "a": "Sophiie flags emergency jobs as highest priority, identifies the nearest available crew with the right equipment, and reschedules lower-priority work to make room. Affected customers are <a href=\"/trade/arborists/ai-email-responder\">notified automatically</a>."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/arborists",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+      "alt": "Arborists",
+      "title": "AI Appointment Booking for Arborists",
+      "description": "Discover how Sophiie's ai appointment booking helps arborists businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/arborists",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+      "alt": "Arborists",
+      "title": "AI CRM for Arborists",
+      "description": "Discover how Sophiie's ai crm helps arborists businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/arborists",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+      "alt": "Arborists",
+      "title": "AI Billing for Arborists",
+      "description": "Discover how Sophiie's ai billing helps arborists businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/landscapers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+      "alt": "Landscapers",
+      "title": "AI Calendar Management for Landscapers",
+      "description": "See how landscapers businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI Calendar Management for Lawn Care",
+      "description": "See how lawn care businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/stump-grinding",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/stump-grinding/hero.png",
+      "alt": "Stump Grinding",
+      "title": "AI Calendar Management for Stump Grinding",
+      "description": "See how stump grinding businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/gutter-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/gutter-cleaning/hero.png",
+      "alt": "Gutter Cleaning",
+      "title": "AI Calendar Management for Gutter Cleaning",
+      "description": "See how gutter cleaning businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Calendar Management for Deck Builders",
+      "description": "See how deck builders businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/arborists/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for arborists",
+    "secondary_keywords": [
+      "ai calendar management for arborists",
+      "ai scheduling for arborists",
+      "job dispatch for arborists"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

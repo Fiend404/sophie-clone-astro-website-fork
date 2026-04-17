@@ -1,0 +1,106 @@
+{
+  "slug": "invoicing",
+  "pageTitle": "AI Invoicing Services | Sophiie AI",
+  "metaDescription": "Simplify invoicing and payment management with Sophiie AI's automated billing and finance tools.",
+  "heroTitle": "AI Invoice Generator",
+  "heroSubtitle": "AI Invoice Generation and Processing That Automates Your Billing Workflow",
+  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee4075c9daa8157f8e2487_s-tr.svg",
+  "heroLottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ee43b145cba9e8454ff4d9_animh9.json",
+  "meetTitle": "Meet Sophiie, Your AI Invoice Assistant",
+  "meetDesc": "Say goodbye to late-night paperwork and invoice headaches. Sophiie handles the entire invoicing process — from generating professional invoices to syncing with Xero and following up on overdue payments — so you can focus on the work that matters.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee44596fa457fc11e431ac_file.svg",
+  "featuresTitle": "What Can Sophiie Do for Invoicing?",
+  "whyChooseTitle": "Why Choose Sophiie for Invoicing?",
+  "ctaImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee44596fa457fc11e431ac_file.svg",
+  "faqSubtitle": "Find quick answers to common questions about Sophiie's invoicing features.",
+  "bottomCtaTitle": "Ready to Simplify Invoicing?",
+  "bottomCtaDesc": "Let Sophiie handle the billing so you can focus on the job. Generate invoices, sync with Xero, and get paid faster — all on autopilot.",
+  "features": [
+    {
+      "title": "Generate Professional Invoices In Seconds",
+      "desc": "Create polished, branded invoices instantly after completing a job — no templates or manual entry required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ee43b145cba9e8454ff4d9_animh9.json"
+    },
+    {
+      "title": "Automatic Xero Sync",
+      "desc": "Every invoice syncs directly to Xero so your books are always up to date without double-handling.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d3f65989122b4afc59d_anim34.json"
+    },
+    {
+      "title": "Easily Create An Invoice On The Go",
+      "desc": "Tell Sophiie what you need to bill and she generates the invoice — even from a quick voice command on site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ee43b145cba9e8454ff4d9_animh9.json"
+    },
+    {
+      "title": "Let Sophiie Follow Up Unpaid Invoices",
+      "desc": "Overdue invoices get automatic SMS and email reminders, so you get paid faster without the awkward phone call.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d3f65989122b4afc59d_anim34.json"
+    }
+  ],
+  "whyChoose": [
+    {
+      "title": "Seamless Accounting Integration",
+      "desc": "Two-way sync with Xero keeps invoices, payments and customer records aligned across your entire stack.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee3a5fa359e5605d1871bf_icon22.png"
+    },
+    {
+      "title": "Time Saver",
+      "desc": "Stop spending evenings on paperwork. Sophiie generates and sends invoices in seconds after each job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2364e02dd50f14f82e2c_icon7.png"
+    },
+    {
+      "title": "Clear Visibility",
+      "desc": "See what's been invoiced, what's outstanding and what's overdue — all from your Sophiie dashboard.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2f760bb436fd26d01bc7_icon29.png"
+    },
+    {
+      "title": "Error-Proof",
+      "desc": "Invoices are generated from job data so line items, pricing and GST are always correct.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee47d68c7e8b21a567c4d8_icon31.png"
+    },
+    {
+      "title": "Offer Flexible Billing Options",
+      "desc": "Support hourly, fixed-price and milestone billing — Sophiie adapts to however your business charges.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2f760bb436fd26d01bc7_icon29.png"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does the Voice Invoicing feature work?",
+      "a": "Simply tell Sophiie the job details and she generates a professional invoice instantly — no typing required. It works via the app or a quick phone command."
+    },
+    {
+      "q": "What information syncs between Sophiie and Xero?",
+      "a": "Invoice amounts, line items, customer details, payment status and GST all sync in real time. Your Xero account stays perfectly up to date."
+    },
+    {
+      "q": "Can I customise the look of my invoices?",
+      "a": "Yes. Add your logo, brand colours and payment terms. Every invoice looks professional and consistent."
+    },
+    {
+      "q": "Will Sophiie automatically send reminders for overdue invoices?",
+      "a": "Yes. Sophiie sends polite SMS and email reminders at intervals you set — so you get paid without the awkward follow-up call."
+    },
+    {
+      "q": "Is this suitable for my business if I don't bill by the hour?",
+      "a": "Absolutely. Sophiie supports hourly, fixed-price, per-item and milestone billing. Configure it to match however your business charges."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "AI Phone Answering",
+      "desc": "Never miss a call again — Sophiie answers, qualifies leads, and routes inquiries seamlessly.",
+      "href": "/services/ai-phone-answering"
+    },
+    {
+      "title": "AI Email Responder",
+      "desc": "Let Sophiie handle your email inquiries with speed and precision, keeping your inbox organised.",
+      "href": "/services/ai-email-responder"
+    },
+    {
+      "title": "AI Text Messaging",
+      "desc": "Reach your customers on the go with personalised text responses — because quick replies matter.",
+      "href": "/services/ai-text-messaging"
+    }
+  ]
+}

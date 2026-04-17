@@ -1,0 +1,86 @@
+{
+  "title": "Business Automation Savings Calculator",
+  "icon": "⚙️",
+  "inputs": [
+    {
+      "id": "callsPerDay",
+      "label": "Calls received per day",
+      "type": "number",
+      "default": 15.0,
+      "min": 0.0,
+      "max": 200.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "calls/day",
+      "hint": "Typical trades business gets 10-20 calls/day"
+    },
+    {
+      "id": "missedPct",
+      "label": "% of calls currently missed",
+      "type": "slider",
+      "default": 30.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Industry average is ~30% for busy tradies"
+    },
+    {
+      "id": "avgJobValue",
+      "label": "Average job value",
+      "type": "number",
+      "default": 400.0,
+      "min": 0.0,
+      "max": 50000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": null
+    },
+    {
+      "id": "conversionPct",
+      "label": "Lead → booking conversion rate",
+      "type": "slider",
+      "default": 35.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": null
+    },
+    {
+      "id": "adminHours",
+      "label": "Admin hours per week",
+      "type": "slider",
+      "default": 15.0,
+      "min": 0.0,
+      "max": 40.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "hrs/week",
+      "hint": "Typical business spends 15-20 hrs/week on admin"
+    },
+    {
+      "id": "hourlyRate",
+      "label": "Your hourly rate",
+      "type": "number",
+      "default": 95.0,
+      "min": 0.0,
+      "max": 500.0,
+      "step": 5.0,
+      "prefix": "$",
+      "suffix": "/hr",
+      "hint": null
+    }
+  ],
+  "formula": "((callsPerDay * 22 * (missedPct/100) * 0.85 * (conversionPct/100) * avgJobValue) + (adminHours * 4 * hourlyRate * 0.5)) - 300",
+  "result": {
+    "label": "Estimated monthly savings",
+    "format": "money",
+    "tone": "success",
+    "sublabel": "Net of ~$300/mo Sophiie platform cost — combines recovered missed-call revenue (85% capture) and 50% of admin time converted to billable hours"
+  },
+  "notes": "Constants sourced from article: 85% missed-call capture rate (Section 'How Much Does Business Automation Save' + Example 1), 30% baseline missed call rate, $400 avg job value and 35% conversion (Section 'How Much Does Business Automation Save'), 15-20 admin hrs/week and $95/hr electrician benchmark, 10-20 calls/day, and ~$300/mo Sophiie platform cost. Monthly calls = callsPerDay * 22 working days. Admin savings conservatively halved per article's 'even if only half of that recovered time converts to paid jobs' guidance."
+}

@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/handyman-services",
+  "pageTitle": "AI Calendar Management for Handyman Services | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps handyman services businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Handyman Services",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Handyman Services",
+  "featuresHeading": "Why Handyman Services Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "AI Scheduling for Varied Job Types and Durations",
+      "desc": "A tap washer takes 30 minutes. A flat-pack assembly takes 3 hours. A bathroom shelf installation takes 90 minutes. Sophiie manages the wide variety of handyman jobs by estimating duration for each task type, packing your day with the right mix of short and long jobs, and building in travel time between appointments.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Smart Handyman Dispatch by Skills and Tools",
+      "desc": "Not every handyman carries a tile cutter or has plumbing experience. Sophiie matches each job to a handyman with the right skills and tools on the van. Tiling jobs go to your tiling-capable team member, plumbing fixes go to the one with minor plumbing qualifications, and general maintenance spreads across the team.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Route Optimisation for Multi-Stop Handyman Days",
+      "desc": "Handymen typically run 4 to 7 jobs per day across a wide area. Sophiie clusters nearby jobs together, sequences the day to minimise driving between appointments, and accounts for the varying durations of each task. Your team arrives on time instead of constantly running late.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Same-Day Booking and Schedule Gap Filling",
+      "desc": "Handyman customers often want same-day or next-day service. Sophiie shows available slots in real time, lets customers <a href=\"/trade/handyman-services/ai-appointment-booking\">book into gaps between existing appointments</a>, and pushes updated schedules to your team instantly. No more turning away jobs because you could not check availability fast enough.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Property Manager and Strata Contract Management",
+      "desc": "Property managers and strata companies send recurring maintenance requests. Sophiie manages these contracts, prioritises their jobs based on urgency and SLA requirements, and provides <a href=\"/trade/handyman-services/ai-crm\">completion reports</a> that property managers can pass to their clients.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Handyman Services and Team Skills",
+      "desc": "Add your service categories, handyman profiles with skill tags and tool inventories, coverage areas, and job duration estimates for each task type.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Booking Channels and Calendar",
+      "desc": "Link your phone, website booking form, and existing calendar. Sophiie starts accepting and scheduling jobs based on real-time availability.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Assigns Jobs, Plans Routes, Fills Schedule Gaps",
+      "desc": "Sophiie matches each job to the right handyman, builds efficient daily routes, fills gaps with same-day bookings, and pushes live updates to your team's phones.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Team Productivity and Job Completion",
+      "desc": "Monitor jobs per handyman per day, on-time rates, and customer satisfaction from the Sophiie dashboard. Identify your most efficient team members and busiest service categories.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Handyman Services: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling work for handyman services?",
+      "a": "Sophiie manages the wide variety of handyman job types by matching tasks to qualified team members, estimating durations, optimising daily routes, and filling schedule gaps with same-day bookings."
+    },
+    {
+      "q": "Can Sophiie handle same-day booking requests?",
+      "a": "Yes. The AI shows available slots in real time and lets customers book into gaps between existing appointments. Your team receives updated schedules instantly."
+    },
+    {
+      "q": "Does it match handymen to jobs based on their skills?",
+      "a": "Absolutely. Each handyman's skill tags and tool inventory are tracked, and Sophiie assigns jobs to the team member best equipped to complete them efficiently."
+    },
+    {
+      "q": "How does route optimisation work with different job durations?",
+      "a": "Sophiie accounts for each job's estimated duration and location when building daily routes. It mixes short and long jobs efficiently and ensures realistic travel time between stops."
+    },
+    {
+      "q": "Can it manage property manager and strata contracts?",
+      "a": "Yes. Contract clients get priority scheduling, SLA tracking, and automated completion reports. Sophiie manages their recurring maintenance requests alongside your retail bookings."
+    },
+    {
+      "q": "What if a job takes longer than the estimate?",
+      "a": "Sophiie detects the overrun, pushes subsequent appointments back, and <a href=\"/trade/handyman-services/ai-email-responder\">notifies affected customers</a> with updated arrival windows. Your handyman can focus on doing the job right without worrying about the schedule."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI Appointment Booking for Handyman Services",
+      "description": "Discover how Sophiie's ai appointment booking helps handyman services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI CRM for Handyman Services",
+      "description": "Discover how Sophiie's ai crm helps handyman services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI Billing for Handyman Services",
+      "description": "Discover how Sophiie's ai billing helps handyman services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Calendar Management for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Calendar Management for Plumbers",
+      "description": "See how plumbers businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/painters",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+      "alt": "Painters",
+      "title": "AI Calendar Management for Painters",
+      "description": "See how painters businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/drywall-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/drywall-repair/hero.png",
+      "alt": "Drywall Repair",
+      "title": "AI Calendar Management for Drywall Repair",
+      "description": "See how drywall repair businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/locksmiths",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/hero.png",
+      "alt": "Locksmiths",
+      "title": "AI Calendar Management for Locksmiths",
+      "description": "See how locksmiths businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for handyman services",
+    "secondary_keywords": [
+      "ai calendar management for handyman services",
+      "ai scheduling for handyman services",
+      "job dispatch for handyman services"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

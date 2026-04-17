@@ -1,0 +1,22 @@
+---
+export interface Props {
+  id: string;
+  label: string;
+  value: string;
+  placeholder?: string;
+  hint?: string;
+  rows?: number;
+}
+const { id, label, value, placeholder, hint, rows = 3 } = Astro.props;
+---
+
+<label class="flex flex-col gap-1 text-sm text-[#4b5563] md:col-span-2" for={id}>
+  <span class="font-medium text-[#182230]">{label}</span>
+  <textarea
+    id={id}
+    rows={rows}
+    placeholder={placeholder}
+    class="w-full border border-[#e5e7eb] rounded-lg px-3 py-2 text-[#101828] bg-white focus:outline-none focus:border-[#36a5e1] focus:ring-2 focus:ring-[#36a5e1]/20 resize-none"
+  >{value}</textarea>
+  {hint && <span class="text-xs text-[#9ca3af]">{hint}</span>}
+</label>

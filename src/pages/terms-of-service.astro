@@ -1,0 +1,64 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SEO from '../components/SEO.astro';
+import Tracking from '../components/Tracking.astro';
+---
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <SEO
+        title="Terms of Service | Sophiie AI"
+        description="Terms of Service governing use of the Sophiie AI virtual receptionist platform, including subscription terms, acceptable use, and user obligations."
+    />
+    <Tracking />
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Geist','Inter','sans-serif'] }, colors: { brand: { 50:'#eef8ff', 100:'#d9efff', light:'#9adcff', DEFAULT:'#36a5e1', dark:'#2b84b4', navy:'#081245' } } } } }
+    </script>
+    <style is:global>
+        [x-cloak] { display: none !important; }
+        .nav-dropdown { position: static; }
+        .nav-dropdown .nav-dropdown-menu { display: block; opacity: 0; visibility: hidden; pointer-events: none; transition: 0.3s; position: absolute; top: 100%; left: 0; right: 0; padding-top: 30px; }
+        .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
+        .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
+        .prose h2 { font-size: 24px; font-weight: 600; color: #1f2937; margin-top: 32px; margin-bottom: 12px; }
+        .prose p { font-size: 16px; line-height: 26px; color: #4b5563; margin-bottom: 16px; }
+    </style>
+</head>
+<body class="font-sans text-[#475467] antialiased bg-white" x-data="{ mobileMenuOpen: false, scrolled: false }" @scroll.window="scrolled = (window.scrollY > 20)">
+<Header />
+<section style="padding: 160px 0 80px;">
+    <div class="max-w-[780px] mx-auto px-4">
+        <h1 class="text-[40px] font-semibold text-[#182230] leading-[1.2] mb-4">Terms of Service</h1>
+        <p class="text-sm text-gray-500 mb-8">Last updated: January 2026</p>
+        <div class="prose">
+            <p>These Terms govern your use of Sophiie AI. By creating an account or using the service, you agree to these Terms.</p>
+            <h2>Service</h2>
+            <p>Sophiie provides AI-powered phone answering, scheduling, messaging and CRM tooling for trade and service businesses. Availability targets and support hours are published in the dashboard.</p>
+            <h2>Your account</h2>
+            <p>You are responsible for keeping login credentials secure, for all activity on your account, and for the accuracy of information you provide.</p>
+            <h2>Acceptable use</h2>
+            <p>You will not use Sophiie to break the law, transmit unsolicited messages in breach of the Spam Act, impersonate others, or circumvent rate limits. See the Acceptable Use Policy for detail.</p>
+            <h2>Fees and billing</h2>
+            <p>Plans are billed in advance. Usage-based components are billed monthly in arrears. Taxes are added where applicable.</p>
+            <h2>Termination</h2>
+            <p>You can cancel from the dashboard at any time. We may suspend accounts that breach these Terms or threaten service integrity.</p>
+            <h2>Liability</h2>
+            <p>To the extent permitted by law, our aggregate liability is capped at fees paid in the 12 months preceding the claim. No consequential or indirect damages.</p>
+            <h2>Governing law</h2>
+            <p>These Terms are governed by the laws of Victoria, Australia.</p>
+            <h2>Contact</h2>
+            <p>legal@sophiie.ai.</p>
+        </div>
+    </div>
+</section>
+<Footer />
+</body>
+</html>

@@ -1,0 +1,170 @@
+{
+  "slug": "ai-appointment-booking/cleaning-services",
+  "pageTitle": "AI Appointment Booking for Cleaning Services | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps cleaning services businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Cleaning Services",
+  "heroSubtitle": "Online Booking That Fills Your Cleaning Roster Without Lifting the Phone",
+  "featuresHeading": "Why Cleaning Businesses Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Instant Online Booking for Every Cleaning Type",
+      "desc": "Landlords need an end-of-lease clean by Friday. A busy family wants fortnightly house cleaning. An office manager needs after-hours commercial cleaning. Sophiie's <a href=\"/trade/cleaning-services/ai-chatbot\">booking widget</a> handles all of them — customers select the service, property size, add-ons like oven or window cleaning, and book the next available slot. No phone calls required.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Team Scheduling with Multi-Cleaner Coordination",
+      "desc": "Large homes and commercial jobs need multiple cleaners. Sophiie checks team availability, assigns the right number of staff per job size, adds travel time between locations, and prevents overbooking any individual cleaner. Your roster stays balanced and your customers always get the full team they booked.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated Confirmations and Pre-Clean Checklists",
+      "desc": "Customers receive instant SMS with their booking time, assigned cleaner names, and a preparation checklist — clear benchtops, secure valuables, provide access details. A 24-hour reminder ensures they're home (or have left keys) and reduces no-shows by up to 40%.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Cancellation Recovery and Waitlist Management",
+      "desc": "Cleaning cancellations happen weekly — plans change, tenants delay, settlement dates move. Sophiie's waitlist fills every gap automatically by offering the freed slot to waiting customers via SMS. Your cleaners stay busy even when individual bookings shift around.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Recurring Booking for Regular Clients",
+      "desc": "Weekly, fortnightly, and monthly cleans are the backbone of a cleaning business. Sophiie manages all <a href=\"/trade/cleaning-services/ai-calendar-management\">recurring schedules</a>, sends automatic reminders, and lets clients reschedule individual visits without affecting the ongoing series. Your recurring revenue runs on autopilot.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Cleaning Service Menu",
+      "desc": "Add service types, property size options, add-ons, team sizes, and availability. Sophiie builds your booking calendar based on your real-world capacity.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Embed the Booking Widget",
+      "desc": "Drop it on your website, link from Google Business Profile, or share in quotes and emails. Customers book in under a minute with no account needed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Get Confirmation",
+      "desc": "They select the clean type, enter the property details, pick a slot, and get instant SMS confirmation with preparation instructions. You get a full job summary.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Your Roster from One Dashboard",
+      "desc": "View team schedules, recurring clients, cancellations, and waitlist activity in one place. Sophiie handles all customer communication automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Cleaning Services: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for cleaning services?",
+      "a": "Customers select their cleaning type and property size from your online widget, choose an available slot, and confirm. They get instant SMS confirmation; you get a job summary with address, access details, and scope."
+    },
+    {
+      "q": "Can it handle multiple cleaners per job?",
+      "a": "Yes. You set team requirements per service type and property size. Sophiie checks individual cleaner availability and assigns the right number of staff without overbooking anyone."
+    },
+    {
+      "q": "How does it manage recurring clients?",
+      "a": "Set up weekly, fortnightly, or monthly recurring schedules. Sophiie books each visit automatically, sends reminders, and lets clients reschedule individual sessions without disrupting the series."
+    },
+    {
+      "q": "What happens when a client cancels?",
+      "a": "The freed slot is instantly offered to the next customer on your waitlist via SMS. Your cleaner's schedule stays full even when individual clients cancel or reschedule."
+    },
+    {
+      "q": "Does it work for commercial cleaning?",
+      "a": "Absolutely. Configure <a href=\"/trade/cleaning-services/ai-receptionist\">after-hours availability</a>, building access requirements, and multi-floor job durations for commercial clients. Sophiie handles commercial and residential bookings from one calendar."
+    },
+    {
+      "q": "Does it integrate with my existing tools?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, Xero, and other business tools via Zapier or direct API. Bookings flow into your existing workflow."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/cleaning-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/hero.png",
+      "alt": "Cleaning Services",
+      "title": "AI Calendar Management for Cleaning Services",
+      "description": "Discover how Sophiie's ai calendar management helps cleaning services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/cleaning-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/hero.png",
+      "alt": "Cleaning Services",
+      "title": "AI Call Handling for Cleaning Services",
+      "description": "Discover how Sophiie's ai call handling helps cleaning services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/cleaning-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/hero.png",
+      "alt": "Cleaning Services",
+      "title": "AI Receptionist for Cleaning Services",
+      "description": "Discover how Sophiie's ai receptionist helps cleaning services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Appointment Booking for Carpet Cleaners",
+      "description": "See how carpet cleaners businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/window-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/hero.png",
+      "alt": "Window Cleaners",
+      "title": "AI Appointment Booking for Window Cleaners",
+      "description": "See how window cleaners businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Appointment Booking for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/junk-removal",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/junk-removal/hero.png",
+      "alt": "Junk Removal",
+      "title": "AI Appointment Booking for Junk Removal",
+      "description": "See how junk removal businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/air-duct-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/air-duct-cleaning/hero.png",
+      "alt": "Air Duct Cleaning",
+      "title": "AI Appointment Booking for Air Duct Cleaning",
+      "description": "See how air duct cleaning businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/phone.png",
+  "seo": {
+    "primary_keyword": "online booking for cleaning services",
+    "secondary_keywords": [
+      "cleaning services online booking",
+      "open source booking system for cleaning services",
+      "online booking system for cleaning services",
+      "house cleaning services online booking",
+      "fast online booking cleaning services 5 minutes",
+      "online booking cleaning services",
+      "cleaning services near me fast online booking",
+      "open source cleaning services booking software",
+      "online booking ear cleaning sinus care services",
+      "cleaning services chicago online booking",
+      "fastest online booking house cleaning services",
+      "online booking ear cleaning services",
+      "cleaning services online booking customer support",
+      "ai appointment booking for cleaning services",
+      "ai scheduling for cleaning services"
+    ],
+    "total_sv": 195,
+    "keyword_count": 14
+  }
+}

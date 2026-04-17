@@ -1,0 +1,117 @@
+{
+    "slug": "medical-and-healthcare",
+    "type": "industry",
+    "title": "AI Solutions in Medical & Healthcare Industry",
+    "metaDesc": "Transform patient care with Sophiie AI's AI receptionist and automation solutions for healthcare and medical providers.",
+    "heroH1": "AI Solutions for Medical & Healthcare Industry",
+    "heroH2": "AI Automation Designed to Support Patient Care, Admin Tasks, and Clinic Operations",
+    "heroSubtitle": "Sophiie AI streamlines patient calls, bookings, and follow-ups, keeping medical practices running smoothly.",
+    "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee03d5e02dd50f14ec8226_me-img1.png",
+    "aboutTitle": "Sophiie Understands Medical and Healthcare Needs",
+    "aboutText": "Managing a medical or healthcare practice means juggling patient calls, appointment schedules, and urgent requests—all while providing exceptional care. Sophiie, your AI Receptionist, ensures your front desk runs smoothly, handling patient interactions professionally and compassionately.",
+    "aboutImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee0203afba99d873ad95a8_me-img0.png",
+    "enhancesTitle": "How Sophiie Supports Medical and Healthcare Practices",
+    "enhancesSubtitle": "Sophiie goes beyond basic call handling to deliver tailored support for medical practices",
+    "features": [
+        {
+            "title": "Answering Patient Calls",
+            "desc": "Sophiie answers calls promptly, providing a warm and professional experience. She collects patient information, answers FAQs, and directs urgent matters appropriately.",
+            "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee03d5e02dd50f14ec8226_me-img1.png"
+        },
+        {
+            "title": "Appointment Scheduling",
+            "desc": "Patients can easily book, reschedule, or cancel appointments through Sophiie’s Smart Scheduling feature, keeping your calendar organised and up-to-date.",
+            "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee03fc8c7e8b21a54f13a3_me-img2.png"
+        },
+        {
+            "title": "Handling FAQs",
+            "desc": "Whether it’s clinic hours, services offered, or insurance policies, Sophiie provides quick and accurate answers to patient enquiries.",
+            "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee0430f05450824a94e5ef_me-img3.png"
+        },
+        {
+            "title": "Secure Data Management",
+            "desc": "All patient interactions are securely logged in your dashboard, ensuring compliance with privacy standards.",
+            "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee044c29ef9cd689b8a2a0_me-img4.png"
+        }
+    ],
+    "darkCta": {
+        "title": "Build Trust and Efficiency with Sophiie",
+        "text": "In medical and healthcare settings, clear and compassionate communication is critical. Sophiie ensures your patients feel heard and supported while keeping your practice running like clockwork."
+    },
+    "benefitsTitle": "Benefits of Sophiie for Medical and Healthcare Practices",
+    "benefitsSubtitle": "Sophiie is designed to address the unique challenges faced by medical professionals",
+    "benefits": [
+        {
+            "title": "Never Miss a Call",
+            "desc": "Sophiie ensures every patient's enquiry is handled, even during peak hours.",
+            "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79aa773738dbf60514d23_icon1.png"
+        },
+        {
+            "title": "Save Time",
+            "desc": "Automate routine tasks like appointment scheduling and FAQs, freeing your staff to focus on care.",
+            "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79b0fa3e8223f653b4298_icon2.png"
+        },
+        {
+            "title": "Enhance Professionalism",
+            "desc": "Provide a consistent, high-quality experience for every patient interaction.",
+            "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79b901e47728ba6920334_icon3.png"
+        },
+        {
+            "title": "Stay Organised",
+            "desc": "Centralise patient details, call summaries, and schedules in one easy-to-use system.",
+            "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68e79bc392e925654fb3e5f7_icon4.png"
+        }
+    ],
+    "areasTitle": "Why Medical Practices Love Sophiie",
+    "areas": [
+        {
+            "title": "General Practitioners",
+            "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00aa9ba504417cb007d8_le-img6.png"
+        },
+        {
+            "title": "Specialists",
+            "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00d52e1ce91491b6ed41_le-img7.png"
+        },
+        {
+            "title": "Dental Clinics",
+            "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee00f77450b16bbe10d5d1_le-img8.png"
+        },
+        {
+            "title": "Allied Health Services",
+            "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee011a1304b56d3d2b7bfc_le-img5.png"
+        }
+    ],
+    "faqs": [
+        {
+            "q": "What if a patient has an urgent medical enquiry?",
+            "a": "Sophiie follows set guidelines and can direct urgent cases appropriately."
+        },
+        {
+            "q": "How can Sophiie help medical practices?",
+            "a": "Sophiie answers calls, books appointments, and handles patient enquiries professionally."
+        },
+        {
+            "q": "Does Sophiie work after hours?",
+            "a": "Yes, Sophiie is available 24/7 to assist patients and handle enquiries."
+        },
+        {
+            "q": "Does Sophiie provide information about services?",
+            "a": "Yes, Sophiie answers FAQs about treatments, opening hours, and procedures."
+        },
+        {
+            "q": "Can Sophiie schedule patient appointments?",
+            "a": "Yes, Sophiie checks availability and books appointments based on your schedule."
+        },
+        {
+            "q": "Can Sophiie handle patient follow-ups?",
+            "a": "Yes, Sophiie can send appointment reminders and follow-up messages."
+        }
+    ],
+    "bottomCta": {
+        "title": "Ready to Transform Your Practice with Sophiie?",
+        "text": "Let Sophiie handle your calls and schedules with professionalism and care. Focus on your patients while Sophiie takes care of the admin."
+    },
+    "gridTitle": "AI Solutions for Medical and Healthcare",
+    "gridImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+    "gridTrades": []
+}

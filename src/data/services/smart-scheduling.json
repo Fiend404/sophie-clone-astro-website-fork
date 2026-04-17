@@ -1,0 +1,101 @@
+{
+  "slug": "smart-scheduling",
+  "pageTitle": "AI Scheduling Assistant | Sophiie AI",
+  "metaDescription": "Sophiie checks availability, suggests smart scheduling, avoids overlaps, and keeps your calendar and customers perfectly in sync.",
+  "heroTitle": "AI Scheduling Assistant",
+  "heroSubtitle": "Smart AI Scheduling That Automates Bookings for Your Business",
+  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2ba0ba5d83b767891939_hero-ss.png",
+  "heroLottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ee2be6777ee4ff4b6986d0_animh7.json",
+  "meetTitle": "Stay on Top of Your Schedule",
+  "meetDesc": "Managing jobs and appointments has never been this easy. Sophiie's Smart Scheduling is a built-in calendar within your dashboard that keeps everything organised and accessible.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f7723a6afb55b09edbf41d_68ee2c167fc86f3398127d7b_ss-img0.webp",
+  "featuresTitle": "What Can Sophiie's Smart Scheduling Do?",
+  "whyChooseTitle": "Why Choose Sophiie's Smart Scheduling?",
+  "ctaImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f7726ea7d3625a524bcf40_68ee525290ef42b566eb25cb_ss-img1.webp",
+  "faqSubtitle": "Find quick answers to common questions about Sophiie's smart scheduling.",
+  "bottomCtaTitle": "Ready to Simplify Your Scheduling?",
+  "bottomCtaDesc": "Transform the way you manage your time with Sophiie's Smart Scheduling. Try it today and see how easy organising your day can be!",
+  "features": [
+    {
+      "title": "Set Jobs or Appointments",
+      "desc": "Easily add new jobs or appointments to your calendar directly from the dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d3fcf95928e5cecc847_anim30.json"
+    },
+    {
+      "title": "Drag-and-Drop Rescheduling",
+      "desc": "Need to move a booking? Simply drag and drop it to a new time or day\u2014no fuss, no confusion.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d3f1846ebbc5b037098_anim31.json"
+    },
+    {
+      "title": "Customisable Views",
+      "desc": "Keep your calendar organised with clearly displayed job schedules.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d3fed26b2388eaa9bdd_anim29.json"
+    },
+    {
+      "title": "Real-Time Updates",
+      "desc": "Changes to your calendar are updated instantly, ensuring your team stays informed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d3f0c15feb8c007df3a_anim32.json"
+    }
+  ],
+  "whyChoose": [
+    {
+      "title": "Boost Productivity",
+      "desc": "Organise your team's time effectively, ensuring no overlaps or missed appointments.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2f2144894e8be2f1181b_icon5.png"
+    },
+    {
+      "title": "Stay Flexible",
+      "desc": "Make quick adjustments to bookings with drag-and-drop ease.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2f4c29ef9cd689c76e06_icon14.png"
+    },
+    {
+      "title": "Stay in Control",
+      "desc": "Custom views and real-time updates keep you on top of your schedule at all times.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2f760bb436fd26d01bc7_icon29.png"
+    },
+    {
+      "title": "Save Time",
+      "desc": "Eliminate manual rescheduling headaches and keep your calendar organised in one place.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2364e02dd50f14f82e2c_icon7.png"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does Sophiie's scheduling system work?",
+      "a": "Sophiie's built-in calendar lets you add, view, and manage jobs and appointments directly from your dashboard with drag-and-drop simplicity."
+    },
+    {
+      "q": "What calendar views are available?",
+      "a": "You can switch between daily, weekly, and monthly views to get the level of detail you need."
+    },
+    {
+      "q": "Can I reschedule jobs easily?",
+      "a": "Yes. Simply drag and drop any job or appointment to a new time slot or day. Changes update in real-time for your whole team."
+    },
+    {
+      "q": "Can I see job statuses in the calendar?",
+      "a": "Yes. Jobs are colour-coded by status so you can see at a glance what's pending, in progress, or completed."
+    },
+    {
+      "q": "Can I sync Sophiie's calendar with Google Calendar?",
+      "a": "Yes. Two-way sync with Google Calendar and Outlook keeps everything aligned across platforms."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "AI Phone Answering",
+      "desc": "Never miss a call again\u2014Sophiie answers, qualifies leads, and routes inquiries seamlessly.",
+      "href": "/services/ai-phone-answering"
+    },
+    {
+      "title": "AI Chatbot",
+      "desc": "Engage website visitors instantly with Sophiie's smart chatbot, answering FAQs and capturing leads 24/7.",
+      "href": "/services/ai-chatbot"
+    },
+    {
+      "title": "AI Email Responder",
+      "desc": "Let Sophiie handle your email inquiries with speed and precision, keeping your inbox organised.",
+      "href": "/services/ai-email-responder"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/restoration-services",
+  "pageTitle": "AI Calendar Management for Restoration Services | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps restoration services businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Restoration Services",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Restoration Services",
+  "featuresHeading": "Why Restoration Services Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "Emergency Response Dispatch and Triage",
+      "desc": "When a storm hits, your phone rings non-stop. Sophiie triages <a href=\"/trade/restoration-services/ai-call-handling\">incoming calls</a> by severity, dispatches your nearest available crew with the right equipment, and builds a response queue that prioritises commercial clients and severe residential damage. Every call is logged and timestamped for insurance documentation.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Multi-Phase Restoration Project Management",
+      "desc": "Restoration projects run through extraction, drying, cleaning, restoration, and rebuild phases over days or weeks. Sophiie <a href=\"/trade/restoration-services/ai-appointment-booking\">schedules each phase</a> with crew assignments, equipment allocation, and subcontractor coordination — tracking progress against the insurer's expected timeline.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Equipment Fleet Rotation Across Active Projects",
+      "desc": "Dehumidifiers, air movers, and extraction units are shared across multiple projects. Sophiie tracks every piece of equipment, knows where each unit is deployed, and schedules transfers between sites when drying targets are met. Equipment utilisation stays high without any unit sitting idle.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Insurance Panel SLA Compliance Tracking",
+      "desc": "Insurance panel membership depends on meeting response time and completion SLAs. Sophiie monitors every project against these requirements, alerts you before any deadline is at risk, and provides audit-ready <a href=\"/trade/restoration-services/ai-crm\">compliance reports</a> for your panel reviews.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Subcontractor and Rebuild Trade Coordination",
+      "desc": "After restoration, rebuild work involves builders, electricians, plumbers, and painters. Sophiie coordinates subcontractor schedules with your restoration timeline, books trades for their required phases, and adjusts the overall project schedule when any party runs over.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Restoration Services and Emergency Protocols",
+      "desc": "Add your restoration phases, crew certifications, equipment fleet, subcontractor contacts, and insurance panel requirements. Set emergency triage rules.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Emergency Line and Insurance Portals",
+      "desc": "Link your 24/7 phone system, insurance portal notifications, and existing calendar. Sophiie starts triaging calls and managing project timelines.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Dispatches Crews, Manages Equipment, Tracks SLAs",
+      "desc": "Sophiie handles emergency dispatch, schedules multi-phase projects, rotates equipment between sites, and monitors insurance compliance across all active jobs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Monitor Projects, Equipment, and Panel Compliance",
+      "desc": "Track active restorations, equipment locations, SLA performance, and subcontractor schedules from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Restoration Services: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling help restoration businesses?",
+      "a": "Sophiie manages emergency dispatch, multi-phase project scheduling, equipment fleet rotation, insurance SLA tracking, and subcontractor coordination — all from one calendar."
+    },
+    {
+      "q": "Can it triage emergency calls during storm events?",
+      "a": "Yes. Incoming calls are prioritised by severity and client type. Crews are dispatched by proximity and equipment availability, and a response queue manages overflow."
+    },
+    {
+      "q": "How does equipment tracking work across projects?",
+      "a": "Every piece of equipment is tracked with its current location and deployment status. Sophiie schedules transfers when drying targets are met and ensures utilisation stays high."
+    },
+    {
+      "q": "Does it meet insurance panel SLA requirements?",
+      "a": "Absolutely. Response times, phase completions, and overall project timelines are monitored against each insurer's requirements. You get alerts before deadlines are at risk."
+    },
+    {
+      "q": "Can it coordinate rebuild trades after restoration?",
+      "a": "Yes. Subcontractors for rebuild phases are booked through Sophiie with schedule confirmations and timeline adjustments when upstream work runs over."
+    },
+    {
+      "q": "Does it provide audit-ready compliance reports?",
+      "a": "Yes. Every dispatch, phase completion, and equipment deployment is timestamped and logged. Reports can be generated for insurance panel audits and individual claim documentation."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/restoration-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/hero.png",
+      "alt": "Restoration Services",
+      "title": "AI Appointment Booking for Restoration Services",
+      "description": "Discover how Sophiie's ai appointment booking helps restoration services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/restoration-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/hero.png",
+      "alt": "Restoration Services",
+      "title": "AI CRM for Restoration Services",
+      "description": "Discover how Sophiie's ai crm helps restoration services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/restoration-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/hero.png",
+      "alt": "Restoration Services",
+      "title": "AI Billing for Restoration Services",
+      "description": "Discover how Sophiie's ai billing helps restoration services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/fire-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/fire-damage-restoration/hero.png",
+      "alt": "Fire Damage Restoration",
+      "title": "AI Calendar Management for Fire Damage Restoration",
+      "description": "See how fire damage restoration businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/water-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/water-damage-restoration/hero.png",
+      "alt": "Water Damage Restoration",
+      "title": "AI Calendar Management for Water Damage Restoration",
+      "description": "See how water damage restoration businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/mold-remediation",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/mold-remediation/hero.png",
+      "alt": "Mold Remediation",
+      "title": "AI Calendar Management for Mold Remediation",
+      "description": "See how mold remediation businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Calendar Management for Carpet Cleaners",
+      "description": "See how carpet cleaners businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/drywall-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/drywall-repair/hero.png",
+      "alt": "Drywall Repair",
+      "title": "AI Calendar Management for Drywall Repair",
+      "description": "See how drywall repair businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for restoration services",
+    "secondary_keywords": [
+      "ai calendar management for restoration services",
+      "ai scheduling for restoration services",
+      "job dispatch for restoration services"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

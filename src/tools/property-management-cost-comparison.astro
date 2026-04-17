@@ -1,0 +1,278 @@
+---
+// Auto-generated from specs/tools/comparison/property-management-cost-comparison.json
+// Notes: Vendors and feature data drawn from 'What Does a Property Management Answering Service Cost', 'Property Management Virtual Receptionist vs In-House Staff', 'Property Management Phone Service Options Compared', and 'Property Management Automation: Where AI Saves the Most' sections, plus the comparison bullets listing in-house, human virtual, and AI virtual receptionist costs.
+import ToolCard from "./_shared/ToolCard.astro";
+
+const title = "Property Management Phone Handling: Cost \u0026 Capability Comparison";
+const description = "Compare the real cost of in-house receptionists, answering services, virtual receptionists, and AI automation for property management. Use our free tool to see exactly where your phone handling budget is going.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83d\udcde">
+  <p class="text-sm text-[#4b5563] mb-5">Tick the capabilities your agency needs and see which phone-handling option — from voicemail to full AI automation — actually fits your portfolio.</p>
+
+  <div class="bg-white rounded-xl border border-[#e5e7eb] p-4 mb-6">
+    <div class="flex items-center justify-between mb-3">
+      <div class="text-sm font-semibold text-[#101828]">Must-have features</div>
+      <button
+        id="cmp-reset"
+        type="button"
+        class="text-xs font-semibold text-[#36a5e1] hover:text-[#2b84b4]"
+      >Reset</button>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="afterHours247"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">24/7 after-hours coverage</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Answers emergency calls outside business hours, weekends, and during staff leave</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="flatMonthlyFee"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Flat monthly fee (no per-minute charges)</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Predictable cost regardless of call volume</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="maintenanceTriage"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Maintenance triage & categorisation</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Classifies issues by trade and urgency</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="tradieDispatch"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Dispatches tradespeople automatically</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Contacts approved contractors without staff involvement</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="logsToPms"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Logs requests into property management software</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">No manual data entry after the call</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="tenantConfirmations"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Sends tenant confirmations & updates</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">SMS/email updates on maintenance progress</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="humanEmpathy"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Human operator for sensitive calls</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Real person on the line for emotionally charged conversations</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="propertySpecificTraining"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Property-management-specific training</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Understands lease, strata, and maintenance terminology</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="quickDeploy"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Deploys in under 4 weeks</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Fast setup without major system overhaul</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="scalesWithoutHeadcount"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Scales without adding headcount</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Handles portfolio growth without linear hiring</span>
+          
+        </span>
+      </label>
+    </div>
+  </div>
+
+  <div class="flex items-baseline justify-between mb-3">
+    <div class="text-sm font-semibold text-[#101828]" id="cmp-result-heading">All vendors</div>
+    <div class="text-xs text-[#9ca3af]">Ranked by match score</div>
+  </div>
+
+  <div id="cmp-list" class="flex flex-col gap-3"></div>
+
+  <script is:inline>
+    (function () {
+      var CRITERIA = [{"id": "afterHours247", "label": "24/7 after-hours coverage", "description": "Answers emergency calls outside business hours, weekends, and during staff leave"}, {"id": "flatMonthlyFee", "label": "Flat monthly fee (no per-minute charges)", "description": "Predictable cost regardless of call volume"}, {"id": "maintenanceTriage", "label": "Maintenance triage & categorisation", "description": "Classifies issues by trade and urgency"}, {"id": "tradieDispatch", "label": "Dispatches tradespeople automatically", "description": "Contacts approved contractors without staff involvement"}, {"id": "logsToPms", "label": "Logs requests into property management software", "description": "No manual data entry after the call"}, {"id": "tenantConfirmations", "label": "Sends tenant confirmations & updates", "description": "SMS/email updates on maintenance progress"}, {"id": "humanEmpathy", "label": "Human operator for sensitive calls", "description": "Real person on the line for emotionally charged conversations"}, {"id": "propertySpecificTraining", "label": "Property-management-specific training", "description": "Understands lease, strata, and maintenance terminology"}, {"id": "quickDeploy", "label": "Deploys in under 4 weeks", "description": "Fast setup without major system overhaul"}, {"id": "scalesWithoutHeadcount", "label": "Scales without adding headcount", "description": "Handles portfolio growth without linear hiring"}];
+      var VENDORS = [{"name": "In-House Receptionist", "tagline": "Full-time staff member answering calls alongside other admin", "price": "$55,000\u2013$65,000/year", "best_for": "Small agencies that need a human presence in the office", "features": {"afterHours247": false, "flatMonthlyFee": true, "maintenanceTriage": true, "tradieDispatch": true, "logsToPms": true, "tenantConfirmations": true, "humanEmpathy": true, "propertySpecificTraining": true, "quickDeploy": false, "scalesWithoutHeadcount": false}, "pros": ["Human empathy for sensitive calls", "Handles non-phone admin too", "On-site presence"], "cons": ["No after-hours coverage", "4 weeks leave + sick days create gaps", "Only 17% utilisation on calls"]}, {"name": "Voicemail + Callback", "tagline": "Existing phone plan with manual callbacks", "price": "Free (existing phone plan)", "best_for": "Agencies under 50 doors with predictable call patterns", "features": {"afterHours247": false, "flatMonthlyFee": true, "maintenanceTriage": false, "tradieDispatch": false, "logsToPms": false, "tenantConfirmations": false, "humanEmpathy": false, "propertySpecificTraining": false, "quickDeploy": true, "scalesWithoutHeadcount": false}, "pros": ["No additional cost", "Simple to set up"], "cons": ["85% of tenants don't leave a message", "Liability for emergency maintenance", "Creates repeat callbacks and owner escalations"]}, {"name": "Traditional Answering Service (e.g. VoiceNation)", "tagline": "Operators take messages and forward to your team", "price": "$200\u2013$800/month ($1.00\u2013$2.80/min)", "best_for": "Agencies needing basic after-hours message capture", "features": {"afterHours247": true, "flatMonthlyFee": false, "maintenanceTriage": true, "tradieDispatch": false, "logsToPms": false, "tenantConfirmations": false, "humanEmpathy": true, "propertySpecificTraining": true, "quickDeploy": true, "scalesWithoutHeadcount": false}, "pros": ["Reliable call capture", "After-hours coverage", "Industry-trained operators"], "cons": ["Premium after-hours rates (1.5\u20132x)", "Doesn't close the loop \u2014 staff still action each message", "8\u201315 min admin per call"]}, {"name": "Human Virtual Receptionist", "tagline": "Remote human receptionist handling calls during business hours", "price": "$400\u2013$1,200/month", "best_for": "Agencies wanting a human voice without hiring in-house", "features": {"afterHours247": false, "flatMonthlyFee": false, "maintenanceTriage": true, "tradieDispatch": false, "logsToPms": false, "tenantConfirmations": false, "humanEmpathy": true, "propertySpecificTraining": true, "quickDeploy": true, "scalesWithoutHeadcount": true}, "pros": ["No salary, super, or leave overhead", "Human empathy on calls", "Cheaper than in-house staff"], "cons": ["Message-taking only \u2014 no workflow completion", "Per-minute charges", "After-hours at premium rates"]}, {"name": "AI Virtual Receptionist (e.g. Sophiie)", "tagline": "AI answers, triages, logs, dispatches, and confirms \u2014 end-to-end", "price": "$200\u2013$400/month (flat)", "best_for": "Agencies with 100+ doors wanting full phone-to-dispatch automation", "features": {"afterHours247": true, "flatMonthlyFee": true, "maintenanceTriage": true, "tradieDispatch": true, "logsToPms": true, "tenantConfirmations": true, "humanEmpathy": false, "propertySpecificTraining": true, "quickDeploy": true, "scalesWithoutHeadcount": true}, "pros": ["24/7 coverage with no premium rates", "Recovers 60\u201380 hrs/month of staff time", "Deploys in 1\u20132 weeks with call forwarding"], "cons": ["Less suited to emotionally charged calls (~15\u201320% of volume)", "Requires contractor list setup"]}];
+
+      var listEl = document.getElementById("cmp-list");
+      var headingEl = document.getElementById("cmp-result-heading");
+      var resetBtn = document.getElementById("cmp-reset");
+
+      var selectedIds = function () {
+        var sel = [];
+        document.querySelectorAll(".cmp-filter:checked").forEach(function (el) {
+          sel.push(el.getAttribute("data-criterion"));
+        });
+        return sel;
+      };
+
+      var scoreVendor = function (vendor, sel) {
+        if (sel.length === 0) return { score: 0, total: 0 };
+        var hits = 0;
+        for (var i = 0; i < sel.length; i++) {
+          if (vendor.features[sel[i]] === true) hits++;
+        }
+        return { score: hits, total: sel.length };
+      };
+
+      var esc = function (s) {
+        return (s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+      };
+
+      var render = function () {
+        var sel = selectedIds();
+        var scored = VENDORS.map(function (v) {
+          return { v: v, s: scoreVendor(v, sel) };
+        });
+        if (sel.length > 0) {
+          scored.sort(function (a, b) { return b.s.score - a.s.score; });
+          headingEl.textContent = "Ranked by your " + sel.length + " must-have feature"
+            + (sel.length === 1 ? "" : "s");
+        } else {
+          headingEl.textContent = "All vendors";
+        }
+
+        var html = scored.map(function (entry, i) {
+          var v = entry.v; var s = entry.s;
+          var rank = i + 1;
+          var isTop = sel.length > 0 && s.score === sel.length;
+          var borderClr = isTop ? "#36a5e1" : "#e5e7eb";
+          var bg = isTop ? "#f0f7ff" : "#ffffff";
+          var matchBadge = "";
+          if (sel.length > 0) {
+            var tone = isTop ? "#10b981" : (s.score === 0 ? "#f59e0b" : "#36a5e1");
+            matchBadge = '<span style="color:' + tone + '" class="text-xs font-bold">'
+              + s.score + "/" + s.total + " match" + (s.score === 1 ? "" : "es") + "</span>";
+          }
+          // Feature chips
+          var chips = CRITERIA.map(function (c) {
+            var has = v.features[c.id] === true;
+            var selected = sel.indexOf(c.id) !== -1;
+            var chipBg = selected
+              ? (has ? "#10b981" : "#f3f4f6")
+              : (has ? "#e0f2ff" : "#f3f4f6");
+            var chipFg = selected
+              ? (has ? "#ffffff" : "#9ca3af")
+              : (has ? "#2b84b4" : "#9ca3af");
+            var icon = has ? "✓" : "✕";
+            return '<span class="inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full"'
+              + ' style="background:' + chipBg + ';color:' + chipFg + '">'
+              + '<span style="opacity:.8">' + icon + '</span>' + esc(c.label) + '</span>';
+          }).join("");
+          var pros = (v.pros || []).map(function (p) {
+            return '<li class="text-xs text-[#4b5563] leading-5">' + esc(p) + '</li>';
+          }).join("");
+          var cons = (v.cons || []).map(function (c) {
+            return '<li class="text-xs text-[#9ca3af] leading-5">' + esc(c) + '</li>';
+          }).join("");
+
+          return ''
+            + '<div class="rounded-xl border p-4 transition-colors" style="border-color:' + borderClr + ';background:' + bg + '">'
+            +   '<div class="flex items-start justify-between gap-3 mb-2">'
+            +     '<div>'
+            +       '<div class="flex items-center gap-2">'
+            +         '<span class="text-xs font-bold text-[#9ca3af]">#' + rank + '</span>'
+            +         '<span class="text-base font-bold text-[#101828]">' + esc(v.name) + '</span>'
+            +         (v.price ? '<span class="text-xs text-[#9ca3af]">' + esc(v.price) + '</span>' : '')
+            +       '</div>'
+            +       (v.tagline ? '<div class="text-sm text-[#4b5563] mt-0.5">' + esc(v.tagline) + '</div>' : '')
+            +     '</div>'
+            +     '<div class="flex-shrink-0 text-right">' + matchBadge + '</div>'
+            +   '</div>'
+            +   (v.best_for ? '<div class="text-xs text-[#6b7280] mb-2"><b>Best for:</b> ' + esc(v.best_for) + '</div>' : '')
+            +   '<div class="flex flex-wrap gap-1.5 mb-2">' + chips + '</div>'
+            +   ((pros || cons)
+                ? '<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 mt-2">'
+                  + (pros ? '<ul class="list-disc pl-4">' + pros + '</ul>' : '<div></div>')
+                  + (cons ? '<ul class="list-disc pl-4">' + cons + '</ul>' : '<div></div>')
+                + '</div>'
+                : '')
+            + '</div>';
+        }).join("");
+        listEl.innerHTML = html;
+      };
+
+      document.querySelectorAll(".cmp-filter").forEach(function (el) {
+        el.addEventListener("change", render);
+      });
+      if (resetBtn) {
+        resetBtn.addEventListener("click", function () {
+          document.querySelectorAll(".cmp-filter").forEach(function (el) { el.checked = false; });
+          render();
+        });
+      }
+      render();
+    })();
+  </script>
+</ToolCard>

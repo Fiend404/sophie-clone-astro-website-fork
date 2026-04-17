@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/pest-control",
+  "pageTitle": "AI Calendar Management for Pest Control | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps pest control businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Pest Control",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Pest Control",
+  "featuresHeading": "Why Pest Control Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "AI Technician Dispatch by Pest Type and Chemical Licence",
+      "desc": "Termite treatments need different qualifications than general pest sprays. Fumigation requires additional licensing. Sophiie matches each job to a technician with the right chemical licences, experience with the specific pest type, and appropriate equipment — ensuring compliance and first-visit effectiveness.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Recurring Treatment Schedule Automation",
+      "desc": "Annual termite inspections, quarterly pest treatments, and monthly commercial contracts need reliable scheduling. Sophiie manages <a href=\"/trade/pest-control/ai-receptionist\">recurring appointments</a> across your client base, sends automated reminders, and books technicians without manual intervention. Your recurring revenue runs on autopilot.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Route Optimisation for High-Volume Treatment Days",
+      "desc": "Pest control technicians run 6 to 10 jobs per day. Sophiie clusters treatments by suburb, accounts for job duration by treatment type, and builds routes that minimise driving. Most pest control businesses fit one to two extra treatments per technician per day with optimised routing.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Re-Treatment and Follow-Up Scheduling",
+      "desc": "Some treatments require follow-up visits after 7, 14, or 30 days. Sophiie schedules these automatically when the initial treatment is completed, assigns the same technician for consistency, and sends <a href=\"/trade/pest-control/ai-chatbot\">reminders</a> to both the tech and the customer.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Commercial Contract SLA Management",
+      "desc": "Commercial pest management contracts have strict treatment schedules and response time SLAs. Sophiie tracks every contract's requirements, schedules treatments on time, and monitors emergency response commitments for your commercial clients.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Pest Control Services and Technician Licences",
+      "desc": "Add your treatment types, technician profiles with chemical licences, equipment, coverage areas, and recurring treatment templates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Import Your Client Base and Recurring Schedules",
+      "desc": "Connect your calendar and client list. Sophiie imports recurring treatments, active contracts, and existing appointments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Dispatches Technicians, Plans Routes, Manages Follow-Ups",
+      "desc": "Sophiie assigns licensed technicians, builds suburb-based routes, schedules follow-up treatments automatically, and manages commercial SLAs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Treatment Compliance and Route Efficiency",
+      "desc": "Monitor treatments per technician, on-time completion rates, and commercial contract compliance from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Pest Control: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling help pest control businesses?",
+      "a": "Sophiie automates technician dispatch by licence and pest type, manages recurring treatment schedules, optimises daily routes, and tracks commercial contract SLAs — all from one calendar."
+    },
+    {
+      "q": "Can it manage recurring pest treatment schedules?",
+      "a": "Yes. Annual, quarterly, and monthly treatments are scheduled automatically with reminders sent to customers and technicians. Your recurring revenue stays on track without manual scheduling."
+    },
+    {
+      "q": "Does it check chemical licences before assigning technicians?",
+      "a": "Absolutely. Each technician's licences are verified before assignment. Sophiie also alerts you when licence renewals are approaching."
+    },
+    {
+      "q": "How does it handle re-treatments and follow-up visits?",
+      "a": "Follow-up visits are scheduled automatically when the initial treatment is completed. The same technician is assigned for consistency and both parties receive reminders."
+    },
+    {
+      "q": "Can it manage commercial pest control contracts?",
+      "a": "Yes. Contract requirements, treatment schedules, and response time SLAs are tracked. Sophiie ensures treatments happen on time and <a href=\"/trade/pest-control/ai-call-handling\">emergency calls</a> are handled within your committed response windows."
+    },
+    {
+      "q": "How much does route optimisation save pest control businesses?",
+      "a": "Most pest control businesses fit one to two extra treatments per technician per day with suburb-based route optimisation. Over a month, that is significant additional revenue."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/pest-control",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pest-control/hero.png",
+      "alt": "Pest Control",
+      "title": "AI Appointment Booking for Pest Control",
+      "description": "Discover how Sophiie's ai appointment booking helps pest control businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/pest-control",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pest-control/hero.png",
+      "alt": "Pest Control",
+      "title": "AI CRM for Pest Control",
+      "description": "Discover how Sophiie's ai crm helps pest control businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/pest-control",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pest-control/hero.png",
+      "alt": "Pest Control",
+      "title": "AI Billing for Pest Control",
+      "description": "Discover how Sophiie's ai billing helps pest control businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/arborists",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+      "alt": "Arborists",
+      "title": "AI Calendar Management for Arborists",
+      "description": "See how arborists businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI Calendar Management for Lawn Care",
+      "description": "See how lawn care businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/gutter-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/gutter-cleaning/hero.png",
+      "alt": "Gutter Cleaning",
+      "title": "AI Calendar Management for Gutter Cleaning",
+      "description": "See how gutter cleaning businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Calendar Management for Deck Builders",
+      "description": "See how deck builders businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/mold-remediation",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/mold-remediation/hero.png",
+      "alt": "Mold Remediation",
+      "title": "AI Calendar Management for Mold Remediation",
+      "description": "See how mold remediation businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/pest-control/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/pest-control/phone.png",
+  "seo": {
+    "primary_keyword": "pest control technician scheduling software",
+    "secondary_keywords": [
+      "ai calendar management for pest control",
+      "ai scheduling for pest control",
+      "job dispatch for pest control"
+    ],
+    "total_sv": 10,
+    "keyword_count": 1
+  }
+}

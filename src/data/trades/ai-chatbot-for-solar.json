@@ -1,0 +1,172 @@
+{
+    "slug": "ai-chatbot-for-solar",
+    "pageTitle": "AI Chatbot for Solar | 24/7 AI Office Manager | Sophiie AI",
+    "metaDescription": "Sophiie's AI Chatbot captures solar enquiries 24/7, qualifies leads, books site inspections, and answers customer questions—all from your website.",
+    "heroTitle": "AI Chatbot for Solar Installers That Captures Enquiries 24/7",
+    "heroSubtitle": "Never miss a solar lead again—Sophiie's AI Chatbot qualifies prospects, books site inspections, and answers customer questions while you're on the roof.",
+    "featuresHeading": "Why choose AI Chatbot for Solar?",
+    "heroSideImg": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+    "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/solar/sec-image.jpg",
+    "features": [
+        {
+            "title": "Instant Solar Quote Qualification",
+            "desc": "When a visitor lands on your website asking about solar panel systems, Sophiie's AI Chatbot collects their property details, roof type, current energy bill, and budget range in real-time. It qualifies whether they're a residential, commercial, or rural installation, identifies system size requirements, and determines urgency—battery storage interest, off-grid needs, or government rebate deadlines. Every conversation is logged with full context, so your sales team only spends time on high-intent, qualified solar leads ready for site inspection.",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/content-5.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "title": "After-Hours Lead Capture for Solar Enquiries",
+            "desc": "Solar prospects research options in the evening after reviewing their power bills. Sophiie's AI Chatbot operates 24/7, capturing enquiries when your office is closed—answering questions about panel brands, inverter types, payback periods, and feed-in tariffs. It books site inspection appointments directly into your calendar and sends the prospect a confirmation SMS. No more losing leads to competitors who respond first. When you arrive in the morning, every overnight enquiry is already qualified, booked, and ready for follow-up.",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/content-3.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "title": "Solar Knowledge Base at Your Customers' Fingertips",
+            "desc": "Prospects ask the same questions repeatedly: panel efficiency, warranty terms, Clean Energy Council accreditation, battery compatibility, or how the Solar Victoria rebate works. Sophiie's AI Chatbot is trained on your business's knowledge base—product specs, financing options, installation timelines, and maintenance plans. It delivers accurate, consistent answers instantly, without pulling your estimators off-site. You control the knowledge base, so every response reflects your current offers, pricing structures, and service areas across Victoria, New South Wales, or Queensland.",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/ai-office.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "title": "Seamless Handoff to Your Solar Sales Team",
+            "desc": "When a conversation requires technical expertise—complex commercial installations, hybrid systems with battery backup, or multi-storey shading analysis—Sophiie's AI Chatbot knows when to hand off. It collects all the context (roof orientation, electricity usage, budget, timeline), notifies your sales rep via SMS or Slack, and keeps the prospect engaged until a human takes over. The handoff is clean: your team sees the full chat history, uploaded photos, and lead score, so they can continue the conversation without asking the customer to repeat themselves.",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/ai-msg.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        },
+        {
+            "title": "Website Conversion Optimisation for Solar Businesses",
+            "desc": "Most solar websites lose visitors because there's no immediate interaction—just a contact form. Sophiie's AI Chatbot appears as a friendly widget, proactively offering help: Need a quote for your solar system? or Questions about battery storage? It reduces bounce rates, increases time on site, and turns passive browsers into active leads. The chatbot integrates with your existing website (WordPress, Webflow, custom builds) in minutes. You control the widget's appearance, greeting message, and trigger timing to match your brand and customer journey.",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/improve-customer.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        }
+    ],
+    "steps": [
+        {
+            "num": "01",
+            "title": "Visitor Lands on Your Solar Website",
+            "desc": "A homeowner researching solar panels visits your site. Sophiie's AI Chatbot greets them with a friendly message: Looking for solar? I can help you get a quote in 2 minutes. The visitor clicks, and the chatbot begins collecting property details—address, roof type, current quarterly power bill, and interest in battery storage. All responses are stored in the customer record.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "num": "02",
+            "title": "AI Chatbot Qualifies the Solar Lead",
+            "desc": "Sophiie asks targeted questions: Do you own or rent? Is your roof tile, tin, or Colorbond? Are you interested in a battery backup system? Based on the answers, the chatbot calculates a rough system size (e.g., 6.6kW or 10kW), identifies eligibility for rebates, and scores the lead's intent. High-intent leads (homeowners ready for site inspection within 2 weeks) are flagged for priority follow-up.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "num": "03",
+            "title": "Books Site Inspection and Sends Confirmation",
+            "desc": "The chatbot offers available appointment slots: We have openings Tuesday 10am or Thursday 2pm—does either suit? The visitor selects a time, and Sophiie adds the site inspection to your calendar. An automated SMS is sent to the customer with the appointment details, your CEC accreditation number, and a link to upload roof photos. Your sales team receives a notification with the full lead summary and conversation transcript.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "num": "04",
+            "title": "Ongoing Engagement Until Installation",
+            "desc": "After the site inspection, the chatbot continues nurturing the lead. It sends follow-up messages: Your solar quote is ready—check your email or Reminder: your Solar Victoria rebate expires in 30 days. If the customer has questions about panel brands, inverter warranties, or financing, they return to the chatbot for instant answers. Every interaction is logged in the CRM, giving your team full visibility into the customer's journey from enquiry to signed contract.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can the AI Chatbot answer technical solar questions?",
+            "a": "Yes. Sophiie's AI Chatbot is trained on your business's knowledge base, including panel specifications (monocrystalline vs polycrystalline), inverter brands (Fronius, SolarEdge, Enphase), battery compatibility (Tesla Powerwall, LG Chem), warranty terms, and Clean Energy Council accreditation. You control what information the chatbot can access, so it only answers questions based on your approved content. For complex technical queries—like shading analysis or three-phase systems—the chatbot hands off to your sales team with full context, so they can provide expert advice without the customer repeating themselves."
+        },
+        {
+            "q": "How does the chatbot handle solar rebate and incentive questions?",
+            "a": "Sophiie's AI Chatbot can explain federal STC (Small-scale Technology Certificate) rebates, state-specific programs like Solar Victoria or NSW Empowering Homes, and local council incentives. You update the knowledge base with current rebate amounts, eligibility criteria, and application deadlines, and the chatbot delivers accurate answers to every prospect. It can also qualify whether a customer is eligible (e.g., combined household income under $180,000 for Solar Victoria) and flag high-priority leads who are close to rebate expiry dates, so your sales team can prioritise follow-up."
+        },
+        {
+            "q": "Does the AI Chatbot integrate with my solar quoting software?",
+            "a": "Sophiie's AI Chatbot collects all the information your quoting software needs—property address, roof type, current energy usage, system size preference, battery interest—and stores it in the customer record. You can export this data to tools like OpenSolar, Solar Strata, or Energy Toolbase, or we can build a custom integration to push leads directly into your quoting platform. The chatbot also tracks quote status, so it can send automated follow-ups: Your 6.6kW solar quote is ready—view it here or Still considering your solar options? Let me know if you have questions."
+        },
+        {
+            "q": "What happens if a customer asks about battery storage or off-grid systems?",
+            "a": "The chatbot identifies battery storage and off-grid enquiries as higher-value, more complex leads. It captures the customer's specific needs—backup power during blackouts, off-grid rural property, or time-of-use tariff optimisation—and immediately notifies your sales team via SMS or Slack. The chatbot keeps the customer engaged with general information (battery capacity, lifespan, cost savings) while your expert prepares a tailored response. All conversation history is logged, so your team can continue the discussion with full context, avoiding repetitive questions and delivering a premium customer experience for high-ticket solar + battery installations."
+        }
+    ],
+    "otherTrades": [
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-arborist",
+            "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+            "alt": "AI Chatbot for Arborist & Tree Services That Captures Every Enquiry",
+            "title": "AI Chatbot for Arborist & Tree Services That Captures Every Enquiry",
+            "description": "Sophiie's AI Chatbot answers visitor questions, qualifies tree service leads, and books jobs 24/7 — so you never miss an opportunity while you're up a tree."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-fencing",
+            "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+            "alt": "AI Chatbot That Captures Fencing Leads Around the Clock",
+            "title": "AI Chatbot That Captures Fencing Leads Around the Clock",
+            "description": "Never miss another enquiry with Sophiie's AI chatbot that answers questions, books jobs, and sends quotes while you're building fences."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-flooring",
+            "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+            "alt": "AI Chatbot That Captures Flooring Leads While You're On The Tools",
+            "title": "AI Chatbot That Captures Flooring Leads While You're On The Tools",
+            "description": "Sophiie's AI chatbot answers visitor questions, collects project details, and books quotes 24/7—so you never miss a timber, vinyl, or carpet enquiry."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-email-responder-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "AI Email Responder for Solar Installers That Never Sleeps",
+            "title": "AI Email Responder for Solar Installers That Never Sleeps",
+            "description": "Let Sophiie answer customer emails about quotes, panel specs, rebates, and maintenance while you're on the roof or at site."
+        },
+        {
+            "href": "/industries-why-sophiies/crm-for-solar-installers",
+            "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+            "alt": "CRM for Solar Installers",
+            "title": "CRM for Solar Installers",
+            "description": "24/7 AI Office Manager for Solar Installation Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-appliance-repair",
+            "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+            "alt": "AI Chatbot for Appliance Repair That Captures Leads While You're on the Tools",
+            "title": "AI Chatbot for Appliance Repair That Captures Leads While You're on the Tools",
+            "description": "Sophiie's AI chatbot answers website visitors instantly, books repair jobs 24/7, and turns browsers into booked customers—no office staff needed."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+            "alt": "AI Chatbot for Cleaning Services That Answers Enquiries While You're On The Job",
+            "title": "AI Chatbot for Cleaning Services That Answers Enquiries While You're On The Job",
+            "description": "Sophiie's AI chatbot captures every website visitor, books cleaning jobs 24/7, and turns enquiries into confirmed bookings automatically."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-text-messaging-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "AI Text Messaging That Handles Customer Communication for Solar Installers",
+            "title": "AI Text Messaging That Handles Customer Communication for Solar Installers",
+            "description": "Stop losing solar leads to slow SMS responses—Sophiie's AI messaging handles customer texts, appointment reminders, and follow-ups 24/7."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "Invoicing for Solar Installers That Gets You Paid Faster",
+            "title": "Invoicing for Solar Installers That Gets You Paid Faster",
+            "description": "Sophiie's AI-powered invoicing automates billing for solar installations, tracks payments, and sends smart reminders so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-mold-water-damage",
+            "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+            "alt": "AI Chatbot for Mold & Water Damage Restoration That Captures Emergency Jobs 24/7",
+            "title": "AI Chatbot for Mold & Water Damage Restoration That Captures Emergency Jobs 24/7",
+            "description": "Sophiie's AI Chatbot answers website visitors instantly, qualifies urgent water damage and mold remediation enquiries, and books jobs while you're on-site."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "AI Chatbot That Captures Window Cleaning Leads While You're on the Ladder",
+            "title": "AI Chatbot That Captures Window Cleaning Leads While You're on the Ladder",
+            "description": "Sophiie's AI chatbot answers visitor questions, books quotes, and captures enquiries 24/7—so you never miss a job opportunity."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-pest-control",
+            "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+            "alt": "AI Chatbot That Captures Every Pest Control Enquiry While You're On The Job",
+            "title": "AI Chatbot That Captures Every Pest Control Enquiry While You're On The Job",
+            "description": "Sophiie's AI chatbot answers visitor questions, books inspections, and captures leads from your website 24/7—no missed enquiries, no manual follow-up."
+        }
+    ]
+}

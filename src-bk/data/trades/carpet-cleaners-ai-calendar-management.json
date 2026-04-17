@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/carpet-cleaners",
+  "pageTitle": "AI Calendar Management for Carpet Cleaners | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps carpet cleaners businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Carpet Cleaners",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Carpet Cleaners",
+  "featuresHeading": "Why Carpet Cleaners Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "AI Job Sequencing for Maximum Daily Bookings",
+      "desc": "Sophiie packs your trucks' <a href=\"/trade/carpet-cleaners/ai-appointment-booking\">daily schedules</a> with surgical precision. It calculates travel time between jobs, estimates cleaning duration based on room count and carpet type, and builds in drying and setup time. The result is a tight, realistic schedule that fits more jobs per day without the stress of running behind by 3pm.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Smart Route Planning for Carpet Cleaning Trucks",
+      "desc": "Your trucks carry heavy equipment and burn fuel fast. Sophiie clusters jobs geographically, plans efficient routes that avoid backtracking, and accounts for equipment setup time at each location. Most carpet cleaning businesses save 30 to 60 minutes of driving per truck per day — that adds up to thousands in fuel savings annually.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Real-Time Schedule Updates When Jobs Run Over",
+      "desc": "A 3-bedroom carpet clean that was supposed to take 90 minutes turns into 2.5 hours because of pet stains. Sophiie detects the overrun, automatically adjusts the rest of the day's schedule, sends <a href=\"/trade/carpet-cleaners/ai-receptionist\">updated arrival windows</a> to waiting customers, and prevents the cascading delays that ruin customer satisfaction.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Crew and Equipment Dispatch by Job Requirements",
+      "desc": "Commercial jobs need truck-mounted extractors. Residential stain treatments need portable units with specialty chemicals. Sophiie matches each booking to the right truck configuration and crew, ensuring your team arrives with exactly what they need for a first-visit completion.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Recurring Clean Scheduling for Commercial Contracts",
+      "desc": "Office buildings, medical centres, and retail stores need regular carpet maintenance on fixed schedules. Sophiie manages recurring bookings, reserves capacity for contract clients, schedules around business operating hours, and sends automatic booking confirmations — so your commercial revenue runs on autopilot.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add Your Carpet Cleaning Services and Trucks",
+      "desc": "Configure your service types, truck profiles, equipment configurations, technician details, and service areas. Set estimated durations for each job type and property size.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Phone and Booking System",
+      "desc": "Link your business phone, website booking form, and calendar. Sophiie imports existing appointments and starts scheduling new ones immediately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Sequences Jobs, Plans Routes, and Dispatches Crews",
+      "desc": "Sophiie builds optimised daily schedules for each truck, assigns the right crew and equipment, and pushes real-time updates to every technician's phone as the day progresses.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Monitor Truck Utilisation and Daily Revenue",
+      "desc": "Track jobs per truck, on-time arrival rates, and daily revenue from the Sophiie dashboard. Spot underutilised trucks and fill gaps with nearby available bookings.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Carpet Cleaners: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling help carpet cleaning businesses?",
+      "a": "Sophiie automates daily job sequencing by calculating travel time, cleaning duration, and equipment needs for each appointment. It builds optimised routes for your trucks and adjusts the schedule in real time when jobs run over or cancel."
+    },
+    {
+      "q": "Can Sophiie manage recurring commercial carpet cleaning contracts?",
+      "a": "Yes. Recurring bookings are scheduled automatically on your chosen frequency, with capacity reserved for contract clients. <a href=\"/trade/carpet-cleaners/ai-email-responder\">Confirmation reminders</a> go out to your commercial contacts without any manual work."
+    },
+    {
+      "q": "How much driving time does route optimisation actually save?",
+      "a": "Most carpet cleaning businesses report saving 30 to 60 minutes per truck per day. Over a five-day week, that is enough time for two to three additional billable jobs."
+    },
+    {
+      "q": "What happens when a job takes longer than expected?",
+      "a": "Sophiie detects the delay in real time, adjusts subsequent appointment times, and sends updated arrival windows to affected customers automatically. Your office staff do not need to make a single phone call."
+    },
+    {
+      "q": "Does it work with my truck-mounted and portable equipment?",
+      "a": "Yes. You configure equipment types for each truck or unit, and Sophiie assigns jobs to the truck that has the right gear. Commercial jobs go to truck-mounted units, residential spot cleans go to portable setups."
+    },
+    {
+      "q": "Can I set different scheduling rules for residential and commercial jobs?",
+      "a": "Absolutely. Commercial jobs can be restricted to after-hours or weekend windows, while residential jobs fill weekday availability. Sophiie respects these rules when building daily schedules."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Appointment Booking for Carpet Cleaners",
+      "description": "Discover how Sophiie's ai appointment booking helps carpet cleaners businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI CRM for Carpet Cleaners",
+      "description": "Discover how Sophiie's ai crm helps carpet cleaners businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Billing for Carpet Cleaners",
+      "description": "Discover how Sophiie's ai billing helps carpet cleaners businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/air-duct-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/air-duct-cleaning/hero.png",
+      "alt": "Air Duct Cleaning",
+      "title": "AI Calendar Management for Air Duct Cleaning",
+      "description": "See how air duct cleaning businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/window-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/hero.png",
+      "alt": "Window Cleaners",
+      "title": "AI Calendar Management for Window Cleaners",
+      "description": "See how window cleaners businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Calendar Management for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/cleaning-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/hero.png",
+      "alt": "Cleaning Services",
+      "title": "AI Calendar Management for Cleaning Services",
+      "description": "See how cleaning services businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/water-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/water-damage-restoration/hero.png",
+      "alt": "Water Damage Restoration",
+      "title": "AI Calendar Management for Water Damage Restoration",
+      "description": "See how water damage restoration businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for carpet cleaners",
+    "secondary_keywords": [
+      "ai calendar management for carpet cleaners",
+      "ai scheduling for carpet cleaners",
+      "job dispatch for carpet cleaners"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

@@ -78,5 +78,90 @@
       "a": "Yes. Sophiie checks real-time availability, location and technician skills to assign the right plumber to each job, updating your field team instantly."
     }
   ],
-  "otherTrades": []
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/plumber-app",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Plumber App",
+      "title": "Plumber App",
+      "description": "24/7 AI Office Manager for Plumbing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/plumber-software",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Plumber Software",
+      "title": "Plumber Software",
+      "description": "24/7 AI Office Manager for Plumbing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/dispatch-software-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "Dispatch Software for Plumbers",
+      "title": "Dispatch Software for Plumbers",
+      "description": "24/7 AI Office Manager for Plumbing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/electrician-dispatch-software",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Electrician Dispatch Software",
+      "title": "Electrician Dispatch Software",
+      "description": "24/7 AI Office Manager for Electrical Contractors"
+    },
+    {
+      "href": "/industries-why-sophiies/handyman-dispatch-software",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "Handyman Dispatch Software",
+      "title": "Handyman Dispatch Software",
+      "description": "24/7 AI Office Manager for Handyman Services"
+    },
+    {
+      "href": "/industries-why-sophiies/hvac-dispatch-software",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "HVAC Dispatch Software",
+      "title": "HVAC Dispatch Software",
+      "description": "24/7 AI Office Manager for HVAC Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-dispatch-software",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Dispatch Software",
+      "title": "Locksmith Dispatch Software",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/plumber-accounting-software",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Plumber Accounting Software",
+      "title": "Plumber Accounting Software",
+      "description": "24/7 AI Office Manager for Plumbing Business Finances"
+    },
+    {
+      "href": "/industries-why-sophiies/plumber-booking",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Plumber Booking Software",
+      "title": "Plumber Booking Software",
+      "description": "24/7 AI Office Manager for Plumbing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/plumber-crm",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Plumber CRM",
+      "title": "Plumber CRM",
+      "description": "24/7 AI Office Manager for Plumbing Businesses"
+    },
+    {
+      "href": "/industries-why-sophiies/plumber-estimates",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Plumber Estimates",
+      "title": "Plumber Estimates",
+      "description": "24/7 AI Office Manager for Plumbing Estimates & Quotes"
+    },
+    {
+      "href": "/industries-why-sophiies/plumber-estimating-software",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Plumber Estimating Software",
+      "title": "Plumber Estimating Software",
+      "description": "24/7 AI Office Manager for Plumbing Companies"
+    }
+  ]
 }

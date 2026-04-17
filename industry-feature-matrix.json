@@ -1,0 +1,1870 @@
+{
+  "industries": [
+    {
+      "slug": "appliance-repair",
+      "label": "Appliance Repair"
+    },
+    {
+      "slug": "arborist",
+      "label": "Arborist & Tree Services"
+    },
+    {
+      "slug": "auto-detailing",
+      "label": "Auto Detailing"
+    },
+    {
+      "slug": "carpentry",
+      "label": "Carpentry"
+    },
+    {
+      "slug": "cleaning",
+      "label": "Cleaning Services"
+    },
+    {
+      "slug": "concrete-paving",
+      "label": "Concrete & Paving"
+    },
+    {
+      "slug": "electrical",
+      "label": "Electrical"
+    },
+    {
+      "slug": "fencing",
+      "label": "Fencing"
+    },
+    {
+      "slug": "flooring",
+      "label": "Flooring"
+    },
+    {
+      "slug": "handyman",
+      "label": "Handyman"
+    },
+    {
+      "slug": "hvac",
+      "label": "HVAC"
+    },
+    {
+      "slug": "junk-removal",
+      "label": "Junk Removal"
+    },
+    {
+      "slug": "landscaping",
+      "label": "Landscaping"
+    },
+    {
+      "slug": "lawn-care",
+      "label": "Lawn Care"
+    },
+    {
+      "slug": "locksmith",
+      "label": "Locksmith"
+    },
+    {
+      "slug": "mold-water-damage",
+      "label": "Mold & Water Damage Restoration"
+    },
+    {
+      "slug": "painting",
+      "label": "Painting"
+    },
+    {
+      "slug": "pest-control",
+      "label": "Pest Control"
+    },
+    {
+      "slug": "plumbing",
+      "label": "Plumbing"
+    },
+    {
+      "slug": "pool-service",
+      "label": "Pool Service"
+    },
+    {
+      "slug": "pressure-washing",
+      "label": "Pressure Washing"
+    },
+    {
+      "slug": "roofing",
+      "label": "Roofing"
+    },
+    {
+      "slug": "solar",
+      "label": "Solar"
+    },
+    {
+      "slug": "window-cleaning",
+      "label": "Window Cleaning"
+    }
+  ],
+  "features": [
+    {
+      "name": "AI Phone Answering",
+      "slug": "ai-phone-answering"
+    },
+    {
+      "name": "Jobs Manager",
+      "slug": "jobs-manager"
+    },
+    {
+      "name": "Customer CRM",
+      "slug": "customer-crm"
+    },
+    {
+      "name": "AI Quotes",
+      "slug": "ai-quotes"
+    },
+    {
+      "name": "Invoicing",
+      "slug": "invoicing"
+    },
+    {
+      "name": "Smart Scheduling",
+      "slug": "smart-scheduling"
+    },
+    {
+      "name": "AI Email Responder",
+      "slug": "ai-email-responder"
+    },
+    {
+      "name": "AI Text Messaging",
+      "slug": "ai-text-messaging"
+    },
+    {
+      "name": "AI Chatbot",
+      "slug": "ai-chatbot"
+    }
+  ],
+  "total_matrix_pages": 216,
+  "existing_trade_jsons": 423,
+  "matrix": [
+    {
+      "industry": "Appliance Repair",
+      "industry_slug": "appliance-repair",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-appliance-repair",
+      "exists": false
+    },
+    {
+      "industry": "Appliance Repair",
+      "industry_slug": "appliance-repair",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-appliance-repair",
+      "exists": false
+    },
+    {
+      "industry": "Appliance Repair",
+      "industry_slug": "appliance-repair",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-appliance-repair",
+      "exists": false
+    },
+    {
+      "industry": "Appliance Repair",
+      "industry_slug": "appliance-repair",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-appliance-repair",
+      "exists": false
+    },
+    {
+      "industry": "Appliance Repair",
+      "industry_slug": "appliance-repair",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-appliance-repair",
+      "exists": false
+    },
+    {
+      "industry": "Appliance Repair",
+      "industry_slug": "appliance-repair",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-appliance-repair",
+      "exists": false
+    },
+    {
+      "industry": "Appliance Repair",
+      "industry_slug": "appliance-repair",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-appliance-repair",
+      "exists": false
+    },
+    {
+      "industry": "Appliance Repair",
+      "industry_slug": "appliance-repair",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-appliance-repair",
+      "exists": false
+    },
+    {
+      "industry": "Appliance Repair",
+      "industry_slug": "appliance-repair",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-appliance-repair",
+      "exists": false
+    },
+    {
+      "industry": "Arborist & Tree Services",
+      "industry_slug": "arborist",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-arborist",
+      "exists": false
+    },
+    {
+      "industry": "Arborist & Tree Services",
+      "industry_slug": "arborist",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-arborist",
+      "exists": false
+    },
+    {
+      "industry": "Arborist & Tree Services",
+      "industry_slug": "arborist",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-arborist",
+      "exists": false
+    },
+    {
+      "industry": "Arborist & Tree Services",
+      "industry_slug": "arborist",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-arborist",
+      "exists": false
+    },
+    {
+      "industry": "Arborist & Tree Services",
+      "industry_slug": "arborist",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-arborist",
+      "exists": false
+    },
+    {
+      "industry": "Arborist & Tree Services",
+      "industry_slug": "arborist",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-arborist",
+      "exists": false
+    },
+    {
+      "industry": "Arborist & Tree Services",
+      "industry_slug": "arborist",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-arborist",
+      "exists": false
+    },
+    {
+      "industry": "Arborist & Tree Services",
+      "industry_slug": "arborist",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-arborist",
+      "exists": false
+    },
+    {
+      "industry": "Arborist & Tree Services",
+      "industry_slug": "arborist",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-arborist",
+      "exists": false
+    },
+    {
+      "industry": "Auto Detailing",
+      "industry_slug": "auto-detailing",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-auto-detailing",
+      "exists": false
+    },
+    {
+      "industry": "Auto Detailing",
+      "industry_slug": "auto-detailing",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-auto-detailing",
+      "exists": false
+    },
+    {
+      "industry": "Auto Detailing",
+      "industry_slug": "auto-detailing",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-auto-detailing",
+      "exists": false
+    },
+    {
+      "industry": "Auto Detailing",
+      "industry_slug": "auto-detailing",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-auto-detailing",
+      "exists": false
+    },
+    {
+      "industry": "Auto Detailing",
+      "industry_slug": "auto-detailing",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-auto-detailing",
+      "exists": false
+    },
+    {
+      "industry": "Auto Detailing",
+      "industry_slug": "auto-detailing",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-auto-detailing",
+      "exists": false
+    },
+    {
+      "industry": "Auto Detailing",
+      "industry_slug": "auto-detailing",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-auto-detailing",
+      "exists": false
+    },
+    {
+      "industry": "Auto Detailing",
+      "industry_slug": "auto-detailing",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-auto-detailing",
+      "exists": false
+    },
+    {
+      "industry": "Auto Detailing",
+      "industry_slug": "auto-detailing",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-auto-detailing",
+      "exists": false
+    },
+    {
+      "industry": "Carpentry",
+      "industry_slug": "carpentry",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-carpentry",
+      "exists": false
+    },
+    {
+      "industry": "Carpentry",
+      "industry_slug": "carpentry",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-carpentry",
+      "exists": false
+    },
+    {
+      "industry": "Carpentry",
+      "industry_slug": "carpentry",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-carpentry",
+      "exists": false
+    },
+    {
+      "industry": "Carpentry",
+      "industry_slug": "carpentry",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-carpentry",
+      "exists": false
+    },
+    {
+      "industry": "Carpentry",
+      "industry_slug": "carpentry",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-carpentry",
+      "exists": false
+    },
+    {
+      "industry": "Carpentry",
+      "industry_slug": "carpentry",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-carpentry",
+      "exists": false
+    },
+    {
+      "industry": "Carpentry",
+      "industry_slug": "carpentry",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-carpentry",
+      "exists": false
+    },
+    {
+      "industry": "Carpentry",
+      "industry_slug": "carpentry",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-carpentry",
+      "exists": false
+    },
+    {
+      "industry": "Carpentry",
+      "industry_slug": "carpentry",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-carpentry",
+      "exists": false
+    },
+    {
+      "industry": "Cleaning Services",
+      "industry_slug": "cleaning",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Cleaning Services",
+      "industry_slug": "cleaning",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Cleaning Services",
+      "industry_slug": "cleaning",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Cleaning Services",
+      "industry_slug": "cleaning",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Cleaning Services",
+      "industry_slug": "cleaning",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Cleaning Services",
+      "industry_slug": "cleaning",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Cleaning Services",
+      "industry_slug": "cleaning",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Cleaning Services",
+      "industry_slug": "cleaning",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Cleaning Services",
+      "industry_slug": "cleaning",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Concrete & Paving",
+      "industry_slug": "concrete-paving",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-concrete-paving",
+      "exists": false
+    },
+    {
+      "industry": "Concrete & Paving",
+      "industry_slug": "concrete-paving",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-concrete-paving",
+      "exists": false
+    },
+    {
+      "industry": "Concrete & Paving",
+      "industry_slug": "concrete-paving",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-concrete-paving",
+      "exists": false
+    },
+    {
+      "industry": "Concrete & Paving",
+      "industry_slug": "concrete-paving",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-concrete-paving",
+      "exists": false
+    },
+    {
+      "industry": "Concrete & Paving",
+      "industry_slug": "concrete-paving",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-concrete-paving",
+      "exists": false
+    },
+    {
+      "industry": "Concrete & Paving",
+      "industry_slug": "concrete-paving",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-concrete-paving",
+      "exists": false
+    },
+    {
+      "industry": "Concrete & Paving",
+      "industry_slug": "concrete-paving",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-concrete-paving",
+      "exists": false
+    },
+    {
+      "industry": "Concrete & Paving",
+      "industry_slug": "concrete-paving",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-concrete-paving",
+      "exists": false
+    },
+    {
+      "industry": "Concrete & Paving",
+      "industry_slug": "concrete-paving",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-concrete-paving",
+      "exists": false
+    },
+    {
+      "industry": "Electrical",
+      "industry_slug": "electrical",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-electrical",
+      "exists": false
+    },
+    {
+      "industry": "Electrical",
+      "industry_slug": "electrical",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-electrical",
+      "exists": false
+    },
+    {
+      "industry": "Electrical",
+      "industry_slug": "electrical",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-electrical",
+      "exists": false
+    },
+    {
+      "industry": "Electrical",
+      "industry_slug": "electrical",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-electrical",
+      "exists": false
+    },
+    {
+      "industry": "Electrical",
+      "industry_slug": "electrical",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-electrical",
+      "exists": false
+    },
+    {
+      "industry": "Electrical",
+      "industry_slug": "electrical",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-electrical",
+      "exists": false
+    },
+    {
+      "industry": "Electrical",
+      "industry_slug": "electrical",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-electrical",
+      "exists": false
+    },
+    {
+      "industry": "Electrical",
+      "industry_slug": "electrical",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-electrical",
+      "exists": false
+    },
+    {
+      "industry": "Electrical",
+      "industry_slug": "electrical",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-electrical",
+      "exists": false
+    },
+    {
+      "industry": "Fencing",
+      "industry_slug": "fencing",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-fencing",
+      "exists": false
+    },
+    {
+      "industry": "Fencing",
+      "industry_slug": "fencing",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-fencing",
+      "exists": false
+    },
+    {
+      "industry": "Fencing",
+      "industry_slug": "fencing",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-fencing",
+      "exists": false
+    },
+    {
+      "industry": "Fencing",
+      "industry_slug": "fencing",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-fencing",
+      "exists": false
+    },
+    {
+      "industry": "Fencing",
+      "industry_slug": "fencing",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-fencing",
+      "exists": false
+    },
+    {
+      "industry": "Fencing",
+      "industry_slug": "fencing",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-fencing",
+      "exists": false
+    },
+    {
+      "industry": "Fencing",
+      "industry_slug": "fencing",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-fencing",
+      "exists": false
+    },
+    {
+      "industry": "Fencing",
+      "industry_slug": "fencing",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-fencing",
+      "exists": false
+    },
+    {
+      "industry": "Fencing",
+      "industry_slug": "fencing",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-fencing",
+      "exists": false
+    },
+    {
+      "industry": "Flooring",
+      "industry_slug": "flooring",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-flooring",
+      "exists": false
+    },
+    {
+      "industry": "Flooring",
+      "industry_slug": "flooring",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-flooring",
+      "exists": false
+    },
+    {
+      "industry": "Flooring",
+      "industry_slug": "flooring",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-flooring",
+      "exists": false
+    },
+    {
+      "industry": "Flooring",
+      "industry_slug": "flooring",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-flooring",
+      "exists": false
+    },
+    {
+      "industry": "Flooring",
+      "industry_slug": "flooring",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-flooring",
+      "exists": false
+    },
+    {
+      "industry": "Flooring",
+      "industry_slug": "flooring",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-flooring",
+      "exists": false
+    },
+    {
+      "industry": "Flooring",
+      "industry_slug": "flooring",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-flooring",
+      "exists": false
+    },
+    {
+      "industry": "Flooring",
+      "industry_slug": "flooring",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-flooring",
+      "exists": false
+    },
+    {
+      "industry": "Flooring",
+      "industry_slug": "flooring",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-flooring",
+      "exists": false
+    },
+    {
+      "industry": "Handyman",
+      "industry_slug": "handyman",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-handyman",
+      "exists": false
+    },
+    {
+      "industry": "Handyman",
+      "industry_slug": "handyman",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-handyman",
+      "exists": false
+    },
+    {
+      "industry": "Handyman",
+      "industry_slug": "handyman",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-handyman",
+      "exists": false
+    },
+    {
+      "industry": "Handyman",
+      "industry_slug": "handyman",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-handyman",
+      "exists": false
+    },
+    {
+      "industry": "Handyman",
+      "industry_slug": "handyman",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-handyman",
+      "exists": false
+    },
+    {
+      "industry": "Handyman",
+      "industry_slug": "handyman",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-handyman",
+      "exists": false
+    },
+    {
+      "industry": "Handyman",
+      "industry_slug": "handyman",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-handyman",
+      "exists": false
+    },
+    {
+      "industry": "Handyman",
+      "industry_slug": "handyman",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-handyman",
+      "exists": false
+    },
+    {
+      "industry": "Handyman",
+      "industry_slug": "handyman",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-handyman",
+      "exists": false
+    },
+    {
+      "industry": "HVAC",
+      "industry_slug": "hvac",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-hvac",
+      "exists": false
+    },
+    {
+      "industry": "HVAC",
+      "industry_slug": "hvac",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-hvac",
+      "exists": false
+    },
+    {
+      "industry": "HVAC",
+      "industry_slug": "hvac",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-hvac",
+      "exists": false
+    },
+    {
+      "industry": "HVAC",
+      "industry_slug": "hvac",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-hvac",
+      "exists": false
+    },
+    {
+      "industry": "HVAC",
+      "industry_slug": "hvac",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-hvac",
+      "exists": false
+    },
+    {
+      "industry": "HVAC",
+      "industry_slug": "hvac",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-hvac",
+      "exists": false
+    },
+    {
+      "industry": "HVAC",
+      "industry_slug": "hvac",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-hvac",
+      "exists": false
+    },
+    {
+      "industry": "HVAC",
+      "industry_slug": "hvac",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-hvac",
+      "exists": false
+    },
+    {
+      "industry": "HVAC",
+      "industry_slug": "hvac",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-hvac",
+      "exists": false
+    },
+    {
+      "industry": "Junk Removal",
+      "industry_slug": "junk-removal",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-junk-removal",
+      "exists": false
+    },
+    {
+      "industry": "Junk Removal",
+      "industry_slug": "junk-removal",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-junk-removal",
+      "exists": false
+    },
+    {
+      "industry": "Junk Removal",
+      "industry_slug": "junk-removal",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-junk-removal",
+      "exists": false
+    },
+    {
+      "industry": "Junk Removal",
+      "industry_slug": "junk-removal",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-junk-removal",
+      "exists": false
+    },
+    {
+      "industry": "Junk Removal",
+      "industry_slug": "junk-removal",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-junk-removal",
+      "exists": false
+    },
+    {
+      "industry": "Junk Removal",
+      "industry_slug": "junk-removal",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-junk-removal",
+      "exists": false
+    },
+    {
+      "industry": "Junk Removal",
+      "industry_slug": "junk-removal",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-junk-removal",
+      "exists": false
+    },
+    {
+      "industry": "Junk Removal",
+      "industry_slug": "junk-removal",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-junk-removal",
+      "exists": false
+    },
+    {
+      "industry": "Junk Removal",
+      "industry_slug": "junk-removal",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-junk-removal",
+      "exists": false
+    },
+    {
+      "industry": "Landscaping",
+      "industry_slug": "landscaping",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-landscaping",
+      "exists": false
+    },
+    {
+      "industry": "Landscaping",
+      "industry_slug": "landscaping",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-landscaping",
+      "exists": false
+    },
+    {
+      "industry": "Landscaping",
+      "industry_slug": "landscaping",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-landscaping",
+      "exists": false
+    },
+    {
+      "industry": "Landscaping",
+      "industry_slug": "landscaping",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-landscaping",
+      "exists": false
+    },
+    {
+      "industry": "Landscaping",
+      "industry_slug": "landscaping",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-landscaping",
+      "exists": false
+    },
+    {
+      "industry": "Landscaping",
+      "industry_slug": "landscaping",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-landscaping",
+      "exists": false
+    },
+    {
+      "industry": "Landscaping",
+      "industry_slug": "landscaping",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-landscaping",
+      "exists": false
+    },
+    {
+      "industry": "Landscaping",
+      "industry_slug": "landscaping",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-landscaping",
+      "exists": false
+    },
+    {
+      "industry": "Landscaping",
+      "industry_slug": "landscaping",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-landscaping",
+      "exists": false
+    },
+    {
+      "industry": "Lawn Care",
+      "industry_slug": "lawn-care",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-lawn-care",
+      "exists": false
+    },
+    {
+      "industry": "Lawn Care",
+      "industry_slug": "lawn-care",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-lawn-care",
+      "exists": false
+    },
+    {
+      "industry": "Lawn Care",
+      "industry_slug": "lawn-care",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-lawn-care",
+      "exists": false
+    },
+    {
+      "industry": "Lawn Care",
+      "industry_slug": "lawn-care",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-lawn-care",
+      "exists": false
+    },
+    {
+      "industry": "Lawn Care",
+      "industry_slug": "lawn-care",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-lawn-care",
+      "exists": false
+    },
+    {
+      "industry": "Lawn Care",
+      "industry_slug": "lawn-care",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-lawn-care",
+      "exists": false
+    },
+    {
+      "industry": "Lawn Care",
+      "industry_slug": "lawn-care",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-lawn-care",
+      "exists": false
+    },
+    {
+      "industry": "Lawn Care",
+      "industry_slug": "lawn-care",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-lawn-care",
+      "exists": false
+    },
+    {
+      "industry": "Lawn Care",
+      "industry_slug": "lawn-care",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-lawn-care",
+      "exists": false
+    },
+    {
+      "industry": "Locksmith",
+      "industry_slug": "locksmith",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-locksmith",
+      "exists": false
+    },
+    {
+      "industry": "Locksmith",
+      "industry_slug": "locksmith",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-locksmith",
+      "exists": false
+    },
+    {
+      "industry": "Locksmith",
+      "industry_slug": "locksmith",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-locksmith",
+      "exists": false
+    },
+    {
+      "industry": "Locksmith",
+      "industry_slug": "locksmith",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-locksmith",
+      "exists": false
+    },
+    {
+      "industry": "Locksmith",
+      "industry_slug": "locksmith",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-locksmith",
+      "exists": false
+    },
+    {
+      "industry": "Locksmith",
+      "industry_slug": "locksmith",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-locksmith",
+      "exists": false
+    },
+    {
+      "industry": "Locksmith",
+      "industry_slug": "locksmith",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-locksmith",
+      "exists": false
+    },
+    {
+      "industry": "Locksmith",
+      "industry_slug": "locksmith",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-locksmith",
+      "exists": false
+    },
+    {
+      "industry": "Locksmith",
+      "industry_slug": "locksmith",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-locksmith",
+      "exists": false
+    },
+    {
+      "industry": "Mold & Water Damage Restoration",
+      "industry_slug": "mold-water-damage",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-mold-water-damage",
+      "exists": false
+    },
+    {
+      "industry": "Mold & Water Damage Restoration",
+      "industry_slug": "mold-water-damage",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-mold-water-damage",
+      "exists": false
+    },
+    {
+      "industry": "Mold & Water Damage Restoration",
+      "industry_slug": "mold-water-damage",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-mold-water-damage",
+      "exists": false
+    },
+    {
+      "industry": "Mold & Water Damage Restoration",
+      "industry_slug": "mold-water-damage",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-mold-water-damage",
+      "exists": false
+    },
+    {
+      "industry": "Mold & Water Damage Restoration",
+      "industry_slug": "mold-water-damage",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-mold-water-damage",
+      "exists": false
+    },
+    {
+      "industry": "Mold & Water Damage Restoration",
+      "industry_slug": "mold-water-damage",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-mold-water-damage",
+      "exists": false
+    },
+    {
+      "industry": "Mold & Water Damage Restoration",
+      "industry_slug": "mold-water-damage",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-mold-water-damage",
+      "exists": false
+    },
+    {
+      "industry": "Mold & Water Damage Restoration",
+      "industry_slug": "mold-water-damage",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-mold-water-damage",
+      "exists": false
+    },
+    {
+      "industry": "Mold & Water Damage Restoration",
+      "industry_slug": "mold-water-damage",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-mold-water-damage",
+      "exists": false
+    },
+    {
+      "industry": "Painting",
+      "industry_slug": "painting",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-painting",
+      "exists": false
+    },
+    {
+      "industry": "Painting",
+      "industry_slug": "painting",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-painting",
+      "exists": false
+    },
+    {
+      "industry": "Painting",
+      "industry_slug": "painting",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-painting",
+      "exists": false
+    },
+    {
+      "industry": "Painting",
+      "industry_slug": "painting",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-painting",
+      "exists": false
+    },
+    {
+      "industry": "Painting",
+      "industry_slug": "painting",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-painting",
+      "exists": false
+    },
+    {
+      "industry": "Painting",
+      "industry_slug": "painting",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-painting",
+      "exists": false
+    },
+    {
+      "industry": "Painting",
+      "industry_slug": "painting",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-painting",
+      "exists": false
+    },
+    {
+      "industry": "Painting",
+      "industry_slug": "painting",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-painting",
+      "exists": false
+    },
+    {
+      "industry": "Painting",
+      "industry_slug": "painting",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-painting",
+      "exists": false
+    },
+    {
+      "industry": "Pest Control",
+      "industry_slug": "pest-control",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-pest-control",
+      "exists": false
+    },
+    {
+      "industry": "Pest Control",
+      "industry_slug": "pest-control",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-pest-control",
+      "exists": false
+    },
+    {
+      "industry": "Pest Control",
+      "industry_slug": "pest-control",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-pest-control",
+      "exists": false
+    },
+    {
+      "industry": "Pest Control",
+      "industry_slug": "pest-control",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-pest-control",
+      "exists": false
+    },
+    {
+      "industry": "Pest Control",
+      "industry_slug": "pest-control",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-pest-control",
+      "exists": false
+    },
+    {
+      "industry": "Pest Control",
+      "industry_slug": "pest-control",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-pest-control",
+      "exists": false
+    },
+    {
+      "industry": "Pest Control",
+      "industry_slug": "pest-control",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-pest-control",
+      "exists": false
+    },
+    {
+      "industry": "Pest Control",
+      "industry_slug": "pest-control",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-pest-control",
+      "exists": false
+    },
+    {
+      "industry": "Pest Control",
+      "industry_slug": "pest-control",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-pest-control",
+      "exists": false
+    },
+    {
+      "industry": "Plumbing",
+      "industry_slug": "plumbing",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-plumbing",
+      "exists": false
+    },
+    {
+      "industry": "Plumbing",
+      "industry_slug": "plumbing",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-plumbing",
+      "exists": false
+    },
+    {
+      "industry": "Plumbing",
+      "industry_slug": "plumbing",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-plumbing",
+      "exists": false
+    },
+    {
+      "industry": "Plumbing",
+      "industry_slug": "plumbing",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-plumbing",
+      "exists": false
+    },
+    {
+      "industry": "Plumbing",
+      "industry_slug": "plumbing",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-plumbing",
+      "exists": false
+    },
+    {
+      "industry": "Plumbing",
+      "industry_slug": "plumbing",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-plumbing",
+      "exists": false
+    },
+    {
+      "industry": "Plumbing",
+      "industry_slug": "plumbing",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-plumbing",
+      "exists": false
+    },
+    {
+      "industry": "Plumbing",
+      "industry_slug": "plumbing",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-plumbing",
+      "exists": false
+    },
+    {
+      "industry": "Plumbing",
+      "industry_slug": "plumbing",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-plumbing",
+      "exists": false
+    },
+    {
+      "industry": "Pool Service",
+      "industry_slug": "pool-service",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-pool-service",
+      "exists": false
+    },
+    {
+      "industry": "Pool Service",
+      "industry_slug": "pool-service",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-pool-service",
+      "exists": false
+    },
+    {
+      "industry": "Pool Service",
+      "industry_slug": "pool-service",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-pool-service",
+      "exists": false
+    },
+    {
+      "industry": "Pool Service",
+      "industry_slug": "pool-service",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-pool-service",
+      "exists": false
+    },
+    {
+      "industry": "Pool Service",
+      "industry_slug": "pool-service",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-pool-service",
+      "exists": false
+    },
+    {
+      "industry": "Pool Service",
+      "industry_slug": "pool-service",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-pool-service",
+      "exists": false
+    },
+    {
+      "industry": "Pool Service",
+      "industry_slug": "pool-service",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-pool-service",
+      "exists": false
+    },
+    {
+      "industry": "Pool Service",
+      "industry_slug": "pool-service",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-pool-service",
+      "exists": false
+    },
+    {
+      "industry": "Pool Service",
+      "industry_slug": "pool-service",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-pool-service",
+      "exists": false
+    },
+    {
+      "industry": "Pressure Washing",
+      "industry_slug": "pressure-washing",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-pressure-washing",
+      "exists": false
+    },
+    {
+      "industry": "Pressure Washing",
+      "industry_slug": "pressure-washing",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-pressure-washing",
+      "exists": false
+    },
+    {
+      "industry": "Pressure Washing",
+      "industry_slug": "pressure-washing",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-pressure-washing",
+      "exists": false
+    },
+    {
+      "industry": "Pressure Washing",
+      "industry_slug": "pressure-washing",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-pressure-washing",
+      "exists": false
+    },
+    {
+      "industry": "Pressure Washing",
+      "industry_slug": "pressure-washing",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-pressure-washing",
+      "exists": false
+    },
+    {
+      "industry": "Pressure Washing",
+      "industry_slug": "pressure-washing",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-pressure-washing",
+      "exists": false
+    },
+    {
+      "industry": "Pressure Washing",
+      "industry_slug": "pressure-washing",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-pressure-washing",
+      "exists": false
+    },
+    {
+      "industry": "Pressure Washing",
+      "industry_slug": "pressure-washing",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-pressure-washing",
+      "exists": false
+    },
+    {
+      "industry": "Pressure Washing",
+      "industry_slug": "pressure-washing",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-pressure-washing",
+      "exists": false
+    },
+    {
+      "industry": "Roofing",
+      "industry_slug": "roofing",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-roofing",
+      "exists": false
+    },
+    {
+      "industry": "Roofing",
+      "industry_slug": "roofing",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-roofing",
+      "exists": false
+    },
+    {
+      "industry": "Roofing",
+      "industry_slug": "roofing",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-roofing",
+      "exists": false
+    },
+    {
+      "industry": "Roofing",
+      "industry_slug": "roofing",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-roofing",
+      "exists": false
+    },
+    {
+      "industry": "Roofing",
+      "industry_slug": "roofing",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-roofing",
+      "exists": false
+    },
+    {
+      "industry": "Roofing",
+      "industry_slug": "roofing",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-roofing",
+      "exists": false
+    },
+    {
+      "industry": "Roofing",
+      "industry_slug": "roofing",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-roofing",
+      "exists": false
+    },
+    {
+      "industry": "Roofing",
+      "industry_slug": "roofing",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-roofing",
+      "exists": false
+    },
+    {
+      "industry": "Roofing",
+      "industry_slug": "roofing",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-roofing",
+      "exists": false
+    },
+    {
+      "industry": "Solar",
+      "industry_slug": "solar",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-solar",
+      "exists": false
+    },
+    {
+      "industry": "Solar",
+      "industry_slug": "solar",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-solar",
+      "exists": false
+    },
+    {
+      "industry": "Solar",
+      "industry_slug": "solar",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-solar",
+      "exists": false
+    },
+    {
+      "industry": "Solar",
+      "industry_slug": "solar",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-solar",
+      "exists": false
+    },
+    {
+      "industry": "Solar",
+      "industry_slug": "solar",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-solar",
+      "exists": false
+    },
+    {
+      "industry": "Solar",
+      "industry_slug": "solar",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-solar",
+      "exists": false
+    },
+    {
+      "industry": "Solar",
+      "industry_slug": "solar",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-solar",
+      "exists": false
+    },
+    {
+      "industry": "Solar",
+      "industry_slug": "solar",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-solar",
+      "exists": false
+    },
+    {
+      "industry": "Solar",
+      "industry_slug": "solar",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-solar",
+      "exists": false
+    },
+    {
+      "industry": "Window Cleaning",
+      "industry_slug": "window-cleaning",
+      "feature": "AI Phone Answering",
+      "feature_slug": "ai-phone-answering",
+      "page_slug": "ai-phone-answering-for-window-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Window Cleaning",
+      "industry_slug": "window-cleaning",
+      "feature": "Jobs Manager",
+      "feature_slug": "jobs-manager",
+      "page_slug": "jobs-manager-for-window-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Window Cleaning",
+      "industry_slug": "window-cleaning",
+      "feature": "Customer CRM",
+      "feature_slug": "customer-crm",
+      "page_slug": "customer-crm-for-window-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Window Cleaning",
+      "industry_slug": "window-cleaning",
+      "feature": "AI Quotes",
+      "feature_slug": "ai-quotes",
+      "page_slug": "ai-quotes-for-window-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Window Cleaning",
+      "industry_slug": "window-cleaning",
+      "feature": "Invoicing",
+      "feature_slug": "invoicing",
+      "page_slug": "invoicing-for-window-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Window Cleaning",
+      "industry_slug": "window-cleaning",
+      "feature": "Smart Scheduling",
+      "feature_slug": "smart-scheduling",
+      "page_slug": "smart-scheduling-for-window-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Window Cleaning",
+      "industry_slug": "window-cleaning",
+      "feature": "AI Email Responder",
+      "feature_slug": "ai-email-responder",
+      "page_slug": "ai-email-responder-for-window-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Window Cleaning",
+      "industry_slug": "window-cleaning",
+      "feature": "AI Text Messaging",
+      "feature_slug": "ai-text-messaging",
+      "page_slug": "ai-text-messaging-for-window-cleaning",
+      "exists": false
+    },
+    {
+      "industry": "Window Cleaning",
+      "industry_slug": "window-cleaning",
+      "feature": "AI Chatbot",
+      "feature_slug": "ai-chatbot",
+      "page_slug": "ai-chatbot-for-window-cleaning",
+      "exists": false
+    }
+  ]
+}

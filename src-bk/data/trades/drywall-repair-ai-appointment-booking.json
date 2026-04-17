@@ -1,0 +1,157 @@
+{
+  "slug": "ai-appointment-booking/drywall-repair",
+  "pageTitle": "AI Appointment Booking for Drywall Repair | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps drywall repair businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Drywall Repair",
+  "heroSubtitle": "Online Booking for Drywall Patches, Plastering, and Wall Repairs",
+  "featuresHeading": "Why Drywall Repair Businesses Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Drywall and Plastering Jobs",
+      "desc": "A tenant with a hole in the wall before inspection, a homeowner with water-damaged plaster, a builder needing a patch before painting — they all need to book fast. Sophiie lets customers select the repair type, describe the damage, upload a photo, and book the next available slot. You <a href=\"/trade/drywall-repair/ai-receptionist\">capture every lead</a> while you're on-site taping joints.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Smart Scheduling Based on Repair Scope",
+      "desc": "A small patch takes 30 minutes. A full room re-plaster takes a day. Sophiie adjusts slot durations based on the repair type the customer selects, <a href=\"/trade/drywall-repair/ai-calendar-management\">syncs with your calendar</a>, and adds travel time between jobs. Your schedule is realistic and your customers get accurate arrival windows.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated Reminders and Access Coordination",
+      "desc": "Customers get SMS confirmation with appointment time, tradesperson name, and access instructions — leave the garage open, provide the entry code, move furniture from the wall. A 24-hour reminder ensures access is sorted before you arrive.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Waitlist for High-Demand Periods",
+      "desc": "After storms, floods, or seasonal inspection rushes, drywall repair demand spikes. Sophiie's waitlist captures overflow and fills cancellations automatically. Your schedule stays maxed out during the busiest weeks.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Multi-Visit Scheduling for Larger Jobs",
+      "desc": "Some drywall jobs need two visits — patch and dry, then sand and paint. Sophiie schedules both visits at booking time, sends reminders for each, and ensures the return visit is spaced correctly for drying time. Nothing falls through the cracks.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Repair Service Types",
+      "desc": "Add repair categories — small patch, large repair, full re-plaster, water damage — with estimated durations and service areas. Sophiie builds your calendar.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Embed the Booking Widget",
+      "desc": "Add it to your website or share a direct link. Customers describe the damage, upload a photo, and book without calling your office.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Describe the Damage",
+      "desc": "They select the repair type, add a photo, pick a time, and get instant SMS confirmation. You get a job card with all details and the damage photo.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Repairs from Your Dashboard",
+      "desc": "View all bookings, multi-visit schedules, and waitlist activity in one place. Sophiie handles reminders and rescheduling automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Drywall Repair: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for drywall repair?",
+      "a": "Customers select their repair type, describe the damage, optionally upload a photo, and book an available slot from your live calendar. They get instant SMS confirmation; you get a detailed job card."
+    },
+    {
+      "q": "Can customers upload photos of the damage?",
+      "a": "Yes. The booking form includes a photo upload field so customers can show the damage — hole size, water staining, cracked plaster — helping you prepare the right materials."
+    },
+    {
+      "q": "Does it handle multi-visit jobs?",
+      "a": "Absolutely. For jobs needing a patch-and-dry followed by sanding and painting, Sophiie schedules both visits at booking time with the correct drying interval between them."
+    },
+    {
+      "q": "How does scheduling work for different job sizes?",
+      "a": "You set duration estimates per repair type. A small patch might be 45 minutes; a full room re-plaster could be a full day. Sophiie blocks the correct time automatically."
+    },
+    {
+      "q": "Does it sync with my calendar?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, and trade management tools. Your availability updates in real time across all platforms."
+    },
+    {
+      "q": "Is it worth it for a sole trader?",
+      "a": "Especially for sole traders. You can't <a href=\"/trade/drywall-repair/ai-call-handling\">answer the phone</a> while you're plastering. Sophiie captures every booking 24/7 so you never lose a job to a missed call."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/drywall-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/drywall-repair/hero.png",
+      "alt": "Drywall Repair",
+      "title": "AI Calendar Management for Drywall Repair",
+      "description": "Discover how Sophiie's ai calendar management helps drywall repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/drywall-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/drywall-repair/hero.png",
+      "alt": "Drywall Repair",
+      "title": "AI Call Handling for Drywall Repair",
+      "description": "Discover how Sophiie's ai call handling helps drywall repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/drywall-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/drywall-repair/hero.png",
+      "alt": "Drywall Repair",
+      "title": "AI Receptionist for Drywall Repair",
+      "description": "Discover how Sophiie's ai receptionist helps drywall repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/painters",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+      "alt": "Painters",
+      "title": "AI Appointment Booking for Painters",
+      "description": "See how painters businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI Appointment Booking for Handyman Services",
+      "description": "See how handyman services businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Appointment Booking for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Appointment Booking for Plumbers",
+      "description": "See how plumbers businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/water-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/water-damage-restoration/hero.png",
+      "alt": "Water Damage Restoration",
+      "title": "AI Appointment Booking for Water Damage Restoration",
+      "description": "See how water damage restoration businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/drywall-repair/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/drywall-repair/phone.png",
+  "seo": {
+    "primary_keyword": "ai appointment booking for drywall repair",
+    "secondary_keywords": [
+      "online booking for drywall repair",
+      "ai scheduling for drywall repair"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

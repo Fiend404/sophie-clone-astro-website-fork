@@ -1,0 +1,90 @@
+{
+  "title": "Customer Service Response Template Generator",
+  "icon": "💬",
+  "inputs": [
+    {
+      "id": "businessName",
+      "label": "Business name",
+      "type": "text",
+      "default": "Northside Plumbing",
+      "placeholder": "Your business name",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "yourName",
+      "label": "Your name",
+      "type": "text",
+      "default": "Sam",
+      "placeholder": "First name",
+      "options": null,
+      "hint": "Used in the sign-off"
+    },
+    {
+      "id": "customerName",
+      "label": "Customer first name",
+      "type": "text",
+      "default": "Jess",
+      "placeholder": "e.g. Jess",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "jobDetails",
+      "label": "Job / service details",
+      "type": "text",
+      "default": "hot water system replacement in Paddington",
+      "placeholder": "e.g. quote for bathroom reno in Bondi",
+      "options": null,
+      "hint": "Describe the service and suburb"
+    },
+    {
+      "id": "contactPhone",
+      "label": "Contact phone",
+      "type": "text",
+      "default": "0400 123 456",
+      "placeholder": "e.g. 0400 123 456",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "scenario",
+      "label": "Scenario",
+      "type": "select",
+      "default": "New enquiry",
+      "placeholder": null,
+      "options": [
+        "New enquiry",
+        "Appointment confirmation",
+        "Follow-up after no response",
+        "Complaint acknowledgement",
+        "Apology (our fault)"
+      ],
+      "hint": "Pick the situation — templates below adapt automatically"
+    }
+  ],
+  "templates": [
+    {
+      "id": "emailProfessional",
+      "label": "Email (professional)",
+      "text": "Subject: Re: {{jobDetails}} — {{businessName}}\n\nHi {{customerName}},\n\nThanks for getting in touch with {{businessName}} about {{jobDetails}}. We'd be happy to help and appreciate you reaching out.\n\nBased on what you've described ({{scenario}}), here's where things stand: we've reviewed your request and the next step is to lock in a time that works for you. Our current availability for this type of job is within the next 3-5 business days, and we can have someone out to assess or complete the work promptly.\n\nCould you let me know a day and time that suits? Once we confirm, I'll send through a written confirmation with everything you need to know beforehand — including what to expect on the day, approximate duration, and any access requirements.\n\nIf you have questions in the meantime or would prefer to chat through the details, feel free to call me directly on {{contactPhone}} or reply to this email.\n\nCheers,\n{{yourName}}\n{{businessName}}"
+    },
+    {
+      "id": "emailFriendly",
+      "label": "Email (friendly)",
+      "text": "Subject: Thanks for reaching out! — {{businessName}}\n\nHi {{customerName}},\n\nThanks so much for your message about {{jobDetails}} — great to hear from you!\n\nQuick update on where we're at ({{scenario}}): we've got your details and we're keen to get this sorted for you. The next step is finding a time that works on your end so we can either pop out for a quick look or confirm the booking.\n\nWhat day suits you best this week or next? Morning or afternoon — whichever is easier. Once you let me know, I'll send through a confirmation text with all the details so nothing gets missed.\n\nIf anything changes or you've got questions, just give me a buzz on {{contactPhone}} — happy to chat it through.\n\nCheers,\n{{yourName}}\n{{businessName}}"
+    },
+    {
+      "id": "smsShort",
+      "label": "SMS (short)",
+      "text": "Hi {{customerName}}, it's {{yourName}} from {{businessName}}. Re: {{jobDetails}} — {{scenario}}. Can you let me know a day/time that suits so we can lock it in? Reply here or call {{contactPhone}}. Thanks!"
+    },
+    {
+      "id": "phoneScript",
+      "label": "Phone script",
+      "text": "GREETING:\n\"Good morning, {{businessName}}, this is {{yourName}} speaking. How can I help you today?\"\n\nLISTEN & CONFIRM:\n\"Hi {{customerName}} — thanks for calling. Just so I've got this right, you're getting in touch about {{jobDetails}}, and the situation is {{scenario}}. Is that correct?\"\n\nCAPTURE DETAILS:\n\"Great, let me grab a few quick details so we can sort this out. Can I confirm the best number to reach you on? ... And the address for the job? ... Any access notes I should know — parking, gate code, pets?\"\n\nNEXT STEP:\n\"Perfect. I've got availability this week that should suit. I'll send a confirmation text to the number you gave me with the date, time, and what to expect. If anything changes on your end, just call me back on {{contactPhone}}.\"\n\nCLOSE:\n\"Thanks for calling {{businessName}}, {{customerName}} — we'll be in touch shortly. Have a great day.\""
+    }
+  ],
+  "output_label": "Your customer service response",
+  "notes": "Templates follow the four-part structure described in the article (acknowledge, address, action, close) and cover the five high-frequency scenarios listed: new enquiry, appointment confirmation, follow-up, complaint, and apology. Email/SMS/phone variants mirror the channel-specific guidance in the 'Email Templates', 'Scripts for Phone Calls and Live Chat', and length recommendations throughout the article."
+}

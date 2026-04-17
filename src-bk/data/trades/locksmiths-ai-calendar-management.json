@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/locksmiths",
+  "pageTitle": "AI Calendar Management for Locksmiths | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps locksmiths businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Locksmiths",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Locksmiths",
+  "featuresHeading": "Why Locksmiths Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "Emergency Lockout Dispatch with Real-Time Proximity",
+      "desc": "A locked-out customer needs help now, not in two hours. Sophiie <a href=\"/trade/locksmiths/ai-receptionist\">identifies your nearest available locksmith</a>, checks they have the right tools for the lock type, and dispatches them with an estimated arrival time. Emergency callouts are routed based on real-time GPS proximity so response times stay under 30 minutes.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Scheduled Job Management Around Emergency Capacity",
+      "desc": "Lock changes, master key installations, and access control projects need dedicated time blocks. Sophiie <a href=\"/trade/locksmiths/ai-appointment-booking\">schedules these jobs</a> while reserving capacity for emergency callouts. When an emergency comes in, the AI reshuffles scheduled work without cancelling — just delaying to the next available window.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Route Optimisation for Scheduled Service Runs",
+      "desc": "Strata key replacements, commercial rekeys, and lock maintenance visits can be clustered by area. Sophiie plans efficient routes for your scheduled work, freeing up more time for emergency response coverage in between planned stops.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Commercial Access Control Project Scheduling",
+      "desc": "Multi-day master key installations and electronic access upgrades need coordinated scheduling with building managers. Sophiie manages project timelines, books site access windows, and coordinates your locksmith's availability with the client's building schedule.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "After-Hours and Weekend Emergency Roster Management",
+      "desc": "Locksmith emergencies happen 24/7. Sophiie manages your on-call roster, rotates after-hours duty fairly across your team, and <a href=\"/trade/locksmiths/ai-call-handling\">routes emergency calls</a> to the rostered locksmith. It tracks after-hours callout fees and ensures fair workload distribution.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Locksmith Services and Team",
+      "desc": "Add your service types, locksmith profiles with specialisations, tool inventories, on-call roster rules, and coverage areas. Define emergency vs scheduled job priorities.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Emergency Line and Calendar",
+      "desc": "Link your 24/7 phone system, website booking form, and existing calendar. Sophiie starts routing emergency calls and managing scheduled appointments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Dispatches Emergencies, Schedules Jobs, Plans Routes",
+      "desc": "Sophiie routes lockouts to the nearest available locksmith, schedules commercial projects, manages the on-call roster, and optimises planned service routes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Response Times and Callout Metrics",
+      "desc": "Monitor emergency response times, scheduled job completion rates, and on-call roster fairness from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Locksmiths: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling work for locksmith businesses?",
+      "a": "Sophiie handles both emergency lockout dispatch and scheduled commercial work on one platform. It routes emergencies by proximity, manages your on-call roster, schedules planned projects, and optimises service routes."
+    },
+    {
+      "q": "How fast can it dispatch a locksmith for an emergency?",
+      "a": "Sophiie identifies your nearest available locksmith in seconds and dispatches them immediately. Most businesses achieve response commitments under 30 minutes with AI-optimised dispatch."
+    },
+    {
+      "q": "Does it manage after-hours emergency rosters?",
+      "a": "Yes. Sophiie manages on-call rotations, routes after-hours calls to the rostered locksmith, tracks callout fees, and ensures fair workload distribution across your team."
+    },
+    {
+      "q": "Can it handle multi-day commercial access control projects?",
+      "a": "Absolutely. Project timelines, site access windows, and locksmith availability are coordinated through Sophiie. The AI manages the schedule alongside your daily emergency and scheduled work."
+    },
+    {
+      "q": "Does emergency dispatch affect my scheduled appointments?",
+      "a": "Sophiie reserves capacity for emergencies and only reshuffles scheduled work when necessary. Displaced appointments are moved to the next available window and customers are notified automatically."
+    },
+    {
+      "q": "Can it route based on lock type and tool requirements?",
+      "a": "Yes. Each locksmith's tool inventory and specialisation are tracked. Sophiie matches emergency calls to locksmiths who have the right equipment for the specific lock or safe type."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/locksmiths",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/hero.png",
+      "alt": "Locksmiths",
+      "title": "AI Appointment Booking for Locksmiths",
+      "description": "Discover how Sophiie's ai appointment booking helps locksmiths businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/locksmiths",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/hero.png",
+      "alt": "Locksmiths",
+      "title": "AI CRM for Locksmiths",
+      "description": "Discover how Sophiie's ai crm helps locksmiths businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/locksmiths",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/hero.png",
+      "alt": "Locksmiths",
+      "title": "AI Billing for Locksmiths",
+      "description": "Discover how Sophiie's ai billing helps locksmiths businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/garage-door-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/garage-door-services/hero.png",
+      "alt": "Garage Door Services",
+      "title": "AI Calendar Management for Garage Door Services",
+      "description": "See how garage door services businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI Calendar Management for Handyman Services",
+      "description": "See how handyman services businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Calendar Management for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Calendar Management for Outdoor Lighting",
+      "description": "See how outdoor lighting businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/restoration-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/hero.png",
+      "alt": "Restoration Services",
+      "title": "AI Calendar Management for Restoration Services",
+      "description": "See how restoration services businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for locksmiths",
+    "secondary_keywords": [
+      "ai calendar management for locksmiths",
+      "ai scheduling for locksmiths",
+      "job dispatch for locksmiths"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

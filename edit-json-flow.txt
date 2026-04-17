@@ -1,0 +1,929 @@
+▗ ▗   ▖ ▖  Claude Code v2.1.104
+           Opus 4.6 (1M context) · Claude Max
+  ▘▘ ▝▝    ~/Desktop/sophie/website/src/data/trades
+
+ ⚠Large /Users/jasper/.claude/CLAUDE.md will impact performance (49.5k chars > 
+  40.0k) · /memory to edit
+
+! ls                                                                            
+  ⎿  accounting-software-for-auto-detailing.json
+     accounting-software-for-electricians.json
+     accounting-software-for-landscapers.json
+     after-hours-locksmith.json
+     after-hours-plumber.json
+     ai-answering-service-for-plumbers.json
+     ai-appliance-repair.json
+     ai-appointment-scheduling-for-electricians.json
+     ai-appointment-scheduling-for-plumbers.json
+     ai-auto-detailing.json
+     ai-cleaning-services.json
+     ai-customer-support-for-electricians.json
+     ai-customer-support-for-plumbers.json
+     ai-flooring.json
+     ai-for-electricians.json
+     ai-for-plumbers.json
+     ai-for-roofers.json
+     ai-handyman.json
+     ai-lawn-care.json
+     ai-marketing-for-appliance-repair.json
+     ai-marketing-for-electricians.json
+     ai-marketing-for-fence-contractor.json
+     ai-marketing-for-lawn-care.json
+     ai-marketing-tools-for-landscapers.json
+     ai-messaging-for-cleaning-services.json
+     ai-painters.json
+     ai-pest-control.json
+     ai-powered-marketing-solutions-for-roofers.json
+     ai-receptionist-for-electricians.json
+     ai-receptionist-for-landscapers.json
+     ai-receptionists-for-cleaning-services.json
+     ai-tools-for-landscapers-to-book-clients.json
+     air-conditioning-hvac.json
+     answering-service-for-electricians.json
+     answering-service-for-landscapers.json
+     answering-service-for-plumbers.json
+     answering-service-for-roofers.json
+     app-for-roofers.json
+     appliance-repair-accounting-software.json
+     appliance-repair-answering-service.json
+     appliance-repair-booking-software.json
+     appliance-repair-business-software.json
+     appliance-repair-company-software.json
+     appliance-repair-crm.json
+     appliance-repair-customer-management-software.json
+     appliance-repair-dispatch-software.json
+     appliance-repair-field-service-software.json
+     appliance-repair-invoicing-software.json
+     appliance-repair-management-software.json
+     appliance-repair-scheduling-app.json
+     appliance-repair-scheduling-software.json
+     appliance-repair-shop-software.json
+     appliance-repair-software-solution.json
+     apps-for-landscapers.json
+     asset-tracking-software-for-concrete-contractors.json
+     asset-tracking-software-for-electricians.json
+     asset-tracking-software-for-plumbers.json
+     auto-detailing-appointment-software.json
+     auto-detailing-booking-software.json
+     auto-detailing-crm.json
+     auto-detailing-invoice-app.json
+     auto-detailing-management-software.json
+     auto-detailing-pos-software.json
+     auto-detailing-scheduling-software.json
+     auto-detailing-software-payroll.json
+     auto-detailing-software.json
+     automated-billing-software-for-roofers.json
+     bid-tracking-software-for-concrete-contractors.json
+     bid-tracking-software-for-fencing-contractors.json
+     business-software-for-electricians.json
+     business-software-for-plumbers.json
+     call-center-for-plumbers.json
+     carpenter-ai.json
+     carpenter-business-software.json
+     carpenter-invoicing-software.json
+     carpentry-estimating-software.json
+     carpentry-quoting-software.json
+     carpentry-software.json
+     carpentry-takeoff-software.json
+     cleaning-service-leads.json
+     cleaning-service-training.json
+     cleaning-services-estimates-software.json
+     cleaning-services-invoice-software.json
+     cleaning-services-management.json
+     cleaning-services-quotes.json
+     cleaning-services-scheduling-software.json
+     cleaning-services-software.json
+     cleaning-services-staff-scheduling-software.json
+     cleaning-services-staffing-software.json
+     commercial-cleaning-services-software.json
+     commercial-flooring-estimating-software.json
+     commercial-flooring-software.json
+     commercial-hvac-field-service-software.json
+     commercial-pest-control-software.json
+     concrete-contractor-automation-tools.json
+     concrete-contractor-change-order-software.json
+     concrete-contractor-daily-log-app.json
+     concrete-contractor-estimating-software.json
+     concrete-contractor-invoicing-software.json
+     concrete-contractor-scheduling-software.json
+     concrete-contractor-software.json
+     concrete-contractor-time-and-expense-tracking-app.json
+     concreting-takeoff-software.json
+     conversational-ai-for-electricians.json
+     crew-scheduling-software-for-landscapers.json
+     crm-for-cleaning-services.json
+     crm-for-electricians.json
+     crm-for-fencing-business.json
+     crm-for-landscapers.json
+     crm-for-mobile-auto-detailing-services.json
+     crm-for-plumbers.json
+     crm-for-roofers.json
+     crm-for-solar-installers.json
+     crm-software-for-appliance-repair.json
+     dispatch-software-for-plumbers.json
+     electrician-dispatch-software.json
+     electrician-invoice-app.json
+     electrician-scheduling-software.json
+     electricians-billing-software.json
+     electricians.json
+     enterprise-pest-control-software.json
+     estimating-software-for-electricians.json
+     estimating-software-for-landscapers.json
+     estimating-software-for-painters.json
+     estimating-software-for-plumbers.json
+     fence-contractor-invoicing-software.json
+     fence-contractor-software.json
+     fence-contractor-time-and-expense-tracking-app.json
+     fencing-app.json
+     fencing-design-software.json
+     fencing-estimate-software.json
+     fencing-software.json
+     flooring-business-software.json
+     flooring-contractor-software.json
+     flooring-crm.json
+     flooring-estimating-software.json
+     flooring-inventory-software.json
+     flooring-lead-management.json
+     flooring-management-software.json
+     flooring-measure-software.json
+     flooring-scheduling-software.json
+     flooring-software.json
+     flooring-takeoff-software.json
+     handyman-accounting-software.json
+     handyman-booking-software.json
+     handyman-business-app.json
+     handyman-business-software.json
+     handyman-crm.json
+     handyman-dispatch-software.json
+     handyman-estimating-software.json
+     handyman-invoicing-software.json
+     handyman-leads-app.json
+     handyman-management-software.json
+     handyman-pricing-software.json
+     handyman-quoting-software.json
+     handyman-scheduling-software.json
+     handyman-software.json
+     hvac-accounting-software.json
+     hvac-ai-agent.json
+     hvac-answering-service.json
+     hvac-billing-software.json
+     hvac-booking-software.json
+     hvac-business-software.json
+     hvac-contractor-software.json
+     hvac-crm.json
+     hvac-dispatch-software.json
+     hvac-estimating-software.json
+     hvac-field-service-software.json
+     hvac-inventory-management-software.json
+     hvac-invoice-app.json
+     hvac-invoice-software.json
+     hvac-job-costing-software.json
+     hvac-load-calculation-software.json
+     hvac-management-software.json
+     hvac-pricing-software.json
+     hvac-project-management-software.json
+     hvac-proposal-software.json
+     hvac-scheduling-software.json
+     hvac-service-software.json
+     hvac-software.json
+     hvac-virtual-receptionist.json
+     hvac-work-order-software.json
+     inventory-management-software-for-electricians.json
+     inventory-management-software-for-plumbers.json
+     invoice-software-for-plumbers.json
+     invoicing-software-for-appliance-repair.json
+     invoicing-software-for-pest-control.json
+     invoicing-software-for-tradies.json
+     job-costing-software-for-electricians.json
+     job-management-software-for-electricians.json
+     job-management-software-for-landscapers.json
+     job-management-software-for-plumbers.json
+     job-tracking-software-for-electricians.json
+     junk-removal-app.json
+     junk-removal-business-software.json
+     junk-removal-calculator.json
+     junk-removal-crm.json
+     junk-removal-dispatch-software.json
+     junk-removal-estimates.json
+     junk-removal-fleet-tracking-software.json
+     junk-removal-fleet-tracking.json
+     junk-removal-invoicing-software.json
+     junk-removal-logistics-software.json
+     junk-removal-management.json
+     junk-removal-operations-software.json
+     junk-removal-phone.json
+     junk-removal-quotes.json
+     junk-removal-route-software.json
+     junk-removal-scheduling-software.json
+     junk-removal-service-automation-tools.json
+     junk-removal-software.json
+     junk-removal-tool.json
+     junk-removal-workflow-automation.json
+     landscaper-accounting.json
+     landscaper-answering-service.json
+     landscaper-leads.json
+     landscaper-management-software.json
+     landscaper-quotes.json
+     landscapers-calendar.json
+     landscapers-job-management-app.json
+     lawn-care-accounting-software.json
+     lawn-care-and-snow-removal-software.json
+     lawn-care-app.json
+     lawn-care-bidding-software.json
+     lawn-care-bids.json
+     lawn-care-billing-software.json
+     lawn-care-billing.json
+     lawn-care-bookkeeping-software.json
+     lawn-care-bookkeeping.json
+     lawn-care-business-software.json
+     lawn-care-calculator-app.json
+     lawn-care-contractor-software.json
+     lawn-care-crm.json
+     lawn-care-dispatch-software.json
+     lawn-care-estimates.json
+     lawn-care-estimating-software.json
+     lawn-care-invoice-software.json
+     lawn-care-invoice.json
+     lawn-care-lead-management-software.json
+     lawn-care-leads.json
+     lawn-care-management-software.json
+     lawn-care-management.json
+     lawn-care-marketing-software.json
+     lawn-care-marketing.json
+     lawn-care-pricing-software.json
+     lawn-care-pricing.json
+     lawn-care-quotes.json
+     lawn-care-reporting-software.json
+     lawn-care-routing-software.json
+     lawn-care-scheduling-and-billing-software.json
+     lawn-care-scheduling-app.json
+     lawn-care-scheduling-software.json
+     lawn-care-scheduling.json
+     lawn-care-software.json
+     lawn-care-system.json
+     lawn-care-tracking-software.json
+     lawn-care-work-order-software.json
+     lead-generation-for-plumbers.json
+     locksmith-answering-service.json
+     locksmith-app.json
+     locksmith-assistant.json
+     locksmith-business-software.json
+     locksmith-call-center.json
+     locksmith-crm.json
+     locksmith-dispatch-software.json
+     locksmith-estimates.json
+     locksmith-leads.json
+     locksmith-management-software.json
+     locksmith-quotes.json
+     locksmith-software.json
+     management-software-for-electricians.json
+     management-software-for-plumbers.json
+     marketing-automation-for-pest-control.json
+     marketing-crm-for-cleaning-services.json
+     marketing-for-pool-service.json
+     marketing-software-for-plumbers.json
+     mobile-appliance-repair-software.json
+     mobile-auto-detailing-scheduling.json
+     mobile-auto-detailing-software.json
+     mobile-pest-control-software.json
+     mold-remediation-estimates.json
+     mold-remediation-leads.json
+     mold-remediation-quotes.json
+     mold-remediation-software.json
+     mold-remediation-systems.json
+     mold-remediation-tools.json
+     online-booking-for-cleaning-services.json
+     outdoor-lighting-app.json
+     outdoor-lighting-quotes.json
+     painter-app.json
+     painter-estimates.json
+     painter-software.json
+     painters-app.json
+     painters-online-review-management-tool.json
+     pest-control-accounting-software.json
+     pest-control-accounting.json
+     pest-control-answering-service.json
+     pest-control-app.json
+     pest-control-billing-software.json
+     pest-control-booking-software.json
+     pest-control-bookkeeping.json
+     pest-control-bot.json
+     pest-control-business-software.json
+     pest-control-center.json
+     pest-control-crm.json
+     pest-control-customer-service-software.json
+     pest-control-dispatch-software.json
+     pest-control-estimates.json
+     pest-control-estimating-software.json
+     pest-control-fleet-software.json
+     pest-control-inspection-software.json
+     pest-control-inventory-software.json
+     pest-control-invoice-software.json
+     pest-control-invoices.json
+     pest-control-lead-management-software.json
+     pest-control-lead-prospecting-software.json
+     pest-control-leads.json
+     pest-control-management-software.json
+     pest-control-management.json
+     pest-control-portal.json
+     pest-control-proposal-software.json
+     pest-control-quoting-software.json
+     pest-control-reporting-software.json
+     pest-control-reputation-management-software.json
+     pest-control-routing-software.json
+     pest-control-sales-software.json
+     pest-control-scheduling-app.json
+     pest-control-scheduling-software.json
+     pest-control-service-agreement-software.json
+     pest-control-service-software.json
+     pest-control-sms.json
+     pest-control-software-for-small-business.json
+     pest-control-software.json
+     pest-control-system.json
+     pest-control-takeoff-software.json
+     pest-control-training.json
+     pest-control-virtual-receptionist.json
+     pest-control-work-order-software.json
+     plumber-accounting-software.json
+     plumber-app.json
+     plumber-booking.json
+     plumber-crm.json
+     plumber-dispatch-app.json
+     plumber-estimates.json
+     plumber-estimating-software.json
+     plumber-invoicing.json
+     plumber-scheduler.json
+     plumber-software.json
+     plumber-website-builder.json
+     plumbers-accounting-software.json
+     plumbers-booking-software.json
+     plumbers-job-management-app.json
+     plumbers.json
+     pool-service-accounting-software.json
+     pool-service-app.json
+     pool-service-crm.json
+     pool-service-invoice.json
+     pool-service-software.json
+     pressure-washing-app.json
+     pressure-washing-business-software.json
+     pressure-washing-crm.json
+     pressure-washing-equipment-tracking-app.json
+     pressure-washing-estimate-app.json
+     pressure-washing-estimates.json
+     pressure-washing-estimating-software.json
+     pressure-washing-leads.json
+     pressure-washing-management-software.json
+     pressure-washing-software.json
+     pressure-washing-system.json
+     pricing-for-cleaning-services.json
+     project-management-software-for-concrete-contractors.json
+     project-management-software-for-landscapers.json
+     project-management-software-for-painters.json
+     proposals-for-cleaning-services.json
+     quoting-software-for-electricians.json
+     quoting-software-for-plumbers.json
+     retail-flooring-estimating-software.json
+     retail-flooring-software.json
+     roofer-app.json
+     roofer-crm.json
+     roofer-leads.json
+     roofer-quotes.json
+     roofers-answering-service.json
+     roofers-financing.json
+     roofers-service.json
+     roofers-software.json
+     routing-software-for-landscapers.json
+     routing-software-for-lawn-care.json
+     routing-software-for-pest-control.json
+     scheduling-software-for-electricians.json
+     scheduling-software-for-pest-control.json
+     scheduling-software-for-plumbers.json
+     software-for-arborists.json
+     software-for-auto-detailing.json
+     software-for-carpet-cleaners.json
+     software-for-cleaning-services.json
+     software-for-electricians.json
+     software-for-landscapers.json
+     software-for-painters.json
+     software-for-paving-contractors.json
+     software-for-roofers.json
+     solar-installer-software.json
+     tool-management-software-for-concrete-contractors.json
+     tool-tracking-software-for-electricians.json
+     tool-tracking-software-for-plumbers.json
+     tools-for-landscapers.json
+     tools-for-lawn-care.json
+     tools-for-painters.json
+     tools-for-roofers.json
+     tradie-jobs.json
+     tradie-software.json
+     tradies-app.json
+     virtual-assistant-for-cleaning-services.json
+     virtual-receptionist-for-pest-control.json
+     water-damage-restoration-dispatch.json
+     water-damage-restoration-marketing.json
+     water-damage-restoration-software.json
+     water-damage-restoration-tools.json
+     water-damage-restoration-training.json
+     window-cleaner-app.json
+     window-cleaner-platform.json
+     window-cleaner-software.json
+     window-cleaners-tools.json
+
+❯ read the first .json file in list                                             
+                                                                                
+  summarise the writing style                                                   
+
+  Read 1 file (ctrl+o to expand)
+
+⏺ Writing style summary for accounting-software-for-auto-detailing.json:
+
+  - Tone — confident, benefit-led, conversational-professional. Speaks directly
+  to small-business owners ("Run your auto detailing business on autopilot").
+  - Voice — second person ("your", "you") with the product personified as
+  "Sophiie" (she/her), giving an assistant-like feel.
+  - Sentence shape — short, declarative, action-first. Verbs lead ("Sophiie
+  answers", "captures", "qualifies", "books"). Comma-stacked feature lists
+  ("interior detailing, exterior detailing, ceramic coating…").
+  - Structure — title → punchy subtitle → 5 feature blocks (each: capability +
+  how it works + a credibility stat or compliance nod) → 4 numbered onboarding
+  steps → Q&A FAQs that always start with "Yes."
+  - Credibility devices — concrete Australian stats (ATO, ACMA-style figures:
+  "61% of Australians used apps for voice calls in 2024", "one in three reported
+   scams start by phone") woven into feature copy to back claims.
+  - Localisation — Australian English and AU-specific references (Xero, ATO,
+  ServiceM8, Jobber).
+  - Vocabulary — industry-specific nouns paired with SaaS verbs ("syncs",
+  "centralise", "auto-send", "thread back"). Avoids hype words; light on
+  adjectives.
+  - FAQ pattern — short customer-objection question → "Yes." + one-sentence
+  reassurance naming integrations or capabilities.
+
+  Net effect: trustworthy, locally-grounded SaaS landing copy — practical,
+  integration-aware, and lightly evidenced rather than salesy.
+
+❯ update the .json file to reflect the core topic.                              
+
+⏺ Write(accounting-software-for-auto-detailing.json)
+  ⎿  Tool use rejected
+
+⏺ Keeping the original pageTitle. Let me redo it preserving that line.
+  ⎿  Interrupted · What should Claude do instead?
+
+❯ wrong. use write tool. must reflect the real sophiie context.                 
+
+  Read 1 file (ctrl+o to expand)
+
+⏺ Write(accounting-software-for-auto-detailing.json)
+  ⎿  Tool use rejected
+
+⏺ Write(accounting-software-for-auto-detailing.json)
+  ⎿  Added 30 lines, removed 30 lines
+      1  {
+      2    "slug": "accounting-software-for-auto-detailing",
+      3    "pageTitle": "Accounting Software for Auto Detailing | 24/7 AI
+          Office Manager | Sophiie AI",
+      4 -  "metaDescription": "Run your auto detailing business on autopi
+        -lot. Sophiie captures calls and enquiries, qualifies jobs, sched
+        -ules appointments, sends quotes and invoices, and keeps every cu
+        -stomer message in one place.",                                  
+      4 +  "metaDescription": "Streamline your auto detailing business wi
+        +th AI-powered accounting software. Sophiie handles quoting, invo
+        +icing, payments, Xero sync and BAS-ready reporting so your books
+        + stay accurate and your cash flow stays healthy.",              
+      5    "heroTitle": "Accounting Software for Auto Detailing",
+      6    "heroSubtitle": "24/7 AI Office Manager for Auto Detailing Com
+         panies",
+      7    "featuresHeading": "Why choose accounting software for auto de
+         tailing?",
+     ...
+       9    "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/aut
+          o-detailing/sec-image.jpg",
+      10    "features": [
+      11      {
+      12 -      "title": "AI Phone Answering for Auto Detailing",        
+      13 -      "desc": "Sophiie answers 24/7, qualifies jobs (interior d
+         -etailing, exterior detailing, ceramic coating, paint correction
+         -, mobile detailing), books into your calendar and stores transc
+         -ripts. Call-screening is rising amid phone-based scams (about o
+         -ne in three reported scams start by phone), and 61% of Australi
+         -ans used apps for voice calls in 2024 while landline use fell t
+         -o 15%.",                                                       
+      14 -      "img": "https://sophie-trade-images.b-cdn.net/auto-detail
+         -ing/content-5.jpg"                                             
+      15 -    },                                                         
+      16 -    {                                                          
+      17 -      "title": "Auto Detailing Invoicing & Accounting Software"
+         -,                                                              
+      18 -      "desc": "Sophiie generates branded quotes and invoices in
+         -stantly after job completion, syncs with Xero for accurate book
+         -keeping, and tracks payments automatically. Digital invoicing r
+         -educes admin time and meets ATO guidance that electronic record
+         -s help businesses meet their obligations.",                    
+      12 +      "title": "Quoting & Tax Invoicing for Auto Detailers",   
+      13 +      "desc": "Sophiie generates professional quotes and GST-co
+         +mpliant tax invoices instantly for interior detailing, exterior
+         + detailing, ceramic coating, paint correction and mobile detail
+         +ing jobs. Digital invoicing meets ATO guidance that electronic 
+         +records help businesses meet their tax obligations and shortens
+         + the time from job to payment.",                               
+      14        "img": "https://sophie-trade-images.b-cdn.net/auto-detail
+          ing/content-3.jpg"
+      15      },
+      16      {
+      22 -      "title": "Field Management Software for Auto Detailers", 
+      23 -      "desc": "Capture vehicle condition photos, service notes,
+         - product usage and customer signatures in one timeline from enq
+         -uiry to paid. Centralised digital records support smoother hand
+         --offs between detailers and meet compliance requirements for wa
+         -rranty claims and insurance.",                                 
+      17 +      "title": "Xero, MYOB & QuickBooks Sync",                 
+      18 +      "desc": "Every quote, invoice, payment and refund flows s
+         +traight into Xero, MYOB or QuickBooks with the right GST codes 
+         +and chart of accounts mapped to your detailing services. Reconc
+         +iliations stay clean and your bookkeeper isn't re-keying line i
+         +tems at month-end.",                                           
+      19        "img": "https://sophie-trade-images.b-cdn.net/auto-detail
+          ing/ai-office.jpg"
+      20      },
+      21      {
+      27 -      "title": "AI Messaging for Auto Detailing Business",     
+      28 -      "desc": "Centralise SMS and email so quotes, booking conf
+         -irmations, care instructions and payment reminders auto-send wh
+         -ile replies thread back to the job. This matches how Australian
+         -s now communicate, with messaging and calling apps increasingly
+         - preferred over traditional phone lines.",                     
+      22 +      "title": "Payments, Deposits & Overdue Chasing",         
+      23 +      "desc": "Take card payments and deposits at booking, send
+         + tap-to-pay invoice links by SMS or email, and let Sophiie poli
+         +tely chase overdue accounts on a schedule you set. Faster colle
+         +ction cycles protect cash flow during quieter detailing weeks a
+         +nd reduce reliance on awkward follow-up calls.",               
+      24        "img": "https://sophie-trade-images.b-cdn.net/auto-detail
+          ing/ai-msg.jpg"
+      25      },
+      26      {
+      32 -      "title": "AI Website Chatbot for Auto Detailing Companies
+         -",                                                             
+      33 -      "desc": "Give your website visitors immediate support usi
+         -ng Sophiie, a smart AI Chatbot solution. Designed for effortles
+         -s integration, it answers enquiries about services, pricing and
+         - availability, turning casual browsing into booked detailing ap
+         -pointments.",                                                  
+      27 +      "title": "Job Costing & Profit by Service",              
+      28 +      "desc": "Track product usage, labour hours and travel aga
+         +inst each detail so you can see real margin on a ceramic coat v
+         +ersus an interior shampoo or full mobile package. Sophiie surfa
+         +ces your most profitable services and customer types so pricing
+         + decisions are backed by actual numbers.",                     
+      29 +      "img": "https://sophie-trade-images.b-cdn.net/auto-detail
+         +ing/content-5.jpg"                                             
+      30 +    },                                                         
+      31 +    {                                                          
+      32 +      "title": "BAS, GST & EOFY Reporting",                    
+      33 +      "desc": "Income, expenses, GST collected and GST paid sta
+         +y categorised against every job, with digital copies of invoice
+         +s and receipts attached. When BAS or end of financial year roll
+         +s around, your accountant pulls a clean export from Xero, MYOB 
+         +or QuickBooks instead of chasing paperwork.",                  
+      34        "img": "https://sophie-trade-images.b-cdn.net/auto-detail
+          ing/improve-customer.jpg"
+      35      }
+      36    ],
+      37    "steps": [
+      38      {
+      39        "num": "01",
+      40 -      "title": "Train Sophiie",                                
+      41 -      "desc": "Add your services (interior detailing, exterior 
+         -detailing, ceramic coating, paint correction, mobile detailing)
+         -, pricing, and service regions so she understands your business
+         -.",                                                            
+      40 +      "title": "Set Up Services & Pricing",                    
+      41 +      "desc": "Load your detailing services (interior, exterior
+         +, ceramic coating, paint correction, mobile), package pricing, 
+         +GST settings and payment terms so quotes and invoices generate 
+         +correctly.",                                                   
+      42        "lottie": "https://cdn.prod.website-files.com/68d290d293a
+          ffc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+      43      },
+      44      {
+      45        "num": "02",
+      46 -      "title": "Connect Your Tools",                           
+      47 -      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other
+         - auto detailing software via Zapier or API.",                  
+      46 +      "title": "Connect Your Accounting Tools",                
+      47 +      "desc": "Sync Xero, MYOB or QuickBooks plus your payment 
+         +processor (Stripe, Square or eftpos) so invoices, payments and 
+         +fees reconcile automatically.",                                
+      48        "lottie": "https://cdn.prod.website-files.com/68d290d293a
+          ffc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+      49      },
+      50      {
+      51        "num": "03",
+      52 -      "title": "Forward Calls & Messages",                     
+      53 -      "desc": "Route your business line to Sophiie and embed we
+         -b chat or booking forms on your site.",                        
+      52 +      "title": "Bill Straight from the Job",                   
+      53 +      "desc": "Quote at booking, invoice when the car is handed
+         + back, and send a payment link by SMS or email — all without le
+         +aving the job record.",                                        
+      54        "lottie": "https://cdn.prod.website-files.com/68d290d293a
+          ffc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+      55      },
+      56      {
+      57        "num": "04",
+      58 -      "title": "Automate Your Workflow",                       
+      59 -      "desc": "Bookings, quotes, invoices, recurring maintenanc
+         -e reminders and follow-ups all run seamlessly in sync.",       
+      58 +      "title": "Automate Reminders & Reporting",               
+      59 +      "desc": "Sophiie chases overdue invoices and produces rev
+         +enue, GST and job-profit reports on a schedule you choose, read
+         +y for BAS and EOFY.",                                          
+      60        "lottie": "https://cdn.prod.website-files.com/68d290d293a
+          ffc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+      61      }
+      62    ],
+      63    "faqs": [
+      64      {
+      65 -      "q": "Will this accounting software work with our current
+         - calendar and Xero?",                                          
+      66 -      "a": "Yes. Two-way calendar sync and Xero integration kee
+         -p scheduling and invoicing accurate across your auto detailing 
+         -business."                                                     
+      65 +      "q": "Will this accounting software integrate with Xero o
+         +r MYOB?",                                                      
+      66 +      "a": "Yes. Sophiie syncs seamlessly with Xero, MYOB and Q
+         +uickBooks, automatically pushing invoices and payment data with
+         + the correct GST codes to keep your books accurate without doub
+         +le entry."                                                     
+      67      },
+      68      {
+      69 -      "q": "Can we keep using our existing detailing CRM or fie
+         -ld management software?",                                      
+      70 -      "a": "Yes. Use Zapier or API to push contacts, jobs and i
+         -nvoice data to your CRM or existing auto detailing software."  
+      69 +      "q": "Can Sophiie generate a tax invoice as soon as the d
+         +etail is finished?",                                           
+      70 +      "a": "Yes. She converts approved quotes to GST-compliant 
+         +tax invoices the moment a job is marked complete and sends them
+         + by SMS or email with a payment link for faster settlement."   
+      71      },
+      72      {
+      73 -      "q": "Does the software handle mobile detailing operation
+         -s?",                                                           
+      74 -      "a": "Yes. Sophiie manages bookings for both shop-based a
+         -nd mobile detailing services, factoring travel time and locatio
+         -n into scheduling and invoicing."                              
+      73 +      "q": "Can Sophiie chase overdue invoices automatically?",
+      74 +      "a": "Yes. Sophiie monitors payment status in your accoun
+         +ting software and sends polite, branded reminders on a schedule
+         + you set, protecting cash flow without awkward chase-up calls."
+      75      },
+      76      {
+      77 -      "q": "Can Sophiie generate invoices immediately after a d
+         -etail is complete?",                                           
+      78 -      "a": "Yes. Sophiie creates branded invoices instantly usi
+         -ng pre-set pricing, product usage and service details, then sen
+         -ds them via SMS or email for faster payment."                  
+      77 +      "q": "How does it help with BAS and end-of-year tax time?
+         +",                                                             
+      78 +      "a": "Income, expenses and GST stay categorised against e
+         +ach detailing job, and your accountant can pull a clean BAS or 
+         +EOFY export straight from the Xero, MYOB or QuickBooks sync."  
+      79      }
+      80    ],
+      81    "otherTrades": []
+
+⏺ Updated. All five features now stay on-topic for accounting software
+  (quoting/tax invoicing, Xero/MYOB/QuickBooks sync, payments & overdue chasing,
+   job costing, BAS/GST/EOFY reporting). Steps and FAQs follow the same
+  accounting focus. PageTitle preserved.
+
+✻ Churned for 1m 23s
+
+❯ edit accounting-software-for-electricians.json                                
+
+⏺ Write(accounting-software-for-electricians.json)
+  ⎿  Added 27 lines, removed 27 lines
+      1  {
+      2    "slug": "accounting-software-for-electricians",
+      3    "pageTitle": "Accounting Software for Electricians | 24/7 AI O
+         ffice Manager | Sophiie AI",
+      4 -  "metaDescription": "Streamline your electrical business with A
+        -I-powered accounting software. Sophiie handles invoicing, quotin
+        -g, scheduling and customer calls 24/7, syncing seamlessly with X
+        -ero and your existing tools.",                                  
+      4 +  "metaDescription": "Streamline your electrical business with A
+        +I-powered accounting software. Sophiie handles quoting, invoicin
+        +g, payments, Xero sync and BAS-ready reporting so your books sta
+        +y accurate and your cash flow stays healthy.",                  
+      5    "heroTitle": "Accounting Software for Electricians",
+      6    "heroSubtitle": "24/7 AI Office Manager for Electrical Contrac
+         tors",
+      7    "featuresHeading": "Why choose accounting software for electri
+         cians?",
+     ...
+       9    "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/ele
+          ctricians/sec-image.jpg",
+      10    "features": [
+      11      {
+      12 -      "title": "AI Phone Answering for Electricians",          
+      13 -      "desc": "Sophiie answers 24/7, qualifies jobs (residentia
+         -l, commercial, solar, emergency call-outs), books into your cal
+         -endar and stores transcripts. Call-screening is rising amid pho
+         -ne-based scams (about one in three reported scams start by phon
+         -e), and 61% of Australians used apps for voice calls in 2024 wh
+         -ile landline use fell to 15%.",                                
+      14 -      "img": "https://sophie-trade-images.b-cdn.net/electrician
+         -s/content-5.jpg"                                               
+      15 -    },                                                         
+      16 -    {                                                          
+      17 -      "title": "Invoicing & Quoting Software for Electricians",
+      18 -      "desc": "Generate professional quotes and invoices instan
+         -tly for rewires, switchboard upgrades, solar installations and 
+         -maintenance contracts. Sophiie syncs directly with Xero, MYOB o
+         -r QuickBooks, tracks payment status and sends automatic reminde
+         -rs for overdue accounts to maintain healthy cash flow.",       
+      12 +      "title": "Quoting & Tax Invoicing for Electricians",     
+      13 +      "desc": "Sophiie generates professional quotes and GST-co
+         +mpliant tax invoices instantly for rewires, switchboard upgrade
+         +s, solar installations, emergency call-outs and maintenance con
+         +tracts. Digital invoicing meets ATO guidance that electronic re
+         +cords help businesses meet their tax obligations and shortens t
+         +he time from job to payment.",                                 
+      14        "img": "https://sophie-trade-images.b-cdn.net/electrician
+          s/content-3.jpg"
+      15      },
+      16      {
+      22 -      "title": "Scheduling Software for Electrical Contractors"
+         -,                                                              
+      23 -      "desc": "Sophiie checks electrician availability, travel 
+         -time between jobs and specific skill sets to propose optimal ap
+         -pointment slots, then sends branded confirmations to minimise n
+         -o-shows. Behaviourally framed SMS reminders have shown ~32% few
+         -er missed appointments, keeping your revenue consistent.",     
+      17 +      "title": "Xero, MYOB & QuickBooks Sync",                 
+      18 +      "desc": "Every quote, invoice, payment and refund flows s
+         +traight into Xero, MYOB or QuickBooks with the right GST codes 
+         +and chart of accounts mapped to your electrical services. Recon
+         +ciliations stay clean and your bookkeeper isn't re-keying line 
+         +items at month-end.",                                          
+      19        "img": "https://sophie-trade-images.b-cdn.net/electrician
+          s/ai-office.jpg"
+      20      },
+      21      {
+      27 -      "title": "AI Messaging for Electrician Businesses",      
+      28 -      "desc": "Centralise SMS and email so quotes, invoices, pa
+         -yment reminders and ETAs auto-send while replies thread back to
+         - the job. This matches how Australians now communicate, with me
+         -ssaging and calling apps increasingly preferred over traditiona
+         -l phone lines.",                                               
+      22 +      "title": "Progress Payments & Overdue Chasing",          
+      23 +      "desc": "Take deposits at booking, invoice progress claim
+         +s on larger commercial jobs, and let Sophiie politely chase ove
+         +rdue accounts on a schedule you set. Faster collection cycles p
+         +rotect cash flow on long-running fit-outs and reduce reliance o
+         +n awkward follow-up calls.",                                   
+      24        "img": "https://sophie-trade-images.b-cdn.net/electrician
+          s/ai-msg.jpg"
+      25      },
+      26      {
+      32 -      "title": "AI Website Chatbot for Electrician Businesses",
+      33 -      "desc": "Give your website visitors immediate support usi
+         -ng Sophiie, a smart AI Chatbot solution. Designed for effortles
+         -s integration, it answers enquiries about electrical services, 
+         -pricing and availability, turning casual browsing into booked j
+         -obs and captured leads.",                                      
+      27 +      "title": "Job Costing & Profit by Service",              
+      28 +      "desc": "Track materials, labour hours, sub-contractor co
+         +sts and travel against each job so you can see real margin on a
+         + switchboard upgrade versus a solar install or after-hours call
+         +-out. Sophiie surfaces your most profitable services and custom
+         +er types so pricing decisions are backed by actual numbers.",  
+      29 +      "img": "https://sophie-trade-images.b-cdn.net/electrician
+         +s/content-5.jpg"                                               
+      30 +    },                                                         
+      31 +    {                                                          
+      32 +      "title": "BAS, GST & EOFY Reporting",                    
+      33 +      "desc": "Income, expenses, GST collected and GST paid sta
+         +y categorised against every job, with digital copies of invoice
+         +s and supplier receipts attached. When BAS or end of financial 
+         +year rolls around, your accountant pulls a clean export from Xe
+         +ro, MYOB or QuickBooks instead of chasing paperwork.",         
+      34        "img": "https://sophie-trade-images.b-cdn.net/electrician
+          s/improve-customer.jpg"
+      35      }
+      36    ],
+      37    "steps": [
+      38      {
+      39        "num": "01",
+      40 -      "title": "Train Sophiie",                                
+      41 -      "desc": "Add your electrical services (residential repair
+         -s, commercial fit-outs, solar installations, emergency call-out
+         -s), pricing, and service regions so she understands your busine
+         -ss.",                                                          
+      40 +      "title": "Set Up Services & Pricing",                    
+      41 +      "desc": "Load your electrical services (residential repai
+         +rs, commercial fit-outs, solar installations, emergency call-ou
+         +ts), labour rates, GST settings and payment terms so quotes and
+         + invoices generate correctly.",                                
+      42        "lottie": "https://cdn.prod.website-files.com/68d290d293a
+          ffc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+      43      },
+      44      {
+      45        "num": "02",
+      46        "title": "Connect Your Accounting Tools",
+      47 -      "desc": "Sync Xero, MYOB or QuickBooks for seamless invoi
+         -cing and financial tracking, plus calendars and job management 
+         -software via Zapier or API.",                                  
+      47 +      "desc": "Sync Xero, MYOB or QuickBooks plus your payment 
+         +processor (Stripe, Square or eftpos) so invoices, payments and 
+         +fees reconcile automatically.",                                
+      48        "lottie": "https://cdn.prod.website-files.com/68d290d293a
+          ffc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+      49      },
+      50      {
+      51        "num": "03",
+      52 -      "title": "Forward Calls & Messages",                     
+      53 -      "desc": "Route your business line to Sophiie and embed we
+         -b chat or booking forms on your site.",                        
+      52 +      "title": "Bill Straight from the Job",                   
+      53 +      "desc": "Quote at booking, invoice on completion or progr
+         +ess milestones, and send a payment link by SMS or email — all w
+         +ithout leaving the job record.",                               
+      54        "lottie": "https://cdn.prod.website-files.com/68d290d293a
+          ffc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+      55      },
+      56      {
+      57        "num": "04",
+      58 -      "title": "Automate Your Workflow",                       
+      59 -      "desc": "Quotes, invoices, payment reminders, scheduling 
+         -and follow-ups all run seamlessly in sync with your accounting 
+         -software.",                                                    
+      58 +      "title": "Automate Reminders & Reporting",               
+      59 +      "desc": "Sophiie chases overdue invoices and produces rev
+         +enue, GST and job-profit reports on a schedule you choose, read
+         +y for BAS and EOFY.",                                          
+      60        "lottie": "https://cdn.prod.website-files.com/68d290d293a
+          ffc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+      61      }
+      62    ],
+      63    "faqs": [
+      64      {
+      65        "q": "Will this accounting software integrate with Xero o
+          r MYOB?",
+      66 -      "a": "Yes. Sophiie syncs seamlessly with Xero, MYOB and Q
+         -uickBooks, automatically pushing invoices and payment data to k
+         -eep your books accurate without double entry."                 
+      66 +      "a": "Yes. Sophiie syncs seamlessly with Xero, MYOB and Q
+         +uickBooks, automatically pushing invoices and payment data with
+         + the correct GST codes to keep your books accurate without doub
+         +le entry."                                                     
+      67      },
+      68      {
+      69        "q": "Can Sophiie handle both quoting and invoicing for e
+          lectrical jobs?",
+      70 -      "a": "Yes. She generates detailed quotes during the initi
+         -al enquiry and converts approved quotes to invoices instantly u
+         -pon job completion, maintaining consistent pricing and professi
+         -onal formatting."                                              
+      70 +      "a": "Yes. She generates detailed quotes during the initi
+         +al enquiry and converts approved quotes to GST-compliant tax in
+         +voices instantly upon job completion, maintaining consistent pr
+         +icing and professional formatting."                            
+      71      },
+      72      {
+      73 -      "q": "Does the software handle after-hours electrical eme
+         -rgencies?",                                                    
+      74 -      "a": "Yes. AI phone answering runs 24/7 with emergency ro
+         -uting to on-call electricians for urgent faults, power outages 
+         -or safety hazards."                                            
+      73 +      "q": "Can Sophiie invoice progress claims on larger comme
+         +rcial jobs?",                                                  
+      74 +      "a": "Yes. Sophiie supports staged invoicing for fit-outs
+         + and longer projects, raising progress claims against agreed mi
+         +lestones and syncing each one back to your accounting software.
+         +"                                                              
+      75      },
+      76      {
+      77 -      "q": "Can Sophiie schedule jobs and dispatch electricians
+         -?",                                                            
+      78 -      "a": "Yes. Sophiie checks your team's availability, locat
+         -ion and skills to book appointments directly into your calendar
+         -, factoring in travel time between jobs for efficient routing."
+      77 +      "q": "How does it help with BAS and end-of-year tax time?
+         +",                                                             
+      78 +      "a": "Income, expenses and GST stay categorised against e
+         +ach electrical job, and your accountant can pull a clean BAS or
+         + EOFY export straight from the Xero, MYOB or QuickBooks sync." 
+      79      }
+      80    ],
+      81    "otherTrades": []
+
+⏺ Updated. Same accounting-focused structure as the auto-detailing file:
+  quoting/tax invoicing → Xero/MYOB/QuickBooks sync → progress payments &
+  overdue chasing → job costing → BAS/GST/EOFY reporting. Steps and FAQs
+  aligned, with a progress-claims FAQ swapped in for the larger commercial jobs
+  angle.
+
+✻ Brewed for 34s

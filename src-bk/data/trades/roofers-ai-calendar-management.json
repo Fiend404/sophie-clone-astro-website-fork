@@ -1,0 +1,159 @@
+{
+  "slug": "ai-calendar-management/roofers",
+  "pageTitle": "AI Calendar Management for Roofers | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps roofers businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Roofers",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Roofers",
+  "featuresHeading": "Why Roofers Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "Weather-Dependent Roofing Schedule Management",
+      "desc": "Roofing is entirely weather-dependent. Sophiie monitors BOM forecasts for your service area, flags at-risk days for every active roof job, and automatically reschedules affected work. Indoor tasks like material preparation and <a href=\"/trade/roofers/ai-receptionist\">customer consultations</a> fill rain days. Your crews know the plan before they leave home each morning.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "AI Crew Dispatch for Roof Repairs and Replacements",
+      "desc": "A quick leak repair needs two roofers for half a day. A full roof replacement needs a six-person crew for a week. Sophiie assigns the right crew size and schedules the correct time block for every project. It checks safety certifications, working-at-height training, and equipment availability before dispatching.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Storm Damage Emergency Response Coordination",
+      "desc": "After a major storm, your phone does not stop. Sophiie triages <a href=\"/trade/roofers/ai-call-handling\">emergency calls</a> by severity, dispatches tarp-and-repair crews to the worst-affected properties first, and manages the queue of storm damage jobs. Insurance referrals are logged with timestamps for claims processing.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Multi-Day Project Phase Tracking",
+      "desc": "Roof replacements span multiple days with demolition, waterproofing, battening, and tiling phases. Sophiie tracks each phase, reserves crew and equipment for the full project, and adjusts timelines when weather or material delays push phases back.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Safety Compliance and Working-at-Height Scheduling",
+      "desc": "Every roofing job needs a Safe Work Method Statement, edge protection, and certified crew. Sophiie tracks safety certification expiry dates, ensures only qualified crew are assigned to height work, and flags any compliance gaps before the job starts.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Roofing Services and Safety Profiles",
+      "desc": "Add your project types, crew profiles with safety certifications, equipment inventory, and coverage areas. Set up project phase templates and emergency response protocols.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Phone System and Calendar",
+      "desc": "Link your business phone, website, and existing calendar. Sophiie imports active projects and starts managing new enquiries and emergency calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Manages Weather, Dispatches Crews, Tracks Safety",
+      "desc": "Sophiie plans roofing schedules around weather, dispatches certified crews to every job, manages storm emergency response, and monitors safety compliance.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Projects, Weather Impacts, and Crew Compliance",
+      "desc": "Monitor active roofing projects, weather-related schedule changes, crew safety certifications, and pipeline status from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Roofers: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling work for roofing businesses?",
+      "a": "Sophiie manages weather-dependent roofing schedules, dispatches crews based on project requirements and safety certifications, handles storm emergency response, and tracks multi-day project phases."
+    },
+    {
+      "q": "How does weather affect roofing schedules?",
+      "a": "Sophiie monitors BOM forecasts daily and <a href=\"/trade/roofers/ai-appointment-booking\">reschedules roof work</a> when rain, high winds, or extreme heat are expected. Indoor prep and admin tasks fill bad weather days automatically."
+    },
+    {
+      "q": "Can it handle emergency storm damage responses?",
+      "a": "Yes. Emergency calls are triaged by severity and dispatched to the nearest available crew. Insurance referrals are logged with timestamps and the emergency queue are managed by priority."
+    },
+    {
+      "q": "Does it track safety certifications?",
+      "a": "Absolutely. Working-at-height certifications, edge protection training, and SWMS compliance are checked before crew assignment. Sophiie alerts you before any certification expires."
+    },
+    {
+      "q": "Can it manage multi-day roof replacement projects?",
+      "a": "Yes. Each phase is scheduled with crew and equipment reserved for the full project duration. Progress is tracked daily and timelines adjust when weather or supply delays occur."
+    },
+    {
+      "q": "How does it prioritise storm damage jobs?",
+      "a": "Sophiie ranks emergency calls by damage severity, dispatches tarp-and-repair crews to critical properties first, and works through the queue by priority while managing customer expectations."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/roofers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+      "alt": "Roofers",
+      "title": "AI Appointment Booking for Roofers",
+      "description": "Discover how Sophiie's ai appointment booking helps roofers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/roofers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+      "alt": "Roofers",
+      "title": "AI CRM for Roofers",
+      "description": "Discover how Sophiie's ai crm helps roofers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/roofers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+      "alt": "Roofers",
+      "title": "AI Billing for Roofers",
+      "description": "Discover how Sophiie's ai billing helps roofers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/gutter-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/gutter-cleaning/hero.png",
+      "alt": "Gutter Cleaning",
+      "title": "AI Calendar Management for Gutter Cleaning",
+      "description": "See how gutter cleaning businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/chimney-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/chimney-services/hero.png",
+      "alt": "Chimney Services",
+      "title": "AI Calendar Management for Chimney Services",
+      "description": "See how chimney services businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/water-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/water-damage-restoration/hero.png",
+      "alt": "Water Damage Restoration",
+      "title": "AI Calendar Management for Water Damage Restoration",
+      "description": "See how water damage restoration businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Calendar Management for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/painters",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+      "alt": "Painters",
+      "title": "AI Calendar Management for Painters",
+      "description": "See how painters businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/roofers/phone.png",
+  "seo": {
+    "primary_keyword": "crew scheduling and labor planning for roofers",
+    "secondary_keywords": [
+      "ai calendar management for roofers",
+      "ai scheduling for roofers",
+      "job dispatch for roofers",
+      "arrivy dispatch vs zuper scheduling for roofers"
+    ],
+    "total_sv": 20,
+    "keyword_count": 2
+  }
+}

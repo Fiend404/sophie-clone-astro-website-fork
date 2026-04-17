@@ -1,0 +1,23 @@
+---
+export interface Props {
+  id: string;
+  label: string;
+  value: string;
+  placeholder?: string;
+  hint?: string;
+  type?: "text" | "email" | "tel";
+}
+const { id, label, value, placeholder, hint, type = "text" } = Astro.props;
+---
+
+<label class="flex flex-col gap-1 text-sm text-[#4b5563]" for={id}>
+  <span class="font-medium text-[#182230]">{label}</span>
+  <input
+    id={id}
+    type={type}
+    value={value}
+    placeholder={placeholder}
+    class="w-full border border-[#e5e7eb] rounded-lg px-3 py-2 text-[#101828] bg-white focus:outline-none focus:border-[#36a5e1] focus:ring-2 focus:ring-[#36a5e1]/20"
+  />
+  {hint && <span class="text-xs text-[#9ca3af]">{hint}</span>}
+</label>

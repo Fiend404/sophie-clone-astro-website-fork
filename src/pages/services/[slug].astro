@@ -1,9 +1,11 @@
 ---
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
-import servicesData from '../../data/services.json';
-
+import SEO from '../../components/SEO.astro';
+import Tracking from '../../components/Tracking.astro';
 export function getStaticPaths() {
+    const serviceFiles = import.meta.glob('../../data/services/*.json', { eager: true });
+    const servicesData = Object.values(serviceFiles).map((m: any) => m.default);
     return servicesData.map(s => ({
         params: { slug: s.slug },
         props: { service: s },
@@ -11,7 +13,7 @@ export function getStaticPaths() {
 }
 
 const { service } = Astro.props;
-const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose, faqs, solutions } = service;
+const { pageTitle, metaDescription, heroTitle, heroSubtitle, heroImg, heroLottie, meetTitle, meetDesc, meetImg, featuresTitle, features, whyChooseTitle, whyChoose, ctaImg, faqSubtitle, faqs, bottomCtaTitle, bottomCtaDesc, solutions } = service;
 ---
 
 <!DOCTYPE html>
@@ -19,8 +21,8 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>{pageTitle}</title>
-    <meta name="description" content={metaDescription}/>
+    <SEO title={pageTitle} description={metaDescription} image={heroImg}/>
+    <Tracking />
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -56,7 +58,7 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
 <Header />
 
 <div class="relative">
-<img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e4bb3b79d1daf24cb8e700_bg-hero.svg" alt="" class="absolute top-0 left-0 w-full" style="z-index: -1; height: auto; pointer-events: none;"/>
+<img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e4bb3b79d1daf24cb8e700_bg-hero.svg" alt="" role="presentation" width="1920" height="600" class="absolute top-0 left-0 w-full" style="z-index: -1; height: auto; pointer-events: none;"/>
 
 <!-- ============ HERO BANNER ============ -->
 <section style="padding: 100px 0 35px;">
@@ -65,7 +67,7 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
             <div style="width: 558px; flex-shrink: 0;">
                 <div style="height: 520px; display: flex; flex-direction: column; justify-content: center;">
                     <h1 class="text-[48px] font-bold text-[#182230] leading-[52.8px] mb-4">{heroTitle}</h1>
-                    <h2 class="text-[32px] font-bold text-[#475467] leading-[36px] mb-2.5">{heroSubtitle}</h2>
+                    <p class="text-[32px] font-extrabold text-[#475467] leading-[36px] mb-2.5">{heroSubtitle}</p>
                     <p class="text-lg text-[#1f2937] leading-[27px] mb-6">{metaDescription}</p>
                     <div>
                         <a href="/free-demo-alt" class="inline-flex items-center px-5 py-[14.5px] bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Learn More</a>
@@ -73,10 +75,10 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
                 </div>
             </div>
             <div style="width: 558px; height: 520px; flex-shrink: 0; position: relative; z-index: 1;">
-                <img src="https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2fedc14f34e8918fc4b1_hero-ac.png" alt={heroTitle} style="position: absolute; top: 0; left: 0; z-index: 9; width: 558px; height: 522px; object-fit: contain; max-width: 100%; max-height: 100%;"/>
-                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e61bed02cf3c50548201d1_hero-blur.png" alt="" style="position: absolute; top: 260px; left: 0; width: 558px; height: 520px; z-index: -1; pointer-events: none;"/>
+                <img src={heroImg} alt={heroTitle} width="558" height="522" style="position: absolute; top: 0; left: 0; z-index: 9; width: 558px; height: 522px; object-fit: contain; max-width: 100%; max-height: 100%;"/>
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e61bed02cf3c50548201d1_hero-blur.png" alt="" role="presentation" width="558" height="520" style="position: absolute; top: 260px; left: 0; width: 558px; height: 520px; z-index: -1; pointer-events: none;"/>
                 <div style="position: relative; width: 558px; height: 520px;">
-                    <div style="width: 493px; height: 520px; margin: 0 32.5px;" id="hero-lottie" data-lottie-path="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0987eb714a42499275_anim4.json"></div>
+                    <div style="width: 493px; height: 520px; margin: 0 32.5px;" id="hero-lottie" data-lottie-path={heroLottie}></div>
                 </div>
             </div>
         </div>
@@ -87,11 +89,11 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
 <section style="padding: 0;">
     <div class="max-w-[1140px] mx-auto px-3">
         <div class="text-center mb-12" style="padding-top: 96px;">
-            <h2 class="text-[48px] font-semibold text-[#1e2939] leading-[57.6px] mb-4">Meet Sophiie</h2>
-            <p class="text-lg text-[#4b5563] leading-[27px] max-w-[700px] mx-auto">Bring your business to life with Sophiie, your dedicated AI assistant. Designed to seamlessly integrate with your workflow, Sophiie ensures every customer gets the attention they need.</p>
+            <h2 class="text-[48px] font-semibold text-[#1e2939] leading-[57.6px] mb-4">{meetTitle}</h2>
+            <p class="text-lg text-[#4b5563] leading-[27px] max-w-[700px] mx-auto">{meetDesc}</p>
         </div>
         <div class="flex justify-center">
-            <img src="https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f77f1b5da7b08e91b99ac3_68ee30acc12c63b6b70df794_ac-img0-p-1600.webp" alt="Sophiie Dashboard" style="width: 1024px; height: 685px; object-fit: contain;"/>
+            <img src={meetImg} alt="Sophiie Dashboard" width="1024" height="685" loading="lazy" style="width: 1024px; height: 685px; object-fit: contain;"/>
         </div>
     </div>
 </section>
@@ -100,7 +102,7 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
 <section style="padding: 96px 0 120px;">
     <div class="max-w-[1140px] mx-auto px-3">
         <div class="text-center mb-16">
-            <h2 class="text-[36px] font-semibold text-[#182230] leading-[46.8px]">What Can Sophiie Do For You?</h2>
+            <h2 class="text-[36px] font-semibold text-[#182230] leading-[46.8px]">{featuresTitle}</h2>
         </div>
 
         <div class="space-y-20">
@@ -138,7 +140,7 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
                 <a href="/free-demo-alt" class="inline-flex items-center px-5 py-[14.5px] bg-white text-[#182230] font-semibold rounded-[10px] border border-[#d1d5db] hover:bg-gray-50 transition-all text-base">Learn More</a>
             </div>
             <div class="lg:w-[45%]">
-                <img src="https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f77f23b83572778915737f_68ee52a2c28c8b8528355652_ac-img1.webp" alt="Sophiie" class="w-full h-auto rounded-2xl"/>
+                <img src={ctaImg} alt="Sophiie" width="540" height="400" loading="lazy" class="w-full h-auto rounded-2xl"/>
             </div>
         </div>
     </div>
@@ -148,15 +150,15 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
 <section class="bg-[#f9fafc]" style="padding: 120px 0 96px;">
     <div class="max-w-[1140px] mx-auto px-3">
         <div class="text-center mb-14">
-            <h2 class="text-[36px] font-semibold text-[#182230] leading-[43.2px]">Why Choose Sophiie</h2>
+            <h2 class="text-[36px] font-semibold text-[#182230] leading-[43.2px]">{whyChooseTitle}</h2>
         </div>
         <div class="flex flex-wrap justify-center gap-6">
             {whyChoose.map(card => (
                 <div class="bg-white rounded-xl p-6 text-center" style="width: 352px; min-height: 195px;">
                     <div class="w-12 h-12 mx-auto mb-4">
-                        <img src={card.img} alt={card.title} class="w-full h-full object-contain"/>
+                        <img src={card.img} alt={card.title} width="360" height="260" loading="lazy" class="w-full h-full object-contain"/>
                     </div>
-                    <h3 class="text-xl font-semibold text-[#182230] leading-6 mb-2">{card.title}</h3>
+                    <p class="text-xl font-semibold text-[#182230] leading-6 mb-2">{card.title}</p>
                     <p class="text-sm text-[#4b5563] leading-[21px]">{card.desc}</p>
                 </div>
             ))}
@@ -182,7 +184,7 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
                 ))}
             </div>
             <div style="width: 558px; flex-shrink: 0;">
-                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e63aa2a8934b30b9cc82fa_explore.webp" alt="Explore Smart Solutions" style="width: 558px; height: 516px; object-fit: contain;"/>
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e63aa2a8934b30b9cc82fa_explore.webp" alt="Explore Smart Solutions" width="558" height="516" loading="lazy" style="width: 558px; height: 516px; object-fit: contain;"/>
             </div>
         </div>
     </div>
@@ -194,15 +196,17 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
         <div class="flex flex-col lg:flex-row gap-16">
             <div class="lg:w-[45%]">
                 <h2 class="text-[36px] font-semibold text-[#182230] leading-[39.6px] mb-4">Frequently asked questions</h2>
-                <p class="text-base text-[#4b5563] leading-6">Find quick answers to common questions about this service.</p>
+                <p class="text-base text-[#4b5563] leading-6">{faqSubtitle}</p>
             </div>
             <div class="lg:w-[55%] space-y-3">
                 {faqs.map((faq, idx) => (
                     <div class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden">
+                        <h3 class="m-0">
                         <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} class="w-full flex justify-between items-center p-5 text-left">
                             <span class="font-medium text-[#111827] text-lg leading-[28px] pr-4">{faq.q}</span>
                             <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                         </button>
+                        </h3>
                         <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="px-5 pb-5 text-gray-500 text-sm leading-relaxed">
                             {faq.a}
                         </div>
@@ -217,8 +221,8 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, whyChoose
 <section style="padding: 80px 0;">
     <div class="max-w-[1140px] mx-auto px-3">
         <div class="rounded-2xl text-center" style="background: linear-gradient(to right, #7dd3ff 0%, #4aa9ff 100%); padding: 75px 64px;">
-            <h2 class="text-[36px] font-semibold text-white leading-[39.6px] mb-4">Get Started with Sophiie Today</h2>
-            <p class="text-lg text-white leading-[27px] max-w-[600px] mx-auto mb-8">Discover how Sophiie can transform your business operations. Let Sophiie handle the busy work while you focus on growing your business!</p>
+            <h2 class="text-[36px] font-semibold text-white leading-[39.6px] mb-4">{bottomCtaTitle}</h2>
+            <p class="text-lg text-white leading-[27px] max-w-[600px] mx-auto mb-8">{bottomCtaDesc}</p>
             <a href="/free-demo-alt" class="inline-flex items-center px-5 py-[15.5px] bg-white text-[#182230] text-base font-semibold rounded-[10px] border border-[#d1d5db] hover:bg-gray-50 transition-all">Learn More</a>
         </div>
     </div>

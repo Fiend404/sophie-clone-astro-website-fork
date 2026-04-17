@@ -1,0 +1,161 @@
+---
+// Auto-generated from specs/tools/client-intake-form-generator.json
+// Generator notes: Field structure follows the article's five core categories (contact, service requirements, location/access, timing/urgency, budget/history) plus the industry-specific additions called out in the Trades, Legal, and Health sections. The general variant mirrors the 'Essential Fields for Every Business' list and keeps the form under the 15-field threshold referenced for completion rates.
+import ToolCard from "./_shared/ToolCard.astro";
+import TextInput from "./_shared/TextInput.astro";
+import TextareaInput from "./_shared/TextareaInput.astro";
+import SelectInput from "./_shared/SelectInput.astro";
+import OutputPanel from "./_shared/OutputPanel.astro";
+
+const title = "Client Intake Form Generator";
+const description = "Generate a professional client intake form for your business in under 2 minutes. Industry-specific templates for trades, legal, health, and service businesses with all the essential fields pre-loaded.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83d\udccb">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+    <TextInput
+      id="businessName"
+      label="Business name"
+      value="Sophiie Plumbing" placeholder="Your business name"
+    />
+    <SelectInput
+      id="industry"
+      label="Industry"
+      value="Trades \u0026 Home Services"
+      options={["Trades \u0026 Home Services", "Legal \u0026 Professional Services", "Health \u0026 Wellness", "General Service Business"]} hint="Controls which template variant to use"
+    />
+    <TextInput
+      id="serviceType"
+      label="Service / work type"
+      value="plumbing repairs and installations" placeholder="e.g. massage therapy, family law, electrical"
+    />
+    <TextInput
+      id="contactEmail"
+      label="Contact email"
+      value="hello@sophiie.com.au" placeholder="your@email.com"
+    />
+    <TextInput
+      id="contactPhone"
+      label="Contact phone"
+      value="0400 123 456" placeholder="e.g. 0400 123 456"
+    />
+    <SelectInput
+      id="responseTime"
+      label="Response time commitment"
+      value="within 2 hours"
+      options={["within 30 minutes", "within 2 hours", "same business day", "within 24 hours"]} hint="How fast you reply to new enquiries"
+    />
+  </div>
+
+
+  <div class="flex flex-wrap gap-2 mt-2 mb-1" role="tablist" aria-label="Template variants">
+    
+    <button
+      type="button"
+      data-variant="trades"
+      class:list={[
+        "tool-variant-tab px-4 py-2 rounded-lg text-sm font-semibold border transition-colors",
+        true ? "bg-[#36a5e1] text-white border-[#36a5e1]"
+                                        : "bg-white text-[#4b5563] border-[#e5e7eb] hover:bg-[#f0f7ff]",
+      ]}
+    >Trades & Home Services</button>
+    
+    <button
+      type="button"
+      data-variant="legal"
+      class:list={[
+        "tool-variant-tab px-4 py-2 rounded-lg text-sm font-semibold border transition-colors",
+        false ? "bg-[#36a5e1] text-white border-[#36a5e1]"
+                                        : "bg-white text-[#4b5563] border-[#e5e7eb] hover:bg-[#f0f7ff]",
+      ]}
+    >Legal & Professional Services</button>
+    
+    <button
+      type="button"
+      data-variant="health"
+      class:list={[
+        "tool-variant-tab px-4 py-2 rounded-lg text-sm font-semibold border transition-colors",
+        false ? "bg-[#36a5e1] text-white border-[#36a5e1]"
+                                        : "bg-white text-[#4b5563] border-[#e5e7eb] hover:bg-[#f0f7ff]",
+      ]}
+    >Health & Wellness</button>
+    
+    <button
+      type="button"
+      data-variant="general"
+      class:list={[
+        "tool-variant-tab px-4 py-2 rounded-lg text-sm font-semibold border transition-colors",
+        false ? "bg-[#36a5e1] text-white border-[#36a5e1]"
+                                        : "bg-white text-[#4b5563] border-[#e5e7eb] hover:bg-[#f0f7ff]",
+      ]}
+    >General Service Business</button>
+    
+  </div>
+
+
+  <OutputPanel id="tool-output" label="Your client intake form" />
+
+  <script is:inline>
+    (function () {
+      var INPUT_IDS = ["businessName", "industry", "serviceType", "contactEmail", "contactPhone", "responseTime"];
+      var TEMPLATES = [{"id": "trades", "label": "Trades & Home Services", "text": "{{businessName}} \u2014 New Client Intake Form\n\nThanks for getting in touch. Please take 2 minutes to fill this in so we can get the right person, tools and timing sorted before we arrive.\n\n1) YOUR DETAILS\n- Full name:\n- Phone number:\n- Email:\n- Preferred contact method (call / SMS / email):\n\n2) JOB DETAILS ({{serviceType}})\n- Job type (repair / installation / maintenance / inspection / emergency):\n- Area affected (kitchen / bathroom / roof / switchboard / hot water / other):\n- Describe the issue in your own words:\n- Any photos you can attach? (yes / no)\n\n3) PROPERTY & ACCESS\n- Property address:\n- Property type (house / unit / townhouse / commercial / strata):\n- Parking available on site? (yes / no)\n- Gate code / lockbox / key location:\n- Pets on property? (yes / no \u2014 details)\n- Will you be home, or do we need to arrange access?\n\n4) TIMING\n- Urgency (emergency today / urgent within 48 hrs / routine):\n- Preferred date and time window:\n- Any hard deadlines (tenant moving in, insurance, event)?\n\n5) BUDGET & HISTORY\n- Approximate budget range (optional):\n- Have you received other quotes? (yes / no)\n- Returning customer? (yes / no)\n- How did you hear about us?\n\nSubmit this form and a team member from {{businessName}} will respond {{responseTime}} to confirm your booking. Urgent jobs: please call {{contactPhone}} directly.\n\nQuestions: {{contactEmail}} | {{contactPhone}}"}, {"id": "legal", "label": "Legal & Professional Services", "text": "{{businessName}} \u2014 New Client Intake Form\n\nTo help us assess your matter and check for any conflicts before your first consultation, please complete the following. All information is treated as confidential.\n\n1) CLIENT DETAILS\n- Full legal name:\n- Date of birth:\n- Residential address:\n- Phone number:\n- Email:\n- Preferred contact method (call / SMS / email):\n\n2) MATTER DETAILS ({{serviceType}})\n- Matter type (family / conveyancing / wills & estates / personal injury / commercial / criminal / other):\n- Brief description of the matter:\n- Key dates (court dates, limitation periods, settlement deadlines):\n- Documents you already have (contracts, correspondence, court papers):\n\n3) PARTIES & CONFLICTS\n- Names of other parties involved (for conflict check):\n- Any related companies or trusts:\n- Have you previously been represented by another lawyer on this matter? (yes / no \u2014 details):\n\n4) FUNDING\n- How do you intend to fund this matter (private / insurance / legal aid / other)?\n- Have you received a cost estimate from another firm? (yes / no)\n\n5) OUTCOME & EXPECTATIONS\n- What outcome are you hoping to achieve?\n- Any time sensitivity we should be aware of?\n- How did you hear about {{businessName}}?\n\nOnce submitted, we will review your intake and respond {{responseTime}} to arrange an initial consultation. For urgent matters, please call {{contactPhone}}.\n\nContact: {{contactEmail}} | {{contactPhone}}"}, {"id": "health", "label": "Health & Wellness", "text": "{{businessName}} \u2014 New Client Intake Form\n\nWelcome to {{businessName}}. To provide safe and effective {{serviceType}}, we need some background information before your first appointment. All details are confidential.\n\n1) YOUR DETAILS\n- Full name:\n- Date of birth:\n- Phone number:\n- Email:\n- Preferred contact method (call / SMS / email):\n- Emergency contact (name + phone):\n\n2) HEALTH HISTORY\n- Current medications:\n- Known allergies:\n- Previous surgeries (and year):\n- Chronic conditions (diabetes, heart, respiratory, etc.):\n- Recent injuries (last 12 months):\n\n3) CONTRAINDICATIONS\n- Are you pregnant or trying to conceive? (yes / no)\n- Blood pressure issues? (yes / no)\n- Blood clotting disorders or on blood thinners? (yes / no)\n- Skin conditions or recent skin treatments? (yes / no)\n- Anything else we should know before treatment?\n\n4) TREATMENT PREFERENCES\n- What are you hoping to get from your sessions (pain management / stress relief / rehab / fitness / other)?\n- Focus areas (neck, back, shoulders, etc.):\n- Preferred pressure / intensity (light / medium / firm / deep):\n- Any modalities you prefer or want to avoid:\n\n5) CONSENT\n- I confirm the information above is accurate to the best of my knowledge.\n- I understand the risks explained and consent to treatment.\n- Signature: _______________   Date: __________\n\nOnce submitted, our team will respond {{responseTime}} to confirm your booking.\n\nContact: {{contactEmail}} | {{contactPhone}}"}, {"id": "general", "label": "General Service Business", "text": "{{businessName}} \u2014 New Client Intake Form\n\nThanks for reaching out. This short form takes about 2 minutes and helps us respond faster with the right information.\n\n1) CONTACT DETAILS\n- Full name:\n- Phone number:\n- Email:\n- Preferred contact method (call / SMS / email):\n\n2) WHAT YOU NEED\n- Service required ({{serviceType}}):\n- Describe what you're looking for in your own words:\n- Any specific requirements or preferences:\n\n3) LOCATION & ACCESS\n- Address / location where service is needed:\n- Any access details we should know (parking, entry, pets):\n\n4) TIMING\n- How urgent is this (emergency / urgent within 48 hrs / routine)?\n- Preferred date and time:\n- Any deadlines we should be aware of:\n\n5) BACKGROUND\n- Approximate budget range (optional):\n- Have you received other quotes? (yes / no)\n- Returning customer? (yes / no)\n- How did you hear about us?\n\n6) ADDITIONAL NOTES\n- Anything else you'd like us to know before we get in touch:\n\nOnce you submit this form, a team member from {{businessName}} will respond {{responseTime}}. For urgent enquiries please call {{contactPhone}} directly.\n\nContact: {{contactEmail}} | {{contactPhone}}"}];
+      var active = TEMPLATES[0].id;
+
+      var substitute = function (text, values) {
+        return text.replace(/\{\{\s*([a-zA-Z_][a-zA-Z0-9_]*)\s*\}\}/g, function (_, k) {
+          return (values[k] !== undefined && values[k] !== null && values[k] !== "")
+            ? String(values[k])
+            : "";
+        });
+      };
+
+      var readValue = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return "";
+        return el.value != null ? String(el.value) : "";
+      };
+
+      var render = function () {
+        var values = {};
+        INPUT_IDS.forEach(function (id) { values[id] = readValue(id); });
+        var tpl = TEMPLATES.find(function (t) { return t.id === active; }) || TEMPLATES[0];
+        var out = document.getElementById("tool-output");
+        if (out) out.textContent = substitute(tpl.text, values);
+      };
+
+      // Wire input listeners
+      INPUT_IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        el.addEventListener("input", render);
+        el.addEventListener("change", render);
+      });
+
+      // Wire variant tabs
+      var tabs = document.querySelectorAll(".tool-variant-tab");
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          active = tab.getAttribute("data-variant");
+          tabs.forEach(function (t) {
+            var isActive = t === tab;
+            t.className = t.className
+              .replace(/bg-\[#36a5e1\]|text-white|border-\[#36a5e1\]|bg-white|text-\[#4b5563\]|border-\[#e5e7eb\]|hover:bg-\[#f0f7ff\]/g, "")
+              .trim();
+            if (isActive) {
+              t.className += " bg-[#36a5e1] text-white border-[#36a5e1]";
+            } else {
+              t.className += " bg-white text-[#4b5563] border-[#e5e7eb] hover:bg-[#f0f7ff]";
+            }
+          });
+          render();
+        });
+      });
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", render);
+      } else {
+        render();
+      }
+    })();
+  </script>
+</ToolCard>

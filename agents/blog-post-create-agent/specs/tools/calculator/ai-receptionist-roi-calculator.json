@@ -1,0 +1,86 @@
+{
+  "title": "AI Receptionist ROI Calculator",
+  "icon": "📞",
+  "inputs": [
+    {
+      "id": "dailyCalls",
+      "label": "Calls per day",
+      "type": "number",
+      "default": 20.0,
+      "min": 0.0,
+      "max": 200.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "calls/day",
+      "hint": "Check your phone bill for the last 30 days"
+    },
+    {
+      "id": "missedPct",
+      "label": "% of calls you currently miss",
+      "type": "slider",
+      "default": 23.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Australian average is 23%"
+    },
+    {
+      "id": "avgJobValue",
+      "label": "Average job value",
+      "type": "number",
+      "default": 350.0,
+      "min": 0.0,
+      "max": 100000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": null
+    },
+    {
+      "id": "conversionPct",
+      "label": "Lead → booking rate",
+      "type": "slider",
+      "default": 33.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "33% is typical for trades"
+    },
+    {
+      "id": "aiRecoveryPct",
+      "label": "% of missed calls AI recovers",
+      "type": "slider",
+      "default": 85.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Accounts for spam, wrong numbers, and early hang-ups"
+    },
+    {
+      "id": "aiCost",
+      "label": "AI receptionist monthly cost",
+      "type": "number",
+      "default": 300.0,
+      "min": 0.0,
+      "max": 2000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": "/mo",
+      "hint": "Sophiie is ~$300 AUD/month"
+    }
+  ],
+  "formula": "(dailyCalls * 22 * (missedPct/100) * (aiRecoveryPct/100) * (conversionPct/100) * avgJobValue) - aiCost",
+  "result": {
+    "label": "Monthly net savings",
+    "format": "money",
+    "tone": "success",
+    "sublabel": "Revenue recovered from missed calls, net of AI subscription"
+  },
+  "notes": "Formula uses 22 working days/month to convert daily calls to monthly. Baseline 23% miss rate from intro and FAQ. $350 avg job value and 33% conversion rate from plumber worked example in section 1. 85% AI recovery rate from Step 2 in ROI section. $300/month Sophiie cost cited in 'How Much Does a Virtual Receptionist Cost' section."
+}

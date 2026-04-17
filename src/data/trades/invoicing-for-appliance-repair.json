@@ -1,0 +1,167 @@
+{
+  "slug": "invoicing-for-appliance-repair",
+  "pageTitle": "Invoicing for Appliance Repair | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoicing for appliance repair businesses. Auto-generate invoices, track payments, send reminders, and sync with Xero/MYOB.",
+  "heroTitle": "AI-Powered Invoicing for Appliance Repair Businesses",
+  "heroSubtitle": "Get paid faster with automated invoicing that creates, sends, and tracks every job from your ute to the bank.",
+  "featuresHeading": "Why choose Invoicing for Appliance Repair?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
+  "features": [
+    {
+      "title": "Job-to-Invoice Automation",
+      "desc": "Sophiie automatically generates invoices the moment you mark a repair job as complete. Every parts cost, labour hour, and callout fee from the job card flows straight into a professional invoice—no double entry, no missed line items. Perfect for appliance techs who complete multiple refrigerator, washing machine, or dryer repairs per day and need invoices out the door fast. Reduces admin time by up to 80% and ensures every job gets billed.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends polite, professional payment reminders automatically when invoices hit 7, 14, and 30 days overdue. For appliance repair businesses juggling domestic and commercial clients, this means no more awkward follow-up calls or forgotten invoices. The AI tracks payment status in real time and escalates reminders based on your preferences. Businesses using automated reminders see overdue invoices drop by an average of 42% within the first month.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Integration",
+      "desc": "Every invoice Sophiie creates syncs instantly with Xero, MYOB, or QuickBooks—no manual data entry, no reconciliation headaches. Your bookkeeper or accountant sees every appliance repair job in real time, making BAS and tax time seamless. Sophiie matches payments to invoices automatically and flags discrepancies. Ideal for appliance repair businesses who want clean books without hiring a part-time admin or spending evenings on data entry.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
+    },
+    {
+      "title": "Parts and Labour Itemisation",
+      "desc": "Sophiie itemises every appliance repair invoice with parts descriptions, supplier costs, labour rates, and callout fees—all pulled from your job notes and parts inventory. Customers see exactly what they're paying for, whether it's a new compressor for a commercial fridge or a door seal replacement on a front-loader. Transparency builds trust and reduces payment disputes. You can customise line items per job type and set default rates for common repairs.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job Type",
+      "desc": "Sophiie's invoicing dashboard shows exactly where your money is: unpaid quotes, overdue invoices, and paid jobs—filtered by appliance type, customer, or time period. See which repair categories (fridges, washing machines, ovens, dishwashers) are most profitable and where payment delays are happening. Appliance repair businesses use these insights to adjust pricing, tighten credit terms, or focus on higher-margin work. Real-time cash flow visibility helps you make smarter business decisions.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Repair Job",
+      "desc": "Your appliance tech finishes a dishwasher repair, updates the job card with parts used and labour hours, and marks the job as complete in Sophiie. The AI instantly pulls all job details—customer info, parts costs, labour rates, and any quoted extras—into a draft invoice.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Review and Send Invoice",
+      "desc": "Sophiie presents the invoice for a quick review on your phone or tablet. You confirm the line items, adjust any discounts or payment terms, and hit send. The invoice is emailed to the customer as a professional PDF with payment options (bank transfer, card, or payment link). Xero/MYOB syncs automatically in the background.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track Payment Status",
+      "desc": "Sophiie monitors every invoice and flags unpaid jobs on your dashboard. If a customer hasn't paid by the due date, the AI sends a friendly reminder. You see real-time updates when payments land, and Sophiie matches them to the correct invoice. Overdue invoices are colour-coded and escalated based on your preferences.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Analyse Cash Flow Trends",
+      "desc": "At the end of each week or month, Sophiie's cash flow reports show which appliance repair categories generate the most revenue, which customers pay on time, and where bottlenecks are. You can adjust pricing for slow-paying customers, focus on high-margin repairs, or tighten credit terms. All data feeds directly from your invoicing history.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie invoice commercial appliance repair clients differently to domestic customers?",
+      "a": "Yes. Sophiie supports multiple invoice templates and payment terms. You can set net-30 terms for commercial clients (cafes, laundromats, hotels) and immediate payment for domestic jobs. The AI applies the correct template based on customer type, and you can customise line items, logos, and footer text per client category."
+    },
+    {
+      "q": "Does Sophiie handle warranty and insurance claim invoices for appliance repairs?",
+      "a": "Yes. Sophiie can generate invoices with warranty or insurance claim references, attach supporting documents (photos, diagnostic reports, parts receipts), and track claim status. You can flag jobs as warranty/insurance during job creation, and the AI formats the invoice to match insurer or manufacturer requirements. All attachments are stored against the customer record."
+    },
+    {
+      "q": "How does Sophiie track parts costs for appliance repair invoices?",
+      "a": "Sophiie links to your parts inventory or supplier invoices. When you log a part used during a repair (e.g. fridge thermostat, washing machine pump), the AI pulls the cost and adds your markup automatically. You can set default markups per supplier or part category, and Sophiie itemises everything on the customer invoice with part numbers and descriptions."
+    },
+    {
+      "q": "Can I send invoices while I'm still on-site at the customer's home or business?",
+      "a": "Absolutely. Sophiie's mobile interface lets appliance techs generate and send invoices from their phone or tablet before they leave the job. The customer receives the invoice instantly via email or SMS, and you can accept card payments on the spot using integrated payment links. This reduces payment delays and improves cash flow for same-day repairs."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/appliance-repair-invoicing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Invoicing Software",
+      "title": "Appliance Repair Invoicing Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-software-for-appliance-repair",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Invoicing Software for Appliance Repair",
+      "title": "Invoicing Software for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI for Appliance Repair",
+      "title": "AI for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Business Software",
+      "title": "Appliance Repair Business Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-marketing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Marketing for Appliance Repair",
+      "title": "AI Marketing for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Businesses"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-accounting-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Accounting Software",
+      "title": "Appliance Repair Accounting Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-answering-service",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Answering Service",
+      "title": "Appliance Repair Answering Service",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-booking-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Booking Software",
+      "title": "Appliance Repair Booking Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-company-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Company Software",
+      "title": "Appliance Repair Company Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-crm",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair CRM",
+      "title": "Appliance Repair CRM",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-dispatch-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Dispatch Software",
+      "title": "Appliance Repair Dispatch Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-field-service-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Field Service Software",
+      "title": "Appliance Repair Field Service Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    }
+  ]
+}

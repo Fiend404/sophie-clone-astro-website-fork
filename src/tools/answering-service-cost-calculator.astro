@@ -1,0 +1,104 @@
+---
+// Auto-generated from specs/tools/answering-service-cost-calculator.json
+// Generator notes: Formula follows Step 1-4 of the article's savings calculation. Working days (22), AI capture rate (85%), and Sophiie flat cost ($300/mo) are all explicitly stated. Example in article: 10 calls/day × 35% × $400 × 33% × 22 = $4,620 missed revenue; × 85% = $3,927 recovered; + ($800 - $300) = $4,427/month total benefit — matches this formula.
+// Formula: (callsPerDay * 22 * (missRate/100) * avgJobValue * (conversionRate/100) * 0.85) + (currentServiceCost - 300)
+import ToolCard from "./_shared/ToolCard.astro";
+import NumberInput from "./_shared/NumberInput.astro";
+import Slider from "./_shared/Slider.astro";
+import ResultPanel from "./_shared/ResultPanel.astro";
+
+const title = "Answering Service Savings Calculator";
+const description = "Calculate exactly what you are spending on missed calls, answering services, or in-house reception \u2014 then see how much you could save by switching to an AI alternative. Includes real pricing data for every provider type.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83d\udcde">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+    <NumberInput
+      id="callsPerDay"
+      label="Calls per day"
+      value={10.0} min={0.0} max={200.0} step={1.0} suffix="calls/day" hint="Your average daily inbound call volume"
+    />
+    <Slider
+      id="missRate"
+      label="% of calls currently missed"
+      value={35.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+    <NumberInput
+      id="avgJobValue"
+      label="Average job value"
+      value={400.0} min={0.0} max={100000.0} step={10.0} prefix="$"
+    />
+    <Slider
+      id="conversionRate"
+      label="Conversion rate on answered calls"
+      value={33.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+    <NumberInput
+      id="currentServiceCost"
+      label="Current answering service cost"
+      value={800.0} min={0.0} max={10000.0} step={10.0} prefix="$" suffix="/mo" hint="Set to 0 if you currently have no answering service"
+    />
+  </div>
+
+  <ResultPanel
+    id="tool-result"
+    label="Total monthly benefit of switching to AI"
+    initial="–"
+    tone="success"
+    sublabel="Recovered revenue (85% AI capture) plus savings vs your current service, net of $300/mo Sophiie"
+  />
+
+  <script is:inline>
+    (function () {
+      var IDS = ["callsPerDay", "missRate", "avgJobValue", "conversionRate", "currentServiceCost"];
+      var fmt = {
+        money:   function (n) { return '$' + Math.round(Math.max(0, n)).toLocaleString(); },
+        percent: function (n) { return (Math.round(Math.max(0, n) * 10) / 10).toFixed(1) + '%'; },
+        number:  function (n) { return Math.round(Math.max(0, n)).toLocaleString(); },
+        hours:   function (n) { return (Math.round(Math.max(0, n) * 10) / 10) + ' hrs'; },
+        days:    function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' days'; },
+        calls:   function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' calls'; }
+      };
+      var getNum = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return 0;
+        var v = parseFloat(el.value);
+        return isFinite(v) ? v : 0;
+      };
+      var compute = function () {
+        var callsPerDay = getNum("callsPerDay");
+        var missRate = getNum("missRate");
+        var avgJobValue = getNum("avgJobValue");
+        var conversionRate = getNum("conversionRate");
+        var currentServiceCost = getNum("currentServiceCost");
+        var result;
+        try {
+          result = ((callsPerDay * 22 * (missRate/100) * avgJobValue * (conversionRate/100) * 0.85) + (currentServiceCost - 300));
+          if (!isFinite(result)) result = 0;
+        } catch (e) {
+          result = 0;
+        }
+        var out = document.getElementById('tool-result');
+        if (out) out.textContent = fmt["money"](result);
+      };
+      IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', compute);
+      });
+      // Defer initial compute so inputs are ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', compute);
+      } else {
+        compute();
+      }
+    })();
+  </script>
+</ToolCard>

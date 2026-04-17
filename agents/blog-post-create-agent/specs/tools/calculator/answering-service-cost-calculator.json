@@ -1,0 +1,74 @@
+{
+  "title": "Answering Service Savings Calculator",
+  "icon": "📞",
+  "inputs": [
+    {
+      "id": "callsPerDay",
+      "label": "Calls per day",
+      "type": "number",
+      "default": 10.0,
+      "min": 0.0,
+      "max": 200.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "calls/day",
+      "hint": "Your average daily inbound call volume"
+    },
+    {
+      "id": "missRate",
+      "label": "% of calls currently missed",
+      "type": "slider",
+      "default": 35.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Industry average for tradies is 30-40%"
+    },
+    {
+      "id": "avgJobValue",
+      "label": "Average job value",
+      "type": "number",
+      "default": 400.0,
+      "min": 0.0,
+      "max": 100000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": null
+    },
+    {
+      "id": "conversionRate",
+      "label": "Conversion rate on answered calls",
+      "type": "slider",
+      "default": 33.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Industry average is 30-35%"
+    },
+    {
+      "id": "currentServiceCost",
+      "label": "Current answering service cost",
+      "type": "number",
+      "default": 800.0,
+      "min": 0.0,
+      "max": 10000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": "/mo",
+      "hint": "Set to 0 if you currently have no answering service"
+    }
+  ],
+  "formula": "(callsPerDay * 22 * (missRate/100) * avgJobValue * (conversionRate/100) * 0.85) + (currentServiceCost - 300)",
+  "result": {
+    "label": "Total monthly benefit of switching to AI",
+    "format": "money",
+    "tone": "success",
+    "sublabel": "Recovered revenue (85% AI capture) plus savings vs your current service, net of $300/mo Sophiie"
+  },
+  "notes": "Formula follows Step 1-4 of the article's savings calculation. Working days (22), AI capture rate (85%), and Sophiie flat cost ($300/mo) are all explicitly stated. Example in article: 10 calls/day × 35% × $400 × 33% × 22 = $4,620 missed revenue; × 85% = $3,927 recovered; + ($800 - $300) = $4,427/month total benefit — matches this formula."
+}

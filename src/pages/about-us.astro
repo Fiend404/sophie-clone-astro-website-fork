@@ -1,6 +1,8 @@
 ---
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import SEO from '../components/SEO.astro';
+import Tracking from '../components/Tracking.astro';
 
 const stats = [
     { value: '24/7', label: 'Availability', desc: 'Sophiie answers calls and enquiries instantly, ensuring your business never misses an opportunity—even after hours.' },
@@ -21,8 +23,11 @@ const uniqueCards = [
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>About Sophiie AI | Our Story</title>
-    <meta name="description" content="Sophiie AI is designed to help businesses streamline operations, capture every opportunity, and enhance customer experiences."/>
+    <SEO
+        title="About Sophiie AI | Our Story"
+        description="Sophiie AI is designed to help businesses streamline operations, capture every opportunity, and enhance customer experiences."
+    />
+    <Tracking />
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>

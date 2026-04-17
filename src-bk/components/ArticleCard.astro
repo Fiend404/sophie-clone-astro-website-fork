@@ -1,0 +1,58 @@
+---
+interface Props {
+    slug: string;
+    title: string;
+    heroImg: string;
+    description: string;
+    category?: string;
+    tags?: string[];
+    showCategory?: boolean;
+    showArrow?: boolean;
+    imageHeight?: string;
+    imageRounding?: string;
+}
+
+function slugify(text: string) {
+    return text.toLowerCase().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim();
+}
+
+const {
+    slug,
+    title,
+    heroImg,
+    description,
+    category = '',
+    tags = [],
+    showCategory = true,
+    showArrow = true,
+    imageHeight = '200px',
+    imageRounding = 'rounded-xl',
+} = Astro.props;
+---
+
+<div class="overflow-hidden">
+    <a href={`/news/${slug}`} class="block group">
+        <div class={`${imageRounding} overflow-hidden mb-4`} style={`height: ${imageHeight};`}>
+            <img src={heroImg} alt={title} class="w-full h-full object-cover"/>
+        </div>
+        <div>
+            {showCategory && category && (
+                <p class="text-base text-[#4b5563] mb-2">{category}</p>
+            )}
+            <div class={`flex items-start ${showArrow ? 'justify-between gap-3' : ''}`}>
+                <h3 class="text-lg font-semibold text-[#101828] leading-[21.6px] mb-2">{title}</h3>
+                {showArrow && (
+                    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d52daf438c1a007682df56_industry-sldr-bx-arr.svg" alt="" class="w-[10px] h-4 mt-1 flex-shrink-0"/>
+                )}
+            </div>
+            <p class="text-sm text-[#4a5565] leading-[21px] mb-2">{description}</p>
+        </div>
+    </a>
+    {tags.length > 0 && (
+        <div class="flex flex-wrap gap-1.5 mt-2">
+            {tags.slice(0, 3).map(tag => (
+                <a href={`/news#${slugify(tag)}`} class="inline-block px-2 py-0.5 text-xs font-medium text-brand bg-brand-50 rounded-full hover:bg-brand-100 transition-colors">{tag}</a>
+            ))}
+        </div>
+    )}
+</div>

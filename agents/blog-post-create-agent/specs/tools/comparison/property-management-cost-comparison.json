@@ -1,0 +1,198 @@
+{
+  "title": "Property Management Phone Handling: Cost & Capability Comparison",
+  "icon": "📞",
+  "intro": "Tick the capabilities your agency needs and see which phone-handling option — from voicemail to full AI automation — actually fits your portfolio.",
+  "criteria": [
+    {
+      "id": "afterHours247",
+      "label": "24/7 after-hours coverage",
+      "description": "Answers emergency calls outside business hours, weekends, and during staff leave"
+    },
+    {
+      "id": "flatMonthlyFee",
+      "label": "Flat monthly fee (no per-minute charges)",
+      "description": "Predictable cost regardless of call volume"
+    },
+    {
+      "id": "maintenanceTriage",
+      "label": "Maintenance triage & categorisation",
+      "description": "Classifies issues by trade and urgency"
+    },
+    {
+      "id": "tradieDispatch",
+      "label": "Dispatches tradespeople automatically",
+      "description": "Contacts approved contractors without staff involvement"
+    },
+    {
+      "id": "logsToPms",
+      "label": "Logs requests into property management software",
+      "description": "No manual data entry after the call"
+    },
+    {
+      "id": "tenantConfirmations",
+      "label": "Sends tenant confirmations & updates",
+      "description": "SMS/email updates on maintenance progress"
+    },
+    {
+      "id": "humanEmpathy",
+      "label": "Human operator for sensitive calls",
+      "description": "Real person on the line for emotionally charged conversations"
+    },
+    {
+      "id": "propertySpecificTraining",
+      "label": "Property-management-specific training",
+      "description": "Understands lease, strata, and maintenance terminology"
+    },
+    {
+      "id": "quickDeploy",
+      "label": "Deploys in under 4 weeks",
+      "description": "Fast setup without major system overhaul"
+    },
+    {
+      "id": "scalesWithoutHeadcount",
+      "label": "Scales without adding headcount",
+      "description": "Handles portfolio growth without linear hiring"
+    }
+  ],
+  "vendors": [
+    {
+      "name": "In-House Receptionist",
+      "tagline": "Full-time staff member answering calls alongside other admin",
+      "price": "$55,000–$65,000/year",
+      "best_for": "Small agencies that need a human presence in the office",
+      "features": {
+        "afterHours247": false,
+        "flatMonthlyFee": true,
+        "maintenanceTriage": true,
+        "tradieDispatch": true,
+        "logsToPms": true,
+        "tenantConfirmations": true,
+        "humanEmpathy": true,
+        "propertySpecificTraining": true,
+        "quickDeploy": false,
+        "scalesWithoutHeadcount": false
+      },
+      "pros": [
+        "Human empathy for sensitive calls",
+        "Handles non-phone admin too",
+        "On-site presence"
+      ],
+      "cons": [
+        "No after-hours coverage",
+        "4 weeks leave + sick days create gaps",
+        "Only 17% utilisation on calls"
+      ]
+    },
+    {
+      "name": "Voicemail + Callback",
+      "tagline": "Existing phone plan with manual callbacks",
+      "price": "Free (existing phone plan)",
+      "best_for": "Agencies under 50 doors with predictable call patterns",
+      "features": {
+        "afterHours247": false,
+        "flatMonthlyFee": true,
+        "maintenanceTriage": false,
+        "tradieDispatch": false,
+        "logsToPms": false,
+        "tenantConfirmations": false,
+        "humanEmpathy": false,
+        "propertySpecificTraining": false,
+        "quickDeploy": true,
+        "scalesWithoutHeadcount": false
+      },
+      "pros": [
+        "No additional cost",
+        "Simple to set up"
+      ],
+      "cons": [
+        "85% of tenants don't leave a message",
+        "Liability for emergency maintenance",
+        "Creates repeat callbacks and owner escalations"
+      ]
+    },
+    {
+      "name": "Traditional Answering Service (e.g. VoiceNation)",
+      "tagline": "Operators take messages and forward to your team",
+      "price": "$200–$800/month ($1.00–$2.80/min)",
+      "best_for": "Agencies needing basic after-hours message capture",
+      "features": {
+        "afterHours247": true,
+        "flatMonthlyFee": false,
+        "maintenanceTriage": true,
+        "tradieDispatch": false,
+        "logsToPms": false,
+        "tenantConfirmations": false,
+        "humanEmpathy": true,
+        "propertySpecificTraining": true,
+        "quickDeploy": true,
+        "scalesWithoutHeadcount": false
+      },
+      "pros": [
+        "Reliable call capture",
+        "After-hours coverage",
+        "Industry-trained operators"
+      ],
+      "cons": [
+        "Premium after-hours rates (1.5–2x)",
+        "Doesn't close the loop — staff still action each message",
+        "8–15 min admin per call"
+      ]
+    },
+    {
+      "name": "Human Virtual Receptionist",
+      "tagline": "Remote human receptionist handling calls during business hours",
+      "price": "$400–$1,200/month",
+      "best_for": "Agencies wanting a human voice without hiring in-house",
+      "features": {
+        "afterHours247": false,
+        "flatMonthlyFee": false,
+        "maintenanceTriage": true,
+        "tradieDispatch": false,
+        "logsToPms": false,
+        "tenantConfirmations": false,
+        "humanEmpathy": true,
+        "propertySpecificTraining": true,
+        "quickDeploy": true,
+        "scalesWithoutHeadcount": true
+      },
+      "pros": [
+        "No salary, super, or leave overhead",
+        "Human empathy on calls",
+        "Cheaper than in-house staff"
+      ],
+      "cons": [
+        "Message-taking only — no workflow completion",
+        "Per-minute charges",
+        "After-hours at premium rates"
+      ]
+    },
+    {
+      "name": "AI Virtual Receptionist (e.g. Sophiie)",
+      "tagline": "AI answers, triages, logs, dispatches, and confirms — end-to-end",
+      "price": "$200–$400/month (flat)",
+      "best_for": "Agencies with 100+ doors wanting full phone-to-dispatch automation",
+      "features": {
+        "afterHours247": true,
+        "flatMonthlyFee": true,
+        "maintenanceTriage": true,
+        "tradieDispatch": true,
+        "logsToPms": true,
+        "tenantConfirmations": true,
+        "humanEmpathy": false,
+        "propertySpecificTraining": true,
+        "quickDeploy": true,
+        "scalesWithoutHeadcount": true
+      },
+      "pros": [
+        "24/7 coverage with no premium rates",
+        "Recovers 60–80 hrs/month of staff time",
+        "Deploys in 1–2 weeks with call forwarding"
+      ],
+      "cons": [
+        "Less suited to emotionally charged calls (~15–20% of volume)",
+        "Requires contractor list setup"
+      ]
+    }
+  ],
+  "notes": "Vendors and feature data drawn from 'What Does a Property Management Answering Service Cost', 'Property Management Virtual Receptionist vs In-House Staff', 'Property Management Phone Service Options Compared', and 'Property Management Automation: Where AI Saves the Most' sections, plus the comparison bullets listing in-house, human virtual, and AI virtual receptionist costs."
+}

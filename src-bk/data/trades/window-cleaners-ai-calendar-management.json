@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/window-cleaners",
+  "pageTitle": "AI Calendar Management for Window Cleaners | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps window cleaners businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Window Cleaners",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Window Cleaners",
+  "featuresHeading": "Why Window Cleaners Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "AI-Optimised Window Cleaning Round Management",
+      "desc": "Your cleaners service 15 to 25 residential windows per day on set fortnightly or monthly rounds. Sophiie builds these rounds for maximum efficiency, clustering properties by street and suburb, accounting for window count and access requirements at each stop. New clients are slotted into the optimal position on existing rounds.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Weather-Responsive Round Scheduling",
+      "desc": "High winds make ladder and rope access work dangerous. Heavy rain leaves streaks on freshly cleaned windows. Sophiie monitors weather forecasts, flags at-risk days, reschedules affected rounds, and <a href=\"/trade/window-cleaners/ai-receptionist\">notifies customers automatically</a>. Ground-level work and equipment maintenance fill bad weather days.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Safety Compliance for Height Work Scheduling",
+      "desc": "Multi-storey and high-rise work needs working-at-height certified cleaners with appropriate equipment. Sophiie checks certifications before assigning height work, <a href=\"/trade/window-cleaners/ai-custom-training\">tracks training expiry dates</a>, and ensures safety documentation is current for every job.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Route Optimisation for Maximum Properties Per Day",
+      "desc": "Window cleaning is volume-based — more properties per day means more revenue. Sophiie minimises travel between stops, accounts for varying clean times by property size, and reoptimises routes when clients are added or removed from rounds.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Commercial Contract and Strata Schedule Management",
+      "desc": "Office buildings, shopping centres, and strata complexes need regular window cleaning on fixed schedules. Sophiie manages <a href=\"/trade/window-cleaners/ai-appointment-booking\">recurring commercial bookings</a>, schedules around building access restrictions, and provides completion reports to facility managers and strata committees.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Window Cleaning Services and Rounds",
+      "desc": "Add your service types, cleaner profiles with safety certifications, equipment, coverage suburbs, and existing client rounds. Configure frequency and access requirements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Import Your Client Base and Recurring Rounds",
+      "desc": "Connect your calendar and client list. Sophiie imports your rounds and starts optimising routes and round assignments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Manages Rounds, Weather Impacts, and Safety Compliance",
+      "desc": "Sophiie runs optimised rounds, adjusts for weather, checks safety certifications for height work, and manages commercial contract schedules.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Round Efficiency and Cleaner Productivity",
+      "desc": "Monitor properties per cleaner per day, round efficiency, weather-related reschedules, and commercial contract compliance from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Window Cleaners: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling help window cleaning businesses?",
+      "a": "Sophiie optimises recurring cleaning rounds by geography, handles weather-dependent rescheduling, manages safety compliance for height work, and coordinates commercial contract schedules."
+    },
+    {
+      "q": "Can it manage fortnightly and monthly cleaning rounds?",
+      "a": "Yes. Different clients can be on different frequencies — weekly, fortnightly, monthly, or quarterly. Sophiie manages all frequencies on one calendar and optimises routes for each round day."
+    },
+    {
+      "q": "How does weather affect window cleaning schedules?",
+      "a": "Sophiie monitors forecasts and reschedules rounds when high winds or heavy rain make work unsafe or ineffective. Ground-level work fills bad weather days and customers are notified automatically."
+    },
+    {
+      "q": "Does it check safety certifications for height work?",
+      "a": "Absolutely. Working-at-height certifications and training records are verified before any multi-storey or rope access work is assigned. Sophiie alerts you before certifications expire."
+    },
+    {
+      "q": "Can it handle commercial building access restrictions?",
+      "a": "Yes. Building access windows, after-hours requirements, and strata committee preferences are configured per property. Sophiie schedules within these constraints."
+    },
+    {
+      "q": "How many properties can a cleaner service per day with optimised routing?",
+      "a": "Most window cleaners service 15 to 25 residential properties per day with optimised suburb-based routing, compared to 10 to 15 without it. The exact number depends on window count and access complexity."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/window-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/hero.png",
+      "alt": "Window Cleaners",
+      "title": "AI Appointment Booking for Window Cleaners",
+      "description": "Discover how Sophiie's ai appointment booking helps window cleaners businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/window-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/hero.png",
+      "alt": "Window Cleaners",
+      "title": "AI CRM for Window Cleaners",
+      "description": "Discover how Sophiie's ai crm helps window cleaners businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/window-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/hero.png",
+      "alt": "Window Cleaners",
+      "title": "AI Billing for Window Cleaners",
+      "description": "Discover how Sophiie's ai billing helps window cleaners businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Calendar Management for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/gutter-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/gutter-cleaning/hero.png",
+      "alt": "Gutter Cleaning",
+      "title": "AI Calendar Management for Gutter Cleaning",
+      "description": "See how gutter cleaning businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Calendar Management for Carpet Cleaners",
+      "description": "See how carpet cleaners businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/cleaning-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/hero.png",
+      "alt": "Cleaning Services",
+      "title": "AI Calendar Management for Cleaning Services",
+      "description": "See how cleaning services businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/painters",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+      "alt": "Painters",
+      "title": "AI Calendar Management for Painters",
+      "description": "See how painters businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for window cleaners",
+    "secondary_keywords": [
+      "ai calendar management for window cleaners",
+      "ai scheduling for window cleaners",
+      "job dispatch for window cleaners"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

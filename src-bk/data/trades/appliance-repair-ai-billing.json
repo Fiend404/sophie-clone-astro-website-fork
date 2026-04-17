@@ -1,0 +1,162 @@
+{
+  "slug": "ai-billing/appliance-repair",
+  "pageTitle": "AI Billing for Appliance Repair | Automated Invoicing & Estimating | Sophiie",
+  "metaDescription": "AI billing software for appliance repair that automates invoicing, generates quotes, tracks payments, and syncs with Xero and MYOB. Try Sophiie free.",
+  "heroTitle": "AI Billing for Appliance Repair",
+  "heroSubtitle": "Automated Invoicing, Quoting, and Payment Tracking for Appliance Repair",
+  "featuresHeading": "Why Appliance Repair Choose Sophiie for AI Billing",
+  "features": [
+    {
+      "title": "Automated Invoicing for Appliance Repair — From Job to Invoice in Seconds",
+      "desc": "Appliance repair techs deal with parts markups, warranty claims, and call-out fees — often quoting on the spot at the customer's kitchen bench. Sophiie's AI billing generates professional invoices the moment a job is marked complete. It pulls job details, materials used, labour hours, and travel charges into a branded invoice — then sends it to the customer via <a href=\"/trade/appliance-repair/ai-email-responder\">email</a> or SMS. No more handwriting invoices in the van or forgetting to bill for replacement motors.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-billing/1.png"
+    },
+    {
+      "title": "AI Quote Generation Built for Appliance Repair",
+      "desc": "Sophiie creates accurate quotes for washing machine repairs, fridge servicing, oven fixes, and dishwasher diagnostics using your pricing rules, material rates, and service area markups. The AI learns from your past jobs to suggest line items you might miss — like belts or travel charges. Customers receive professional PDF quotes they can approve with one tap, converting more enquiries into confirmed <a href=\"/trade/appliance-repair/ai-appointment-booking\">bookings</a>.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-billing/2.png"
+    },
+    {
+      "title": "Payment Tracking and Automated Follow-Ups",
+      "desc": "Appliance Repair businesses lose thousands each year to late payments and forgotten invoices. Sophiie tracks every invoice from sent to paid, sends automated payment reminders at intervals you set, and flags overdue accounts before they become bad debts. For commercial kitchen equipment maintenance contracts, you can set up progress billing with milestone payments — so cash flow stays healthy even on longer projects.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-billing/3.png"
+    },
+    {
+      "title": "Xero and MYOB Integration for Appliance Repair",
+      "desc": "Every invoice, payment, and expense syncs automatically with Xero or MYOB — no double entry, no reconciliation headaches at BAS time. Sophiie maps your appliance repair job types to the right account codes, tracks GST on materials and labour separately, and keeps your books audit-ready. Your accountant gets clean data. You get weekends back.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-billing/4.png"
+    },
+    {
+      "title": "Progress Billing and Deposit Management",
+      "desc": "Larger jobs like commercial kitchen equipment maintenance contracts need staged invoicing — deposits, progress claims, and final invoices tied to milestones. Sophiie handles the entire billing lifecycle: collects deposits at booking, triggers progress invoices when you update job status, and sends the final balance on completion. Customers see exactly what they're paying for at each stage, reducing disputes and speeding up payment.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-billing/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Appliance Repair Pricing and Templates",
+      "desc": "Add your service rates, materials pricing, travel charges, and invoice templates. Sophiie learns your pricing structure for washing machine repairs, fridge servicing, oven fixes, and dishwasher diagnostics so every quote and invoice is accurate from day one.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Accounting Software",
+      "desc": "Link Sophiie to Xero, MYOB, or QuickBooks in under five minutes. Your chart of accounts, tax codes, and customer records sync automatically — no manual mapping required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Generates Quotes and Invoices for Every Job",
+      "desc": "When a job is booked or completed, Sophiie generates the quote or invoice instantly using your pricing rules. For a washing machine motor replacement with parts and labour, the AI pulls in every line item, calculates GST, and sends it to the customer — while you stay on-site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Payments and Grow Your Revenue",
+      "desc": "Monitor outstanding invoices, overdue payments, and revenue trends from the Sophiie dashboard. Automated reminders chase late payers so you can focus on washing machine repairs — not accounts receivable.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Billing for Appliance Repair: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI billing work for appliance repair?",
+      "a": "Sophiie uses AI to automate your entire billing workflow. When you complete a job — whether it's a washing machine motor replacement with parts and labour — the system generates a professional invoice with all line items, materials, labour, and GST calculated. It sends the invoice to the customer and tracks payment automatically."
+    },
+    {
+      "q": "Can Sophiie generate quotes for appliance repair jobs?",
+      "a": "Yes. Sophiie creates detailed quotes for washing machine repairs, fridge servicing, oven fixes, and dishwasher diagnostics using your saved pricing, material rates, and labour costs. The AI suggests line items based on similar past jobs so nothing gets missed. Customers receive a professional PDF quote they can approve with one click."
+    },
+    {
+      "q": "Does it integrate with Xero or MYOB?",
+      "a": "Absolutely. Sophiie syncs invoices, payments, and expenses directly with Xero, MYOB, and QuickBooks. Every transaction maps to the correct account code with GST handled automatically. Your bookkeeper or accountant sees clean, reconciled data without you touching the accounting software."
+    },
+    {
+      "q": "Can I set up progress billing for larger appliance repair jobs?",
+      "a": "Yes. For commercial kitchen equipment maintenance contracts, Sophiie supports staged billing with deposits, progress claims, and final invoices. You define the milestones and payment percentages — the system sends each invoice automatically when you update the job status."
+    },
+    {
+      "q": "How does Sophiie handle overdue invoices?",
+      "a": "Sophiie sends automated payment reminders at intervals you choose — 7 days, 14 days, 30 days overdue. Each reminder is professional and branded to your appliance repair business. The dashboard flags overdue accounts and shows your total outstanding balance so you can follow up on the biggest debts first."
+    },
+    {
+      "q": "How much does AI billing for appliance repair cost?",
+      "a": "Sophiie starts from a fraction of the cost of a bookkeeper or <a href=\"/trade/appliance-repair/ai-receptionist\">admin assistant</a>, with no lock-in contracts. You can start free and scale as your appliance repair business grows — adding team members, job types, and integrations as needed."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/appliance-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/appliance-repair/hero.png",
+      "alt": "Appliance Repair",
+      "title": "AI Calendar Management for Appliance Repair",
+      "description": "Discover how Sophiie's ai calendar management helps appliance repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/appliance-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/appliance-repair/hero.png",
+      "alt": "Appliance Repair",
+      "title": "AI CRM for Appliance Repair",
+      "description": "Discover how Sophiie's ai crm helps appliance repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-contact-hub/appliance-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/appliance-repair/hero.png",
+      "alt": "Appliance Repair",
+      "title": "AI Contact Hub for Appliance Repair",
+      "description": "Discover how Sophiie's ai contact hub helps appliance repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Billing for Plumbers",
+      "description": "See how plumbers businesses use Sophiie's ai billing."
+    },
+    {
+      "href": "/services/ai-billing/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Billing for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai billing."
+    },
+    {
+      "href": "/services/ai-billing/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI Billing for Hot Tub Repair",
+      "description": "See how hot tub repair businesses use Sophiie's ai billing."
+    },
+    {
+      "href": "/services/ai-billing/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI Billing for Pool Services",
+      "description": "See how pool services businesses use Sophiie's ai billing."
+    },
+    {
+      "href": "/services/ai-billing/generator-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+      "alt": "Generator Repair",
+      "title": "AI Billing for Generator Repair",
+      "description": "See how generator repair businesses use Sophiie's ai billing."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/appliance-repair/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/appliance-repair/phone.png",
+  "seo": {
+    "primary_keyword": "appliance repair invoice",
+    "secondary_keywords": [
+      "appliance repair invoice software",
+      "appliance repair business invoicing software",
+      "appliance repair invoicing software",
+      "appliance repair invoice template",
+      "appliance repair service invoicing software",
+      "invoicing software for appliance repair",
+      "appliance repair estimating software"
+    ],
+    "total_sv": 685,
+    "keyword_count": 13
+  }
+}

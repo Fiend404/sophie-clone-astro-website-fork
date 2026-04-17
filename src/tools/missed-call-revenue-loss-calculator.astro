@@ -1,0 +1,104 @@
+---
+// Auto-generated from specs/tools/missed-call-revenue-loss-calculator.json
+// Generator notes: Formula taken directly from article: 'Monthly Revenue Loss = Daily Calls x Miss Rate x Working Days x Job Value x Conversion Rate' (section: How the Missed Call Revenue Loss Calculator Works). Defaults: 15 calls/day and $400 job value from opening paragraph plumber example; 23% miss rate is the stated Australian trades average; 35% conversion rate is the stated trades baseline; 22 working days from the FAQ example '15 calls/day x 25% x 22 days x $400 x 35% = $11,550/month'.
+// Formula: dailyCalls * (missRate/100) * workingDays * avgJobValue * (conversionRate/100)
+import ToolCard from "./_shared/ToolCard.astro";
+import NumberInput from "./_shared/NumberInput.astro";
+import Slider from "./_shared/Slider.astro";
+import ResultPanel from "./_shared/ResultPanel.astro";
+
+const title = "Missed Call Revenue Loss Calculator";
+const description = "Calculate exactly how much revenue your business loses from missed calls each month. Enter your call volume, average job value, and conversion rate to see the dollar impact \u2014 then learn how to fix it.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83d\udcde">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+    <NumberInput
+      id="dailyCalls"
+      label="Daily inbound calls"
+      value={15.0} min={1.0} max={200.0} step={1.0} suffix="calls/day" hint="Typical: 5-10 solo, 10-25 small team, 25-50+ established"
+    />
+    <Slider
+      id="missRate"
+      label="Miss rate"
+      value={23.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+    <NumberInput
+      id="avgJobValue"
+      label="Average job value"
+      value={400.0} min={0.0} max={100000.0} step={10.0} prefix="$" hint="Plumbers $250-500, electricians $300-600, HVAC $400-800"
+    />
+    <Slider
+      id="conversionRate"
+      label="Phone-to-booking conversion rate"
+      value={35.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+    <NumberInput
+      id="workingDays"
+      label="Working days per month"
+      value={22.0} min={1.0} max={31.0} step={1.0} suffix="days"
+    />
+  </div>
+
+  <ResultPanel
+    id="tool-result"
+    label="Monthly revenue lost to missed calls"
+    initial="–"
+    tone="warning"
+    sublabel="Revenue walking out the door each month \u2014 recoverable with a missed call solution"
+  />
+
+  <script is:inline>
+    (function () {
+      var IDS = ["dailyCalls", "missRate", "avgJobValue", "conversionRate", "workingDays"];
+      var fmt = {
+        money:   function (n) { return '$' + Math.round(Math.max(0, n)).toLocaleString(); },
+        percent: function (n) { return (Math.round(Math.max(0, n) * 10) / 10).toFixed(1) + '%'; },
+        number:  function (n) { return Math.round(Math.max(0, n)).toLocaleString(); },
+        hours:   function (n) { return (Math.round(Math.max(0, n) * 10) / 10) + ' hrs'; },
+        days:    function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' days'; },
+        calls:   function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' calls'; }
+      };
+      var getNum = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return 0;
+        var v = parseFloat(el.value);
+        return isFinite(v) ? v : 0;
+      };
+      var compute = function () {
+        var dailyCalls = getNum("dailyCalls");
+        var missRate = getNum("missRate");
+        var avgJobValue = getNum("avgJobValue");
+        var conversionRate = getNum("conversionRate");
+        var workingDays = getNum("workingDays");
+        var result;
+        try {
+          result = (dailyCalls * (missRate/100) * workingDays * avgJobValue * (conversionRate/100));
+          if (!isFinite(result)) result = 0;
+        } catch (e) {
+          result = 0;
+        }
+        var out = document.getElementById('tool-result');
+        if (out) out.textContent = fmt["money"](result);
+      };
+      IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', compute);
+      });
+      // Defer initial compute so inputs are ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', compute);
+      } else {
+        compute();
+      }
+    })();
+  </script>
+</ToolCard>

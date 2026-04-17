@@ -1,0 +1,678 @@
+[
+    {
+        "slug": "air-conditioning-hvac",
+        "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692466fdbd96a55f92128222_air-bnr.jpg",
+        "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246755936f3d7d22f8857f_air-form.jpg",
+        "pageTitle": "AI for HVAC Business",
+        "metaDescription": "Run your HVAC business on autopilot. Sophiie answers calls and enquiries, qualifies jobs, schedules technicians, and keeps every customer message in one place.",
+        "heroTitle": "AI for HVAC Business",
+        "heroSubtitle": "24/7 AI Office Manager for HVAC Tradies",
+        "features": [
+            {
+                "title": "24/7 AI Calls Answering for HVAC",
+                "desc": "Sophiie operates 24/7, distinguishing between urgent repairs, installations, and routine maintenance. She books directly into your connected calendar and prioritises emergencies for on-call teams purpose-built for a market where business owners face rising call screening, app-based customer habits, and growing caution due to phone scams.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+            },
+            {
+                "title": "Smart AI Scheduling for HVAC",
+                "desc": "Automatically balance your team's calendars with smart AI scheduling. Sophiie's automated SMS reminders help reduce client no-shows — evidence-based studies report ~32% fewer missed appointments in controlled NSW healthcare programs.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+            },
+            {
+                "title": "Easy Manage Your Jobs",
+                "desc": "From the first enquiry to the final invoice, every task, note, photo and job status is stored in one central timeline. This organised record-keeping supports smooth team handovers and follows Australian guidance on maintaining complete, secure business records that strengthen compliance and cash-flow oversight.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+            },
+            {
+                "title": "AI Messaging for HVAC",
+                "desc": "Unify customer comms in one inbox: quotes, confirmations and \"on-the-way\" alerts send via SMS/email, and replies thread back to the job. This meets how Australians communicate today (growing use of internet-enabled calling and messaging), and public health services commonly use SMS reminders as a standard operational nudge.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+            },
+            {
+                "title": "Set AI Chatbot for your Website",
+                "desc": "Turn visitors into customers with Sophiie, your always-on AI receptionist chatbot. It connects seamlessly with your website to answer questions, capture enquiries, and book jobs instantly, giving your service business professional, 24/7 online support.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+            },
+            {
+                "title": "Customise Sophiie: Your AI, Your Way",
+                "desc": "Imagine an AI receptionist that truly grasps your business's nuances. With our unique Train Sophiie feature, you can effortlessly tailor its responses to reflect your brand's specific needs, tone, and operational style.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+            }
+        ],
+        "steps": [
+            {
+                "num": "01",
+                "title": "Customise Your AI Assistant",
+                "desc": "Upload your proprietary business data (services, rates, geographical focus) to tailor the AI's response and expertise.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+            },
+            {
+                "num": "02",
+                "title": "Integrate with Existing Business Systems",
+                "desc": "Achieve seamless integration by linking your calendars (Google/Outlook), accounting software like Xero, and other platforms via Zapier or our open API.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+            },
+            {
+                "num": "03",
+                "title": "Activate 24/7 Lead Capture",
+                "desc": "Delegate phone and online inquiries to Sophiie by forwarding your business number and embedding the AI chat widget for round-the-clock service.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+            },
+            {
+                "num": "04",
+                "title": "Unlock End-to-End Automation",
+                "desc": "Achieve maximum operational efficiency. Watch as calls, jobs, bookings, and follow-up reminders are automated and executed seamlessly across your business.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+            }
+        ],
+        "faqs": [
+            {
+                "q": "Can we keep using our existing CRM?",
+                "a": "Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency."
+            },
+            {
+                "q": "How does pricing work for HVAC businesses?",
+                "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo HVAC technicians, growing air conditioning companies, and multi-crew contractors only pay for what they need."
+            },
+            {
+                "q": "What is the process to integrate Sophiie into my HVAC business?",
+                "a": "Sign up, connect your existing calendar and Xero, add your HVAC services and rates, import client contacts, and then switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup."
+            },
+            {
+                "q": "Will it work with our current calendar?",
+                "a": "Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your HVAC scheduling accurate, and Zapier integration can support other data synchronisation."
+            },
+            {
+                "q": "Is 24/7 after-hours support included?",
+                "a": "Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance."
+            },
+            {
+                "q": "Can Sophiie book appointments directly into our calendar?",
+                "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and HVAC jobs can be assigned directly to the right technician."
+            }
+        ],
+        "otherTrades": [
+            {
+                "href": "/trade/bricklaying",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255ae4c797f749c232061f_image%20-%202025-11-25T125933.237.jpg",
+                "alt": "Bricklaying",
+                "title": "AI for Bricklaying Contractors",
+                "description": "Boost your bricklaying business with AI that handles calls, scheduling, quotes, and job management to keep projects moving smoothly."
+            },
+            {
+                "href": "/trade/arborist",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925539e8029f84e594d70ad_image%20(91).jpg",
+                "alt": "Arborists",
+                "title": "AI Tools & Solutions for Arborists",
+                "description": "AI tools that help arborists manage bookings, answer calls instantly, and schedule tree work faster for safer, more efficient operations."
+            },
+            {
+                "href": "/trade/builders-job",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255e14f449e04a623a42c4_image%20-%202025-11-25T131242.057.jpg",
+                "alt": "Builders",
+                "title": "AI for Builders",
+                "description": "AI-powered tools that help builders streamline calls, manage job schedules, and stay responsive to clients throughout every project stage."
+            },
+            {
+                "href": "/trade/electricians",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924501205a9a3c71accb77a_electri-img.jpg",
+                "alt": "Electricians",
+                "title": "AI Tools for Electricians",
+                "description": "AI solutions that help electricians respond instantly to urgent fault calls, automate scheduling, and capture more high-value jobs."
+            },
+            {
+                "href": "/trade/plumber",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69254715b77c21d1739f3e5e_image%20(82).jpg",
+                "alt": "Plumbers",
+                "title": "AI for Plumbers",
+                "description": "AI for plumbers that captures emergency calls instantly, automates job scheduling, and helps you secure more high-value plumbing work."
+            },
+            {
+                "href": "/trade/landscaping",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+                "alt": "Landscaping",
+                "title": "AI Tools for Landscaping",
+                "description": "AI solutions that help landscapers secure more bookings, manage scheduling, and respond faster to client inquiries year-round."
+            },
+            {
+                "href": "/trade/carpenters",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692562bad17a7cc08013b320_image%20-%202025-11-25T133258.910.jpg",
+                "alt": "Carpenters",
+                "title": "AI Tools & Solutions for Carpenters",
+                "description": "AI solutions designed to help carpenters automate calls, manage bookings, and stay organised while taking on more high-value jobs."
+            },
+            {
+                "href": "/trade/cleaners",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925676781684d98b04b9155_image%20-%202025-11-25T135256.583.jpg",
+                "alt": "Cleaners",
+                "title": "AI for Cleaning Business",
+                "description": "AI tools that help cleaning businesses secure more bookings, automate inquiries, and stay organised with faster job scheduling."
+            },
+            {
+                "href": "/trade/fire-services",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925773f4abf5eccfa8847d9_image%20-%202025-11-25T150034.599.jpg",
+                "alt": "Fire Services",
+                "title": "AI Tools for Fire Service Ops",
+                "description": "AI tools that support fire service contractors with instant call answering, job scheduling, and improved compliance workflows."
+            },
+            {
+                "href": "/trade/flooring",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257a3d7078bc023ebebbab_image%20-%202025-11-25T151316.373.jpg",
+                "alt": "Flooring",
+                "title": "AI Tools for Flooring Specialists",
+                "description": "AI that helps flooring specialists manage client inquiries, book jobs faster, and streamline operations from quote to installation."
+            },
+            {
+                "href": "/trade/professional-painters",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258bd0c7a06d185eb6ad19_image%20-%202025-11-25T162819.191.jpg",
+                "alt": "Painters",
+                "title": "AI for Painters",
+                "description": "AI-powered solutions that help painters manage calls, schedule jobs faster, and stay fully booked with less admin."
+            },
+            {
+                "href": "/trade/handyman-property-maintenance",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257df26e511284e6f82313_image%20-%202025-11-25T152908.832.jpg",
+                "alt": "Handyman",
+                "title": "AI Receptionist for Handyman Services",
+                "description": "AI tools for handymen and property maintenance pros to automate calls, capture more jobs, and simplify day-to-day scheduling."
+            },
+            {
+                "href": "/trade/plastering",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258504e86301a387ba48f6_image%20-%202025-11-25T155918.380.jpg",
+                "alt": "Plasterers",
+                "title": "AI tools for Plasterers",
+                "description": "AI tools for plasterers to handle calls, manage bookings, and keep jobs running smoothly without admin delays."
+            },
+            {
+                "href": "/trade/pool-maintenance",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258905e5e2a020c6b73d46_image%20-%202025-11-25T161623.803.jpg",
+                "alt": "Pool Cleaners",
+                "title": "AI Tools for Pool Cleaners",
+                "description": "AI tools that help pool maintenance specialists automate client communication, streamline bookings, and manage recurring jobs with ease."
+            },
+            {
+                "href": "/trade/fencing",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925744f7078bc023ebc9f07_image%20-%202025-11-25T144758.679.jpg",
+                "alt": "Fencing",
+                "title": "AI Tools for Fencing Contractors",
+                "description": "AI-powered tools that help fencing contractors handle inquiries faster, streamline quotes, and keep projects on schedule."
+            },
+            {
+                "href": "/trade/concreting",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69256f29d72ae105a9d65797_image%20-%202025-11-25T142602.642.jpg",
+                "alt": "Concreting",
+                "title": "AI Tools for Concrete Specialists",
+                "description": "AI for concreters that automates calls, manages schedules, and helps you secure more jobs without the admin overload."
+            },
+            {
+                "href": "/trade/roofing",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692571b841fadfa837a80726_image%20-%202025-11-25T143658.887.jpg",
+                "alt": "Roofing",
+                "title": "AI Tools for Roofing Companies",
+                "description": "AI tools that help roofing contractors capture urgent calls, book inspections faster, and streamline job management from start to finish."
+            }
+        ]
+    },
+    {
+        "slug": "electricians",
+        "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+        "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
+        "pageTitle": "AI Tools for Electricians",
+        "metaDescription": "Join hundreds of electricians, AV technicians & electrical contractors who never miss calls and have their jobs auto-booked with Sophiie AI.",
+        "heroTitle": "AI Electrical Services",
+        "heroSubtitle": "Best 24/7 AI Receptionist for Electricians",
+        "features": [
+            {
+                "title": "AI Phone Answering for Electricians",
+                "desc": "Sophiie answers 24/7, qualifies jobs, books straight into your calendar and stores transcripts. That matters because Australians are shifting how they communicate (61% used apps for voice calls in 2024; landline use fell to 15%), and call-screening is rising amid phone-based scams (about one in three reported scams start by phone).",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
+            },
+            {
+                "title": "AI Scheduling for Electricians",
+                "desc": "Sophiie checks calendar availability to propose ideal slots, then sends branded confirmations to cut no-shows; behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
+            },
+            {
+                "title": "AI Office Management for Electricians",
+                "desc": "Capture details at first contact and keep assignments, notes, photos and status in one timeline from enquiry to paid; that discipline wins in a hot market where electrician demand is high and shortages persist across Australia.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
+            },
+            {
+                "title": "AI Messaging for Electricians",
+                "desc": "Centralise SMS and email so quotes, confirmations and ETAs auto-send and replies thread back to the job; this matches how Australians now communicate, with landline use down to 15% in 2024 and messaging/calling apps increasingly preferred.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
+            },
+            {
+                "title": "Improve Customer Experience with an AI Website Chatbot",
+                "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it ensures every query is addressed promptly and accurately, improving overall user satisfaction.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
+            }
+        ],
+        "steps": [
+            {
+                "num": "01",
+                "title": "Train Sophiie",
+                "desc": "Add your services, pricing, and regions so she understands your business.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+            },
+            {
+                "num": "02",
+                "title": "Connect Your Tools",
+                "desc": "Sync calendars, Xero, ServiceM8, or other apps via Zapier or API.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+            },
+            {
+                "num": "03",
+                "title": "Forward Calls & Messages",
+                "desc": "Route calls to Sophiie and embed web chat or forms on your site.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+            },
+            {
+                "num": "04",
+                "title": "Automate Your Workflow",
+                "desc": "Bookings, quotes, invoices, and reminders all run seamlessly in sync.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+            }
+        ],
+        "faqs": [
+            {
+                "q": "How does pricing work for electrical businesses?",
+                "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo sparkies, growing electrical teams, and multi-crew contractors only pay for what they need."
+            },
+            {
+                "q": "What is the process to integrate Sophiie into my electrical business?",
+                "a": "Sign up, connect your existing calendar and Xero if applicable, add your electrical services and rates, import client contacts, and then switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup."
+            },
+            {
+                "q": "Will it work with our current calendar?",
+                "a": "Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your electrical scheduling accurate, and Zapier integration can support other data synchronisation."
+            },
+            {
+                "q": "Can we keep using our existing CRM?",
+                "a": "Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency."
+            },
+            {
+                "q": "Is 24/7 after-hours support included?",
+                "a": "Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance."
+            },
+            {
+                "q": "Can Sophiie book appointments directly into our calendar?",
+                "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and electrical jobs can be assigned directly to the right technician."
+            }
+        ],
+        "otherTrades": [
+            {
+                "href": "/trade/bricklaying",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255ae4c797f749c232061f_image%20-%202025-11-25T125933.237.jpg",
+                "alt": "Bricklaying",
+                "title": "AI for Bricklaying Contractors",
+                "description": "Boost your bricklaying business with AI that handles calls, scheduling, quotes, and job management to keep projects moving smoothly."
+            },
+            {
+                "href": "/trade/arborist",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925539e8029f84e594d70ad_image%20(91).jpg",
+                "alt": "Arborists",
+                "title": "AI Tools & Solutions for Arborists",
+                "description": "AI tools that help arborists manage bookings, answer calls instantly, and schedule tree work faster for safer, more efficient operations."
+            },
+            {
+                "href": "/trade/builders-job",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255e14f449e04a623a42c4_image%20-%202025-11-25T131242.057.jpg",
+                "alt": "Builders",
+                "title": "AI for Builders",
+                "description": "AI-powered tools that help builders streamline calls, manage job schedules, and stay responsive to clients throughout every project stage."
+            },
+            {
+                "href": "/trade/plumber",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69254715b77c21d1739f3e5e_image%20(82).jpg",
+                "alt": "Plumbers",
+                "title": "AI for Plumbers",
+                "description": "AI for plumbers that captures emergency calls instantly, automates job scheduling, and helps you secure more high-value plumbing work."
+            },
+            {
+                "href": "/trade/air-conditioning-hvac",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692466d89b4cc953fd32bdc3_air-conditionar-card.jpg",
+                "alt": "HVAC",
+                "title": "AI for HVAC Business",
+                "description": "AI tools that help HVAC and air-conditioning technicians answer calls instantly, manage bookings, and respond faster to urgent cooling and heating jobs."
+            },
+            {
+                "href": "/trade/landscaping",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+                "alt": "Landscaping",
+                "title": "AI Tools for Landscaping",
+                "description": "AI solutions that help landscapers secure more bookings, manage scheduling, and respond faster to client inquiries year-round."
+            },
+            {
+                "href": "/trade/carpenters",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692562bad17a7cc08013b320_image%20-%202025-11-25T133258.910.jpg",
+                "alt": "Carpenters",
+                "title": "AI Tools & Solutions for Carpenters",
+                "description": "AI solutions designed to help carpenters automate calls, manage bookings, and stay organised while taking on more high-value jobs."
+            },
+            {
+                "href": "/trade/cleaners",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925676781684d98b04b9155_image%20-%202025-11-25T135256.583.jpg",
+                "alt": "Cleaners",
+                "title": "AI for Cleaning Business",
+                "description": "AI tools that help cleaning businesses secure more bookings, automate inquiries, and stay organised with faster job scheduling."
+            },
+            {
+                "href": "/trade/fire-services",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925773f4abf5eccfa8847d9_image%20-%202025-11-25T150034.599.jpg",
+                "alt": "Fire Services",
+                "title": "AI Tools for Fire Service Ops",
+                "description": "AI tools that support fire service contractors with instant call answering, job scheduling, and improved compliance workflows."
+            },
+            {
+                "href": "/trade/flooring",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257a3d7078bc023ebebbab_image%20-%202025-11-25T151316.373.jpg",
+                "alt": "Flooring",
+                "title": "AI Tools for Flooring Specialists",
+                "description": "AI that helps flooring specialists manage client inquiries, book jobs faster, and streamline operations from quote to installation."
+            },
+            {
+                "href": "/trade/professional-painters",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258bd0c7a06d185eb6ad19_image%20-%202025-11-25T162819.191.jpg",
+                "alt": "Painters",
+                "title": "AI for Painters",
+                "description": "AI-powered solutions that help painters manage calls, schedule jobs faster, and stay fully booked with less admin."
+            },
+            {
+                "href": "/trade/handyman-property-maintenance",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257df26e511284e6f82313_image%20-%202025-11-25T152908.832.jpg",
+                "alt": "Handyman",
+                "title": "AI Receptionist for Handyman Services",
+                "description": "AI tools for handymen and property maintenance pros to automate calls, capture more jobs, and simplify day-to-day scheduling."
+            },
+            {
+                "href": "/trade/plastering",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258504e86301a387ba48f6_image%20-%202025-11-25T155918.380.jpg",
+                "alt": "Plasterers",
+                "title": "AI tools for Plasterers",
+                "description": "AI tools for plasterers to handle calls, manage bookings, and keep jobs running smoothly without admin delays."
+            },
+            {
+                "href": "/trade/pool-maintenance",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258905e5e2a020c6b73d46_image%20-%202025-11-25T161623.803.jpg",
+                "alt": "Pool Cleaners",
+                "title": "AI Tools for Pool Cleaners",
+                "description": "AI tools that help pool maintenance specialists automate client communication, streamline bookings, and manage recurring jobs with ease."
+            },
+            {
+                "href": "/trade/fencing",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925744f7078bc023ebc9f07_image%20-%202025-11-25T144758.679.jpg",
+                "alt": "Fencing",
+                "title": "AI Tools for Fencing Contractors",
+                "description": "AI-powered tools that help fencing contractors handle inquiries faster, streamline quotes, and keep projects on schedule."
+            },
+            {
+                "href": "/trade/concreting",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69256f29d72ae105a9d65797_image%20-%202025-11-25T142602.642.jpg",
+                "alt": "Concreting",
+                "title": "AI Tools for Concrete Specialists",
+                "description": "AI for concreters that automates calls, manages schedules, and helps you secure more jobs without the admin overload."
+            },
+            {
+                "href": "/trade/roofing",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692571b841fadfa837a80726_image%20-%202025-11-25T143658.887.jpg",
+                "alt": "Roofing",
+                "title": "AI Tools for Roofing Companies",
+                "description": "AI tools that help roofing contractors capture urgent calls, book inspections faster, and streamline job management from start to finish."
+            }
+        ]
+    },
+    {
+        "slug": "plumber",
+        "pageTitle": "AI for Plumbers",
+        "metaDescription": "Sophiie is AI Office Manager for plumbers that captures calls and online enquiries, schedules jobs, and keeps all communication in one central hub.",
+        "heroTitle": "AI Assistant for Plumbers",
+        "heroSubtitle": "Run Your Plumbing Business Smarter with Our AI Office Manager",
+        "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925472d90f611815781b638_image%20(83).jpg",
+        "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925478d7ef43ae5043db239_image%20(84).jpg",
+        "features": [
+            {
+                "title": "Never Miss a Customer Call Again",
+                "desc": "With 24/7 AI call handling, Sophiie filters repairs, installs and service requests instantly. Each booking drops into your calendar while urgent jobs get escalated to your on-call team.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69269234509df519f0c9b27e_Content%205%20(1).jpg"
+            },
+            {
+                "title": "Easy AI Scheduling for Plumbers",
+                "desc": "Sophiie analyses your schedules, notes site addresses and job duration to optimise bookings. Confirmations and behaviourally framed reminders drive punctuality and cut no-shows.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69269254bd32446e9a803076_Content%203%20(2).jpg"
+            },
+            {
+                "title": "Smart Office Manager for Plumbers",
+                "desc": "Keep every job detail in a single timeline from first call to final payment (assignments, notes, site photos, status). Centralised digital records support compliance audits.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69254ccddd1746b3e8d7ca37_image%20(87).jpg"
+            },
+            {
+                "title": "AI Messaging for Plumbers",
+                "desc": "Unify SMS and email so quotes, confirmations and \"on-the-way\" ETAs send automatically, with replies linked to the job. This mirrors how Australians communicate.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255014005c9e03bc273a57_image%20(88).jpg"
+            },
+            {
+                "title": "Implement an AI Chatbot for Website",
+                "desc": "Revolutionise your site's visitor experience with Sophiie, a cutting-edge AI Chatbot. Perfectly integrated, it provides instant, accurate information, enhancing engagement and trust.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925512f178c5cb68301366e_image%20(89).jpg"
+            },
+            {
+                "title": "Personalise Your AI with Sophiie's Training",
+                "desc": "Get an AI that thinks and speaks like you. Our advanced Train Sophiie capability allows you to imbue your AI assistant with your business's unique voice and knowledge.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925518e36bac3c865cc903e_image%20(90).jpg"
+            }
+        ],
+        "steps": [
+            {
+                "num": "01",
+                "title": "Set Up Your AI Engine",
+                "desc": "Configure Sophiie's AI core by defining your service matrix, pricing rules, and operational regions for intelligent job qualification.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+            },
+            {
+                "num": "02",
+                "title": "Sync with Accounting & CRM",
+                "desc": "Ensure real-time data synchronisation by connecting your accounting software (Xero) and existing field service management tools (e.g., ServiceM8) instantly.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+            },
+            {
+                "num": "03",
+                "title": "Unify Communication Channels",
+                "desc": "Consolidate all incoming inquiries. Route phone calls, web chat messages, and form submissions into Sophiie's system for instant, centralised management.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+            },
+            {
+                "num": "04",
+                "title": "Activate Job Lifecycle Management",
+                "desc": "Take control of the full process. Automated call answering, job bookings, and messaging run concurrently, managing the entire job lifecycle with minimal input.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+            }
+        ],
+        "faqs": [
+            {
+                "q": "Can we keep using our existing CRM?",
+                "a": "Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency."
+            },
+            {
+                "q": "How does pricing work for plumbing businesses?",
+                "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo plumbers, growing service teams, and multi-crew contractors only pay for what they need."
+            },
+            {
+                "q": "What is the process to integrate Sophiie into my plumbing business?",
+                "a": "Sign up, connect your existing calendar and Xero, add your plumbing services and rates, import client contacts, and then switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup."
+            },
+            {
+                "q": "Will it work with our current calendar?",
+                "a": "Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your plumbing scheduling accurate, and Zapier integration can support other data synchronisation."
+            },
+            {
+                "q": "Is 24/7 after-hours support included?",
+                "a": "Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance."
+            },
+            {
+                "q": "Can Sophiie book appointments directly into our calendar?",
+                "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and plumbing jobs can be assigned directly to the right technician."
+            }
+        ],
+        "otherTrades": [
+            {
+                "href": "/trade/electricians",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924501205a9a3c71accb77a_electri-img.jpg",
+                "alt": "Electricians",
+                "title": "AI Tools for Electricians",
+                "description": "AI solutions that help electricians respond instantly to urgent fault calls, automate scheduling, and capture more high-value jobs."
+            },
+            {
+                "href": "/trade/air-conditioning-hvac",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692466d89b4cc953fd32bdc3_air-conditionar-card.jpg",
+                "alt": "HVAC",
+                "title": "AI for HVAC Business",
+                "description": "AI tools that help HVAC technicians answer calls instantly, manage bookings, and respond faster to urgent jobs."
+            },
+            {
+                "href": "/trade/landscaping",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg",
+                "alt": "Landscaping",
+                "title": "AI Tools for Landscaping",
+                "description": "AI solutions that help landscapers secure more bookings, manage scheduling, and respond faster to client inquiries."
+            },
+            {
+                "href": "/trade/carpenters",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692562bad17a7cc08013b320_image%20-%202025-11-25T133258.910.jpg",
+                "alt": "Carpenters",
+                "title": "AI Tools & Solutions for Carpenters",
+                "description": "AI solutions designed to help carpenters automate calls, manage bookings, and stay organised."
+            },
+            {
+                "href": "/trade/builders-job",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255e14f449e04a623a42c4_image%20-%202025-11-25T131242.057.jpg",
+                "alt": "Builders",
+                "title": "AI for Builders",
+                "description": "AI-powered tools that help builders streamline calls, manage job schedules, and stay responsive to clients."
+            }
+        ]
+    },
+    {
+        "slug": "real-estate",
+        "heroSideImg": "/images/real-estate/real-estate-hero.jpg",
+        "phoneSectionImg": "/images/real-estate/real-estate-phone.jpg",
+        "pageTitle": "AI for Real Estate Agents",
+        "metaDescription": "Sophiie is an AI Office Manager for real estate agents that captures buyer and seller enquiries, schedules inspections, and keeps all communication in one central hub.",
+        "heroTitle": "AI Assistant for Real Estate",
+        "heroSubtitle": "Manage Listings, Inspections & Client Communication with AI",
+        "features": [
+            {
+                "title": "Never Miss a Buyer or Seller Enquiry",
+                "desc": "Sophiie answers calls 24/7, qualifying buyers by budget, location preference and timeline. Each enquiry is logged with full context so your agents can follow up with the right listing instantly.",
+                "img": "/images/real-estate/real-estate-enquiry.jpg"
+            },
+            {
+                "title": "AI Scheduling for Open Homes & Inspections",
+                "desc": "Sophiie coordinates inspection times across multiple listings, sends confirmations and reminders to attendees, and updates your calendar in real time to avoid double-bookings during peak weekends.",
+                "img": "/images/real-estate/real-estate-scheduling.jpg"
+            },
+            {
+                "title": "Centralised Property & Client Management",
+                "desc": "Track every interaction from first enquiry to settlement in a single timeline. Buyer notes, vendor updates, contract milestones and agent assignments stay organised and accessible across your team.",
+                "img": "/images/real-estate/real-estate-management.jpg"
+            },
+            {
+                "title": "AI Messaging for Real Estate",
+                "desc": "Automate listing alerts, inspection reminders and post-auction follow-ups via SMS and email. Replies thread back to the client profile so every conversation is tracked in one place.",
+                "img": "/images/real-estate/real-estate-messaging.jpg"
+            },
+            {
+                "title": "AI Chatbot for Your Agency Website",
+                "desc": "Capture website visitors around the clock with an AI chatbot that answers property questions, collects buyer details, and books inspections directly into your calendar without agent intervention.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+            },
+            {
+                "title": "Train Sophiie to Match Your Agency's Voice",
+                "desc": "Customise how Sophiie speaks to clients so it reflects your agency's brand, tone and local market expertise. Upload your scripts, FAQs and listing templates to create an AI that sounds like your best agent.",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+            }
+        ],
+        "steps": [
+            {
+                "num": "01",
+                "title": "Configure Your Agency Profile",
+                "desc": "Set up your service areas, listing types, agent roster and operating hours so Sophiie can qualify enquiries and route them to the right team member.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+            },
+            {
+                "num": "02",
+                "title": "Connect Your CRM & Calendar",
+                "desc": "Sync with your existing real estate CRM, Google Calendar or Outlook so new leads, inspection bookings and follow-up tasks flow seamlessly into your current workflow.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+            },
+            {
+                "num": "03",
+                "title": "Activate Multi-Channel Lead Capture",
+                "desc": "Forward your agency phone number and embed the AI chat widget on your website and listing portals to capture buyer and seller enquiries from every channel.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+            },
+            {
+                "num": "04",
+                "title": "Automate the Full Client Journey",
+                "desc": "From first enquiry to settlement, Sophiie handles call answering, inspection scheduling, follow-up messaging and task assignments so your agents focus on closing deals.",
+                "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+            }
+        ],
+        "faqs": [
+            {
+                "q": "Can Sophiie integrate with our existing real estate CRM?",
+                "a": "Yes. Use Zapier or our API to sync contacts, listings and activities with popular real estate CRMs. Field mapping is configured during setup to ensure data flows correctly between systems."
+            },
+            {
+                "q": "How does pricing work for real estate agencies?",
+                "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo agents, growing teams, and multi-office agencies only pay for what they need."
+            },
+            {
+                "q": "How quickly can we get Sophiie running?",
+                "a": "Sign up, connect your calendar and CRM, add your listings and service areas, and switch on AI phone answering. Most agencies go live the same day with full in-app guidance for setup."
+            },
+            {
+                "q": "Will Sophiie work with our current calendar system?",
+                "a": "Yes. Two-way calendar sync with Google Calendar and Outlook keeps inspection schedules accurate. Zapier integration supports additional calendar and scheduling tools."
+            },
+            {
+                "q": "Can it handle after-hours and weekend enquiries?",
+                "a": "Yes. AI phone answering and chat run 24/7 including weekends and public holidays. Urgent buyer enquiries can be escalated to on-call agents with full transcripts and context."
+            },
+            {
+                "q": "Can Sophiie book inspections directly into our calendar?",
+                "a": "Yes. Sophiie checks agent availability across linked calendars, books the inspection, and sends confirmation to both the buyer and the listing agent to avoid scheduling conflicts."
+            }
+        ],
+        "otherTrades": [
+            {
+                "href": "/trade/electricians",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924501205a9a3c71accb77a_electri-img.jpg",
+                "alt": "Electricians",
+                "title": "AI Tools for Electricians",
+                "description": "AI solutions that help electricians respond instantly to urgent fault calls, automate scheduling, and capture more high-value jobs."
+            },
+            {
+                "href": "/trade/plumber",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69254715b77c21d1739f3e5e_image%20(82).jpg",
+                "alt": "Plumbers",
+                "title": "AI for Plumbers",
+                "description": "AI for plumbers that captures emergency calls instantly, automates job scheduling, and helps you secure more high-value plumbing work."
+            },
+            {
+                "href": "/trade/air-conditioning-hvac",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692466d89b4cc953fd32bdc3_air-conditionar-card.jpg",
+                "alt": "HVAC",
+                "title": "AI for HVAC Business",
+                "description": "AI tools that help HVAC technicians answer calls instantly, manage bookings, and respond faster to urgent jobs."
+            },
+            {
+                "href": "/trade/builders-job",
+                "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255e14f449e04a623a42c4_image%20-%202025-11-25T131242.057.jpg",
+                "alt": "Builders",
+                "title": "AI for Builders",
+                "description": "AI-powered tools that help builders streamline calls, manage job schedules, and stay responsive to clients."
+            }
+        ]
+    }
+]

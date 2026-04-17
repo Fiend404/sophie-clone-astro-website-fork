@@ -1,0 +1,30 @@
+{
+  "slug": "us",
+  "countryName": "United States",
+  "countryCode": "US",
+  "flag": "/flags/us.svg",
+  "pageTitle": "AI Virtual Receptionist for US Trade Businesses | 24/7 Call Answering & Booking",
+  "metaDescription": "Stop losing profitable jobs due to missed emergency calls, chaotic scheduling, and unqualified leads. Trusted by US trade businesses for 24/7 AI call answering.",
+  "heroTitle": "The US's Best AI Virtual Receptionist for Electricians, Plumbers & HVAC",
+  "heroSubtitle": "The AI office manager trusted by American trade businesses — answers calls 24/7, books jobs, sends quotes and manages your admin coast to coast.",
+  "workflowTitle": "What Sophiie Does for US Trade Businesses",
+  "workflowItems": [
+    { "title": "24/7 Call Answering", "desc": "Sophiie answers every call across all US time zones — from New York to LA, Chicago to Houston." },
+    { "title": "Instant Job Booking", "desc": "Jobs are booked into your calendar automatically based on crew availability and service areas." },
+    { "title": "Automated Quoting", "desc": "Quotes are generated and sent to customers instantly — before your competitors even call back." },
+    { "title": "Smart Scheduling", "desc": "Manages schedules across multiple crews and locations with travel time and priority factored in." }
+  ],
+  "coverageTitle": "Proudly Serving All of the US",
+  "coverageDesc": "From New York electricians to Texas plumbers, California HVAC techs to Florida landscapers — Sophiie supports trades across all 50 states.",
+  "solutionsTitle": "Easy AI-Powered Solutions for Trade Industry in the US",
+  "solutions": [
+    { "title": "AI Phone Answering", "desc": "Every call answered professionally, every time.", "href": "/services/ai-phone-answering" },
+    { "title": "Smart Scheduling", "desc": "Jobs booked and crews dispatched automatically.", "href": "/services/smart-scheduling" },
+    { "title": "Customer CRM", "desc": "Every customer interaction tracked in one place.", "href": "/services/customer-crm" },
+    { "title": "Jobs Manager", "desc": "Create, assign and track jobs from start to finish.", "href": "/services/jobs-manager" },
+    { "title": "Invoicing", "desc": "Generate invoices and sync with accounting software.", "href": "/services/invoicing" },
+    { "title": "Quoting", "desc": "Professional quotes sent in seconds, not days.", "href": "/services/quoting" }
+  ],
+  "ctaTitle": "Are missed leads costing your business?",
+  "ctaDesc": "US trade businesses are booking more jobs and growing faster with Sophiie. Book a free demo and see why."
+}

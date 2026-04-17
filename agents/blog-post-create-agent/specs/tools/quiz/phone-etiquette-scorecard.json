@@ -1,0 +1,226 @@
+{
+  "title": "The 2-Minute Phone Etiquette Scorecard",
+  "icon": "📞",
+  "intro": "Rate your business across the 10 phone handling fundamentals to see where you're winning callers — and where you're losing them to competitors.",
+  "questions": [
+    {
+      "id": "answerSpeed",
+      "text": "How quickly do you typically answer inbound calls?",
+      "options": [
+        {
+          "label": "Within 3 rings, every time",
+          "score": 2
+        },
+        {
+          "label": "Usually within 3-5 rings",
+          "score": 1
+        },
+        {
+          "label": "Often goes to voicemail",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "greeting",
+      "text": "What greeting do callers hear when you answer?",
+      "options": [
+        {
+          "label": "Business name + my name + 'how can I help?'",
+          "score": 2
+        },
+        {
+          "label": "Just the business name or just my name",
+          "score": 1
+        },
+        {
+          "label": "'Hello?' or something casual",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "tone",
+      "text": "How would you rate your tone and energy on calls?",
+      "options": [
+        {
+          "label": "Warm, clear, unhurried — every time",
+          "score": 2
+        },
+        {
+          "label": "Decent, but rushed when I'm busy",
+          "score": 1
+        },
+        {
+          "label": "Often distracted or flat",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "activeListening",
+      "text": "Do you let callers finish and repeat key details back?",
+      "options": [
+        {
+          "label": "Always — I confirm details as we go",
+          "score": 2
+        },
+        {
+          "label": "Sometimes, depending on the call",
+          "score": 1
+        },
+        {
+          "label": "Rarely — I tend to interrupt or move fast",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "detailCapture",
+      "text": "Do you capture name, number, job type, location, and preferred time on every enquiry?",
+      "options": [
+        {
+          "label": "Yes, all 5 fields every time",
+          "score": 2
+        },
+        {
+          "label": "Most of them, most of the time",
+          "score": 1
+        },
+        {
+          "label": "I often have to call back for basics",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "holdProtocol",
+      "text": "How do you handle putting a caller on hold?",
+      "options": [
+        {
+          "label": "Ask permission, give time estimate, check back every 30s",
+          "score": 2
+        },
+        {
+          "label": "Ask permission but no check-ins",
+          "score": 1
+        },
+        {
+          "label": "Just put them on hold (or I never hold)",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "nextSteps",
+      "text": "How do calls typically end?",
+      "options": [
+        {
+          "label": "Specific next step confirmed ('booked Thurs 2pm, text coming')",
+          "score": 2
+        },
+        {
+          "label": "Vague — 'I'll get back to you'",
+          "score": 1
+        },
+        {
+          "label": "No clear next step at all",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "followUp",
+      "text": "Do you send an SMS or email confirmation after enquiry calls?",
+      "options": [
+        {
+          "label": "Yes, within 5 minutes of the call",
+          "score": 2
+        },
+        {
+          "label": "Sometimes, later in the day",
+          "score": 1
+        },
+        {
+          "label": "No follow-up message is sent",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "afterHours",
+      "text": "What happens to calls that come in outside business hours?",
+      "options": [
+        {
+          "label": "Answered 24/7 by AI receptionist or service",
+          "score": 2
+        },
+        {
+          "label": "Voicemail with prompt callback next day",
+          "score": 1
+        },
+        {
+          "label": "Voicemail — often not returned",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "consistency",
+      "text": "How consistent is phone handling across everyone who answers your phone?",
+      "options": [
+        {
+          "label": "Everyone follows the same standards",
+          "score": 2
+        },
+        {
+          "label": "Varies noticeably between people",
+          "score": 1
+        },
+        {
+          "label": "No shared standards — everyone winging it",
+          "score": 0
+        }
+      ]
+    }
+  ],
+  "thresholds": [
+    {
+      "min": 0,
+      "max": 4,
+      "tier": "Poor — Actively losing customers",
+      "recommendation": "Your phone handling is driving callers to competitors right now. Deploy an AI receptionist or answering service this month to deliver immediate improvement across all 10 categories.",
+      "tone": "warning"
+    },
+    {
+      "min": 5,
+      "max": 8,
+      "tier": "Below Average — Negative first impressions",
+      "recommendation": "Callers are forming a bad impression before they experience your work. Prioritise answer speed, greeting, and tone, and consider automation to catch the calls you can't answer well.",
+      "tone": "warning"
+    },
+    {
+      "min": 9,
+      "max": 12,
+      "tier": "Average — Leaking 20-30% of leads",
+      "recommendation": "Your biggest revenue wins are in answer speed, follow-up, and after-hours coverage. An AI receptionist paired with light team training will move you into the top tier fast.",
+      "tone": "primary"
+    },
+    {
+      "min": 13,
+      "max": 16,
+      "tier": "Good — Strong fundamentals with gaps",
+      "recommendation": "You're handling most calls well. Identify your 1-2 weakest items — each point of improvement typically lifts call conversion by 5-10%.",
+      "tone": "primary"
+    },
+    {
+      "min": 17,
+      "max": 20,
+      "tier": "Excellent — Phone is a competitive advantage",
+      "recommendation": "You're in the top 10% of businesses for call experience. Focus on maintaining consistency and monitoring for drift as volume grows.",
+      "tone": "success"
+    }
+  ],
+  "result_label": "Your phone etiquette score",
+  "notes": "Questions map 1:1 to the article's 10-category scorecard (answer speed, greeting, tone, listening, detail capture, hold protocol, next steps, follow-up, after-hours, consistency). Thresholds mirror the article's 5-tier scoring guide (0-4, 5-8, 9-12, 13-16, 17-20) out of 20 possible points."
+}

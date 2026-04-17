@@ -1,0 +1,161 @@
+{
+  "slug": "ai-appointment-booking/auto-detailing",
+  "pageTitle": "AI Appointment Booking for Auto Detailing | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps auto detailing businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Auto Detailing",
+  "heroSubtitle": "Online Booking That Keeps Your Detailing Bays Full All Week",
+  "featuresHeading": "Why Auto Detailing Businesses Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Every Detailing Package",
+      "desc": "Customers browsing detailing options at midnight want to book right then — not <a href=\"/trade/auto-detailing/ai-call-handling\">call during business hours</a>. Sophiie's widget lets them choose their package — express wash, full detail, ceramic coating, interior steam clean — select their vehicle type, and lock in a time. You wake up to bookings instead of voicemails.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Bay and Staff Scheduling That Prevents Overbooking",
+      "desc": "A ceramic coating takes 6 hours. An express wash takes 45 minutes. Sophiie tracks bay capacity, staff assignments, and job durations to show only available slots. Multiple bays? Multiple detailers? Sophiie allocates across your team so every bay stays productive without conflict.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "SMS Confirmations with Drop-Off Instructions",
+      "desc": "Customers receive instant SMS and email confirmation with their appointment time, selected package, price, and any drop-off instructions — keys in the lockbox, park in Bay 2, arrive 10 minutes early. A 24-hour reminder keeps no-show rates below 5%.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "No-Show Protection with Waitlist Backfilling",
+      "desc": "A no-show on a ceramic coating slot costs you $400 or more in lost revenue. Sophiie's waitlist fills cancellations within minutes by offering the slot to the next customer via SMS. Weekends and holidays — your busiest periods — stay fully booked.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Recurring Booking for Fleet and Subscription Clients",
+      "desc": "Fleet managers and subscription customers need regular detailing — weekly, fortnightly, monthly. Sophiie schedules recurring appointments automatically, sends reminders, and tracks service history. Subscription revenue grows without manual scheduling overhead.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Detailing Packages",
+      "desc": "Add your service packages, durations, bay assignments, pricing, and staff availability. Sophiie builds a booking calendar that matches your actual capacity.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Embed the Booking Widget",
+      "desc": "Add the Sophiie widget to your website, Instagram bio link, or Google Business Profile. Customers see live availability and book in under a minute.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book Their Detail",
+      "desc": "The customer selects their vehicle type, chooses a package, picks a slot, and gets instant SMS confirmation. You get a job card with all the details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Run Your Bays at Full Capacity",
+      "desc": "Manage all bookings, bay assignments, cancellations, and recurring clients from one dashboard. Sophiie handles all customer notifications and waitlist management.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Auto Detailing: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for auto detailing?",
+      "a": "Customers use your <a href=\"/trade/auto-detailing/ai-chatbot\">online booking widget</a> to select a detailing package, enter their vehicle type, choose an available time slot, and confirm. They get instant SMS confirmation; you get a job card with all the details."
+    },
+    {
+      "q": "Can it handle different service durations?",
+      "a": "Yes. An express wash might be 45 minutes; a ceramic coating could take 6 hours. You set durations per package, and Sophiie blocks the correct calendar time and bay allocation automatically."
+    },
+    {
+      "q": "How does it manage multiple bays?",
+      "a": "Sophiie tracks each bay as a separate resource. It allocates jobs across bays and staff to maximise throughput while preventing any overlap or double-booking."
+    },
+    {
+      "q": "Can I offer subscription or fleet booking?",
+      "a": "Absolutely. Set up weekly, fortnightly, or monthly recurring appointments for fleet managers or subscription clients. Sophiie schedules them automatically and sends reminders before each visit."
+    },
+    {
+      "q": "Will customers get reminders?",
+      "a": "Yes. Automated SMS and email reminders go out 24 hours and 2 hours before the appointment, including drop-off instructions. Customers can confirm, reschedule, or cancel with one tap."
+    },
+    {
+      "q": "Does it integrate with my existing tools?",
+      "a": "Sophiie syncs with <a href=\"/trade/auto-detailing/ai-calendar-management\">Google Calendar</a>, Outlook, and other scheduling tools via Zapier or direct API. Bookings flow into your existing workflow automatically."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/auto-detailing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/auto-detailing/hero.png",
+      "alt": "Auto Detailing",
+      "title": "AI Calendar Management for Auto Detailing",
+      "description": "Discover how Sophiie's ai calendar management helps auto detailing businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/auto-detailing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/auto-detailing/hero.png",
+      "alt": "Auto Detailing",
+      "title": "AI Call Handling for Auto Detailing",
+      "description": "Discover how Sophiie's ai call handling helps auto detailing businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/auto-detailing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/auto-detailing/hero.png",
+      "alt": "Auto Detailing",
+      "title": "AI Receptionist for Auto Detailing",
+      "description": "Discover how Sophiie's ai receptionist helps auto detailing businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Appointment Booking for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Appointment Booking for Carpet Cleaners",
+      "description": "See how carpet cleaners businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/window-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/hero.png",
+      "alt": "Window Cleaners",
+      "title": "AI Appointment Booking for Window Cleaners",
+      "description": "See how window cleaners businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/junk-removal",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/junk-removal/hero.png",
+      "alt": "Junk Removal",
+      "title": "AI Appointment Booking for Junk Removal",
+      "description": "See how junk removal businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/cleaning-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/hero.png",
+      "alt": "Cleaning Services",
+      "title": "AI Appointment Booking for Cleaning Services",
+      "description": "See how cleaning services businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/auto-detailing/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/auto-detailing/phone.png",
+  "seo": {
+    "primary_keyword": "auto detailing booking software",
+    "secondary_keywords": [
+      "auto detailing appointment scheduling software",
+      "auto detailing online booking system",
+      "best auto detailing booking software",
+      "ai appointment booking for auto detailing",
+      "online booking for auto detailing",
+      "ai scheduling for auto detailing"
+    ],
+    "total_sv": 120,
+    "keyword_count": 4
+  }
+}

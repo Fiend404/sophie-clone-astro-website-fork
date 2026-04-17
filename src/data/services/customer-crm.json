@@ -1,0 +1,105 @@
+{
+  "slug": "customer-crm",
+  "pageTitle": "AI CRM Handling & Solutions | Sophiie AI",
+  "metaDescription": "Names, numbers, notes, and history\u2014all in one place. Sophiie makes customer management effortless and super easy to access.",
+  "heroTitle": "AI CRM Management",
+  "heroSubtitle": "An AI-Powered CRM That Tracks, Nurtures, and Converts Leads Automatically",
+  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee36a39056dcabc9462aef_hero-cu.png",
+  "heroLottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ee3714d8530dc84eeb29a5_animh5.json",
+  "meetTitle": "Manage Your Customers Like a Pro",
+  "meetDesc": "Say goodbye to scattered information and hello to streamlined customer management. With Sophiie's Customer CRM, you can easily access everything you need about your customers in one centralised hub.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f77e59d8b09f82e70ee7db_68ee3754cd93ebe4dea2f12d_cu-img0-p-1600.webp",
+  "featuresTitle": "What Can Sophiie's Customer CRM Do?",
+  "whyChooseTitle": "Why Choose Sophiie's CRM?",
+  "ctaImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f77e61a670268bff3b7bc5_68ee52f6755a84572fa19841_cu-img1.webp",
+  "faqSubtitle": "Find quick answers to common questions about Sophiie's Customer CRM.",
+  "bottomCtaTitle": "Ready to Take Control of Your Customers?",
+  "bottomCtaDesc": "Experience the ease and efficiency of Sophiie's Customer CRM today. All your customer information, communication tools, job management and notes in one smart platform!",
+  "features": [
+    {
+      "title": "Centralised Customer Hub",
+      "desc": "Keep all your customer details\u2014names, phone numbers, email addresses, and more\u2014in one easy-to-access location.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0b919a14b6522094fb_anim5.json"
+    },
+    {
+      "title": "Call, Email, or Text with Ease",
+      "desc": "Reach out to your customers directly from the dashboard without jumping between apps.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09d16231b4372bc14a_anim6.json"
+    },
+    {
+      "title": "Detailed Notes",
+      "desc": "Record important details from conversations or meetings to ensure nothing gets forgotten.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d2a719c4f62f5b6e7bc_anim25.json"
+    },
+    {
+      "title": "Set Reminders",
+      "desc": "Stay on top of follow-ups, appointments, and deadlines with Sophiie's built-in reminder system.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d2aa87dd7611fe34c2c_anim26.json"
+    }
+  ],
+  "whyChoose": [
+    {
+      "title": "Save Time",
+      "desc": "Everything you need is in one place, reducing time wasted searching for details.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2364e02dd50f14f82e2c_icon7.png"
+    },
+    {
+      "title": "Stay Organised",
+      "desc": "With Sophiie, you'll always have a clear view of your customer relationships.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2f760bb436fd26d01bc7_icon29.png"
+    },
+    {
+      "title": "Improve Customer Experience",
+      "desc": "Quick responses and personalised interactions mean happier customers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee3a37b04b0de2bce8b39a_icon4.png"
+    },
+    {
+      "title": "Boost Efficiency",
+      "desc": "Automate reminders and manage communication like a pro.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee3a5fa359e5605d1871bf_icon22.png"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What information can I see in Sophiie's Customer CRM?",
+      "a": "You can view customer names, phone numbers, email addresses, job history, notes, reminders, and all communication history in one centralised dashboard."
+    },
+    {
+      "q": "Can I leave notes and reminders for customers?",
+      "a": "Yes. Add detailed notes after conversations and set follow-up reminders so nothing falls through the cracks."
+    },
+    {
+      "q": "Can I contact customers directly from the CRM?",
+      "a": "Absolutely. Call, email, or text customers directly from their CRM profile without switching apps."
+    },
+    {
+      "q": "Does Sophiie track customer activity and interactions?",
+      "a": "Yes. Every call, email, text, and job interaction is logged automatically, giving you a complete customer timeline."
+    },
+    {
+      "q": "Can I set my own follow-up reminders?",
+      "a": "Yes. Set custom reminders for any customer to stay on top of follow-ups, appointments, and deadlines."
+    },
+    {
+      "q": "Can I see upcoming jobs and appointments for a customer?",
+      "a": "Yes. Each customer profile shows their scheduled jobs, past work history, and upcoming appointments."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Jobs Manager",
+      "desc": "Stay organised with an all-in-one job management system, from task creation to tracking progress.",
+      "href": "/services/jobs-manager"
+    },
+    {
+      "title": "AI Phone Answering",
+      "desc": "Never miss a call again\u2014Sophiie answers, qualifies leads, and routes inquiries seamlessly.",
+      "href": "/services/ai-phone-answering"
+    },
+    {
+      "title": "AI Email Responder",
+      "desc": "Let Sophiie handle your email inquiries with speed and precision, keeping your inbox organised.",
+      "href": "/services/ai-email-responder"
+    }
+  ]
+}

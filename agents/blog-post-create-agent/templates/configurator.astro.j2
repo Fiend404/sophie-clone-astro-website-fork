@@ -1,0 +1,89 @@
+---
+// Auto-generated from specs/tools/configurator/{{ spec.slug }}.json
+// Notes: {{ spec.notes | replace('\n', ' ') | replace('"', '\\"') }}
+import ToolCard from "./_shared/ToolCard.astro";
+import OutputPanel from "./_shared/OutputPanel.astro";
+
+const title = {{ spec.title | tojson }};
+const description = {{ spec.description | tojson }};
+---
+
+<ToolCard title={title} description={description} icon={{ spec.icon | tojson }}>
+  <p class="text-sm text-[#4b5563] mb-5">{{ spec.intro }}</p>
+
+  <div class="flex flex-col gap-4">
+  {%- for step in spec.steps %}
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">{{ loop.index }}</span>
+        {{ step.label }}
+      </legend>
+      <p class="text-sm text-[#4b5563] mt-2 mb-3">{{ step.question }}</p>
+      <div class="flex flex-col gap-2">
+      {%- for opt in step.options %}
+        <label class="flex items-start gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name={{ step.id | tojson }}
+            value={{ opt.id | tojson }}
+            data-step={{ step.id | tojson }}
+            class="cfg-radio mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+          />
+          <span class="flex-1">
+            <span class="font-medium">{{ opt.label }}</span>
+            {% if opt.detail %}
+            <span class="block text-xs text-[#9ca3af] mt-0.5">{{ opt.detail }}</span>
+            {% endif %}
+          </span>
+        </label>
+      {%- endfor %}
+      </div>
+    </fieldset>
+  {%- endfor %}
+  </div>
+
+  <OutputPanel id="tool-output" label={{ spec.output_label | tojson }} />
+
+  {% if spec.final_tips %}
+  <p class="text-xs text-[#6b7280] mt-3 italic leading-6">💡 {{ spec.final_tips }}</p>
+  {% endif %}
+
+  <script is:inline>
+    (function () {
+      var STEPS = {{ steps_json }};
+
+      var render = function () {
+        var lines = [];
+        var answered = 0;
+        STEPS.forEach(function (step) {
+          var picked = document.querySelector('input[name="' + step.id + '"]:checked');
+          if (!picked) return;
+          answered += 1;
+          var optId = picked.value;
+          var opt = step.options.find(function (o) { return o.id === optId; });
+          if (!opt) return;
+          lines.push(step.label + " — " + opt.label);
+          lines.push(opt.instructions);
+          lines.push("");
+        });
+        var out = document.getElementById("tool-output");
+        if (!out) return;
+        if (answered === 0) {
+          out.textContent = "Select an option from each step above to see your personalised setup.";
+        } else if (answered < STEPS.length) {
+          out.textContent = lines.join("\n").trim()
+            + "\n\n→ " + (STEPS.length - answered) + " step"
+            + (STEPS.length - answered === 1 ? "" : "s")
+            + " left to complete.";
+        } else {
+          out.textContent = lines.join("\n").trim();
+        }
+      };
+
+      document.querySelectorAll(".cfg-radio").forEach(function (el) {
+        el.addEventListener("change", render);
+      });
+      render();
+    })();
+  </script>
+</ToolCard>

@@ -1,7 +1,0 @@
-[project]
-name = "search-agent"
-version = "0.1.0"
-description = "SEO research agent for sophie topics"
-readme = "README.md"
-requires-python = ">=3.14"
-dependencies = []

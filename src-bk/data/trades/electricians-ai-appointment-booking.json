@@ -1,0 +1,162 @@
+{
+  "slug": "ai-appointment-booking/electricians",
+  "pageTitle": "AI Appointment Booking for Electricians | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps electricians businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Electricians",
+  "heroSubtitle": "Let Customers Book Electrical Jobs Online — Day and Night",
+  "featuresHeading": "Why Electricians Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Every Electrical Job Type",
+      "desc": "Homeowners with a tripped safety switch at 9pm, property managers scheduling smoke alarm compliance, builders needing rough-in inspections — they all want to book now. Sophiie lets customers select the job type — fault repair, new install, safety inspection, EV charger quote — enter their address, and lock in the next available slot. No phone tag while you're up a ladder.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Calendar Sync with Job Duration Intelligence",
+      "desc": "A safety switch check takes 30 minutes. A full switchboard upgrade takes half a day. Sophiie <a href=\"/trade/electricians/ai-calendar-management\">syncs with your Google Calendar, Outlook, or ServiceM8</a>, factors in estimated durations by job type, adds travel time between suburbs, and only shows customers slots where you genuinely have capacity.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated SMS Confirmations and Reminders",
+      "desc": "The moment a customer books, they receive SMS and email confirmation with the date, electrician's name, and preparation notes — ensure main switch access, clear the meter box area. A 24-hour reminder cuts no-shows and means your first job each morning starts on time.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "No-Show Recovery via Smart Waitlist",
+      "desc": "When a homeowner cancels their powerpoint installation, Sophiie doesn't leave a gap. The slot is offered to the next waitlisted customer via SMS within seconds. Storm season callouts, end-of-year compliance rushes — your schedule stays packed without manual follow-up.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Recurring Appointments for Test-and-Tag and Compliance",
+      "desc": "Commercial clients need annual RCD testing, smoke alarm checks, and test-and-tag services. Sophiie schedules recurring visits automatically, sends reminders to the facility manager, and tracks compliance dates. You build steady recurring revenue alongside ad-hoc fault calls.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Electrical Service Menu",
+      "desc": "Add job types — fault repair, switchboard upgrade, smoke alarm compliance, EV charger install — with durations, pricing tiers, and service areas.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Embed the Booking Widget",
+      "desc": "Drop it on your website, link from Google Business Profile, or share in quotes. Customers see live availability and book in under 60 seconds.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Get Instant Confirmation",
+      "desc": "They select the job, enter their address, pick a slot, and receive SMS confirmation with prep instructions. You get a job summary pushed to your phone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Your Job Pipeline",
+      "desc": "View all bookings, recurring compliance work, cancellations, and waitlist activity from one dashboard. Sophiie handles all customer notifications.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Electricians: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for electricians?",
+      "a": "Customers select their electrical job type from your <a href=\"/trade/electricians/ai-chatbot\">online widget</a>, enter their address, choose an available slot, and confirm. They get instant SMS confirmation; you get a complete job brief."
+    },
+    {
+      "q": "Can it handle emergency fault calls?",
+      "a": "Yes. You configure which job types are urgent — power outages, exposed wiring, safety switch trips — and Sophiie can either book the next available emergency slot or route the call to your on-call number."
+    },
+    {
+      "q": "Does it factor in travel time between jobs?",
+      "a": "Absolutely. Sophiie adds travel buffers between appointments based on your service area, so customers get realistic arrival windows and you're never rushing between suburbs."
+    },
+    {
+      "q": "Can I set up recurring compliance work?",
+      "a": "Yes. Schedule annual test-and-tag, RCD testing, and smoke alarm compliance visits. Sophiie sends reminders when each service is due and lets the client confirm with one tap."
+    },
+    {
+      "q": "Does it integrate with ServiceM8?",
+      "a": "Sophiie syncs with ServiceM8, Google Calendar, Outlook, Xero, and other trade apps via direct integration or Zapier. Bookings flow into your existing workflow."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Sophiie starts from a fraction of the cost of a <a href=\"/trade/electricians/ai-receptionist\">part-time receptionist</a>, with no lock-in contracts. Try it free and scale as your business grows."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Calendar Management for Electricians",
+      "description": "Discover how Sophiie's ai calendar management helps electricians businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Call Handling for Electricians",
+      "description": "Discover how Sophiie's ai call handling helps electricians businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Receptionist for Electricians",
+      "description": "Discover how Sophiie's ai receptionist helps electricians businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Appointment Booking for Plumbers",
+      "description": "See how plumbers businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI Appointment Booking for Handyman Services",
+      "description": "See how handyman services businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/solar-installers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/solar-installers/hero.png",
+      "alt": "Solar Installers",
+      "title": "AI Appointment Booking for Solar Installers",
+      "description": "See how solar installers businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/generator-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+      "alt": "Generator Repair",
+      "title": "AI Appointment Booking for Generator Repair",
+      "description": "See how generator repair businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Appointment Booking for Outdoor Lighting",
+      "description": "See how outdoor lighting businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/electricians/phone.png",
+  "seo": {
+    "primary_keyword": "ai appointment scheduling for electricians",
+    "secondary_keywords": [
+      "ai scheduling for electricians",
+      "electricians appointment scheduling software",
+      "booking software for electricians",
+      "tennessee electricians instant online booking",
+      "ai appointment booking for electrical services",
+      "ai appointment booking for electricians",
+      "online booking for electricians"
+    ],
+    "total_sv": 50,
+    "keyword_count": 6
+  }
+}

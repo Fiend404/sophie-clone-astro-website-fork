@@ -1,0 +1,65 @@
+{
+    "slug": "jacob-banks",
+    "name": "Jacob Banks",
+    "role": "CEO & Co-Founder",
+    "bio": "Jacob Banks is the CEO and Co-Founder of Sophiie AI, an Australian-built AI platform helping trades and service businesses capture every lead, automate admin, and deliver exceptional customer experiences around the clock. Before founding Sophiie, Jacob built Service.com.au, a national platform connecting Australians to verified local tradies, and led Floodgate Digital, a results-driven growth agency. Based on the Gold Coast, Jacob is driven by a simple belief: AI isn't here to take business, but businesses that use AI will inevitably outpace their competition.",
+    "photo": "/images/authors/jacob-banks.jpg",
+    "social": {
+        "linkedin": "https://au.linkedin.com/in/jacob-banks-685871a3",
+        "x": "https://x.com/mrjacobbanks"
+    },
+    "experience": [
+        {
+            "title": "CEO & Co-Founder",
+            "company": "Sophiie AI",
+            "period": "2024 - Present",
+            "description": "Building an AI-powered virtual receptionist platform that helps Australian trades and service businesses automate calls, scheduling, invoicing, and customer management. Trusted by 175+ businesses."
+        },
+        {
+            "title": "Founder & CEO",
+            "company": "Service.com.au",
+            "period": "Previous",
+            "description": "Built a national platform connecting Australians to local verified trades and service providers, gaining deep insight into the operational challenges facing small service businesses."
+        },
+        {
+            "title": "Founder & CEO",
+            "company": "Floodgate Digital",
+            "period": "Previous",
+            "description": "Led a results-driven digital growth agency specialising in SEO, email marketing, and CRM strategy for service-based businesses."
+        }
+    ],
+    "awards": [
+        {
+            "title": "Gold Coast Young Entrepreneur Awards Finalist",
+            "year": "2025",
+            "description": "Recognised alongside Co-Founder Luke Kelleher for building Sophiie AI into one of the Gold Coast's fastest-growing AI startups."
+        }
+    ],
+    "press": [
+        {
+            "title": "Sophiie AI Launches to Help Australian SMEs Recover Billions Lost to Missed Calls",
+            "publication": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/news/sophiie-ai-launches-help-australian-142000892.html"
+        },
+        {
+            "title": "Sophiie AI Launches Autonomous Setup Feature",
+            "publication": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/news/sophiie-ai-launches-autonomous-setup-202900481.html"
+        },
+        {
+            "title": "Dialling into AI",
+            "publication": "MBGC Magazine",
+            "url": "https://mbgcmagazine.com.au/2025/02/dialling-into-ai/"
+        },
+        {
+            "title": "2025 Gold Coast Young Entrepreneur Awards",
+            "publication": "Business News Australia",
+            "url": "https://www.businessnewsaustralia.com/gold-coast-young-entrepreneur.html"
+        }
+    ],
+    "quotes": [
+        "AI isn't here to take business, but businesses that use AI will inevitably outpace their competition.",
+        "Business owners often tell us that missed calls translate directly into missed revenue. We created Sophiie to act as a safety net — capturing every lead, handling the day-to-day admin, and giving customers a consistent, professional experience without adding to staff workload.",
+        "Sophiie AI is a necessity, enabling small to medium businesses a way to deliver an exceptional human-like customer experience, scale operations, and never miss an opportunity."
+    ]
+}

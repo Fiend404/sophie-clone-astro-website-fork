@@ -1,0 +1,85 @@
+{
+  "title": "Out of Office Message Generator",
+  "icon": "📞",
+  "inputs": [
+    {
+      "id": "businessName",
+      "label": "Business / your name",
+      "type": "text",
+      "default": "Sophiie Plumbing",
+      "placeholder": "e.g. Sophiie Plumbing",
+      "options": null,
+      "hint": "Used at the start of the message so callers know they've reached the right place."
+    },
+    {
+      "id": "returnDate",
+      "label": "Return date",
+      "type": "text",
+      "default": "Monday 21 April",
+      "placeholder": "e.g. Monday 21 April",
+      "options": null,
+      "hint": "Be specific — 'I'm back soon' loses callers."
+    },
+    {
+      "id": "altContact",
+      "label": "Alternative contact for urgent matters",
+      "type": "text",
+      "default": "Jamie on 0400 123 456",
+      "placeholder": "e.g. Jamie on 0400 123 456",
+      "options": null,
+      "hint": "Adding one alternative contact reduces repeat calls by up to 40%."
+    },
+    {
+      "id": "scenario",
+      "label": "Scenario",
+      "type": "select",
+      "default": "Vacation / annual leave",
+      "placeholder": null,
+      "options": [
+        "Vacation / annual leave",
+        "Public holiday closure",
+        "After-hours",
+        "Christmas / New Year break"
+      ],
+      "hint": "Choose the situation that best matches your absence."
+    },
+    {
+      "id": "channel",
+      "label": "Channel",
+      "type": "select",
+      "default": "Voicemail",
+      "placeholder": null,
+      "options": [
+        "Voicemail",
+        "Email auto-reply",
+        "SMS auto-reply",
+        "Creative / light-hearted"
+      ],
+      "hint": "Voicemail aims for 15–20 seconds; email can be longer."
+    }
+  ],
+  "templates": [
+    {
+      "id": "standardVoicemail",
+      "label": "Standard voicemail",
+      "text": "Hi, you've reached {{businessName}}. I'm currently unavailable and will be back on {{returnDate}}. Please leave your name, number, and a brief message, and I'll return your call as soon as possible.\n\nFor urgent matters, please contact {{altContact}}.\n\nThanks for calling."
+    },
+    {
+      "id": "vacationExtended",
+      "label": "Vacation (2+ weeks)",
+      "text": "G'day, you've reached {{businessName}}. We're currently closed for our {{scenario}} and will reopen on {{returnDate}}. We won't be checking messages during this time.\n\nFor anything urgent, please contact {{altContact}}.\n\nFor new enquiries, leave your name, number, and what you need, and we'll get back to you as soon as we're back. Have a great one."
+    },
+    {
+      "id": "emailAutoReply",
+      "label": "Email auto-reply",
+      "text": "Subject: Out of office — back {{returnDate}}\n\nThanks for your email.\n\nI'm currently out of the office ({{scenario}}) and will return on {{returnDate}}. I won't be checking email during this time.\n\nFor urgent matters, please contact {{altContact}} — they're across my current work and happy to help.\n\nFor everything else, I'll respond when I'm back at my desk on {{returnDate}}.\n\nKind regards,\n{{businessName}}"
+    },
+    {
+      "id": "creative",
+      "label": "Creative / light-hearted",
+      "text": "G'day, you've reached {{businessName}}. I'm currently somewhere with fewer phone calls and more fresh air — back on {{returnDate}} with a full inbox and a clear head.\n\nIf it can wait, leave your name, number, and what you need, and I'll sort you out when I return ({{channel}} is fine too).\n\nIf it really can't wait, {{altContact}} has you covered. Cheers!"
+    }
+  ],
+  "output_label": "Your out-of-office message",
+  "notes": "Templates are built from the voicemail, vacation, office-closed and creative examples in the article, plus the 'What should my out of office message say' three-point structure (who / when / next step). Standard and extended-vacation voicemails follow the 15–20 second target; the email variant uses the longer auto-reply pattern; the creative variant keeps the return date and alternative contact clear as the article recommends."
+}

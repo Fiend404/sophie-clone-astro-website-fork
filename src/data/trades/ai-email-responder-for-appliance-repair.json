@@ -1,0 +1,167 @@
+{
+  "slug": "ai-email-responder-for-appliance-repair",
+  "pageTitle": "AI Email Responder for Appliance Repair | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's AI Email Responder handles customer enquiries 24/7 for appliance repair businesses. Auto-replies, booking confirmations, and follow-ups.",
+  "heroTitle": "AI Email Responder for Appliance Repair Businesses",
+  "heroSubtitle": "Let Sophiie reply to customer emails instantly while you're under a dishwasher or on another job.",
+  "featuresHeading": "Why choose AI Email Responder for Appliance Repair?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
+  "features": [
+    {
+      "title": "Instant Replies to Washing Machine and Fridge Enquiries",
+      "desc": "Sophiie reads incoming emails and replies immediately with relevant information about your appliance repair services. Whether it's a broken washing machine, faulty fridge, or dishwasher issue, Sophiie provides model-specific advice, availability windows, and pricing guidance based on your knowledge base. No customer waits hours or days for a response while you're diagnosing a fault or sourcing parts. Sophiie handles brand-specific queries (Samsung, LG, Bosch) and common failure modes, keeping your inbox moving and leads warm.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations and Job Details",
+      "desc": "When a customer emails to book or confirm a repair, Sophiie sends an instant confirmation with appointment time, technician details, and what to prepare (model number, access to appliance, fault symptoms). Sophiie checks your calendar availability and suggests time slots if the customer's preferred window is full. Follow-up emails with on-the-way alerts and arrival ETAs reduce no-shows and improve customer satisfaction. All confirmations include links to your terms, warranty info, and payment methods.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
+    },
+    {
+      "title": "Parts Availability and Quote Follow-Ups",
+      "desc": "Sophiie automatically sends parts availability updates and quote follow-ups based on job stage. If a customer hasn't responded to a quote for a washing machine pump or fridge compressor replacement, Sophiie sends a polite nudge after 3–5 days. When parts arrive from suppliers, Sophiie notifies the customer and suggests rescheduling. This keeps repair jobs moving and reduces quote abandonment. Every email is logged against the customer record and job timeline for full traceability.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
+    },
+    {
+      "title": "Handles Warranty, Recall, and Troubleshooting Queries",
+      "desc": "Customers often email asking if their appliance is still under warranty, if there's a recall, or how to reset error codes. Sophiie answers these using your knowledge base and manufacturer documentation. For simple issues (filter cleaning, door alignment, error code resets), Sophiie provides step-by-step troubleshooting instructions, saving unnecessary callouts. For complex faults, Sophiie books a diagnostic visit and explains the call-out fee upfront. This reduces admin time and improves first-contact resolution rates.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
+    },
+    {
+      "title": "Review Requests and Customer Follow-Ups",
+      "desc": "After completing a repair, Sophiie sends a thank-you email with a Google or Trustpilot review request. For customers who had major repairs (compressor swap, motor replacement), Sophiie follows up after 7–14 days to check the appliance is running smoothly. This builds loyalty and catches warranty issues early. Sophiie also sends service reminders for maintenance-heavy appliances (washing machine drum cleaning, fridge coil service) based on your schedule templates. Every interaction is tied back to the CRM for lifecycle tracking.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Sends Appliance Fault Enquiry",
+      "desc": "A customer emails asking about a washing machine that won't drain or a fridge not cooling. Sophiie reads the email, identifies the appliance type and fault symptoms, and replies within seconds with diagnostic questions (model number, age, error codes). If it's a common issue, Sophiie suggests a fix or books a callout with available time slots.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Confirms Booking and Sends Job Details",
+      "desc": "Once the customer confirms a time, Sophiie sends an appointment confirmation with technician name, arrival window, and preparation checklist. Sophiie adds the job to your calendar and logs all details in the CRM. On the day of the repair, Sophiie sends an 'on the way' email with live ETA updates from your ute's location.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Parts and Quote Follow-Ups",
+      "desc": "If the repair requires parts, Sophiie emails the customer with a quote breakdown (part cost, labour, total). If they don't respond within 48 hours, Sophiie sends a follow-up. When parts arrive, Sophiie notifies the customer and suggests rebooking. All correspondence is logged to the job timeline for easy handover between techs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Post-Repair Follow-Up and Review Requests",
+      "desc": "After completing the washing machine or fridge repair, Sophiie sends a thank-you email and review request. A week later, Sophiie follows up to ensure the appliance is working correctly. If the customer had a major repair, Sophiie offers a warranty reminder and logs the interaction in the CRM for future service scheduling.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle brand-specific appliance enquiries?",
+      "a": "Yes. Sophiie learns your knowledge base, including manufacturer-specific fault patterns, error codes, and parts availability. Whether it's a Samsung washing machine drum bearing or a Bosch fridge compressor, Sophiie provides accurate, model-specific responses. You can upload service manuals, warranty terms, and pricing guides, and Sophiie uses them to answer customer questions instantly."
+    },
+    {
+      "q": "What happens if a customer asks a question Sophiie can't answer?",
+      "a": "Sophiie flags the email and routes it to you with a summary of the query. You can reply manually, and Sophiie learns from your response to handle similar questions in future. This keeps improving Sophiie's accuracy over time. You can also set rules for Sophiie to escalate emails containing certain keywords (warranty claim, insurance, legal) straight to you."
+    },
+    {
+      "q": "Does Sophiie integrate with my existing appliance repair software?",
+      "a": "Yes. Sophiie integrates with calendar systems (Google Calendar, Outlook), accounting tools (Xero, MYOB, QuickBooks), and can sync with job management platforms via API. Every email reply, booking confirmation, and quote follow-up is logged to the relevant customer and job record. This ensures your team has a complete communication history without switching between tools."
+    },
+    {
+      "q": "How does Sophiie handle parts delays or reschedules?",
+      "a": "If a job needs rescheduling due to parts delays, Sophiie sends the customer a proactive update with a new time slot based on your availability. Sophiie can also explain the reason for the delay (supplier backorder, incorrect part delivered) in a professional, brand-appropriate tone. This reduces frustration and keeps customers informed without you having to write individual emails."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI for Appliance Repair",
+      "title": "AI for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Business Software",
+      "title": "Appliance Repair Business Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-carpentry",
+      "img": "https://sophie-trade-images.b-cdn.net/carpentry/trade-banner.jpg",
+      "alt": "AI Email Responder for Carpentry Businesses",
+      "title": "AI Email Responder for Carpentry Businesses",
+      "description": "Never miss an email enquiry again with Sophiie's AI-powered email responder that handles carpentry quotes, job questions and bookings around the clock."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-electrical",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "AI Email Responder for Electrical Businesses",
+      "title": "AI Email Responder for Electrical Businesses",
+      "description": "Let Sophiie's AI handle your customer emails around the clock while you're on the tools, so every enquiry gets a professional response instantly."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Email Responder for Flooring Businesses",
+      "title": "AI Email Responder for Flooring Businesses",
+      "description": "Let Sophiie's AI respond to customer emails instantly while you're on the tools, converting more enquiries into booked flooring jobs."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Email Responder for HVAC Businesses",
+      "title": "AI Email Responder for HVAC Businesses",
+      "description": "Let Sophiie's AI handle every customer email—from service enquiries to maintenance bookings—while you're on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-landscaping",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "AI Email Responder for Landscaping Businesses",
+      "title": "AI Email Responder for Landscaping Businesses",
+      "description": "Let Sophiie handle your landscaping enquiries while you're on the tools — reply to emails instantly, book jobs automatically, and never lose a lead."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-plumbing",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI Email Responder for Plumbing Businesses",
+      "title": "AI Email Responder for Plumbing Businesses",
+      "description": "Let Sophiie reply to customer emails instantly while you focus on fixing leaks and installing hot water systems."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-roofing",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI Email Responder for Roofing Businesses",
+      "title": "AI Email Responder for Roofing Businesses",
+      "description": "Never miss a roofing enquiry again — Sophiie replies to emails instantly, captures job details, and books inspections while you're on the roof."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-marketing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Marketing for Appliance Repair",
+      "title": "AI Marketing for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Businesses"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-accounting-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Accounting Software",
+      "title": "Appliance Repair Accounting Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-answering-service",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Answering Service",
+      "title": "Appliance Repair Answering Service",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    }
+  ]
+}

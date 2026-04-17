@@ -1,0 +1,106 @@
+---
+// Auto-generated from specs/tools/call-recording-roi-calculator.json
+// Generator notes: Step 2 formula from Section 'How to Calculate Your Call Recording ROI': disputes/quarter × avg amount × 50% prevention, divided by 3 to monthly. Step 3 training gains fixed at $300/month from worked example (3 hires × 1.5 weeks × $800 ÷ 12). Step 4 compliance value conservative $500/month from article. Step 5 revenue intelligence uses calls × conversion lift % × 30% baseline conversion × avg job value, per the 200 calls × 30% × $400 × 3% = $720 worked example. Recording cost subtracted per Step 6 formula.
+// Formula: ((disputesPerQuarter * avgDisputeAmount * 0.5) / 3) + 300 + 500 + (callsPerMonth * (conversionLiftPct/100) * 0.30 * avgJobValue) - recordingCost
+import ToolCard from "./_shared/ToolCard.astro";
+import NumberInput from "./_shared/NumberInput.astro";
+import Slider from "./_shared/Slider.astro";
+import ResultPanel from "./_shared/ResultPanel.astro";
+
+const title = "Call Recording ROI Calculator";
+const description = "Use our free calculator to estimate the return on investment from call recording. Covers dispute resolution savings, training efficiency, compliance protection, and missed-revenue recovery for businesses of every size.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83c\udf99\ufe0f">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+    <NumberInput
+      id="callsPerMonth"
+      label="Calls per month"
+      value={200.0} min={0.0} max={10000.0} step={10.0} suffix="calls" hint="Typical service business handles 100-500 calls/month"
+    />
+    <NumberInput
+      id="avgJobValue"
+      label="Average job value"
+      value={400.0} min={0.0} max={100000.0} step={10.0} prefix="$"
+    />
+    <NumberInput
+      id="disputesPerQuarter"
+      label="Billing/scope disputes per quarter"
+      value={2.0} min={0.0} max={50.0} step={1.0} suffix="disputes" hint="Typical businesses see 2-4 disputes/quarter"
+    />
+    <NumberInput
+      id="avgDisputeAmount"
+      label="Average disputed amount"
+      value={1500.0} min={0.0} max={50000.0} step={100.0} prefix="$" hint="Industry average is $1,500-5,000 per incident"
+    />
+    <Slider
+      id="conversionLiftPct"
+      label="Conversion lift from call review"
+      value={3.0}
+      min={0.0}
+      max={5.0}
+      step={1.0}
+      suffix="%"
+    />
+    <NumberInput
+      id="recordingCost"
+      label="Monthly recording software cost"
+      value={200.0} min={0.0} max={5000.0} step={10.0} prefix="$" suffix="/mo" hint="Typical range $50-300/month for small business"
+    />
+  </div>
+
+  <ResultPanel
+    id="tool-result"
+    label="Net monthly ROI from call recording"
+    initial="–"
+    tone="success"
+    sublabel="Dispute savings (50% prevention) + $300 training + $500 compliance + revenue intelligence \u2212 software cost"
+  />
+
+  <script is:inline>
+    (function () {
+      var IDS = ["callsPerMonth", "avgJobValue", "disputesPerQuarter", "avgDisputeAmount", "conversionLiftPct", "recordingCost"];
+      var fmt = {
+        money:   function (n) { return '$' + Math.round(Math.max(0, n)).toLocaleString(); },
+        percent: function (n) { return (Math.round(Math.max(0, n) * 10) / 10).toFixed(1) + '%'; },
+        number:  function (n) { return Math.round(Math.max(0, n)).toLocaleString(); },
+        hours:   function (n) { return (Math.round(Math.max(0, n) * 10) / 10) + ' hrs'; },
+        days:    function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' days'; },
+        calls:   function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' calls'; }
+      };
+      var getNum = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return 0;
+        var v = parseFloat(el.value);
+        return isFinite(v) ? v : 0;
+      };
+      var compute = function () {
+        var callsPerMonth = getNum("callsPerMonth");
+        var avgJobValue = getNum("avgJobValue");
+        var disputesPerQuarter = getNum("disputesPerQuarter");
+        var avgDisputeAmount = getNum("avgDisputeAmount");
+        var conversionLiftPct = getNum("conversionLiftPct");
+        var recordingCost = getNum("recordingCost");
+        var result;
+        try {
+          result = (((disputesPerQuarter * avgDisputeAmount * 0.5) / 3) + 300 + 500 + (callsPerMonth * (conversionLiftPct/100) * 0.30 * avgJobValue) - recordingCost);
+          if (!isFinite(result)) result = 0;
+        } catch (e) {
+          result = 0;
+        }
+        var out = document.getElementById('tool-result');
+        if (out) out.textContent = fmt["money"](result);
+      };
+      IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', compute);
+      });
+      // Defer initial compute so inputs are ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', compute);
+      } else {
+        compute();
+      }
+    })();
+  </script>
+</ToolCard>

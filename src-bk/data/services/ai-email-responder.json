@@ -1,0 +1,105 @@
+{
+  "slug": "ai-email-responder",
+  "pageTitle": "AI Email Responder | Sophiie AI",
+  "metaDescription": "Sophiie handles enquiries, sends updates, and follows up\u2014so you stay professional, responsive, and never ghost a customer again.",
+  "heroTitle": "AI Email Responder",
+  "heroSubtitle": "Automated AI Email Responses That Reply to Customers Instantly",
+  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee1e6bc28c8b8528214698_hero-ae.png",
+  "heroLottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0a26ac722435526ba0_anim10.json",
+  "meetTitle": "Meet Sophiie, Your Email Reply Extraordinaire",
+  "meetDesc": "Say goodbye to delayed responses and overflowing inboxes. Sophiie, your AI-powered email assistant, ensures your business stays responsive and professional, crafting perfect replies tailored to every customer.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f77f1b5da7b08e91b99ac3_68ee1e9f54d64e9b4b11e353_ae-img0-p-1600.webp",
+  "featuresTitle": "What Can Sophiie Do on Your Website?",
+  "whyChooseTitle": "Why Choose Sophiie for Your Emails?",
+  "ctaImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f77f23b83572778915737f_68ee516adbc82e5636fdf252_ae-img1.webp",
+  "faqSubtitle": "Find quick answers to common questions about Sophiie's AI email responder.",
+  "bottomCtaTitle": "Ready to Let Sophiie Handle Your Emails?",
+  "bottomCtaDesc": "Discover how Sophiie can turn your inbox into a well-oiled machine. Try her today and experience AI-powered email efficiency at its best!",
+  "features": [
+    {
+      "title": "Fast and Friendly Responses",
+      "desc": "Need a reply in seconds? Sophiie drafts emails with lightning speed, customised to reflect your brand's unique tone and style.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0949229cd0fba49323_anim7.json"
+    },
+    {
+      "title": "Writes Like Magic",
+      "desc": "Tell Sophiie what you want to say, and she'll craft the perfect email for you\u2014no fuss, no hassle.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0a26ac722435526ba0_anim10.json"
+    },
+    {
+      "title": "Knowledge-Based Replies",
+      "desc": "Sophiie taps into your business's knowledge base to deliver accurate, informed responses that showcase your expertise.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0a7774dc0c6d4b178f_anim8.json"
+    },
+    {
+      "title": "Attachment Library",
+      "desc": "Upload frequently used documents, forms, or brochures, and Sophiie will include them in emails as needed\u2014no more digging around your computer.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0aa18d0ed5035083bb_anim9.json"
+    }
+  ],
+  "whyChoose": [
+    {
+      "title": "Always Responsive",
+      "desc": "Sophiie keeps your business connected, even during peak times or after hours.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee233200674d6e75325fec_icon9.png"
+    },
+    {
+      "title": "Customised Replies",
+      "desc": "Personalised responses reflect your business's tone, whether formal, casual, or friendly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee234cfb32ffc9bebcfee4_icon16.png"
+    },
+    {
+      "title": "Time Saver",
+      "desc": "Focus on what matters most while Sophiie handles the day-to-day email grind.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2364e02dd50f14f82e2c_icon7.png"
+    },
+    {
+      "title": "Professional Every Time",
+      "desc": "No typos, no missed information\u2014just polished, professional replies.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee237db3788dbdcf3024f8_icon3.png"
+    },
+    {
+      "title": "Seamless Integration",
+      "desc": "Sophiie syncs with your email, ensuring replies are sent accurately.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2394697870252b1a2a64_icon8.png"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does Sophiie's email responder work?",
+      "a": "Sophiie connects to your email, reads incoming messages, and drafts intelligent replies based on your business knowledge base and tone preferences."
+    },
+    {
+      "q": "Can I connect my existing email to Sophiie?",
+      "a": "Yes. Sophiie integrates with Gmail, Outlook, and other popular email platforms for seamless connectivity."
+    },
+    {
+      "q": "Can I manage multiple email threads within the Sophiie dashboard?",
+      "a": "Absolutely. Sophiie's unified inbox lets you view, manage, and respond to all email threads from one central dashboard."
+    },
+    {
+      "q": "Does Sophiie suggest responses for emails?",
+      "a": "Yes. Sophiie analyses the incoming message and suggests contextually appropriate replies that you can send with one click or edit first."
+    },
+    {
+      "q": "Can I reply to emails directly from Sophiie?",
+      "a": "Yes. You can compose, reply, and forward emails directly from the Sophiie dashboard without switching apps."
+    },
+    {
+      "q": "Does Sophiie support multiple email integrations?",
+      "a": "Yes. You can connect multiple email accounts and manage them all from a single Sophiie dashboard."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "AI Phone Answering",
+      "desc": "Never miss a call again\u2014Sophiie answers, qualifies leads, and routes inquiries seamlessly.",
+      "href": "/services/ai-phone-answering"
+    },
+    {
+      "title": "AI Chatbot",
+      "desc": "Engage website visitors instantly with an AI chatbot that answers questions and captures leads.",
+      "href": "/services/ai-chatbot"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Client Intake Form Generator",
+  "icon": "📋",
+  "inputs": [
+    {
+      "id": "businessName",
+      "label": "Business name",
+      "type": "text",
+      "default": "Sophiie Plumbing",
+      "placeholder": "Your business name",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "type": "select",
+      "default": "Trades & Home Services",
+      "placeholder": null,
+      "options": [
+        "Trades & Home Services",
+        "Legal & Professional Services",
+        "Health & Wellness",
+        "General Service Business"
+      ],
+      "hint": "Controls which template variant to use"
+    },
+    {
+      "id": "serviceType",
+      "label": "Service / work type",
+      "type": "text",
+      "default": "plumbing repairs and installations",
+      "placeholder": "e.g. massage therapy, family law, electrical",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "contactEmail",
+      "label": "Contact email",
+      "type": "text",
+      "default": "hello@sophiie.com.au",
+      "placeholder": "your@email.com",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "contactPhone",
+      "label": "Contact phone",
+      "type": "text",
+      "default": "0400 123 456",
+      "placeholder": "e.g. 0400 123 456",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "responseTime",
+      "label": "Response time commitment",
+      "type": "select",
+      "default": "within 2 hours",
+      "placeholder": null,
+      "options": [
+        "within 30 minutes",
+        "within 2 hours",
+        "same business day",
+        "within 24 hours"
+      ],
+      "hint": "How fast you reply to new enquiries"
+    }
+  ],
+  "templates": [
+    {
+      "id": "trades",
+      "label": "Trades & Home Services",
+      "text": "{{businessName}} — New Client Intake Form\n\nThanks for getting in touch. Please take 2 minutes to fill this in so we can get the right person, tools and timing sorted before we arrive.\n\n1) YOUR DETAILS\n- Full name:\n- Phone number:\n- Email:\n- Preferred contact method (call / SMS / email):\n\n2) JOB DETAILS ({{serviceType}})\n- Job type (repair / installation / maintenance / inspection / emergency):\n- Area affected (kitchen / bathroom / roof / switchboard / hot water / other):\n- Describe the issue in your own words:\n- Any photos you can attach? (yes / no)\n\n3) PROPERTY & ACCESS\n- Property address:\n- Property type (house / unit / townhouse / commercial / strata):\n- Parking available on site? (yes / no)\n- Gate code / lockbox / key location:\n- Pets on property? (yes / no — details)\n- Will you be home, or do we need to arrange access?\n\n4) TIMING\n- Urgency (emergency today / urgent within 48 hrs / routine):\n- Preferred date and time window:\n- Any hard deadlines (tenant moving in, insurance, event)?\n\n5) BUDGET & HISTORY\n- Approximate budget range (optional):\n- Have you received other quotes? (yes / no)\n- Returning customer? (yes / no)\n- How did you hear about us?\n\nSubmit this form and a team member from {{businessName}} will respond {{responseTime}} to confirm your booking. Urgent jobs: please call {{contactPhone}} directly.\n\nQuestions: {{contactEmail}} | {{contactPhone}}"
+    },
+    {
+      "id": "legal",
+      "label": "Legal & Professional Services",
+      "text": "{{businessName}} — New Client Intake Form\n\nTo help us assess your matter and check for any conflicts before your first consultation, please complete the following. All information is treated as confidential.\n\n1) CLIENT DETAILS\n- Full legal name:\n- Date of birth:\n- Residential address:\n- Phone number:\n- Email:\n- Preferred contact method (call / SMS / email):\n\n2) MATTER DETAILS ({{serviceType}})\n- Matter type (family / conveyancing / wills & estates / personal injury / commercial / criminal / other):\n- Brief description of the matter:\n- Key dates (court dates, limitation periods, settlement deadlines):\n- Documents you already have (contracts, correspondence, court papers):\n\n3) PARTIES & CONFLICTS\n- Names of other parties involved (for conflict check):\n- Any related companies or trusts:\n- Have you previously been represented by another lawyer on this matter? (yes / no — details):\n\n4) FUNDING\n- How do you intend to fund this matter (private / insurance / legal aid / other)?\n- Have you received a cost estimate from another firm? (yes / no)\n\n5) OUTCOME & EXPECTATIONS\n- What outcome are you hoping to achieve?\n- Any time sensitivity we should be aware of?\n- How did you hear about {{businessName}}?\n\nOnce submitted, we will review your intake and respond {{responseTime}} to arrange an initial consultation. For urgent matters, please call {{contactPhone}}.\n\nContact: {{contactEmail}} | {{contactPhone}}"
+    },
+    {
+      "id": "health",
+      "label": "Health & Wellness",
+      "text": "{{businessName}} — New Client Intake Form\n\nWelcome to {{businessName}}. To provide safe and effective {{serviceType}}, we need some background information before your first appointment. All details are confidential.\n\n1) YOUR DETAILS\n- Full name:\n- Date of birth:\n- Phone number:\n- Email:\n- Preferred contact method (call / SMS / email):\n- Emergency contact (name + phone):\n\n2) HEALTH HISTORY\n- Current medications:\n- Known allergies:\n- Previous surgeries (and year):\n- Chronic conditions (diabetes, heart, respiratory, etc.):\n- Recent injuries (last 12 months):\n\n3) CONTRAINDICATIONS\n- Are you pregnant or trying to conceive? (yes / no)\n- Blood pressure issues? (yes / no)\n- Blood clotting disorders or on blood thinners? (yes / no)\n- Skin conditions or recent skin treatments? (yes / no)\n- Anything else we should know before treatment?\n\n4) TREATMENT PREFERENCES\n- What are you hoping to get from your sessions (pain management / stress relief / rehab / fitness / other)?\n- Focus areas (neck, back, shoulders, etc.):\n- Preferred pressure / intensity (light / medium / firm / deep):\n- Any modalities you prefer or want to avoid:\n\n5) CONSENT\n- I confirm the information above is accurate to the best of my knowledge.\n- I understand the risks explained and consent to treatment.\n- Signature: _______________   Date: __________\n\nOnce submitted, our team will respond {{responseTime}} to confirm your booking.\n\nContact: {{contactEmail}} | {{contactPhone}}"
+    },
+    {
+      "id": "general",
+      "label": "General Service Business",
+      "text": "{{businessName}} — New Client Intake Form\n\nThanks for reaching out. This short form takes about 2 minutes and helps us respond faster with the right information.\n\n1) CONTACT DETAILS\n- Full name:\n- Phone number:\n- Email:\n- Preferred contact method (call / SMS / email):\n\n2) WHAT YOU NEED\n- Service required ({{serviceType}}):\n- Describe what you're looking for in your own words:\n- Any specific requirements or preferences:\n\n3) LOCATION & ACCESS\n- Address / location where service is needed:\n- Any access details we should know (parking, entry, pets):\n\n4) TIMING\n- How urgent is this (emergency / urgent within 48 hrs / routine)?\n- Preferred date and time:\n- Any deadlines we should be aware of:\n\n5) BACKGROUND\n- Approximate budget range (optional):\n- Have you received other quotes? (yes / no)\n- Returning customer? (yes / no)\n- How did you hear about us?\n\n6) ADDITIONAL NOTES\n- Anything else you'd like us to know before we get in touch:\n\nOnce you submit this form, a team member from {{businessName}} will respond {{responseTime}}. For urgent enquiries please call {{contactPhone}} directly.\n\nContact: {{contactEmail}} | {{contactPhone}}"
+    }
+  ],
+  "output_label": "Your client intake form",
+  "notes": "Field structure follows the article's five core categories (contact, service requirements, location/access, timing/urgency, budget/history) plus the industry-specific additions called out in the Trades, Legal, and Health sections. The general variant mirrors the 'Essential Fields for Every Business' list and keeps the form under the 15-field threshold referenced for completion rates."
+}

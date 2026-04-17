@@ -1,0 +1,25 @@
+---
+export interface Props {
+  title: string;
+  description?: string;
+  icon?: string;   // optional short emoji or inline SVG string
+}
+const { title, description, icon } = Astro.props;
+---
+
+<div class="bg-[#f8fafc] border border-[#e5e7eb] rounded-2xl p-6 md:p-8 shadow-sm">
+  <div class="flex items-start gap-3 mb-4">
+    {icon && (
+      <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-[#36a5e1]/10 text-[#36a5e1] flex items-center justify-center text-lg" set:html={icon}></div>
+    )}
+    <div class="flex-1 min-w-0">
+      <h2 class="text-[22px] font-bold text-[#101828] leading-[28px] mb-1">{title}</h2>
+      {description && (
+        <p class="text-sm text-[#4b5563] leading-6">{description}</p>
+      )}
+    </div>
+  </div>
+  <div class="tool-body">
+    <slot />
+  </div>
+</div>

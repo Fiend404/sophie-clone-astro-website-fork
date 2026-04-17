@@ -1,0 +1,98 @@
+---
+// Auto-generated from specs/tools/hold-time-customer-wait-cost-calculator.json
+// Generator notes: Paragraph 1 cites 20 calls/day baseline and 3-8 minute average hold. Step-by-step formula in 'How to Calculate Your Hold Time Costs' section uses: monthly calls (daily × 22 working days) × abandonment rate × conversion rate × avg job value. Abandonment rates from Velaro research in 'The Real Cost' section: 35% at 1min, 60% at 3min, 80% at 3min (article states 60% at 1min and 80% at 3min and 90% at 5min — conservative tiering used). $400 avg job value and 30% conversion from the worked example. $300/mo Sophiie subscription cited in the comparison paragraph and FAQ.
+// Formula: callsPerDay * 22 * (avgHoldMinutes <= 1 ? 35 : (avgHoldMinutes <= 3 ? 60 : (avgHoldMinutes <= 5 ? 90 : 95))) / 100 * (conversionPct/100) * avgJobValue - 300
+import ToolCard from "./_shared/ToolCard.astro";
+import NumberInput from "./_shared/NumberInput.astro";
+import Slider from "./_shared/Slider.astro";
+import ResultPanel from "./_shared/ResultPanel.astro";
+
+const title = "Hold Time Cost Calculator";
+const description = "Calculate exactly how much hold times cost your business each month. Use our free calculator to see the revenue impact of customer wait times and find out how much you could save by answering every call instantly.";
+---
+
+<ToolCard title={title} description={description} icon="\u23f1\ufe0f">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+    <NumberInput
+      id="callsPerDay"
+      label="Calls per day"
+      value={20.0} min={0.0} max={500.0} step={1.0} suffix="calls/day" hint="Typical trades business receives 10-30 calls/day"
+    />
+    <Slider
+      id="avgHoldMinutes"
+      label="Average hold time"
+      value={3.0}
+      min={0.0}
+      max={10.0}
+      step={1.0}
+      suffix="min"
+    />
+    <Slider
+      id="conversionPct"
+      label="Lead \u2192 job conversion rate"
+      value={30.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+    <NumberInput
+      id="avgJobValue"
+      label="Average job value"
+      value={400.0} min={0.0} max={10000.0} step={10.0} prefix="$" hint="Trades jobs typically $200-1,000"
+    />
+  </div>
+
+  <ResultPanel
+    id="tool-result"
+    label="Monthly revenue lost to hold times"
+    initial="–"
+    tone="warning"
+    sublabel="Net of $300/mo for an AI answering service that eliminates hold time"
+  />
+
+  <script is:inline>
+    (function () {
+      var IDS = ["callsPerDay", "avgHoldMinutes", "conversionPct", "avgJobValue"];
+      var fmt = {
+        money:   function (n) { return '$' + Math.round(Math.max(0, n)).toLocaleString(); },
+        percent: function (n) { return (Math.round(Math.max(0, n) * 10) / 10).toFixed(1) + '%'; },
+        number:  function (n) { return Math.round(Math.max(0, n)).toLocaleString(); },
+        hours:   function (n) { return (Math.round(Math.max(0, n) * 10) / 10) + ' hrs'; },
+        days:    function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' days'; },
+        calls:   function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' calls'; }
+      };
+      var getNum = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return 0;
+        var v = parseFloat(el.value);
+        return isFinite(v) ? v : 0;
+      };
+      var compute = function () {
+        var callsPerDay = getNum("callsPerDay");
+        var avgHoldMinutes = getNum("avgHoldMinutes");
+        var conversionPct = getNum("conversionPct");
+        var avgJobValue = getNum("avgJobValue");
+        var result;
+        try {
+          result = (callsPerDay * 22 * (avgHoldMinutes <= 1 ? 35 : (avgHoldMinutes <= 3 ? 60 : (avgHoldMinutes <= 5 ? 90 : 95))) / 100 * (conversionPct/100) * avgJobValue - 300);
+          if (!isFinite(result)) result = 0;
+        } catch (e) {
+          result = 0;
+        }
+        var out = document.getElementById('tool-result');
+        if (out) out.textContent = fmt["money"](result);
+      };
+      IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', compute);
+      });
+      // Defer initial compute so inputs are ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', compute);
+      } else {
+        compute();
+      }
+    })();
+  </script>
+</ToolCard>

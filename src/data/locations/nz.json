@@ -1,0 +1,30 @@
+{
+  "slug": "nz",
+  "countryName": "New Zealand",
+  "countryCode": "NZ",
+  "flag": "/flags/nz.svg",
+  "pageTitle": "AI Virtual Receptionist for NZ Trade Businesses | 24/7 Call Answering & Booking",
+  "metaDescription": "Sophiie is New Zealand's leading AI virtual receptionist for trade businesses. Automate 24/7 call answering, job booking, scheduling and customer communication.",
+  "heroTitle": "New Zealand's Best AI Virtual Receptionist Built for Electricians, Plumbers & HVAC",
+  "heroSubtitle": "The AI office manager built for Kiwi trade businesses — answers calls 24/7, books jobs, sends quotes and manages your admin while you're on site.",
+  "workflowTitle": "How Sophiie Helps NZ Trade Businesses",
+  "workflowItems": [
+    { "title": "24/7 Call Answering", "desc": "Sophiie answers every call across NZ — no more missed enquiries from Auckland to Queenstown." },
+    { "title": "Instant Job Booking", "desc": "Jobs are booked into your calendar automatically based on availability and service regions." },
+    { "title": "Automated Quoting", "desc": "Quotes are generated and sent to customers on the spot — before your competitors even pick up." },
+    { "title": "Smart Scheduling", "desc": "Crew schedules managed intelligently with travel time, availability and job priority factored in." }
+  ],
+  "coverageTitle": "Proudly Supporting Trade Businesses Across NZ",
+  "coverageDesc": "From Auckland sparkies to Christchurch plumbers, Wellington builders to Dunedin HVAC techs — Sophiie supports trades across both islands.",
+  "solutionsTitle": "Best AI-Powered Solutions for Trade Industry in NZ",
+  "solutions": [
+    { "title": "AI Phone Answering", "desc": "Every call answered professionally, every time.", "href": "/services/ai-phone-answering" },
+    { "title": "Smart Scheduling", "desc": "Jobs booked and crews dispatched automatically.", "href": "/services/smart-scheduling" },
+    { "title": "Customer CRM", "desc": "Every customer interaction tracked in one place.", "href": "/services/customer-crm" },
+    { "title": "Jobs Manager", "desc": "Create, assign and track jobs from start to finish.", "href": "/services/jobs-manager" },
+    { "title": "Invoicing", "desc": "Generate invoices and sync with Xero on autopilot.", "href": "/services/invoicing" },
+    { "title": "Quoting", "desc": "Professional quotes sent in seconds, not days.", "href": "/services/quoting" }
+  ],
+  "ctaTitle": "Keep losing customers?",
+  "ctaDesc": "Kiwi tradies are booking more jobs and growing faster with Sophiie. Book a free demo and see why."
+}

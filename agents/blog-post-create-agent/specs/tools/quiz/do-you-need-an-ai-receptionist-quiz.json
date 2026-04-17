@@ -1,0 +1,193 @@
+{
+  "title": "Do You Need an AI Receptionist? Quiz",
+  "icon": "📞",
+  "intro": "Answer 7 quick questions about your call volume, missed calls, and admin time to find out whether an AI receptionist would save you money in your business.",
+  "questions": [
+    {
+      "id": "callVolume",
+      "text": "How many inbound calls does your business receive per day?",
+      "options": [
+        {
+          "label": "1-5 calls/day",
+          "score": 1
+        },
+        {
+          "label": "5-10 calls/day",
+          "score": 3
+        },
+        {
+          "label": "10-20 calls/day",
+          "score": 6
+        },
+        {
+          "label": "20+ calls/day",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "missedCalls",
+      "text": "How many calls per week do you miss or send to voicemail?",
+      "options": [
+        {
+          "label": "Fewer than 3",
+          "score": 0
+        },
+        {
+          "label": "3-5",
+          "score": 3
+        },
+        {
+          "label": "5-10",
+          "score": 6
+        },
+        {
+          "label": "More than 10",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "id": "afterHours",
+      "text": "What % of your enquiries arrive outside 9-5 business hours?",
+      "options": [
+        {
+          "label": "Less than 10%",
+          "score": 0
+        },
+        {
+          "label": "10-25%",
+          "score": 3
+        },
+        {
+          "label": "25-40%",
+          "score": 6
+        },
+        {
+          "label": "More than 40%",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "adminTime",
+      "text": "How many hours per week do you spend on phone-related admin?",
+      "options": [
+        {
+          "label": "Less than 1 hour",
+          "score": 0
+        },
+        {
+          "label": "1-3 hours",
+          "score": 3
+        },
+        {
+          "label": "3-6 hours",
+          "score": 6
+        },
+        {
+          "label": "More than 6 hours",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "currentSystem",
+      "text": "What do you currently use to handle business calls?",
+      "options": [
+        {
+          "label": "Personal mobile + voicemail",
+          "score": 4
+        },
+        {
+          "label": "Basic answering service (<$400/mo)",
+          "score": 3
+        },
+        {
+          "label": "Premium human answering service ($500+/mo)",
+          "score": 6
+        },
+        {
+          "label": "Part-time receptionist or office staff",
+          "score": 5
+        },
+        {
+          "label": "AI receptionist already in place",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "customerFeedback",
+      "text": "Have customers mentioned difficulty reaching you or getting voicemail?",
+      "options": [
+        {
+          "label": "Never",
+          "score": 0
+        },
+        {
+          "label": "Once or twice",
+          "score": 3
+        },
+        {
+          "label": "Multiple times",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "id": "jobValue",
+      "text": "What's the average value of a new customer or job?",
+      "options": [
+        {
+          "label": "Under $100",
+          "score": 1
+        },
+        {
+          "label": "$100-350",
+          "score": 4
+        },
+        {
+          "label": "$350-1,000",
+          "score": 6
+        },
+        {
+          "label": "More than $1,000",
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "thresholds": [
+    {
+      "min": 0,
+      "max": 15,
+      "tier": "Not needed yet",
+      "recommendation": "Your current phone setup is working for your volume. Revisit this quiz when you hit 10+ calls/day or start missing more than 5 calls/week.",
+      "tone": "success"
+    },
+    {
+      "min": 16,
+      "max": 30,
+      "tier": "Worth considering",
+      "recommendation": "You're showing early signs of outgrowing your current setup. Trial an AI receptionist for after-hours coverage first to capture the 35-40% of calls arriving outside 9-5.",
+      "tone": "primary"
+    },
+    {
+      "min": 31,
+      "max": 45,
+      "tier": "Strong fit",
+      "recommendation": "An AI receptionist at ~$300/month will pay for itself within the first month through recovered calls and admin time. Expect a 10-15x return on subscription cost.",
+      "tone": "primary"
+    },
+    {
+      "min": 46,
+      "max": 62,
+      "tier": "Urgent — revenue leaking now",
+      "recommendation": "You're losing significant revenue to missed calls and burning billable hours on phone admin. Deploy an AI receptionist this month to stop the leakage.",
+      "tone": "warning"
+    }
+  ],
+  "result_label": "Your AI receptionist fit score",
+  "notes": "The 7 questions mirror the article's 7 diagnostic indicators (call volume, missed calls, after-hours %, admin time, current system, customer feedback, and job/budget baseline). Score tiers align with the article's four-tier recommendation model, with the 31+ threshold matching the article's stated ROI inflection point."
+}

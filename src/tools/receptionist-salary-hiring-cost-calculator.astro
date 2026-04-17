@@ -1,0 +1,114 @@
+---
+// Auto-generated from specs/tools/receptionist-salary-hiring-cost-calculator.json
+// Generator notes: Base salary default $55,000 from paragraph 1 and FAQ. Overhead multiplier 40-60% from paragraph 1 and 'True Cost' section (true cost ~$83,000 on $55,000 = 51%). Missed-call framework (calls/week × job value × conversion) from Step 3. AI subscription $300/month = $3,600/year from paragraph 5 and 'Receptionist Salary vs AI' section. AI capture rate 85% from Step 4. Average job value $400 example from Step 3.
+// Formula: (baseSalary * (1 + overheadMultiplier/100)) + (missedCallsPerWeek * 52 * avgJobValue * (conversionPct/100) * (aiCapturePct/100)) - 3600
+import ToolCard from "./_shared/ToolCard.astro";
+import NumberInput from "./_shared/NumberInput.astro";
+import Slider from "./_shared/Slider.astro";
+import ResultPanel from "./_shared/ResultPanel.astro";
+
+const title = "Receptionist True Cost vs AI Savings Calculator";
+const description = "Find out what a receptionist actually costs your business \u2014 salary, super, leave, training, and overheads \u2014 then calculate how much you could save by switching to an AI alternative.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83e\uddfe">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+    <NumberInput
+      id="baseSalary"
+      label="Receptionist base salary"
+      value={55000.0} min={30000.0} max={100000.0} step={500.0} prefix="$" suffix="/year" hint="Australian average is $55,000/year"
+    />
+    <Slider
+      id="overheadMultiplier"
+      label="True cost multiplier (super, leave, overheads)"
+      value={50.0}
+      min={40.0}
+      max={60.0}
+      step={1.0}
+      suffix="%"
+    />
+    <NumberInput
+      id="missedCallsPerWeek"
+      label="Missed calls per week"
+      value={10.0} min={0.0} max={500.0} step={1.0} suffix="calls/wk" hint="Check your phone\u0027s missed call log for a typical week"
+    />
+    <NumberInput
+      id="avgJobValue"
+      label="Average job value"
+      value={400.0} min={0.0} max={100000.0} step={50.0} prefix="$"
+    />
+    <Slider
+      id="conversionPct"
+      label="Enquiry \u2192 job conversion rate"
+      value={30.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+    <Slider
+      id="aiCapturePct"
+      label="AI call capture rate"
+      value={85.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+  </div>
+
+  <ResultPanel
+    id="tool-result"
+    label="Annual savings by switching to AI"
+    initial="–"
+    tone="success"
+    sublabel="True receptionist cost avoided + missed-call revenue recovered, minus $3,600/year AI subscription"
+  />
+
+  <script is:inline>
+    (function () {
+      var IDS = ["baseSalary", "overheadMultiplier", "missedCallsPerWeek", "avgJobValue", "conversionPct", "aiCapturePct"];
+      var fmt = {
+        money:   function (n) { return '$' + Math.round(Math.max(0, n)).toLocaleString(); },
+        percent: function (n) { return (Math.round(Math.max(0, n) * 10) / 10).toFixed(1) + '%'; },
+        number:  function (n) { return Math.round(Math.max(0, n)).toLocaleString(); },
+        hours:   function (n) { return (Math.round(Math.max(0, n) * 10) / 10) + ' hrs'; },
+        days:    function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' days'; },
+        calls:   function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' calls'; }
+      };
+      var getNum = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return 0;
+        var v = parseFloat(el.value);
+        return isFinite(v) ? v : 0;
+      };
+      var compute = function () {
+        var baseSalary = getNum("baseSalary");
+        var overheadMultiplier = getNum("overheadMultiplier");
+        var missedCallsPerWeek = getNum("missedCallsPerWeek");
+        var avgJobValue = getNum("avgJobValue");
+        var conversionPct = getNum("conversionPct");
+        var aiCapturePct = getNum("aiCapturePct");
+        var result;
+        try {
+          result = ((baseSalary * (1 + overheadMultiplier/100)) + (missedCallsPerWeek * 52 * avgJobValue * (conversionPct/100) * (aiCapturePct/100)) - 3600);
+          if (!isFinite(result)) result = 0;
+        } catch (e) {
+          result = 0;
+        }
+        var out = document.getElementById('tool-result');
+        if (out) out.textContent = fmt["money"](result);
+      };
+      IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', compute);
+      });
+      // Defer initial compute so inputs are ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', compute);
+      } else {
+        compute();
+      }
+    })();
+  </script>
+</ToolCard>

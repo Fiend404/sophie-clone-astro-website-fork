@@ -1,0 +1,157 @@
+{
+  "slug": "ai-appointment-booking/generator-repair",
+  "pageTitle": "AI Appointment Booking for Generator Repair | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps generator repair businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Generator Repair",
+  "heroSubtitle": "Online Booking for Generator Servicing, Repairs, and Installations",
+  "featuresHeading": "Why Generator Repair Businesses Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Generator Service and Repair",
+      "desc": "When a backup generator fails during a blackout, the owner wants a technician booked immediately — not a voicemail. Sophiie lets customers select the issue — won't start, fuel leak, load test, scheduled service — enter the generator make and model, and book the next available slot. You <a href=\"/trade/generator-repair/ai-receptionist\">capture every emergency and routine lead 24/7</a>.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Service-Based Duration Scheduling",
+      "desc": "A diagnostic check takes an hour. An alternator replacement takes a full day. A load test and tune-up sits in between. Sophiie sets slot durations based on the service type selected, <a href=\"/trade/generator-repair/ai-calendar-management\">syncs with your calendar</a>, and adds travel time. Your schedule matches the actual work, not guesswork.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated Reminders with Access and Safety Notes",
+      "desc": "Customers receive SMS confirmation with appointment time, technician name, and instructions — ensure generator is accessible, provide fuel type information, shut down non-essential loads before the visit. A 24-hour reminder means the site is ready when your tech arrives.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Waitlist for Storm Season Surges",
+      "desc": "Cyclone season and major grid outages cause generator repair demand to spike overnight. Sophiie's waitlist captures overflow and fills cancellations as they happen. Your schedule stays maxed out during the busiest weeks of the year.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Recurring Service Scheduling for Commercial Clients",
+      "desc": "Hospitals, data centres, and commercial buildings need quarterly or biannual generator servicing. Sophiie schedules recurring visits, sends reminders to the facility manager, and <a href=\"/trade/generator-repair/ai-crm\">tracks service history and compliance dates</a>. Steady revenue alongside ad-hoc repairs.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Generator Services",
+      "desc": "Add service types — diagnostic, repair, load test, full service, installation — with durations, parts requirements, and service areas.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Share Your Booking Link",
+      "desc": "Embed on your website, add to directories, or share with facility managers. Customers book from any device, anytime.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Describe the Issue",
+      "desc": "They select the service, enter generator details, pick a slot, and get instant SMS confirmation. You get a job brief with make, model, and fault description.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Your Service Schedule",
+      "desc": "View bookings, recurring maintenance contracts, and waitlist activity from one dashboard. Sophiie handles all notifications and rescheduling.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Generator Repair: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for generator repair?",
+      "a": "Customers select their service type and enter generator details from your online widget, choose an available slot, and confirm. They get instant SMS confirmation; you get a detailed job brief."
+    },
+    {
+      "q": "Can it handle emergency generator failures?",
+      "a": "Yes. Configure emergency job types to show priority slots or route to your on-call technician. Storm-related failures are captured immediately, even outside business hours."
+    },
+    {
+      "q": "Does it manage recurring commercial servicing?",
+      "a": "Absolutely. Set quarterly or biannual service intervals for commercial clients. Sophiie schedules each visit, sends reminders to facility managers, and tracks compliance."
+    },
+    {
+      "q": "How does the waitlist work during storm season?",
+      "a": "Overflow enquiries join the waitlist. As cancellations occur or new capacity opens, the next customer is offered the slot via SMS automatically."
+    },
+    {
+      "q": "Does it sync with my calendar?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, and other tools via Zapier or direct API."
+    },
+    {
+      "q": "Is it affordable for small generator service businesses?",
+      "a": "Yes. Sophiie costs a fraction of a part-time admin, with no lock-in. Try it free and scale as demand grows."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/generator-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+      "alt": "Generator Repair",
+      "title": "AI Calendar Management for Generator Repair",
+      "description": "Discover how Sophiie's ai calendar management helps generator repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/generator-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+      "alt": "Generator Repair",
+      "title": "AI Call Handling for Generator Repair",
+      "description": "Discover how Sophiie's ai call handling helps generator repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/generator-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+      "alt": "Generator Repair",
+      "title": "AI Receptionist for Generator Repair",
+      "description": "Discover how Sophiie's ai receptionist helps generator repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Appointment Booking for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/solar-installers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/solar-installers/hero.png",
+      "alt": "Solar Installers",
+      "title": "AI Appointment Booking for Solar Installers",
+      "description": "See how solar installers businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI Appointment Booking for Pool Services",
+      "description": "See how pool services businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI Appointment Booking for Hot Tub Repair",
+      "description": "See how hot tub repair businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Appointment Booking for Plumbers",
+      "description": "See how plumbers businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/phone.png",
+  "seo": {
+    "primary_keyword": "ai appointment booking for generator repair",
+    "secondary_keywords": [
+      "online booking for generator repair",
+      "ai scheduling for generator repair"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

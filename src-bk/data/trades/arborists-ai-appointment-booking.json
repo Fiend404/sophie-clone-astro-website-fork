@@ -1,0 +1,157 @@
+{
+  "slug": "ai-appointment-booking/arborists",
+  "pageTitle": "AI Appointment Booking for Arborists | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps arborists businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Arborists",
+  "heroSubtitle": "Let Property Owners Book Tree Assessments and Removals Online",
+  "featuresHeading": "Why Arborist Businesses Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Tree Assessments and Quotes",
+      "desc": "Property owners searching for tree removal or pruning want to lock in a time immediately — especially after storm damage. Sophiie's <a href=\"/trade/arborists/ai-receptionist\">booking widget</a> lets them select the service type, describe the tree issue, enter the property address, and book a site assessment. No phone tag with your office while you're 20 metres up a eucalyptus.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Calendar Sync with Job Duration Estimates",
+      "desc": "A quick prune takes an hour. A large tree removal with stump grinding can block an entire day. Sophiie <a href=\"/trade/arborists/ai-calendar-management\">syncs with your calendar</a>, factors in estimated job durations and travel time between properties, and shows customers only the slots that genuinely work. Your crew schedule stays realistic.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated Reminders and Pre-Visit Instructions",
+      "desc": "Customers receive SMS confirmation with the date, arborist name, and preparation notes — clear the driveway for the chipper, secure pets, mark underground services. A 24-hour reminder reduces no-shows and ensures the site is ready when your crew arrives.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Seasonal Waitlist for Peak Storm and Pruning Periods",
+      "desc": "After a major storm event, every arborist in the region is booked solid. Sophiie's waitlist captures overflow demand and automatically fills cancellations. When spring pruning season hits, your schedule stays packed without a single follow-up call.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Recurring Maintenance Scheduling for Council and Strata",
+      "desc": "Council contracts, strata plans, and large properties need quarterly or annual tree maintenance. Sophiie schedules recurring visits, sends reminders to the property manager, and <a href=\"/trade/arborists/ai-crm\">tracks completed work</a>. You build steady recurring revenue alongside one-off removals.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Arborist Service Menu",
+      "desc": "Add service types — pruning, removal, stump grinding, site assessment — with estimated durations, crew requirements, and service areas. Sophiie builds your calendar around your actual capacity.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Share Your Booking Link",
+      "desc": "Embed the widget on your website, add it to your Google Business Profile, or send the direct link to customers. They see real-time availability without calling.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Describe the Job",
+      "desc": "The customer selects a service, enters the property address, describes the tree situation, and picks a slot. They get instant SMS confirmation; you get a full job brief.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Your Crew Schedule in One Place",
+      "desc": "View all bookings, assign crews, handle reschedules, and monitor your waitlist from the Sophiie dashboard. All customer notifications are handled automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Arborists: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for arborists?",
+      "a": "Customers use your online booking widget to select a service — pruning, removal, assessment — enter their property address, and pick an available slot. You receive a job brief; they get instant confirmation via SMS."
+    },
+    {
+      "q": "Can it handle different job types with different durations?",
+      "a": "Yes. A quick prune might be 2 hours; a full removal with stump grinding could be a full day. You set durations per service type, and Sophiie blocks the correct calendar time automatically."
+    },
+    {
+      "q": "How does the waitlist help during storm season?",
+      "a": "When you're fully booked after a storm, overflow enquiries join the waitlist. If anyone cancels, the next waitlisted customer is offered the slot instantly via SMS. Your schedule stays full without manual follow-up."
+    },
+    {
+      "q": "Can I schedule recurring maintenance for council contracts?",
+      "a": "Absolutely. Set quarterly, biannual, or annual intervals and Sophiie schedules each visit, sends reminders to the property manager, and tracks completion. Perfect for council, strata, and commercial properties."
+    },
+    {
+      "q": "Does it sync with my existing calendar?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, ServiceM8, and other tools via direct integration or Zapier. Your availability updates across all platforms in real time."
+    },
+    {
+      "q": "How much does AI appointment booking cost for arborists?",
+      "a": "Sophiie starts from a fraction of the cost of a part-time admin, with no lock-in contracts. Try it free and scale up as your workload grows."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/arborists",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+      "alt": "Arborists",
+      "title": "AI Calendar Management for Arborists",
+      "description": "Discover how Sophiie's ai calendar management helps arborists businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/arborists",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+      "alt": "Arborists",
+      "title": "AI Call Handling for Arborists",
+      "description": "Discover how Sophiie's ai call handling helps arborists businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/arborists",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+      "alt": "Arborists",
+      "title": "AI Receptionist for Arborists",
+      "description": "Discover how Sophiie's ai receptionist helps arborists businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/landscapers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+      "alt": "Landscapers",
+      "title": "AI Appointment Booking for Landscapers",
+      "description": "See how landscapers businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI Appointment Booking for Lawn Care",
+      "description": "See how lawn care businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/stump-grinding",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/stump-grinding/hero.png",
+      "alt": "Stump Grinding",
+      "title": "AI Appointment Booking for Stump Grinding",
+      "description": "See how stump grinding businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/gutter-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/gutter-cleaning/hero.png",
+      "alt": "Gutter Cleaning",
+      "title": "AI Appointment Booking for Gutter Cleaning",
+      "description": "See how gutter cleaning businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Appointment Booking for Deck Builders",
+      "description": "See how deck builders businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/arborists/phone.png",
+  "seo": {
+    "primary_keyword": "ai appointment booking for arborists",
+    "secondary_keywords": [
+      "online booking for arborists",
+      "ai scheduling for arborists"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "slug": "ai-contact-hub/lawn-care",
+  "pageTitle": "AI Contact Hub for Lawn Care | Unified Communications Platform | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai contact hub helps lawn care businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Contact Hub for Lawn Care",
+  "heroSubtitle": "Every SMS, Email, Call, and Job Update — One Intelligent Inbox for Lawn Care",
+  "featuresHeading": "Why Lawn Care Choose Sophiie's AI Contact Hub",
+  "features": [
+    {
+      "title": "Centralised Inbox for Lawn Care — Every Channel, One Screen",
+      "desc": "Lawn care businesses manage hundreds of recurring clients alongside new enquiries and seasonal program upsells across phone, text, and email. Sophiie's AI Contact Hub pulls every customer message — SMS, email, phone call transcript, website enquiry, and social media DM — into a single intelligent inbox. No more switching between apps. No more lost messages. Every conversation is threaded by customer and job, so you see the full history at a glance.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-contact-hub/1.png"
+    },
+    {
+      "title": "Customer Self-Service Portal for Lawn Care",
+      "desc": "Give your customers a branded portal where they can request regular mowing, check their job status, upload irrigation setup, approve quotes, and pay invoices — without calling or emailing you. A regular client texts to skip this week's mow. A new homeowner calls wanting a full lawn renovation quote. A body corporate emails requesting a seasonal treatment proposal for common areas. The self-service portal handles it all, reducing your admin by up to 40% while customers get instant answers.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-contact-hub/2.png"
+    },
+    {
+      "title": "AI-Powered Job Status Updates for Lawn Care Operators",
+      "desc": "Stop fielding \"when are you coming?\" <a href=\"/trade/lawn-care/ai-call-handling\">calls</a>. Sophiie automatically sends job status updates to customers via their preferred channel — SMS, email, or portal notification — when a job is scheduled, when your team is en route, and when the work is complete. For lawn care businesses handling fertilising and weed control, aeration and dethatching, and lawn renovation, automated updates keep customers informed and your phone free.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-contact-hub/3.png"
+    },
+    {
+      "title": "Team Messaging and Internal Coordination for Lawn Care",
+      "desc": "Your office staff, field lawn care operators, and subcontractors all need to communicate — but group texts are messy and <a href=\"/trade/lawn-care/ai-email-responder\">emails</a> go unread. Sophiie's built-in team messaging lets you assign jobs, share customer details, flag turf disease outbreaks or irrigation failures killing lawns, and coordinate schedules in real time. Every message is linked to the relevant job and customer, so nothing falls through the cracks.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-contact-hub/4.png"
+    },
+    {
+      "title": "Smart Routing and AI Triage for Lawn Care Enquiries",
+      "desc": "Not every message needs the same response. Sophiie's AI analyses incoming enquiries and automatically routes them: turf disease outbreaks or irrigation failures killing lawns get flagged as urgent and pushed to your on-call lawn care operators. Quote requests are sorted by lawn size and condition and current maintenance frequency. Existing customer follow-ups are matched to their job history. You spend less time sorting and more time on billable lawn care work.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-contact-hub/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Lawn Care Communication Channels",
+      "desc": "Link your business phone, email, SMS, website contact form, and social media accounts to Sophiie's AI Contact Hub. Integrates with Jobber, ServiceAutopilot, and Google Calendar. Setup takes under 10 minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Configure AI Routing for Lawn Care Enquiries",
+      "desc": "Set your rules for how enquiries are triaged — emergency regular mowing calls go straight to your on-call lawn care operators, quote requests queue for review, existing customer messages route to their assigned team member.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Sorts, Threads, and Responds Automatically",
+      "desc": "Every incoming message is analysed by AI, matched to an existing customer or flagged as new, threaded into the right conversation, and — where you've set rules — responded to automatically with confirmations, status updates, or follow-up questions.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Everything from One Lawn Care Dashboard",
+      "desc": "Review all conversations, assign jobs, send team messages, update job statuses, and track response times — from the Sophiie dashboard or mobile app. Your customers see a professional, responsive lawn care operators business. You see one clean inbox.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Contact Hub for Lawn Care: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "What is an AI Contact Hub for lawn care businesses?",
+      "a": "An AI Contact Hub is a centralised communication platform that pulls every customer interaction — phone calls, SMS, emails, website enquiries, and social messages — into one intelligent inbox. For lawn care operators, it means you never miss a message about a regular mowing or fertilising and weed control request, regardless of which channel the customer used to reach you."
+    },
+    {
+      "q": "How does the customer self-service portal work for lawn care?",
+      "a": "Your customers get access to a branded online portal where they can submit new service requests, check the status of their current job, upload photos or documents, approve quotes, and pay invoices. It reduces inbound calls by up to 40% because customers can find answers themselves instead of ringing you."
+    },
+    {
+      "q": "Can the AI Contact Hub handle turf disease outbreaks or irrigation failures killing lawns?",
+      "a": "Absolutely. You configure urgency rules in Sophiie, and the AI automatically detects and flags emergency enquiries. Urgent messages about turf disease outbreaks or irrigation failures killing lawns are pushed instantly to your on-call lawn care operators via SMS and push notification, while routine enquiries queue for normal processing."
+    },
+    {
+      "q": "Does Sophiie integrate with Jobber and other lawn care software?",
+      "a": "Yes. Sophiie integrates with Jobber, ServiceAutopilot, Google Calendar, Google Calendar, Outlook, and dozens of other trade apps via Zapier or direct API. Customer messages, job updates, and booking confirmations sync automatically between your Contact Hub and your existing tools."
+    },
+    {
+      "q": "How much does an AI Contact Hub cost for lawn care businesses?",
+      "a": "Sophiie's AI Contact Hub starts from a fraction of the cost of a part-time <a href=\"/trade/lawn-care/ai-receptionist\">receptionist</a> or dedicated admin assistant. There are no lock-in contracts, and you can try it free before committing. Most lawn care operators see a return within the first month through reduced admin time and fewer missed enquiries."
+    },
+    {
+      "q": "Will my team and subcontractors be able to use the Contact Hub?",
+      "a": "Yes. You can add unlimited team members with role-based permissions — office staff see all messages, field lawn care operators see only their assigned jobs, and subcontractors get limited access to relevant customer details. Internal team messaging is built in, so you can coordinate schedules and share job notes without leaving the platform."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-crm/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI CRM for Lawn Care",
+      "description": "Discover how Sophiie's ai crm helps lawn care businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI Receptionist for Lawn Care",
+      "description": "Discover how Sophiie's ai receptionist helps lawn care businesses work smarter."
+    },
+    {
+      "href": "/services/ai-custom-training/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI Custom Training for Lawn Care",
+      "description": "Discover how Sophiie's ai custom training helps lawn care businesses work smarter."
+    },
+    {
+      "href": "/services/ai-contact-hub/landscapers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+      "alt": "Landscapers",
+      "title": "AI Contact Hub for Landscapers",
+      "description": "See how landscapers businesses use Sophiie's ai contact hub."
+    },
+    {
+      "href": "/services/ai-contact-hub/arborists",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+      "alt": "Arborists",
+      "title": "AI Contact Hub for Arborists",
+      "description": "See how arborists businesses use Sophiie's ai contact hub."
+    },
+    {
+      "href": "/services/ai-contact-hub/stump-grinding",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/stump-grinding/hero.png",
+      "alt": "Stump Grinding",
+      "title": "AI Contact Hub for Stump Grinding",
+      "description": "See how stump grinding businesses use Sophiie's ai contact hub."
+    },
+    {
+      "href": "/services/ai-contact-hub/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Contact Hub for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai contact hub."
+    },
+    {
+      "href": "/services/ai-contact-hub/pest-control",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pest-control/hero.png",
+      "alt": "Pest Control",
+      "title": "AI Contact Hub for Pest Control",
+      "description": "See how pest control businesses use Sophiie's ai contact hub."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/phone.png",
+  "seo": {
+    "primary_keyword": "lawn care software with client portal",
+    "secondary_keywords": [
+      "ai contact hub for lawn care",
+      "unified communications for lawn care",
+      "customer portal for lawn care",
+      "centralised inbox for lawn care",
+      "team messaging for lawn care",
+      "client communication platform for lawn care",
+      "job status updates for lawn care"
+    ],
+    "total_sv": 10,
+    "keyword_count": 1
+  }
+}

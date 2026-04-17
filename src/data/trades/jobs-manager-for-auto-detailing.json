@@ -1,0 +1,167 @@
+{
+  "slug": "jobs-manager-for-auto-detailing",
+  "pageTitle": "Jobs Manager for Auto Detailing | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's Jobs Manager tracks every auto detailing job from enquiry to invoice. Organise bookings, manage mobile teams, and never lose track again.",
+  "heroTitle": "Jobs Manager Built for Auto Detailing Businesses",
+  "heroSubtitle": "Track every vehicle detail, polish, ceramic coating, and correction job from first call to final payment — all in one place.",
+  "featuresHeading": "Why choose Jobs Manager for Auto Detailing?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
+  "features": [
+    {
+      "title": "Track Every Job from Enquiry to Completion",
+      "desc": "Stop losing details in text threads and phone notes. Sophiie's Jobs Manager creates a dedicated timeline for every booking — interior detail, paint correction, ceramic coating, fleet wash, or mobile service. See the vehicle make and model, service type, quoted price, scheduled date, and real-time progress updates. When a customer calls asking about their BMW's ceramic coating, you'll have every conversation, photo, and payment status at your fingertips. No more digging through messages or trying to remember what was agreed.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
+    },
+    {
+      "title": "Manage Mobile Teams and Multi-Location Jobs",
+      "desc": "Running a mobile detailing service or multiple bays? Jobs Manager shows you which detailer is assigned to each vehicle, where they're working, and what stage the job is at. Update job status from your phone as you finish a correction, apply a coating, or wait for curing time. Team members see their job queue for the day, with all customer notes, special requests, and product specs in one place. Hand over jobs cleanly between shifts without losing critical details about paint condition or customer preferences.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
+    },
+    {
+      "title": "Never Miss a Follow-Up or Maintenance Reminder",
+      "desc": "Ceramic coatings need annual inspections. Fleet clients book monthly washes. Paint protection requires six-month top-ups. Sophiie's Jobs Manager tracks service intervals and automatically reminds you when it's time to reach out. Set custom follow-up rules for coating maintenance, repeat interior cleans, or seasonal detailing packages. Every completed job feeds into your CRM, so you can nurture high-value customers and turn one-off details into recurring maintenance contracts without manual tracking or forgotten follow-ups.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
+    },
+    {
+      "title": "Capture Job Photos and Condition Notes in Real Time",
+      "desc": "Before-and-after photos sell your work, but they're useless if you can't find them later. Jobs Manager lets you attach photos, videos, and notes directly to each job record. Document swirl marks, paint damage, interior stains, or coating application stages as you go. When a customer queries the work six months later, or you need to show a fleet manager the transformation, every image is linked to that job's timeline. No more hunting through your camera roll or trying to remember which WhatsApp thread has the photos.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
+    },
+    {
+      "title": "Seamless Invoicing Tied to Job Completion",
+      "desc": "Finish a three-stage correction, mark the job complete, and Sophiie generates the invoice automatically — no double-entry, no forgotten charges for extra products or time. Every job tracks quoted price versus actual cost, so you can see which services are profitable and which need pricing adjustments. Invoices pull line items directly from the job record: interior detail, engine bay clean, ceramic coating, wax top-up. Send invoices instantly, track payments, and follow up on overdue accounts without leaving the job management system.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Enquiry Creates a Job Record",
+      "desc": "A customer calls asking about paint correction for their Tesla. Sophiie captures the details — vehicle type, service requested, urgency — and creates a new job in Jobs Manager. The job timeline starts instantly, with the enquiry logged and a quote draft ready to send.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Quote Sent, Job Moves to Scheduled",
+      "desc": "You review the job, adjust the quote for a two-stage correction plus ceramic coating, and send it. Customer accepts. Jobs Manager moves the job to 'Scheduled' status, assigns it to your lead detailer, and adds it to the calendar with all prep notes and product requirements visible.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track Progress and Update Status On-Site",
+      "desc": "Your detailer starts the correction. They upload before photos, mark 'Stage 1 Complete', then move to coating application. You can see real-time updates from the workshop or your phone. When the job moves to curing stage, the timeline reflects the wait time and expected completion.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete Job, Send Invoice, Schedule Follow-Up",
+      "desc": "Job marked complete. Sophiie generates the invoice with all line items, sends it to the customer, and logs the payment. Jobs Manager sets a 12-month reminder for ceramic coating maintenance. Next year, you'll get a prompt to reach out and rebook the customer automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Jobs Manager handle multi-stage detailing jobs like paint correction?",
+      "a": "Yes. You can break a job into stages — wash, clay, correction, polish, coating — and update progress as you go. Each stage logs time, photos, and notes, so you and your team always know where the job is at. Customers see progress updates, and you track profitability per stage to improve quoting accuracy over time."
+    },
+    {
+      "q": "Does it work for mobile detailing businesses?",
+      "a": "Absolutely. Jobs Manager shows which detailer is at which location, what vehicle they're working on, and when they'll finish. Update job status from your phone on-site. Attach photos and notes in real time. GPS tracking and route optimisation coming soon, but the core job tracking and team coordination works perfectly for mobile operators today."
+    },
+    {
+      "q": "How does Jobs Manager integrate with invoicing and payments?",
+      "a": "When you mark a job complete, Sophiie can generate an invoice automatically, pulling all service line items from the job record. Send invoices via email or SMS, track payment status, and follow up on overdue accounts. Integrates with Xero, MYOB, and QuickBooks for seamless accounting. No double-entry, no forgotten charges."
+    },
+    {
+      "q": "Can I track repeat customers and coating maintenance schedules?",
+      "a": "Yes. Every job links to the customer record, so you see full service history — every detail, polish, and coating job they've booked. Set custom follow-up intervals (e.g. ceramic coating maintenance every 12 months, fleet wash every 4 weeks). Sophiie reminds you when it's time to reach out, helping you turn one-off customers into recurring maintenance contracts."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Fencing Businesses",
+      "title": "Jobs Manager Built for Fencing Businesses",
+      "description": "Track every fence installation, repair, and maintenance job from enquiry to completion with Sophiie's intelligent Jobs Manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Flooring Businesses",
+      "title": "Jobs Manager Built for Flooring Businesses",
+      "description": "Track every installation from measure-up to final walkthrough—no more juggling spreadsheets, texts, and paper dockets."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-roofing",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Roofing Businesses",
+      "title": "Jobs Manager Built for Roofing Businesses",
+      "description": "Track every job from first enquiry to final invoice with Sophiie's AI-powered Jobs Manager designed for roofing contractors."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Appliance Repair Businesses",
+      "title": "Jobs Manager Built for Appliance Repair Businesses",
+      "description": "Track every fridge, washer, and dishwasher repair from first call to final invoice with Sophiie's AI-powered jobs manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-arborist",
+      "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Arborist & Tree Service Businesses",
+      "title": "Jobs Manager Built for Arborist & Tree Service Businesses",
+      "description": "Track every tree removal, pruning job, and stump grind from enquiry to invoice with Sophiie's AI-powered Jobs Manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Concrete & Paving Businesses",
+      "title": "Jobs Manager Built for Concrete & Paving Businesses",
+      "description": "Track every slab, driveway, and patio job from enquiry to final pour with Sophiie's AI-powered Jobs Manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-painting",
+      "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Painting Contractors",
+      "title": "Jobs Manager Built for Painting Contractors",
+      "description": "Track every prep, coat, and finish stage with AI-powered job timelines that keep your crew in sync and customers informed."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-pool-service",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-service/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Pool Service Professionals",
+      "title": "Jobs Manager Built for Pool Service Professionals",
+      "description": "Track every maintenance visit, chemical treatment, and repair from first call to final invoice—all in one centralised system."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Pressure Washing Businesses",
+      "title": "Jobs Manager Built for Pressure Washing Businesses",
+      "description": "Track every driveway, roof, deck, and commercial job from first enquiry to final payment—no more lost notes or forgotten follow-ups."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-solar",
+      "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Solar Installers",
+      "title": "Jobs Manager Built for Solar Installers",
+      "description": "Track every solar job from first enquiry to final invoice with Sophiie's AI-powered job management system."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "Auto Detailing Business Software",
+      "title": "Auto Detailing Business Software",
+      "description": "24/7 AI Office Manager for Auto Detailing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/auto-detailing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "Auto Detailing Business Software",
+      "title": "Auto Detailing Business Software",
+      "description": "24/7 AI Office Manager for Auto Detailing Companies"
+    }
+  ]
+}

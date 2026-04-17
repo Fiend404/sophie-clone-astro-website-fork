@@ -1,0 +1,346 @@
+---
+// Auto-generated from specs/tools/quiz/bilingual-answering-needs-assessment.json
+// Quiz notes: Questions mirror the 6-question assessment in the article's 'Do You Need a Bilingual Virtual Receptionist' section. Thresholds match the article's four-tier score interpretation (0-4, 5-9, 10-14, 15-18).
+import ToolCard from "./_shared/ToolCard.astro";
+
+const title = "Bilingual Answering Needs Assessment";
+const description = "Find out whether your business needs a bilingual answering service, a multilingual call center, or an AI-powered receptionist that handles multiple languages automatically \u2014 in under 5 minutes.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83c\udf10">
+  <p class="text-sm text-[#4b5563] mb-6">Answer 6 quick questions to find out whether you need a bilingual answering service, a multilingual call center, an AI receptionist — or nothing at all.</p>
+
+  <div class="flex flex-col gap-5">
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">1</span>
+        What % of your customer base speaks a language other than English at home?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="customerLanguageMix"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Under 5%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="customerLanguageMix"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>5-15%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="customerLanguageMix"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>15-30%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="customerLanguageMix"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Over 30%</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">2</span>
+        How often do you or staff struggle to communicate with a caller due to language?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="languageStruggleFrequency"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Never or rarely (<1/month)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="languageStruggleFrequency"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Occasionally (1-4/month)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="languageStruggleFrequency"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Regularly (1-3/week)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="languageStruggleFrequency"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Daily</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">3</span>
+        Do you operate in an area with a high concentration of non-English-speaking residents?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="localDemographics"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>No</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="localDemographics"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Somewhat (mixed demographics)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="localDemographics"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes (significant non-English community)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="localDemographics"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes (majority non-English speaking)</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">4</span>
+        Have you lost customers or jobs because of a language barrier on the phone?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="lostJobsToLanguage"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Not that I know of</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="lostJobsToLanguage"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Possibly, but I cannot confirm</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="lostJobsToLanguage"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes, occasionally</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="lostJobsToLanguage"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes, regularly</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">5</span>
+        Do your competitors already offer service in languages other than English?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="competitorBilingual"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>No</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="competitorBilingual"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Not sure</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="competitorBilingual"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes, one competitor does</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="competitorBilingual"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes, multiple advertise bilingual service</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">6</span>
+        What is the average value of a single job or sale for your business?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="averageJobValue"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Under $100</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="averageJobValue"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>$100-500</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="averageJobValue"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>$500-2,000</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="averageJobValue"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Over $2,000</span>
+        </label>
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="mt-6 p-5 bg-white rounded-xl border border-[#e5e7eb]">
+    <div class="flex items-baseline justify-between mb-2">
+      <div class="text-sm text-[#4b5563]">Your bilingual answering need score</div>
+      <div class="text-sm text-[#9ca3af]">
+        <span id="quiz-answered">0</span>/6 answered
+      </div>
+    </div>
+    <div class="flex items-baseline gap-2">
+      <div id="quiz-score" class="text-[40px] font-bold leading-none text-[#36a5e1]">0</div>
+      <div class="text-sm text-[#9ca3af]">points</div>
+    </div>
+    <div id="quiz-tier" class="mt-3 text-base font-semibold text-[#101828]">—</div>
+    <div id="quiz-recommendation" class="mt-1 text-sm text-[#4b5563] leading-6">
+      Select an option above to begin.
+    </div>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var QUESTION_IDS = ["customerLanguageMix", "languageStruggleFrequency", "localDemographics", "lostJobsToLanguage", "competitorBilingual", "averageJobValue"];
+      var THRESHOLDS = [{"min": 0, "max": 4, "tier": "Not a priority", "recommendation": "Language barriers are not currently impacting your revenue. Monitor as your customer base evolves, but a bilingual service is not needed right now.", "tone": "success"}, {"min": 5, "max": 9, "tier": "AI multilingual fit", "recommendation": "You're likely losing some business to language gaps. Start with an AI receptionist that handles 10+ languages out of the box with no extra cost.", "tone": "primary"}, {"min": 10, "max": 14, "tier": "Bilingual service ROI", "recommendation": "Language barriers are costing you measurable revenue. A dedicated bilingual virtual receptionist will deliver positive ROI within the first month \u2014 prioritise your top 1-2 caller languages.", "tone": "primary"}, {"min": 15, "max": 18, "tier": "Multilingual urgent", "recommendation": "Multilingual support is a competitive necessity, not an option. Deploy a multilingual call center with native speakers or an advanced AI multilingual platform immediately.", "tone": "warning"}];
+      var TONE_TEXT = {
+        primary: "#36a5e1",
+        success: "#10b981",
+        warning: "#f59e0b"
+      };
+
+      var compute = function () {
+        var total = 0;
+        var answered = 0;
+        QUESTION_IDS.forEach(function (qid) {
+          var nodes = document.querySelectorAll('input[name="' + qid + '"]:checked');
+          if (nodes.length) {
+            total += parseInt(nodes[0].value, 10) || 0;
+            answered += 1;
+          }
+        });
+        var scoreEl = document.getElementById("quiz-score");
+        var ansEl = document.getElementById("quiz-answered");
+        var tierEl = document.getElementById("quiz-tier");
+        var recEl = document.getElementById("quiz-recommendation");
+        if (scoreEl) scoreEl.textContent = total;
+        if (ansEl) ansEl.textContent = answered;
+        if (answered === 0) {
+          if (tierEl) tierEl.textContent = "—";
+          if (recEl) recEl.textContent = "Select an option above to begin.";
+          if (scoreEl) scoreEl.style.color = TONE_TEXT.primary;
+          return;
+        }
+        var match = THRESHOLDS.find(function (t) { return total >= t.min && total <= t.max; });
+        if (!match) match = THRESHOLDS[THRESHOLDS.length - 1];
+        var color = TONE_TEXT[match.tone] || TONE_TEXT.primary;
+        if (scoreEl) scoreEl.style.color = color;
+        if (tierEl) {
+          tierEl.textContent = match.tier;
+          tierEl.style.color = color;
+        }
+        if (recEl) recEl.textContent = match.recommendation;
+      };
+
+      document.querySelectorAll(".quiz-radio").forEach(function (el) {
+        el.addEventListener("change", compute);
+      });
+      compute();
+    })();
+  </script>
+</ToolCard>

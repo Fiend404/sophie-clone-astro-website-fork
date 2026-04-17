@@ -1,0 +1,172 @@
+{
+    "slug": "invoicing-for-painting",
+    "pageTitle": "Invoicing for Painting | 24/7 AI Office Manager | Sophiie AI",
+    "metaDescription": "Sophiie's AI-powered invoicing for painters. Auto-generate invoices from completed jobs, track payments, send reminders, and integrate with Xero.",
+    "heroTitle": "Get Paid Faster with AI-Powered Invoicing for Painters",
+    "heroSubtitle": "Sophiie generates professional invoices from completed jobs, automates payment reminders, and syncs with your accounting software—so you spend less time chasing money and more time on the tools.",
+    "featuresHeading": "Why choose Invoicing for Painting?",
+    "heroSideImg": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+    "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/painting/sec-image.jpg",
+    "features": [
+        {
+            "title": "Auto-Generated Invoices from Job Completion",
+            "desc": "Sophiie creates professional invoices the moment a painting job is marked complete. All job details—prep work, coats applied, materials used, labour hours—are pulled directly from the job timeline. No double-entry, no spreadsheets, no forgetting to bill for extra touch-ups. Every invoice is itemised, branded with your ABN and logo, and ready to send in seconds. Perfect for residential repaints, commercial fit-outs, and multi-day projects where scope can shift mid-job.",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/content-5.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "title": "Payment Tracking and Overdue Reminders",
+            "desc": "Sophiie tracks every invoice status—sent, viewed, paid, or overdue. When a customer hasn't paid by the due date, Sophiie sends polite automated reminders via email or SMS. You see a real-time dashboard of outstanding invoices, grouped by age and customer. No more awkward phone calls or lost revenue because you forgot to follow up. Sophiie handles the nagging, so you can focus on the next job without cash flow stress.",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/content-3.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "title": "Xero, MYOB, and QuickBooks Integration",
+            "desc": "Sophiie syncs invoices directly into Xero, MYOB, or QuickBooks—no manual export or double-handling. Payments, job costings, and customer records flow automatically into your accounting system. Your accountant gets clean data for BAS and tax time. You get a single source of truth for cash flow, profit per job, and customer payment history. Works seamlessly with the tools Australian painting businesses already use.",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/ai-office.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "title": "Itemised Invoicing for Materials and Labour",
+            "desc": "Painting jobs often involve multiple line items—base coats, finish coats, trim work, scaffolding hire, specialty paints. Sophiie's invoicing breaks down every cost transparently. You can add labour by the hour or flat rate, include material markups, and attach photos of the finished work. Customers see exactly what they're paying for, reducing payment disputes. Templates are customisable per job type—interior residential, exterior commercial, graffiti removal, heritage restoration.",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/ai-msg.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        },
+        {
+            "title": "Cash Flow Insights and Reporting",
+            "desc": "Sophiie gives you a real-time view of your painting business's financial health. See which jobs are profitable, which customers pay on time, and where your cash flow bottlenecks are. Monthly revenue reports, average payment cycles, and job-by-job margin analysis help you make smarter pricing and scheduling decisions. No more guessing whether you can afford the next ute payment—Sophiie shows you the numbers that matter.",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/improve-customer.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        }
+    ],
+    "steps": [
+        {
+            "num": "01",
+            "title": "Job Marked Complete, Invoice Created",
+            "desc": "Your painter marks a two-storey exterior repaint as finished in Sophiie. The AI instantly generates an invoice with all labour, paint costs, and scaffolding hire itemised. You review it on your phone, add a photo of the finished house, and hit send—all before you've packed the ute.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "num": "02",
+            "title": "Customer Receives Branded Invoice",
+            "desc": "The homeowner gets a professional PDF invoice via email, branded with your painting business logo and ABN. They can pay by bank transfer, card, or direct debit. Sophiie tracks when the email is opened, so you know they've received it—no more excuses about never getting the invoice.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "num": "03",
+            "title": "Automated Reminders for Overdue Payments",
+            "desc": "Seven days after the due date, Sophiie sends a polite reminder SMS: Hi Sarah, just a friendly reminder that invoice #1247 for your Mosman exterior repaint is now overdue. Let us know if you have any questions. If still unpaid after 14 days, a second reminder goes out. You never have to chase—it's automatic.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "num": "04",
+            "title": "Payment Logged, Accounting Synced",
+            "desc": "The customer pays via bank transfer. Sophiie detects the payment, marks the invoice as paid, and syncs the transaction into Xero. Your accountant sees the updated ledger instantly. You get an SMS: Invoice #1247 paid in full—$4,850. The job is now fully closed out, and you're already onto the next one.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can Sophiie handle progress invoicing for large painting projects?",
+            "a": "Yes. For multi-week commercial jobs or large residential repaints, Sophiie can generate progress invoices tied to milestones—e.g. 30% on prep completion, 40% after first coat, 30% on final inspection. Each invoice references the original quote and job timeline. You control the payment schedule, and Sophiie automates the invoicing and reminders for each stage."
+        },
+        {
+            "q": "Does Sophiie integrate with Xero or MYOB for painters?",
+            "a": "Yes. Sophiie syncs invoices, payments, and customer records directly into Xero, MYOB, or QuickBooks. No manual export or double-entry. Your accountant gets clean data for BAS, tax reporting, and profit-and-loss by job. Works seamlessly with the accounting software most Australian painting businesses already use."
+        },
+        {
+            "q": "How does Sophiie track materials and labour on invoices?",
+            "a": "When your team logs a job as complete, they can itemise materials (paint type, litres used, primer, brushes, drop sheets) and labour (hours on site, travel time). Sophiie pulls these details into the invoice automatically. You can set default markups for materials or flat rates for labour. The result is a transparent, itemised invoice that customers can trust."
+        },
+        {
+            "q": "Can I customise invoice templates for different painting services?",
+            "a": "Yes. You can create custom invoice templates for interior residential, exterior commercial, strata repaints, heritage restoration, or graffiti removal. Each template can include service-specific line items, payment terms, and disclaimers (e.g. warranty conditions, surface prep clauses). Sophiie applies the right template based on the job type automatically."
+        }
+    ],
+    "otherTrades": [
+        {
+            "href": "/industries-why-sophiies/invoicing-for-locksmith",
+            "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+            "alt": "Get Paid Faster with AI-Powered Invoicing for Locksmiths",
+            "title": "Get Paid Faster with AI-Powered Invoicing for Locksmiths",
+            "description": "Sophiie automates your invoicing from job completion to payment, so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "Get Paid Faster with AI Invoicing Built for Window Cleaners",
+            "title": "Get Paid Faster with AI Invoicing Built for Window Cleaners",
+            "description": "Sophiie automates invoicing, payment reminders, and accounting sync so you spend less time chasing payments and more time on the glass."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-arborist",
+            "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+            "alt": "AI Invoicing for Arborist & Tree Services That Gets You Paid Faster",
+            "title": "AI Invoicing for Arborist & Tree Services That Gets You Paid Faster",
+            "description": "Sophiie automates your invoicing from quote to payment, so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "Invoicing for Solar Installers That Gets You Paid Faster",
+            "title": "Invoicing for Solar Installers That Gets You Paid Faster",
+            "description": "Sophiie's AI-powered invoicing automates billing for solar installations, tracks payments, and sends smart reminders so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-appliance-repair",
+            "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+            "alt": "AI-Powered Invoicing for Appliance Repair Businesses",
+            "title": "AI-Powered Invoicing for Appliance Repair Businesses",
+            "description": "Get paid faster with automated invoicing that creates, sends, and tracks every job from your ute to the bank."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-flooring",
+            "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+            "alt": "AI-Powered Invoicing for Flooring Contractors",
+            "title": "AI-Powered Invoicing for Flooring Contractors",
+            "description": "Sophiie automates your invoicing workflow from job completion to payment, so you spend less time chasing money and more time laying floors."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-painters",
+            "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+            "alt": "AI Painters Software",
+            "title": "AI Painters Software",
+            "description": "24/7 AI Office Manager for Painting Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/painters-app",
+            "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+            "alt": "Painters App",
+            "title": "Painters App",
+            "description": "24/7 AI Office Manager for Painting Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/software-for-painters",
+            "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+            "alt": "Software for Painters",
+            "title": "Software for Painters",
+            "description": "24/7 AI Office Manager for Painting Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/carpenter-invoicing-software",
+            "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+            "alt": "Carpenter Invoicing Software",
+            "title": "Carpenter Invoicing Software",
+            "description": "24/7 AI Office Manager for Carpenters"
+        },
+        {
+            "href": "/industries-why-sophiies/estimating-software-for-painters",
+            "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+            "alt": "Estimating Software for Painters",
+            "title": "Estimating Software for Painters",
+            "description": "24/7 AI Office Manager for Painting Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/handyman-invoicing-software",
+            "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+            "alt": "Handyman Invoicing Software",
+            "title": "Handyman Invoicing Software",
+            "description": "24/7 AI Office Manager for Handyman Companies"
+        }
+    ]
+}

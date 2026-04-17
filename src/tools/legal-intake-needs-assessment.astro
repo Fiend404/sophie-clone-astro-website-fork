@@ -1,0 +1,434 @@
+---
+// Auto-generated from specs/tools/quiz/legal-intake-needs-assessment.json
+// Quiz notes: Questions 1-6 map directly to the article's 5 assessment dimensions (response speed, after-hours, information capture, follow-up automation, system integration) plus missed-call rate. Questions 7-8 weight the ROI case using the article's stated case values and call volumes. Higher scores = bigger gaps.
+import ToolCard from "./_shared/ToolCard.astro";
+
+const title = "Legal Intake Needs Assessment";
+const description = "Find out whether your law firm\u0027s intake process is costing you clients. This free assessment scores your current setup across response time, after-hours coverage, data capture, and follow-up \u2014 then shows you exactly where the gaps are.";
+---
+
+<ToolCard title={title} description={description} icon="\u2696\ufe0f">
+  <p class="text-sm text-[#4b5563] mb-6">Score your law firm's intake process across the 5 dimensions that determine whether enquiries convert to retained clients. Takes 2 minutes.</p>
+
+  <div class="flex flex-col gap-5">
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">1</span>
+        How quickly does a prospective client reach a live person (human or AI) when they call your firm?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="responseSpeed"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Under 30 seconds — answered live</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="responseSpeed"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>1-2 minutes or after several rings</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="responseSpeed"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Sometimes answered, sometimes voicemail</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="responseSpeed"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Usually goes to voicemail</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">2</span>
+        What happens when someone calls outside 9-5?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="afterHoursCoverage"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Full 24/7 live intake coverage</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="afterHoursCoverage"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Extended hours (evenings or weekends, not both)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="afterHoursCoverage"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>After-hours voicemail only</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="afterHoursCoverage"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>No after-hours coverage at all</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">3</span>
+        Roughly what percentage of inbound calls go unanswered during business hours?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCallRate"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Less than 10%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCallRate"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>10-25%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCallRate"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>25-50%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCallRate"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>More than 50%</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">4</span>
+        How much intake data do you capture during the first call?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="informationCapture"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Full practice-area-specific intake (incident, parties, conflicts, urgency)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="informationCapture"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Standard contact plus basic case type</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="informationCapture"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Name, number, and brief reason only</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="informationCapture"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Name and number only (or just a voicemail)</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">5</span>
+        How fast does a prospective client get an acknowledgement after enquiring?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="followUpAutomation"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Automated confirmation within 5 minutes</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="followUpAutomation"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Manual callback within 1 hour</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="followUpAutomation"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Callback same day when someone gets to it</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="followUpAutomation"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>24+ hours, or only if they follow up themselves</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">6</span>
+        How does intake data reach your practice management system (Clio, LEAP, Smokeball, etc.)?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="systemIntegration"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Direct API integration — matter auto-created</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="systemIntegration"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Emailed summary, staff copy into PM system</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="systemIntegration"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Handwritten notes or manual re-keying</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="systemIntegration"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>No PM system, or intake data often lost</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">7</span>
+        What's the average value of a retained matter in your primary practice area?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="caseValue"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Under $3,000</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="caseValue"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>$3,000-$10,000</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="caseValue"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>$10,000-$30,000</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="caseValue"
+            value=7
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Over $30,000</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">8</span>
+        How many new client enquiry calls does your firm receive per month?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Fewer than 20</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>20-75</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>75-150</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>More than 150</span>
+        </label>
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="mt-6 p-5 bg-white rounded-xl border border-[#e5e7eb]">
+    <div class="flex items-baseline justify-between mb-2">
+      <div class="text-sm text-[#4b5563]">Your legal intake readiness score</div>
+      <div class="text-sm text-[#9ca3af]">
+        <span id="quiz-answered">0</span>/8 answered
+      </div>
+    </div>
+    <div class="flex items-baseline gap-2">
+      <div id="quiz-score" class="text-[40px] font-bold leading-none text-[#36a5e1]">0</div>
+      <div class="text-sm text-[#9ca3af]">points</div>
+    </div>
+    <div id="quiz-tier" class="mt-3 text-base font-semibold text-[#101828]">—</div>
+    <div id="quiz-recommendation" class="mt-1 text-sm text-[#4b5563] leading-6">
+      Select an option above to begin.
+    </div>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var QUESTION_IDS = ["responseSpeed", "afterHoursCoverage", "missedCallRate", "informationCapture", "followUpAutomation", "systemIntegration", "caseValue", "callVolume"];
+      var THRESHOLDS = [{"min": 0, "max": 12, "tier": "Optimised intake", "recommendation": "Your intake process already hits most of the benchmarks for response speed, coverage, and integration. Focus on marginal gains and monitoring, not a full overhaul.", "tone": "success"}, {"min": 13, "max": 26, "tier": "Adequate but leaking", "recommendation": "You're catching most enquiries but losing measurable revenue on after-hours, follow-up speed, or manual data entry. An AI or hybrid legal answering service would close the gaps for $200-500/month.", "tone": "primary"}, {"min": 27, "max": 55, "tier": "Losing clients now", "recommendation": "Your current intake is actively costing you retainers \u2014 likely $15,000-50,000/month in unrealised fees. Deploy a legal intake answering service with 24/7 coverage and PM integration this month.", "tone": "warning"}];
+      var TONE_TEXT = {
+        primary: "#36a5e1",
+        success: "#10b981",
+        warning: "#f59e0b"
+      };
+
+      var compute = function () {
+        var total = 0;
+        var answered = 0;
+        QUESTION_IDS.forEach(function (qid) {
+          var nodes = document.querySelectorAll('input[name="' + qid + '"]:checked');
+          if (nodes.length) {
+            total += parseInt(nodes[0].value, 10) || 0;
+            answered += 1;
+          }
+        });
+        var scoreEl = document.getElementById("quiz-score");
+        var ansEl = document.getElementById("quiz-answered");
+        var tierEl = document.getElementById("quiz-tier");
+        var recEl = document.getElementById("quiz-recommendation");
+        if (scoreEl) scoreEl.textContent = total;
+        if (ansEl) ansEl.textContent = answered;
+        if (answered === 0) {
+          if (tierEl) tierEl.textContent = "—";
+          if (recEl) recEl.textContent = "Select an option above to begin.";
+          if (scoreEl) scoreEl.style.color = TONE_TEXT.primary;
+          return;
+        }
+        var match = THRESHOLDS.find(function (t) { return total >= t.min && total <= t.max; });
+        if (!match) match = THRESHOLDS[THRESHOLDS.length - 1];
+        var color = TONE_TEXT[match.tone] || TONE_TEXT.primary;
+        if (scoreEl) scoreEl.style.color = color;
+        if (tierEl) {
+          tierEl.textContent = match.tier;
+          tierEl.style.color = color;
+        }
+        if (recEl) recEl.textContent = match.recommendation;
+      };
+
+      document.querySelectorAll(".quiz-radio").forEach(function (el) {
+        el.addEventListener("change", compute);
+      });
+      compute();
+    })();
+  </script>
+</ToolCard>

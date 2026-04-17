@@ -1,0 +1,107 @@
+{
+  "slug": "handyman-property-maintenance",
+  "industryLabel": "Handyman",
+  "pageTitle": "AI Office Manager for Handyman Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager built for handyman businesses — answer calls 24/7, schedule jobs, send quotes and invoices, and keep every customer message in one place.",
+  "heroTitle": "AI Office Manager for Handyman Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, quoting and invoicing for handyman services",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+  "introHeading": "Why handyman businesses run on Sophiie",
+  "introBody": "Handymen lose jobs every time a call goes to voicemail while they are on a ladder. Sophiie answers every call 24/7, qualifies small repairs from major projects, and books the job into your calendar before the customer hangs up. From solo operators to multi-trade crews, she keeps the phones, scheduling and paperwork moving while you focus on the work site.",
+  "painPoints": [
+    {
+      "title": "Missed calls while on the job",
+      "desc": "You cannot answer the phone with a drill in your hand or while driving between sites. Every missed call is a homeowner moving to the next handyman on Google, costing you revenue you never knew existed.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Job size triage chaos",
+      "desc": "Some calls are for hanging pictures, others for full kitchen renovations. Sorting serious enquiries from ten-minute fixes over the phone eats into billable hours, delays your current job and frustrates customers waiting for callbacks.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Evening admin overload",
+      "desc": "Creating invoices, chasing payments and writing detailed quotes means handymen spend hours every week on admin after dinner instead of resting, landing the next job or spending time with family.",
+      "icon": "document"
+    },
+    {
+      "title": "Forgotten follow-ups",
+      "desc": "The lead who called on Monday often gets forgotten by Friday unless you manually remember to chase them. Without systematic follow-up, potential jobs slip away to competitors who respond faster.",
+      "icon": "message"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Capture calls while you work",
+      "desc": "Sophiie answers every call while you are on site or driving, capturing the customer details and qualifying the job so you never miss a revenue opportunity during work hours.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Jobs booked without the back-and-forth",
+      "desc": "Sophiie checks your real-time availability and books appointments directly into your calendar, eliminating phone tag and giving customers instant confirmation while you focus on the tools.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Automatic quotes and invoicing",
+      "desc": "Professional quotes go out the same day via SMS or email, and invoices hit your accounting software the moment you mark a job complete, speeding up cash flow without manual data entry.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Complete customer history",
+      "desc": "Every phone call, text message and email is automatically logged against the customer record, creating a complete history that protects you from disputes and saves time searching old threads.",
+      "icon": "archive"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "more leads captured with 24/7 phone coverage"
+    },
+    {
+      "value": "24/7",
+      "label": "call answering without hiring staff"
+    },
+    {
+      "value": "<2 min",
+      "label": "average response to new enquiries"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with ServiceM8, Xero or Tradify?",
+      "a": "Yes. Two-way sync with ServiceM8, AroFlo, Tradify, Simpro and Xero keeps jobs, invoices and customer records in step with your existing handyman software stack."
+    },
+    {
+      "q": "Can Sophiie tell a small repair from a major renovation?",
+      "a": "Sophiie is trained on your intake script and triages calls based on scope, urgency and materials needed — simple jobs are scheduled immediately, larger projects are flagged for your personal review and quote."
+    },
+    {
+      "q": "What happens if a customer demands to speak with me directly?",
+      "a": "Sophiie transfers urgent calls to your mobile or logs a priority callback request with full context including photos and job details, so you return the call informed and ready to close."
+    },
+    {
+      "q": "How quickly can a one-person handyman operation go live?",
+      "a": "Most solo handymen are live within 48 hours — we import your services, hourly rates and coverage areas, connect your calendar, and either port your number or set up simple call forwarding."
+    },
+    {
+      "q": "Will this work for multi-trade handyman businesses?",
+      "a": "Yes. Sophiie can be configured to route electrical, plumbing or carpentry enquiries to the appropriate crew member, or flag jobs that require specific licensing before booking."
+    },
+    {
+      "q": "Is my customer data secure?",
+      "a": "Calls, transcripts and customer records are encrypted at rest and in transit. Data residency can be pinned to AU and you retain full ownership of all customer information."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing handyman work to voicemail?",
+  "ctaBody": "Get Sophiie answering your calls, booking your jobs and closing the loop on every customer — book a free demo and see her handle a live handyman enquiry.",
+  "featuredSubServices": [
+    "ai-handyman",
+    "handyman-crm",
+    "handyman-scheduling-software",
+    "handyman-quoting-software",
+    "handyman-invoicing-software",
+    "handyman-leads-app",
+    "handyman-dispatch-software",
+    "handyman-business-software"
+  ]
+}

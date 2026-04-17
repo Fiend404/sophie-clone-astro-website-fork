@@ -1,0 +1,107 @@
+{
+  "slug": "ai-appointment-scheduling-for-electricians",
+  "pageTitle": "AI Appointment Scheduling for Electricians | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Automate your electrical business with AI appointment scheduling. Sophiie checks availability, qualifies jobs, books into your calendar, sends confirmations and chases reschedules 24/7 without a receptionist.",
+  "heroTitle": "AI Appointment Scheduling for Electricians",
+  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
+  "featuresHeading": "Why choose AI appointment scheduling for electricians?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
+  "features": [
+    {
+      "title": "Smart Calendar Booking for Electrical Jobs",
+      "desc": "Sophiie checks electrician availability, travel time between jobs, emergency priority levels and skill requirements to propose the ideal appointment slot, then books it directly into your calendar. Behaviourally framed <a href=\"/services/ai-text-messaging/\">SMS confirmations have shown</a> ~32% fewer missed appointments, keeping your schedule and revenue consistent.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
+    },
+    {
+      "title": "24/7 AI Job Qualification & Booking",
+      "desc": "Sophiie <a href=\"/services/ai-phone-answering/\">answers enquiries around the clock</a>, qualifies the job type (emergency call-out, switchboard upgrade, safety inspection, solar installation, commercial fit-out), collects site details and books the appointment without any manual input. Leads that come in after hours are captured and scheduled rather than lost.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
+    },
+    {
+      "title": "Automated Reminders & Reschedule Handling",
+      "desc": "Sophiie <a href=\"/services/ai-email-responder/\">sends branded appointment confirmations</a> and day-before reminders by SMS or email, and handles reschedule requests from customers automatically by finding the next available slot. Reducing no-shows and last-minute gaps protects daily revenue without office staff needing to manage the calendar manually.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
+    },
+    {
+      "title": "Multi-Electrician Dispatch & Routing",
+      "desc": "For teams with multiple electricians, Sophiie <a href=\"/industries-why-sophiies/electrician-dispatch-software/\">assigns bookings based on availability</a>, location, licence type and job priority so the right person is always sent to the right job. Travel time is factored into slot proposals so your day runs to schedule rather than falling behind by lunchtime.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
+    },
+    {
+      "title": "Calendar Sync with Existing Electrical Software",
+      "desc": "Sophiie <a href=\"/services/jobs-manager/\">plugs into Google Calendar, Outlook</a>, ServiceM8, Simpro and Jobber via native sync or Zapier so bookings flow into whatever job management software your business already uses. No double entry, no conflicting schedules, no lost jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your electrical services (emergency repairs, switchboard upgrades, safety inspections, commercial fit-outs), service regions, team availability rules and job priority settings.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Calendar & Tools",
+      "desc": "Sync Google Calendar, Outlook, ServiceM8, Simpro or Jobber so Sophiie books directly into your live schedule via Zapier or API.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site so every enquiry channel feeds the same scheduler.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Confirmations & Follow-Ups",
+      "desc": "Booking confirmations, day-before reminders, reschedule handling and post-job follow-ups all run automatically without touching the calendar.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie book appointments directly into our electricians' calendars?",
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, ServiceM8 and Simpro, checking availability, travel time and job type before confirming the booking."
+    },
+    {
+      "q": "Does the scheduling handle after-hours emergency call-outs?",
+      "a": "Yes. Sophiie qualifies urgent jobs around the clock and <a href=\"/industries-why-sophiies/ai-for-electricians/\">routes emergency call-outs to</a> your on-call electrician immediately, so power faults and safety hazards are never missed."
+    },
+    {
+      "q": "Can it assign jobs to the right electrician based on licence type or location?",
+      "a": "Yes. Sophiie matches each booking to the closest available electrician with the right licence and skill set, factoring in travel time so the day stays on schedule."
+    },
+    {
+      "q": "How does Sophiie reduce no-shows and last-minute cancellations?",
+      "a": "Sophiie sends SMS and email confirmations at booking and a reminder the day before. <a href=\"/services/smart-scheduling/\">Customers who need to reschedule</a> can do so via a reply link, with the next available slot filled automatically."
+    }
+  ],
+  "otherTrades": [
+    {
+      "url": "/industries-why-sophiies/ai-appointment-scheduling-for-plumbers/",
+      "title": "AI Appointment Scheduling for Plumbers"
+    },
+    {
+      "url": "/industries-why-sophiies/ai-customer-support-for-electricians/",
+      "title": "AI Customer Support for Electricians"
+    },
+    {
+      "url": "/industries-why-sophiies/ai-for-electricians/",
+      "title": "AI for Electricians"
+    },
+    {
+      "url": "/industries-why-sophiies/ai-marketing-for-electricians/",
+      "title": "AI Marketing for Electricians"
+    },
+    {
+      "url": "/industries-why-sophiies/ai-receptionist-for-electricians/",
+      "title": "AI Receptionist for Electricians"
+    },
+    {
+      "url": "/industries-why-sophiies/conversational-ai-for-electricians/",
+      "title": "Conversational AI for Electricians"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "slug": "invoicing-for-locksmith",
+  "pageTitle": "Invoicing for Locksmith | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's AI-powered invoicing for locksmiths. Automated invoicing from job completion, payment reminders, Xero integration. Get paid faster.",
+  "heroTitle": "Get Paid Faster with AI-Powered Invoicing for Locksmiths",
+  "heroSubtitle": "Sophiie automates your invoicing from job completion to payment, so you spend less time chasing money and more time on the tools.",
+  "featuresHeading": "Why choose Invoicing for Locksmith?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/locksmiths/sec-image.jpg",
+  "features": [
+    {
+      "title": "Job-to-Invoice in Seconds",
+      "desc": "Sophiie generates professional invoices the moment you mark a locksmith job complete. Whether it's an emergency lockout, rekey, or commercial access control install, the invoice pulls job details, parts used, labour hours, and callout fees automatically. No manual data entry, no missed line items. The customer receives a branded PDF invoice via email or SMS within seconds of you finishing the job, reducing payment delays and improving cash flow for your locksmith business.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-5.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie tracks every invoice status and sends polite, professional payment reminders to customers who haven't paid. Reminders go out at day 7, 14, and 30 (fully customisable). The AI adjusts tone based on customer history and overdue amount, so your best customers get a gentle nudge while chronic late payers get firmer follow-up. This automation recovers an average of 23% more overdue invoices for locksmith businesses, without you lifting a finger or risking awkward phone calls.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Integration",
+      "desc": "Every invoice Sophiie creates syncs directly to your accounting software—Xero, MYOB, or QuickBooks Online. Income is categorised correctly, GST is calculated automatically, and your BAS reporting stays up to date in real time. No double entry, no reconciliation headaches. Your accountant gets clean books, and you get a clear view of cash flow by job type, customer, or date range. Perfect for locksmiths juggling residential callouts, commercial contracts, and emergency work across multiple revenue streams.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg"
+    },
+    {
+      "title": "Dynamic Pricing for Locksmith Jobs",
+      "desc": "Sophiie's invoicing system supports flexible pricing models common in locksmith work: callout fees, after-hours premiums, parts markup, labour rates per job type (lockout vs rekey vs master key system), and tiered pricing for commercial clients. You set the rules once, and Sophiie applies them automatically based on job time, urgency, and service type. Invoices are accurate, transparent, and professional every time, reducing disputes and improving customer trust in your pricing structure.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-msg.jpg"
+    },
+    {
+      "title": "Payment Method Flexibility",
+      "desc": "Sophiie invoices include direct bank transfer details, credit card payment links (via Stripe or Square), and BPAY reference numbers. Customers can pay however they prefer, reducing friction and speeding up payment. You get automatic payment notifications when an invoice is settled, and the customer record updates instantly. For locksmith businesses that do high-volume residential work or large commercial contracts, this flexibility cuts average payment time from 18 days to under 6 days.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Job",
+      "desc": "You finish a commercial rekey or emergency lockout. Mark the job complete in Sophiie's Jobs Manager. The system pulls all job details—service type, parts used, labour time, and callout fees.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Generates the Invoice",
+      "desc": "Within seconds, Sophiie creates a branded invoice with itemised charges, GST breakdown, and payment terms. The invoice is sent to the customer via email or SMS, with a PDF attachment and a direct payment link.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Payment Tracking",
+      "desc": "Sophiie monitors the invoice status. If the customer hasn't paid within 7 days, an automated reminder goes out. Follow-ups continue at 14 and 30 days, with tone adjusted based on customer history and overdue amount.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Sync to Accounting Software",
+      "desc": "When the customer pays, Sophiie records the payment and syncs the transaction to Xero, MYOB, or QuickBooks. Your books are always up to date, GST is tracked, and you have real-time cash flow visibility by job, customer, or service type.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie handle after-hours callout fees and emergency pricing?",
+      "a": "Yes. You set pricing rules for after-hours, weekends, and public holidays. Sophiie applies the correct callout fee and labour rate based on when the job was completed. Invoices include clear line items so customers understand the charges."
+    },
+    {
+      "q": "Can I invoice commercial clients differently from residential customers?",
+      "a": "Absolutely. Sophiie supports customer-specific pricing, payment terms, and invoice formats. You can set net-30 terms for commercial accounts, add purchase order references, and apply contract rates while keeping standard pricing for residential callouts."
+    },
+    {
+      "q": "What happens if a customer disputes an invoice?",
+      "a": "Sophiie flags disputed invoices and notifies you immediately. You can add notes, adjust line items, and resend a revised invoice—all tracked in the customer's job timeline. The system pauses automated reminders until the dispute is resolved."
+    },
+    {
+      "q": "Does Sophiie track parts and consumables used on locksmith jobs?",
+      "a": "Yes. You can log parts (cylinders, keys, padlocks, access control components) during or after the job. Sophiie adds them to the invoice with your markup applied. It also tracks inventory usage if you enable stock management, so you know when to reorder."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/invoicing-for-painting",
+      "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+      "alt": "Get Paid Faster with AI-Powered Invoicing for Painters",
+      "title": "Get Paid Faster with AI-Powered Invoicing for Painters",
+      "description": "Sophiie generates professional invoices from completed jobs, automates payment reminders, and syncs with your accounting software—so you spend less time chasing money and more time on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-window-cleaning",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+      "alt": "Get Paid Faster with AI Invoicing Built for Window Cleaners",
+      "title": "Get Paid Faster with AI Invoicing Built for Window Cleaners",
+      "description": "Sophiie automates invoicing, payment reminders, and accounting sync so you spend less time chasing payments and more time on the glass."
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-arborist",
+      "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+      "alt": "AI Invoicing for Arborist & Tree Services That Gets You Paid Faster",
+      "title": "AI Invoicing for Arborist & Tree Services That Gets You Paid Faster",
+      "description": "Sophiie automates your invoicing from quote to payment, so you spend less time chasing money and more time on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-solar",
+      "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+      "alt": "Invoicing for Solar Installers That Gets You Paid Faster",
+      "title": "Invoicing for Solar Installers That Gets You Paid Faster",
+      "description": "Sophiie's AI-powered invoicing automates billing for solar installations, tracks payments, and sends smart reminders so you spend less time chasing money and more time on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI-Powered Invoicing for Appliance Repair Businesses",
+      "title": "AI-Powered Invoicing for Appliance Repair Businesses",
+      "description": "Get paid faster with automated invoicing that creates, sends, and tracks every job from your ute to the bank."
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI-Powered Invoicing for Flooring Contractors",
+      "title": "AI-Powered Invoicing for Flooring Contractors",
+      "description": "Sophiie automates your invoicing workflow from job completion to payment, so you spend less time chasing money and more time laying floors."
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-app",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith App",
+      "title": "Locksmith App",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Business Software",
+      "title": "Locksmith Business Software",
+      "description": "24/7 AI Office Manager for Locksmith Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-software",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Software",
+      "title": "Locksmith Software",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/carpenter-invoicing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "Carpenter Invoicing Software",
+      "title": "Carpenter Invoicing Software",
+      "description": "24/7 AI Office Manager for Carpenters"
+    },
+    {
+      "href": "/industries-why-sophiies/handyman-invoicing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "Handyman Invoicing Software",
+      "title": "Handyman Invoicing Software",
+      "description": "24/7 AI Office Manager for Handyman Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-software-for-tradies",
+      "img": "https://sophie-trade-images.b-cdn.net/tradies/trade-banner.jpg",
+      "alt": "Invoicing Software for Tradies",
+      "title": "Invoicing Software for Tradies",
+      "description": "24/7 AI Office Manager for Trade Businesses"
+    }
+  ]
+}

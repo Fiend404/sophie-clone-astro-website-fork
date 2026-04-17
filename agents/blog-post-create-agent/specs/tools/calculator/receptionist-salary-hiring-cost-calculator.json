@@ -1,0 +1,86 @@
+{
+  "title": "Receptionist True Cost vs AI Savings Calculator",
+  "icon": "🧾",
+  "inputs": [
+    {
+      "id": "baseSalary",
+      "label": "Receptionist base salary",
+      "type": "number",
+      "default": 55000.0,
+      "min": 30000.0,
+      "max": 100000.0,
+      "step": 500.0,
+      "prefix": "$",
+      "suffix": "/year",
+      "hint": "Australian average is $55,000/year"
+    },
+    {
+      "id": "overheadMultiplier",
+      "label": "True cost multiplier (super, leave, overheads)",
+      "type": "slider",
+      "default": 50.0,
+      "min": 40.0,
+      "max": 60.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Article states true cost runs 40-60% above base salary"
+    },
+    {
+      "id": "missedCallsPerWeek",
+      "label": "Missed calls per week",
+      "type": "number",
+      "default": 10.0,
+      "min": 0.0,
+      "max": 500.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "calls/wk",
+      "hint": "Check your phone's missed call log for a typical week"
+    },
+    {
+      "id": "avgJobValue",
+      "label": "Average job value",
+      "type": "number",
+      "default": 400.0,
+      "min": 0.0,
+      "max": 100000.0,
+      "step": 50.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": null
+    },
+    {
+      "id": "conversionPct",
+      "label": "Enquiry → job conversion rate",
+      "type": "slider",
+      "default": 30.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": null
+    },
+    {
+      "id": "aiCapturePct",
+      "label": "AI call capture rate",
+      "type": "slider",
+      "default": 85.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "AI typically captures 85%+ of missed calls"
+    }
+  ],
+  "formula": "(baseSalary * (1 + overheadMultiplier/100)) + (missedCallsPerWeek * 52 * avgJobValue * (conversionPct/100) * (aiCapturePct/100)) - 3600",
+  "result": {
+    "label": "Annual savings by switching to AI",
+    "format": "money",
+    "tone": "success",
+    "sublabel": "True receptionist cost avoided + missed-call revenue recovered, minus $3,600/year AI subscription"
+  },
+  "notes": "Base salary default $55,000 from paragraph 1 and FAQ. Overhead multiplier 40-60% from paragraph 1 and 'True Cost' section (true cost ~$83,000 on $55,000 = 51%). Missed-call framework (calls/week × job value × conversion) from Step 3. AI subscription $300/month = $3,600/year from paragraph 5 and 'Receptionist Salary vs AI' section. AI capture rate 85% from Step 4. Average job value $400 example from Step 3."
+}

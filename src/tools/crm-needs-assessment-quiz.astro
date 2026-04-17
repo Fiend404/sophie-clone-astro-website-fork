@@ -1,0 +1,416 @@
+---
+// Auto-generated from specs/tools/quiz/crm-needs-assessment-quiz.json
+// Quiz notes: Questions map to the 8-question assessment and the 5 symptom diagnostic in the article. Thresholds mirror the four result bands: no CRM yet, entry-level, full-featured, and all-in-one.
+import ToolCard from "./_shared/ToolCard.astro";
+
+const title = "CRM Needs Assessment Quiz";
+const description = "Answer 8 quick questions to find out if your business needs a CRM, which features matter most, and which platform fits your size and budget \u2014 with a personalised recommendation at the end.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83d\udcc7">
+  <p class="text-sm text-[#4b5563] mb-6">Answer 8 quick questions to find out whether your business needs a CRM, which features matter most, and which platform tier fits your size and budget.</p>
+
+  <div class="flex flex-col gap-5">
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">1</span>
+        How many customers do you actively manage?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="customerCount"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Under 50</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="customerCount"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>50-200</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="customerCount"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>200-500</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="customerCount"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>500+</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">2</span>
+        Have you lost customers because nobody followed up on a quote or enquiry?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="lostCustomers"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Never that I know of</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="lostCustomers"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Once or twice</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="lostCustomers"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Every quarter</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="lostCustomers"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Every month</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">3</span>
+        Where does your customer information live today?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="dataScatter"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>One tool — easy to find full history</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="dataScatter"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>2 tools (e.g. contacts + accounting)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="dataScatter"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>3+ tools (phone, email, paper, spreadsheet)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="dataScatter"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Scattered everywhere — takes minutes to piece together</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">4</span>
+        How many people in your business interact with customers?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="teamSize"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Just me (sole trader)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="teamSize"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>2-5 team members</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="teamSize"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>6-20 staff</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="teamSize"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>20+ employees</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">5</span>
+        What happens to a new enquiry after the first call?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="enquiryHandling"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Enters an automated pipeline with reminders</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="enquiryHandling"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Goes into a basic system but follow-up is manual</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="enquiryHandling"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>I add it to a spreadsheet</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="enquiryHandling"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>I write it on paper or in my phone</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">6</span>
+        Do you send quotes or proposals, and do unanswered quotes get chased?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="quotes"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>No quoting — pricing is fixed</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="quotes"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes, manual tracking works fine</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="quotes"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Yes, and tracking unanswered quotes is a problem</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">7</span>
+        How important is repeat and recurring business to your revenue?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="repeatBusiness"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Minimal — most jobs are one-off</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="repeatBusiness"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Important but not dominant</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="repeatBusiness"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Critical — most revenue comes from returning customers</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">8</span>
+        Which integrations matter most to your business?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="integrations"
+            value=0
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>None — contact management is enough</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="integrations"
+            value=2
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>One or two (e.g. accounting OR calendar)</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="integrations"
+            value=4
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Accounting + calendar + email/SMS</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="integrations"
+            value=6
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>All of the above plus phone — I want one platform</span>
+        </label>
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="mt-6 p-5 bg-white rounded-xl border border-[#e5e7eb]">
+    <div class="flex items-baseline justify-between mb-2">
+      <div class="text-sm text-[#4b5563]">Your CRM readiness score</div>
+      <div class="text-sm text-[#9ca3af]">
+        <span id="quiz-answered">0</span>/8 answered
+      </div>
+    </div>
+    <div class="flex items-baseline gap-2">
+      <div id="quiz-score" class="text-[40px] font-bold leading-none text-[#36a5e1]">0</div>
+      <div class="text-sm text-[#9ca3af]">points</div>
+    </div>
+    <div id="quiz-tier" class="mt-3 text-base font-semibold text-[#101828]">—</div>
+    <div id="quiz-recommendation" class="mt-1 text-sm text-[#4b5563] leading-6">
+      Select an option above to begin.
+    </div>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var QUESTION_IDS = ["customerCount", "lostCustomers", "dataScatter", "teamSize", "enquiryHandling", "quotes", "repeatBusiness", "integrations"];
+      var THRESHOLDS = [{"min": 0, "max": 10, "tier": "CRM not needed yet", "recommendation": "A spreadsheet or simple contact list with a disciplined follow-up process still works for you. Revisit this assessment when you pass 100 active customers or start losing leads to missed follow-ups.", "tone": "success"}, {"min": 11, "max": 22, "tier": "Entry-level CRM fit", "recommendation": "You're at the tipping point \u2014 a free or mid-tier CRM ($0-80/month) will pay for itself by plugging follow-up leaks. Focus on lead capture, contact management, and reminders; skip advanced automation for now.", "tone": "primary"}, {"min": 23, "max": 34, "tier": "Full-featured CRM fit", "recommendation": "You need automation, pipeline tracking, and quote management in the $80-300/month range. Platforms like HubSpot Starter, Pipedrive, or Zoho Professional match your workflow \u2014 prioritise integrations with your accounting and calendar tools.", "tone": "primary"}, {"min": 35, "max": 47, "tier": "All-in-one platform required", "recommendation": "You're actively losing revenue and need CRM bundled with phone, scheduling, quoting and invoicing in one system. An all-in-one platform like Sophiie at ~$300 AUD/month will cost less than stitching together separate tools.", "tone": "warning"}];
+      var TONE_TEXT = {
+        primary: "#36a5e1",
+        success: "#10b981",
+        warning: "#f59e0b"
+      };
+
+      var compute = function () {
+        var total = 0;
+        var answered = 0;
+        QUESTION_IDS.forEach(function (qid) {
+          var nodes = document.querySelectorAll('input[name="' + qid + '"]:checked');
+          if (nodes.length) {
+            total += parseInt(nodes[0].value, 10) || 0;
+            answered += 1;
+          }
+        });
+        var scoreEl = document.getElementById("quiz-score");
+        var ansEl = document.getElementById("quiz-answered");
+        var tierEl = document.getElementById("quiz-tier");
+        var recEl = document.getElementById("quiz-recommendation");
+        if (scoreEl) scoreEl.textContent = total;
+        if (ansEl) ansEl.textContent = answered;
+        if (answered === 0) {
+          if (tierEl) tierEl.textContent = "—";
+          if (recEl) recEl.textContent = "Select an option above to begin.";
+          if (scoreEl) scoreEl.style.color = TONE_TEXT.primary;
+          return;
+        }
+        var match = THRESHOLDS.find(function (t) { return total >= t.min && total <= t.max; });
+        if (!match) match = THRESHOLDS[THRESHOLDS.length - 1];
+        var color = TONE_TEXT[match.tone] || TONE_TEXT.primary;
+        if (scoreEl) scoreEl.style.color = color;
+        if (tierEl) {
+          tierEl.textContent = match.tier;
+          tierEl.style.color = color;
+        }
+        if (recEl) recEl.textContent = match.recommendation;
+      };
+
+      document.querySelectorAll(".quiz-radio").forEach(function (el) {
+        el.addEventListener("change", compute);
+      });
+      compute();
+    })();
+  </script>
+</ToolCard>

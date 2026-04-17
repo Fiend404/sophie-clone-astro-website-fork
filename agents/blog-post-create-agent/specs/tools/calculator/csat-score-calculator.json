@@ -1,0 +1,74 @@
+{
+  "title": "CSAT Score & Revenue Impact Calculator",
+  "icon": "😊",
+  "inputs": [
+    {
+      "id": "satisfiedResponses",
+      "label": "Satisfied responses (rated 4 or 5)",
+      "type": "number",
+      "default": 52.0,
+      "min": 0.0,
+      "max": 100000.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "responses",
+      "hint": "Count of surveys rating 4 or 5 on a 1-5 scale"
+    },
+    {
+      "id": "totalResponses",
+      "label": "Total survey responses",
+      "type": "number",
+      "default": 68.0,
+      "min": 1.0,
+      "max": 100000.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "responses",
+      "hint": "Minimum 30 for a statistically meaningful result"
+    },
+    {
+      "id": "activeCustomers",
+      "label": "Total active customers",
+      "type": "number",
+      "default": 200.0,
+      "min": 0.0,
+      "max": 1000000.0,
+      "step": 10.0,
+      "prefix": null,
+      "suffix": "customers",
+      "hint": null
+    },
+    {
+      "id": "avgLifetimeValue",
+      "label": "Average customer lifetime value",
+      "type": "number",
+      "default": 3000.0,
+      "min": 0.0,
+      "max": 1000000.0,
+      "step": 100.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": null
+    },
+    {
+      "id": "targetImprovement",
+      "label": "Target CSAT improvement",
+      "type": "slider",
+      "default": 10.0,
+      "min": 0.0,
+      "max": 30.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "points",
+      "hint": "Each 1-point lift reduces churn by ~0.75%"
+    }
+  ],
+  "formula": "activeCustomers * (targetImprovement * 0.0075) * avgLifetimeValue",
+  "result": {
+    "label": "Annual revenue retained from CSAT improvement",
+    "format": "money",
+    "tone": "success",
+    "sublabel": "Based on ~0.75% churn reduction per CSAT point (midpoint of 0.5-1.0%)"
+  },
+  "notes": "Current CSAT = (satisfiedResponses/totalResponses)*100 per the worked example in the 'How to Calculate' section (52/68 = 76.5%). Revenue impact formula uses the midpoint of the stated 0.5-1.0% annual churn reduction per 1-point CSAT improvement (= 0.0075). Example in article: 200 customers × $3,000 LTV × 10-point improvement retains 10-20 customers worth $30,000-$60,000 — this calculator returns $45,000 (midpoint) for those inputs. Defaults (52, 68, 200, $3,000) pulled directly from article examples."
+}

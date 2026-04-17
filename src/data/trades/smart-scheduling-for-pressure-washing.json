@@ -1,0 +1,167 @@
+{
+  "slug": "smart-scheduling-for-pressure-washing",
+  "pageTitle": "Smart Scheduling for Pressure Washing | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "AI-powered scheduling software for pressure washing businesses. Automate bookings, reduce no-shows, optimise routes. Sophiie manages your calendar 24/7.",
+  "heroTitle": "Smart Scheduling for Pressure Washing Businesses — Never Miss a Booking Again",
+  "heroSubtitle": "Sophiie's AI scheduling engine books jobs automatically, sends reminders, and optimises your daily run sheet so you can focus on cleaning, not calendar chaos.",
+  "featuresHeading": "Why choose Smart Scheduling for Pressure Washing?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/sec-image.jpg",
+  "features": [
+    {
+      "title": "Drag-and-Drop Job Scheduling",
+      "desc": "Sophiie's visual calendar lets you schedule pressure washing jobs with drag-and-drop ease. Quickly reschedule when weather changes or a job runs long. Colour-code by job type (driveway clean, house wash, commercial, gutter clean) and see your entire week at a glance. Assign jobs to crew members if you run a team, and Sophiie automatically checks availability before confirming. No more double-bookings or forgotten quotes that should have been scheduled weeks ago.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-5.jpg"
+    },
+    {
+      "title": "Automated SMS Appointment Reminders",
+      "desc": "Sophiie sends automated SMS reminders to customers 24 hours before their scheduled pressure washing job, reducing no-shows by up to 32%. Customers can confirm, reschedule, or cancel with a single reply, and Sophiie updates your calendar instantly. Reminders include job details (address, time window, estimated duration) and a friendly on-the-way alert when you are 15 minutes out. This keeps customers informed and reduces the time you spend chasing confirmations or dealing with awkward where are you calls.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-3.jpg"
+    },
+    {
+      "title": "Route Optimisation for Multi-Job Days",
+      "desc": "When you are running three or four pressure washing jobs in a day across different suburbs, Sophiie's scheduling engine optimises your route to minimise travel time. It groups nearby jobs, suggests the best order, and factors in job duration estimates. You save fuel, reduce windscreen time, and fit more jobs into your day. If a job cancels or reschedules, Sophiie instantly recalculates the optimal sequence. This is especially valuable for high-volume operators doing residential driveways, pathways, and small commercial cleans.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-office.jpg"
+    },
+    {
+      "title": "Weather-Aware Scheduling Alerts",
+      "desc": "Sophiie monitors weather forecasts for your scheduled job locations and flags potential disruptions (rain, high winds, extreme heat). You get a heads-up the evening before so you can proactively reschedule outdoor pressure washing work rather than turning up to a soaked driveway or unsafe working conditions. Customers appreciate the communication, and you avoid wasted trips. Sophiie can even auto-suggest alternative time slots based on your calendar availability and the customer's preferences captured during the original booking.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-msg.jpg"
+    },
+    {
+      "title": "Availability-Based Online Booking",
+      "desc": "Let customers book pressure washing jobs directly from your website or Google Business Profile using Sophiie's live availability calendar. They choose a service type (house wash, driveway clean, commercial building, deck restoration), enter their postcode, and see real-time available slots. Sophiie checks your calendar, travel buffer times, and job duration estimates before offering a slot. Once booked, the job appears on your schedule, and Sophiie sends an automated confirmation SMS and email. No more phone tag for simple bookings.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books or Sophiie Answers the Call",
+      "desc": "A customer calls for a driveway pressure wash quote, or books online through your website. Sophiie captures the job details (address, surface type, size estimate, preferred dates) and checks your calendar for available slots. If it's a phone enquiry, Sophiie offers two or three time options on the spot. Customer chooses, and Sophiie locks it in.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Job Appears on Your Visual Calendar",
+      "desc": "The scheduled pressure washing job appears on Sophiie's drag-and-drop calendar with all the details you need: customer name, address, job type, estimated duration, and any special notes (e.g. back gate code 1234 or two-storey house wash). You can see your entire week, colour-coded by job type, and quickly identify gaps or opportunities to fill with smaller jobs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Sends Reminders and Route Optimisation",
+      "desc": "The evening before, Sophiie sends an SMS reminder to the customer confirming the next day's booking. In the morning, Sophiie shows you an optimised run sheet with jobs sequenced by location to minimise drive time. If weather looks dodgy, Sophiie flags it and suggests rescheduling. You head out with a clear plan, and customers get an on-the-way SMS when you are 15 minutes out.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Reschedule or Fill Gaps in Real Time",
+      "desc": "A job cancels? Sophiie updates your calendar instantly and suggests nearby leads or quotes you can convert to fill the gap. Customer wants to reschedule? Sophiie offers alternative slots based on your availability and sends a new confirmation. At the end of the week, you review your schedule utilisation, no-show rates, and average job spacing to fine-tune your booking strategy.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie's scheduling handle seasonal demand spikes for pressure washing?",
+      "a": "Absolutely. During peak spring and summer months when everyone wants their driveway or house washed, Sophiie's calendar scales to accommodate high booking volumes. You can set maximum daily job limits, buffer times between jobs, and block out time for equipment maintenance or travel. Sophiie also auto-suggests waitlist slots for customers when your preferred dates are full, so you capture demand without overcommitting."
+    },
+    {
+      "q": "How does Sophiie optimise routes for pressure washing jobs across different suburbs?",
+      "a": "Sophiie groups jobs by postcode and travel distance, then sequences them to minimise windscreen time. For example, if you have three jobs in the northern suburbs and two in the south, Sophiie will cluster the northern jobs together and suggest the optimal order based on estimated job duration and traffic patterns. You can override the sequence if needed, but most operators save 30–60 minutes per day just by following Sophiie's suggested run sheet."
+    },
+    {
+      "q": "What happens if it rains and I need to reschedule outdoor pressure washing jobs?",
+      "a": "Sophiie monitors weather forecasts and flags at-risk bookings the evening before. You get a notification with suggested alternative dates based on your calendar availability. Sophiie can auto-send a polite SMS to affected customers offering to reschedule, and they can confirm a new time with a single reply. The job moves on your calendar, and Sophiie updates all related reminders and follow-ups. No manual admin required."
+    },
+    {
+      "q": "Can customers book pressure washing jobs directly online with Sophiie?",
+      "a": "Yes. Sophiie powers an online booking widget you can embed on your website or link from your Google Business Profile. Customers choose a service (driveway clean, house wash, gutter clean, commercial), enter their postcode, and see real-time available slots. Sophiie checks your calendar, travel buffers, and job duration estimates before offering a time. Once booked, the job appears on your schedule, and Sophiie sends automated confirmation and reminder messages."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-roofing",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "Smart Scheduling for Roofing Businesses That Never Miss a Booking",
+      "title": "Smart Scheduling for Roofing Businesses That Never Miss a Booking",
+      "description": "Sophiie's AI-powered calendar optimises your crew's time, sends automated reminders, and fills your schedule while you're on the roof."
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-carpentry",
+      "img": "https://sophie-trade-images.b-cdn.net/carpentry/trade-banner.jpg",
+      "alt": "Smart Scheduling for Carpentry Businesses — Never Double-Book or Miss a Job Again",
+      "title": "Smart Scheduling for Carpentry Businesses — Never Double-Book or Miss a Job Again",
+      "description": "Sophiie's AI-powered scheduling optimises your carpentry calendar, sends automated reminders, and keeps your jobs running on time."
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "Smart Scheduling for Fencing Contractors—Never Double-Book or Miss a Job Again",
+      "title": "Smart Scheduling for Fencing Contractors—Never Double-Book or Miss a Job Again",
+      "description": "Sophiie's AI-powered scheduling engine organises your fencing jobs, crew availability, and customer appointments so you can focus on building great fences."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-chatbot-for-electrical",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "AI Chatbot for Electrical Contractors: Never Miss a Lead Again",
+      "title": "AI Chatbot for Electrical Contractors: Never Miss a Lead Again",
+      "description": "Sophiie's AI chatbot captures enquiries, books jobs, and answers customer questions on your website 24/7—even when you're on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-chatbot-for-painting",
+      "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+      "alt": "AI Chatbot for Painting Businesses — Never Miss a Website Enquiry Again",
+      "title": "AI Chatbot for Painting Businesses — Never Miss a Website Enquiry Again",
+      "description": "Sophiie's AI chatbot captures leads, answers customer questions, and books painting jobs from your website 24/7 — even when you're on the brushes."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-chatbot-for-roofing",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI Chatbot for Roofing Businesses — Never Miss a Website Enquiry Again",
+      "title": "AI Chatbot for Roofing Businesses — Never Miss a Website Enquiry Again",
+      "description": "Sophiie's AI Chatbot captures roofing leads, answers customer questions, and books inspections 24/7 — even while you're up on the roof."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-locksmith",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Email Responder for Locksmith Businesses—Never Miss an Enquiry Again",
+      "title": "AI Email Responder for Locksmith Businesses—Never Miss an Enquiry Again",
+      "description": "Sophiie answers every locksmith email instantly, books emergency lockouts, sends quotes for rekeying jobs, and keeps customers updated while you're on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-pool-service",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-service/trade-banner.jpg",
+      "alt": "AI Email Responder for Pool Service — Never Miss an Enquiry Again",
+      "title": "AI Email Responder for Pool Service — Never Miss an Enquiry Again",
+      "description": "Sophiie's AI Email Responder answers customer emails instantly, books pool cleaning jobs, and keeps your inbox organised while you're on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/pressure-washing-app",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Pressure Washing App",
+      "title": "Pressure Washing App",
+      "description": "24/7 AI Office Manager for Pressure Washing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/pressure-washing-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "Pressure Washing Business Software",
+      "title": "Pressure Washing Business Software",
+      "description": "24/7 AI Office Manager for Pressure Washing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/pressure-washing-software",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Pressure Washing Software",
+      "title": "Pressure Washing Software",
+      "description": "24/7 AI Office Manager for Pressure Washing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-painting",
+      "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+      "alt": "Smart Scheduling for Painting Businesses That Never Misses a Brushstroke",
+      "title": "Smart Scheduling for Painting Businesses That Never Misses a Brushstroke",
+      "description": "Sophiie's AI scheduling engine manages your jobs, team calendar, and customer appointments so you can focus on delivering perfect finishes."
+    }
+  ]
+}

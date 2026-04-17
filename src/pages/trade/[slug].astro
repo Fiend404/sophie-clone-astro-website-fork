@@ -1,18 +1,32 @@
 ---
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
-import IndustryCard from '../../components/IndustryCard.astro';
-import tradesData from '../../data/trades.json';
+import SEO from '../../components/SEO.astro';
+import Tracking from '../../components/Tracking.astro';
+import { industryIconUrl } from '../../lib/industry-icons';
 
 export function getStaticPaths() {
-    return tradesData.map(t => ({
-        params: { slug: t.slug },
-        props: { trade: t },
+    const landingFiles = import.meta.glob('../../data/industry-landing/*.json', { eager: true });
+    const landings = Object.values(landingFiles).map((m: any) => m.default);
+    return landings.map((l: any) => ({
+        params: { slug: l.slug },
+        props: { landing: l },
     }));
 }
 
-const { trade } = Astro.props;
-const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, steps, faqs, otherTrades } = trade;
+const tradeFiles = import.meta.glob('../../data/trades/*.json', { eager: true });
+const tradeBySlug: Record<string, any> = {};
+for (const mod of Object.values(tradeFiles)) {
+    const t: any = (mod as any).default;
+    if (t?.slug && !t.slug.includes('/')) tradeBySlug[t.slug] = t;
+}
+
+const { landing } = Astro.props;
+const featured = (landing.featuredSubServices as string[])
+    .map(s => tradeBySlug[s])
+    .filter(Boolean);
+
+const industryIcon = industryIconUrl(landing.slug);
 ---
 
 <!DOCTYPE html>
@@ -20,12 +34,12 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, steps, fa
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>{pageTitle}</title>
-    <meta name="description" content={metaDescription}/>
+    <SEO title={landing.pageTitle} description={landing.metaDescription} image={industryIcon}/>
+    <Tracking />
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 
     <script is:inline defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
     <script is:inline defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -35,15 +49,11 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, steps, fa
             theme: {
                 extend: {
                     fontFamily: { sans: ['Geist', 'Inter', 'sans-serif'] },
-                    colors: {
-                        brand: { 50: '#eef8ff', 100: '#d9efff', light: '#9adcff', DEFAULT: '#36a5e1', dark: '#2b84b4', navy: '#081245' }
-                    }
+                    colors: { brand: { 50: '#eef8ff', 100: '#d9efff', light: '#9adcff', DEFAULT: '#36a5e1', dark: '#2b84b4', navy: '#081245' } }
                 }
             }
         }
     </script>
-
-    <script is:inline src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
 
     <style is:global>
         [x-cloak] { display: none !important; }
@@ -52,9 +62,59 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, steps, fa
         .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
         .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
         .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
-        .hide-scrollbar::-webkit-scrollbar { display: none; }
-        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-        .industry-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 50%; background: linear-gradient(transparent 0%, rgba(0,0,0,0.6) 100%); pointer-events: none; }
+
+        .feature-desc a, .faq-answer a, .intro-body a {
+            color: #2b84b4; font-weight: 500; text-decoration: underline;
+            text-decoration-color: rgba(43,132,180,0.3); text-underline-offset: 2px;
+            transition: all 0.2s ease;
+        }
+        .feature-desc a:hover, .faq-answer a:hover, .intro-body a:hover { color: #206387; text-decoration-color: #206387; }
+
+        /* Hero — lifted from the trade template */
+        .hero-section { padding: 120px 0 0 calc(50% - 480px); position: relative; }
+        .hero-row { display: flex; flex-wrap: wrap; align-items: center; position: relative; z-index: 1; }
+        .hero-col-left { width: 42%; }
+        .hero-col-right { width: 58%; padding-left: 40px; }
+        .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: #2b84b4; text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 14px; }
+        .hero-eyebrow img { width: 22px; height: 22px; object-fit: contain; }
+        .hero-h1 { font-family: Geist, sans-serif; font-size: 40px; font-weight: 600; line-height: 1.2; color: #182230; letter-spacing: -0.02em; margin-bottom: 16px; margin-top: 0; }
+        .hero-h2 { font-size: 24px; font-weight: 500; line-height: 32px; color: #475467; margin-bottom: 14px; margin-top: 0; }
+        .hero-p { font-family: Geist, sans-serif; font-size: 16px; color: #1f2937; margin-bottom: 0; }
+        .hero-btn-wpr { display: flex; gap: 44px; align-items: center; margin: 30px 0; }
+        .hero-btn-primary { display: inline-flex; align-items: center; padding: 16px 20px; background-color: #2b84b4; color: white; font-weight: 600; font-size: 16px; border-radius: 10px; text-decoration: none; transition: 0.3s ease-in-out; }
+        .hero-btn-primary:hover { background-color: #206387; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); transform: scale(1.04); }
+        .hero-btn-text { font-family: Geist, sans-serif; color: #206387; font-weight: 600; font-size: 16px; text-decoration: none; transition: 0.3s ease-in-out; }
+        .hero-review { background: rgba(255,255,255,0.3); border-radius: 16px; padding: 24px; }
+        .hero-review-top { display: flex; gap: 24px; margin-bottom: 12px; }
+        .hero-review-para { color: #1f2937; font-size: 18px; line-height: 30px; }
+        .hero-fig { border-radius: 12px 0 0 12px; overflow: hidden; }
+        .hero-fig img { width: 100%; height: auto; display: block; }
+        .hero-bg-abs { position: absolute; top: 0; left: 0; width: 100%; object-fit: cover; z-index: 0; }
+
+        @media screen and (min-width: 1280px) {
+            .hero-section { padding-left: calc(50% - 570px); }
+            .hero-col-right { padding-left: 60px; }
+            .hero-h1 { font-size: 56px; }
+            .hero-p { font-size: 18px; }
+            .hero-btn-wpr { margin-bottom: 54px; }
+        }
+        @media screen and (min-width: 1440px) {
+            .hero-section { padding-left: calc(50% - 652px); }
+            .hero-col-right { padding-left: 120px; }
+        }
+        @media screen and (max-width: 991px) {
+            .hero-section { padding: 120px 20px 0 20px; }
+            .hero-col-left { width: 100%; padding-right: 0; }
+            .hero-col-right { width: 100%; padding-top: 50px; padding-left: 0; }
+            .hero-review { max-width: 568px; }
+        }
+        @media screen and (max-width: 767px) {
+            .hero-h1 { font-size: 34px; }
+        }
+        @media screen and (max-width: 479px) {
+            .hero-btn-wpr { gap: 20px; flex-direction: column; align-items: flex-start; }
+            .hero-review { padding: 15px; }
+        }
     </style>
 </head>
 <body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false, activeFaq: null }" @scroll.window="scrolled = (window.scrollY > 20)">
@@ -62,187 +122,151 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, steps, fa
 <Header />
 
 <!-- ============ HERO ============ -->
-<section class="relative overflow-hidden" style="padding: 120px 0 0 70px;">
-    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692414d9dd1accbfa1411b52_trade-img-abs.png" alt="" class="absolute inset-0 w-full h-auto object-cover" style="z-index: 0;"/>
-    <div class="relative" style="z-index: 1; padding-left: 12px;">
-        <div class="flex flex-col lg:flex-row items-center" style="max-width: 1198px;">
-            <div style="width: 503px; flex-shrink: 0;">
-                <div class="mb-0">
-                    <h1 class="text-[60px] font-semibold text-[#182230] leading-[72px] mb-4">{heroTitle}</h1>
-                    <h2 class="text-[32px] font-bold text-[#475467] leading-[36px] mb-2.5">{heroSubtitle}</h2>
-                    <p class="text-lg text-[#1f2937] leading-[27px]">{metaDescription}</p>
+<section class="hero-section">
+    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692414d9dd1accbfa1411b52_trade-img-abs.png" alt="" role="presentation" width="1920" height="800" class="hero-bg-abs"/>
+    <div style="padding-left: 12px; position: relative; z-index: 1;">
+        <div class="hero-row">
+            <div class="hero-col-left">
+                <div class="hero-eyebrow">
+                    <img src={industryIcon} alt={`${landing.industryLabel} icon`} width="32" height="32"/>
+                    <span>{landing.industryLabel}</span>
                 </div>
-                <div class="flex items-center gap-11 mt-6 mb-6">
-                    <a href="https://app.sophiie.ai/onboarding" class="inline-flex items-center px-5 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Get Started Free</a>
-                    <a href="/about-us" class="text-base font-semibold text-[#206387] hover:text-brand transition-colors">Learn more</a>
+                <h1 class="hero-h1">{landing.heroTitle}</h1>
+                <h2 class="hero-h2">{landing.heroSubtitle}</h2>
+                <div class="hero-btn-wpr">
+                    <a href="/free-demo-alt" class="hero-btn-primary">Book a free demo</a>
+                    <a href="#services" class="hero-btn-text">Browse services →</a>
                 </div>
-                <div class="rounded-2xl p-6" style="background: rgba(255,255,255,0.3);">
-                    <div class="flex items-center gap-6 mb-4">
-                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692413d6c7b7410f04e6bcef_google-star.svg" alt="Google Stars" style="width: 152px; height: 28px;"/>
-                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6924141d7a971921abe4bdbf_google-review.svg" alt="Google Reviews" style="width: 143px; height: 28px;"/>
+                <div class="hero-review">
+                    <div class="hero-review-top">
+                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692413d6c7b7410f04e6bcef_google-star.svg" alt="Google stars" width="152" height="28" style="width: 152px; height: 28px;"/>
+                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6924141d7a971921abe4bdbf_google-review.svg" alt="Google reviews" width="143" height="28" style="width: 143px; height: 28px;"/>
                     </div>
-                    <p class="text-[20px] text-[#1f2937] leading-[30px]">"I have been nothing if not super impressed with everything about this. The product itself is amazing and really easy to set up, and the support is fantastic as well."</p>
+                    <p class="hero-review-para">"I have been nothing if not super impressed with everything about this. The product itself is amazing and really easy to set up, and the support is fantastic as well."</p>
                 </div>
             </div>
-            <div style="width: 695px; flex-shrink: 0;">
-                <img src="https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg" alt={heroTitle} style="width: 635px; height: 754px; object-fit: cover;"/>
+            <div class="hero-col-right">
+                <div class="hero-fig">
+                    <img src={landing.heroImg} alt={landing.heroTitle} width="650" height="520"/>
+                </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- ============ RECEIVE A PHONE CALL ============ -->
-<section style="padding: 80px 0;">
-    <div class="max-w-[1140px] mx-auto px-3">
-        <div class="flex flex-col lg:flex-row items-center">
-            <div class="lg:w-1/2 pr-0 lg:pr-4">
-                <div class="rounded-[28px] p-[10px]" style="background-color: #57ace5;">
-                <div class="bg-white rounded-[28px] p-8">
-                    <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[39.6px] mb-6">Receive a phone call from <span class="text-brand">Sophiie</span></h2>
-                    <form class="space-y-4">
-                        <div class="grid grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-base font-normal text-[#182230] mb-1.5">First Name<span class="text-red-500">*</span></label>
-                                <input type="text" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
-                            </div>
-                            <div>
-                                <label class="block text-base font-normal text-[#182230] mb-1.5">Last Name<span class="text-red-500">*</span></label>
-                                <input type="text" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
-                            </div>
-                        </div>
-                        <div class="grid grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-base font-normal text-[#182230] mb-1.5">Email<span class="text-red-500">*</span></label>
-                                <input type="email" placeholder="Enter your email" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
-                            </div>
-                            <div>
-                                <label class="block text-base font-normal text-[#182230] mb-1.5">Phone Number<span class="text-red-500">*</span></label>
-                                <input type="tel" placeholder="+61" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
-                            </div>
-                        </div>
-                        <div>
-                            <label class="block text-base font-normal text-[#182230] mb-1.5">Business Name<span class="text-red-500">*</span></label>
-                            <input type="text" placeholder="Enter your business name" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none"/>
-                        </div>
-                        <div>
-                            <label class="block text-base font-normal text-[#182230] mb-1.5">Industry<span class="text-red-500">*</span></label>
-                            <select class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required>
-                                <option value="">Select your business industry</option>
-                                <option>Plumbing</option>
-                                <option>Electrical</option>
-                                <option>HVAC</option>
-                                <option>Construction &amp; Trades</option>
-                                <option>Other</option>
-                            </select>
-                        </div>
-                        <button type="submit" class="w-full py-[14.4px] px-5 bg-[#2b84b4] text-white text-sm font-semibold rounded-lg hover:bg-brand-dark transition-all">Get Sophiie to Call Me</button>
-                        <p class="text-xs text-center text-gray-400">No credit card required. No obligation. Just results.</p>
-                    </form>
-                </div>
-                </div>
-            </div>
-            <div class="lg:w-1/2 flex justify-center">
-                <img src="https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg" alt="Trade worker" class="w-[538px] h-auto object-contain rounded-2xl"/>
-            </div>
-        </div>
+<!-- ============ INTRO ============ -->
+<section style="padding: 96px 0 40px;">
+    <div class="max-w-[860px] mx-auto px-3 text-center">
+        <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2] mb-6">{landing.introHeading}</h2>
+        <p class="intro-body text-lg text-[#4b5563] leading-[30px]" set:html={landing.introBody}></p>
     </div>
 </section>
 
-<!-- ============ FEATURES ============ -->
-<section style="padding: 96px 0 120px;">
+<!-- ============ PAIN POINTS ============ -->
+<section style="padding: 56px 0 80px;">
     <div class="max-w-[1140px] mx-auto px-3">
-        <div class="text-center mb-16">
-            <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[60px]">Why choose an AI office manager?</h2>
+        <div class="text-center mb-12">
+            <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Industry challenges</span>
+            <h2 class="text-[32px] font-semibold text-[#1f2937] leading-[38.4px]">What {landing.industryLabel.toLowerCase()} operators tell us they're stuck on</h2>
         </div>
-
-        <div class="space-y-20">
-            {features.map((feature, idx) => (
-                <div class={`flex flex-col lg:flex-row items-center gap-12 ${idx % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
-                    <div class="lg:w-1/2">
-                        <img src={feature.img} alt={feature.title} class="w-full h-auto rounded-[40px]"/>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {landing.painPoints.map((p: any) => (
+                <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04),0_1px_3px_rgba(15,25,51,0.06)]">
+                    <div class="w-12 h-12 rounded-[10px] border border-gray-200 shadow-[inset_0_-2px_2px_rgba(0,0,0,0.08)] flex items-center justify-center mb-5 bg-white">
+                        <svg class="w-[22px] h-[22px] text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01M5 19h14a2 2 0 001.84-2.75L13.74 4a2 2 0 00-3.48 0L3.16 16.25A2 2 0 005 19z"/></svg>
                     </div>
-                    <div class="lg:w-1/2">
-                        <h3 class="text-[36px] font-semibold text-[#1f2937] leading-[43.2px] mb-4">{feature.title}</h3>
-                        <p class="text-base text-[#4b5563] leading-6">{feature.desc}</p>
-                    </div>
+                    <h3 class="text-[18px] font-semibold text-[#1f2937] leading-[24px] mb-2">{p.title}</h3>
+                    <p class="feature-desc text-sm text-[#4b5563] leading-5" set:html={p.desc}></p>
                 </div>
             ))}
         </div>
     </div>
 </section>
 
-<!-- ============ HOW IT WORKS ============ -->
-<section style="padding: 96px 0 120px;">
+<!-- ============ BENEFITS ============ -->
+<section style="padding: 80px 0; background: #f7fbff;">
     <div class="max-w-[1140px] mx-auto px-3">
-        <div class="text-center mb-16">
-            <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[60px]">How It Works</h2>
+        <div class="text-center mb-12">
+            <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">What Sophiie delivers</span>
+            <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2]">Built for {landing.industryLabel.toLowerCase()} businesses</h2>
         </div>
-
-        <div class="space-y-12">
-            {steps.map((step, idx) => (
-                <div class="flex flex-col lg:flex-row items-center" style="height: 286px;">
-                    <div class="flex-shrink-0" style="width: 499px;">
-                        <div class="rounded-[20px] overflow-hidden" style="width: 499px; height: 286px;" id={`step-lottie-${idx}`} data-lottie-path={step.lottie}></div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {landing.benefits.map((b: any) => (
+                <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04),0_1px_3px_rgba(15,25,51,0.06)]">
+                    <div class="w-12 h-12 rounded-[10px] border border-gray-200 shadow-[inset_0_-2px_2px_rgba(0,0,0,0.08)] flex items-center justify-center mb-5 bg-white">
+                        <svg class="w-[22px] h-[22px] text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                     </div>
-                    <div style="width: 617px;">
-                        <h3 class="text-[36px] font-semibold text-[#1f2937] leading-[43.2px] mb-5">{step.title}</h3>
-                        <p class="text-base text-[#4b5563] leading-6">{step.desc}</p>
-                    </div>
+                    <h3 class="text-[18px] font-semibold text-[#1f2937] leading-[24px] mb-2">{b.title}</h3>
+                    <p class="feature-desc text-sm text-[#4b5563] leading-5" set:html={b.desc}></p>
                 </div>
             ))}
         </div>
-        <script is:inline>
-        document.addEventListener('DOMContentLoaded', function() {
-            document.querySelectorAll('[data-lottie-path]').forEach(function(el) {
-                lottie.loadAnimation({ container: el, renderer: 'svg', loop: true, autoplay: true, path: el.getAttribute('data-lottie-path') });
-            });
-        });
-        </script>
     </div>
 </section>
 
-<!-- ============ OTHER BUSINESSES ============ -->
-<section style="padding: 96px 0;" x-data="{ scrollTrade(dir) { var el = $refs.tradeSlider; el.scrollBy({ left: dir * 383, behavior: 'smooth' }); } }">
+<!-- ============ STATS ============ -->
+<section style="padding: 60px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
     <div class="max-w-[1140px] mx-auto px-3">
-        <div class="flex items-center justify-between mb-16">
-            <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[52.8px]">Other Businesses We Serve</h2>
-            <div class="flex gap-5 flex-shrink-0">
-                <button @click="scrollTrade(-1)" class="w-14 h-14 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-50 transition">
-                    <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
-                </button>
-                <button @click="scrollTrade(1)" class="w-14 h-14 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-50 transition">
-                    <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                </button>
-            </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            {landing.stats.map((s: any) => (
+                <div>
+                    <div class="text-[56px] font-semibold text-brand-light leading-[1] mb-3">{s.value}</div>
+                    <div class="text-base text-gray-300 leading-[24px] max-w-[260px] mx-auto">{s.label}</div>
+                </div>
+            ))}
         </div>
-        <div class="overflow-hidden">
-            <div x-ref="tradeSlider" class="flex gap-8 overflow-x-auto hide-scrollbar" style="scroll-snap-type: x mandatory;">
-                {otherTrades.map(t => (
-                    <IndustryCard href={t.href} img={t.img} alt={t.alt} title={t.title} description={t.description} />
-                ))}
-            </div>
+    </div>
+</section>
+
+<!-- ============ FEATURED SUB-SERVICES (no featured image) ============ -->
+<section id="services" style="padding: 96px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-12">
+            <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Services &amp; features</span>
+            <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2] mb-4">Sophiie solutions for {landing.industryLabel.toLowerCase()}</h2>
+            <p class="text-base text-[#4b5563] max-w-2xl mx-auto">Pick the capability your business needs most — or combine them for a full AI office manager.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {featured.map((t: any) => (
+                <a href={`/industries-why-sophiies/${t.slug}`} class="group bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04)] hover:border-brand-light hover:shadow-[0_8px_24px_-8px_rgba(43,132,180,0.25)] transition-all">
+                    <div class="w-12 h-12 rounded-[10px] border border-gray-200 shadow-[inset_0_-2px_2px_rgba(0,0,0,0.08)] flex items-center justify-center mb-5 bg-white">
+                        <img src={industryIcon} alt={`${landing.industryLabel} icon`} width="28" height="28" loading="lazy" class="w-[28px] h-[28px] object-contain"/>
+                    </div>
+                    <h3 class="text-[20px] font-semibold text-[#1f2937] leading-[26px] mb-2 group-hover:text-brand transition-colors">{t.heroTitle}</h3>
+                    <p class="text-sm text-[#4b5563] leading-[22px] line-clamp-3 mb-4">{t.metaDescription}</p>
+                    <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#206387] group-hover:text-brand transition-colors">
+                        Learn more
+                        <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </span>
+                </a>
+            ))}
+        </div>
+        <div class="text-center mt-12">
+            <a href="/industries/trades" class="inline-flex items-center gap-2 px-6 py-3 border border-gray-200 rounded-[10px] text-sm font-semibold text-[#1f2937] hover:bg-gray-50 transition-colors">
+                Browse all {landing.industryLabel.toLowerCase()} services
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
         </div>
     </div>
 </section>
 
 <!-- ============ FAQ ============ -->
-<section style="padding: 80px 0;" x-data="{ activeFaq: null }">
+<section style="padding: 80px 0; background: #f9fafb;" x-data="{ activeFaq: null }">
     <div class="max-w-[1140px] mx-auto px-3">
-        <div class="flex flex-col lg:flex-row gap-0">
-            <div style="width: 603px; flex-shrink: 0;">
-                <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[60px] mb-4">Common Questions</h2>
-                <p class="text-base text-[#4b5563] leading-6">Find quick answers to questions about how Sophiie AI works for your trade business.</p>
+        <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
+            <div class="lg:w-[40%]">
+                <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">FAQ</span>
+                <h2 class="text-[36px] font-semibold text-[#182230] leading-[43.2px] mb-4">Frequently asked questions</h2>
+                <p class="text-base text-[#4b5563] leading-[24px]">{landing.industryLabel} operators ask us these all the time.</p>
             </div>
-            <div style="width: 513px; flex-shrink: 0;" class="space-y-3">
-                {faqs.map((faq, idx) => (
-                    <div class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden">
+            <div class="lg:w-[60%] space-y-3">
+                {landing.faqs.map((faq: any, idx: number) => (
+                    <div class="bg-white border border-gray-100 rounded-xl overflow-hidden">
                         <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} class="w-full flex justify-between items-center p-5 text-left">
                             <span class="font-medium text-[#111827] text-lg leading-[28px] pr-4">{faq.q}</span>
                             <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                         </button>
-                        <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="px-5 pb-5 text-gray-500 text-sm leading-relaxed">
-                            {faq.a}
-                        </div>
+                        <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="faq-answer px-5 pb-5 text-gray-500 text-sm leading-relaxed" set:html={faq.a}></div>
                     </div>
                 ))}
             </div>
@@ -250,25 +274,15 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, steps, fa
     </div>
 </section>
 
-<!-- ============ WORK SMARTER CTA ============ -->
-<section class="relative overflow-hidden" style="padding: 120px 0 88px; background: linear-gradient(to right, #36a5e1 0%, transparent 100%);">
-    <div class="max-w-[1140px] mx-auto px-3">
-        <div class="bg-white rounded-2xl" style="padding: 0 30px; height: 442px; overflow: visible;">
-            <div class="flex flex-col lg:flex-row items-center" style="height: 100%;">
-                <div style="width: 634px; flex-shrink: 0; padding: 20px 20px 20px 0;">
-                    <h2 class="text-[36px] font-semibold text-brand leading-[39.6px] mb-4">Work Smarter, Not Harder with Sophiie</h2>
-                    <p class="text-base text-[#182230] leading-6 mb-6">Sophiie is built to support the trades industry, giving you the freedom to focus on your craft while she handles the admin.</p>
-                    <a href="/free-demo-alt" class="inline-flex items-center px-6 py-[14px] bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Chat to Sophiie</a>
-                </div>
-                <div style="width: 422px; flex-shrink: 0;" class="flex justify-center">
-                    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp" alt="Sophiie on phone" style="width: 347px; height: 725px; object-fit: contain;"/>
-                </div>
-            </div>
-        </div>
+<!-- ============ CTA ============ -->
+<section style="padding: 100px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
+    <div class="max-w-[860px] mx-auto px-3 text-center">
+        <h2 class="text-[40px] font-semibold text-white leading-[1.2] mb-5">{landing.ctaTitle}</h2>
+        <p class="text-lg text-gray-300 leading-[28px] mb-8">{landing.ctaBody}</p>
+        <a href="/free-demo-alt" class="inline-flex items-center px-8 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Book your free demo</a>
     </div>
 </section>
 
 <Footer />
-
 </body>
 </html>

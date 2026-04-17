@@ -1,0 +1,274 @@
+{
+  "title": "Meeting Scheduler Comparison Tool",
+  "icon": "📅",
+  "intro": "Tick the features that matter to your business and instantly see which meeting scheduler matches your needs in 2026.",
+  "criteria": [
+    {
+      "id": "freePlan",
+      "label": "Genuinely free plan",
+      "description": "Not a 14-day trial — actually free to use"
+    },
+    {
+      "id": "unlimitedEvents",
+      "label": "Unlimited event types",
+      "description": "More than one booking type on the base plan"
+    },
+    {
+      "id": "googleSync",
+      "label": "Google Calendar sync",
+      "description": null
+    },
+    {
+      "id": "outlookSync",
+      "label": "Outlook / Microsoft Calendar sync",
+      "description": null
+    },
+    {
+      "id": "timeZoneDetect",
+      "label": "Automatic time zone detection",
+      "description": "Shows availability in the booker's local time"
+    },
+    {
+      "id": "teamScheduling",
+      "label": "Team / round-robin scheduling",
+      "description": "Shared availability across multiple users"
+    },
+    {
+      "id": "paymentCollection",
+      "label": "Collect payments at booking",
+      "description": null
+    },
+    {
+      "id": "aiPhoneBooking",
+      "label": "AI phone answering + booking",
+      "description": "Books appointments during inbound calls"
+    },
+    {
+      "id": "noRecurringFee",
+      "label": "No recurring subscription",
+      "description": "Free forever or one-time payment"
+    },
+    {
+      "id": "integratedInvoicing",
+      "label": "Built-in quoting / invoicing",
+      "description": "Beyond scheduling — full job workflow"
+    }
+  ],
+  "vendors": [
+    {
+      "name": "Calendly",
+      "tagline": "Market-leading booking links for professionals",
+      "price": "Free – $16/user/mo",
+      "best_for": "Individual professionals and sales teams",
+      "features": {
+        "freePlan": true,
+        "unlimitedEvents": false,
+        "googleSync": true,
+        "outlookSync": true,
+        "timeZoneDetect": true,
+        "teamScheduling": true,
+        "paymentCollection": true,
+        "aiPhoneBooking": false,
+        "noRecurringFee": false,
+        "integratedInvoicing": false
+      },
+      "pros": [
+        "Polished booking experience",
+        "Broad calendar integration",
+        "Proven at scale"
+      ],
+      "cons": [
+        "Free plan limited to 1 event type",
+        "Team pricing adds up at 10+ users"
+      ]
+    },
+    {
+      "name": "Cal.com",
+      "tagline": "Open-source Calendly alternative with unlimited events",
+      "price": "Free – $15/user/mo (self-host free)",
+      "best_for": "Technical teams and privacy-conscious users",
+      "features": {
+        "freePlan": true,
+        "unlimitedEvents": true,
+        "googleSync": true,
+        "outlookSync": true,
+        "timeZoneDetect": true,
+        "teamScheduling": true,
+        "paymentCollection": false,
+        "aiPhoneBooking": false,
+        "noRecurringFee": false,
+        "integratedInvoicing": false
+      },
+      "pros": [
+        "Unlimited event types on free tier",
+        "Self-hostable / data ownership",
+        "Developer-friendly API"
+      ],
+      "cons": [
+        "Steeper setup than Calendly",
+        "No payments on free tier"
+      ]
+    },
+    {
+      "name": "TidyCal",
+      "tagline": "One-time payment scheduler with no monthly fees",
+      "price": "$29 one-time",
+      "best_for": "Budget-conscious solopreneurs",
+      "features": {
+        "freePlan": false,
+        "unlimitedEvents": true,
+        "googleSync": true,
+        "outlookSync": true,
+        "timeZoneDetect": true,
+        "teamScheduling": false,
+        "paymentCollection": true,
+        "aiPhoneBooking": false,
+        "noRecurringFee": true,
+        "integratedInvoicing": false
+      },
+      "pros": [
+        "No recurring costs ever",
+        "Unlimited bookings",
+        "~90% of Calendly functionality"
+      ],
+      "cons": [
+        "Limited team features",
+        "Less polished than market leaders"
+      ]
+    },
+    {
+      "name": "SavvyCal",
+      "tagline": "Best-in-class time zone and calendar overlay",
+      "price": "Paid plans",
+      "best_for": "Cross-timezone scheduling with external parties",
+      "features": {
+        "freePlan": false,
+        "unlimitedEvents": true,
+        "googleSync": true,
+        "outlookSync": true,
+        "timeZoneDetect": true,
+        "teamScheduling": true,
+        "paymentCollection": false,
+        "aiPhoneBooking": false,
+        "noRecurringFee": false,
+        "integratedInvoicing": false
+      },
+      "pros": [
+        "Unique calendar overlay feature",
+        "Superior time zone handling",
+        "Polished booker experience"
+      ],
+      "cons": [
+        "No free plan",
+        "Smaller ecosystem than Calendly"
+      ]
+    },
+    {
+      "name": "Microsoft Bookings",
+      "tagline": "Native scheduling for Microsoft 365 teams",
+      "price": "Included in M365 Business Basic+",
+      "best_for": "Microsoft-heavy organisations",
+      "features": {
+        "freePlan": true,
+        "unlimitedEvents": true,
+        "googleSync": false,
+        "outlookSync": true,
+        "timeZoneDetect": true,
+        "teamScheduling": true,
+        "paymentCollection": false,
+        "aiPhoneBooking": false,
+        "noRecurringFee": false,
+        "integratedInvoicing": false
+      },
+      "pros": [
+        "Free with M365 subscription",
+        "Native Teams and Outlook integration"
+      ],
+      "cons": [
+        "Requires M365 subscription",
+        "Limited customisation"
+      ]
+    },
+    {
+      "name": "Google Appointment Schedules",
+      "tagline": "Zero-setup scheduling inside Google Calendar",
+      "price": "Free with Google Workspace",
+      "best_for": "Google Workspace users",
+      "features": {
+        "freePlan": true,
+        "unlimitedEvents": true,
+        "googleSync": true,
+        "outlookSync": false,
+        "timeZoneDetect": true,
+        "teamScheduling": false,
+        "paymentCollection": false,
+        "aiPhoneBooking": false,
+        "noRecurringFee": false,
+        "integratedInvoicing": false
+      },
+      "pros": [
+        "No extra subscription for Workspace users",
+        "Zero setup required"
+      ],
+      "cons": [
+        "Google Calendar only",
+        "No Outlook or iCloud support"
+      ]
+    },
+    {
+      "name": "When2meet",
+      "tagline": "Free group availability overlap tool",
+      "price": "Free",
+      "best_for": "Ad-hoc group meeting coordination",
+      "features": {
+        "freePlan": true,
+        "unlimitedEvents": true,
+        "googleSync": false,
+        "outlookSync": false,
+        "timeZoneDetect": false,
+        "teamScheduling": true,
+        "paymentCollection": false,
+        "aiPhoneBooking": false,
+        "noRecurringFee": true,
+        "integratedInvoicing": false
+      },
+      "pros": [
+        "Completely free",
+        "No account required"
+      ],
+      "cons": [
+        "No calendar sync",
+        "No booking confirmations",
+        "Purely visual overlap"
+      ]
+    },
+    {
+      "name": "Sophiie",
+      "tagline": "AI phone answering + scheduling + invoicing for trades",
+      "price": "$300 AUD/mo",
+      "best_for": "Australian trades and service businesses",
+      "features": {
+        "freePlan": false,
+        "unlimitedEvents": true,
+        "googleSync": true,
+        "outlookSync": true,
+        "timeZoneDetect": true,
+        "teamScheduling": true,
+        "paymentCollection": true,
+        "aiPhoneBooking": true,
+        "noRecurringFee": false,
+        "integratedInvoicing": true
+      },
+      "pros": [
+        "Books appointments during inbound calls",
+        "Handles quoting, reminders and invoicing",
+        "Eliminates manual data transfer"
+      ],
+      "cons": [
+        "Higher price point",
+        "Overkill for pure meeting scheduling"
+      ]
+    }
+  ],
+  "notes": "Vendors extracted from 'Best Meeting Scheduler Tools Compared for 2026', 'Best Free Meeting Scheduler and Calendly Alternatives', 'Best Meeting Scheduler for Time Zones', and the 'How to Choose' recommendations list."
+}

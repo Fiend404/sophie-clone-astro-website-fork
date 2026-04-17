@@ -1,0 +1,172 @@
+{
+    "slug": "smart-scheduling-for-pool-service",
+    "pageTitle": "Smart Scheduling for Pool Service | 24/7 AI Office Manager | Sophiie AI",
+    "metaDescription": "Sophiie's AI-powered Smart Scheduling for pool service businesses. Automate bookings, reduce no-shows, optimise routes across Australia.",
+    "heroTitle": "Smart Scheduling for Pool Service Businesses",
+    "heroSubtitle": "Sophiie's AI scheduling eliminates double-bookings, reduces no-shows by 32%, and optimises your pool service routes automatically.",
+    "featuresHeading": "Why choose Smart Scheduling for Pool Service?",
+    "heroSideImg": "https://sophie-trade-images.b-cdn.net/pool-service/trade-banner.jpg",
+    "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pool-service/sec-image.jpg",
+    "features": [
+        {
+            "title": "Route-Optimised Scheduling Across Service Areas",
+            "desc": "Sophiie's Smart Scheduling analyses your pool service routes and automatically clusters appointments by suburb and postcode. The AI suggests optimal daily runs that minimise travel time between maintenance visits, chemical treatments, and emergency call-outs. Drag-and-drop rescheduling instantly recalculates travel windows. Your technicians spend more time servicing pools and less time stuck in traffic across sprawling service territories.",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/content-5.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "title": "Recurring Service Calendar Management",
+            "desc": "Pool maintenance runs on weekly, fortnightly, or monthly cycles. Sophiie's Smart Scheduling automatically generates recurring appointment blocks for each customer's service plan—whether it's regular chlorination checks, filter cleans, or seasonal opening and closing. The system flags schedule conflicts, auto-adjusts for public holidays, and sends advance reminders to customers before each visit. Never miss a recurring service window or let a customer slip through the cracks.",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/content-3.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "title": "Automated SMS Reminders to Reduce No-Shows",
+            "desc": "No-shows and last-minute cancellations cost pool service businesses time and fuel. Sophiie sends automated SMS reminders 24 hours before scheduled appointments, reducing no-shows by an average of 32%. Customers can confirm, reschedule, or add notes (like \"gate code changed\") directly via text. The AI updates the calendar in real-time and notifies your team of any changes before they head out on the day's run.",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/ai-office.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "title": "Team Calendar and Availability Management",
+            "desc": "Managing multiple pool techs, seasonal casuals, and van schedules gets messy fast. Sophiie's Smart Scheduling gives each team member their own calendar view, synced to the master schedule. Set availability windows, block out leave, and assign jobs based on skill level or equipment access. The AI suggests which technician should take which jobs based on location, workload, and expertise—whether it's a routine chlorine top-up or a complex pump repair.",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/ai-msg.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        },
+        {
+            "title": "Real-Time Schedule Updates and Customer Alerts",
+            "desc": "Weather, equipment failures, and urgent call-outs disrupt even the best-planned pool service routes. When schedules shift, Sophiie automatically notifies affected customers via SMS with updated arrival windows. Your team gets live calendar updates on their phones, so everyone stays coordinated without constant back-and-forth calls. Customers appreciate the transparency, and your business maintains a professional reputation even when plans change on the fly.",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/improve-customer.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        }
+    ],
+    "steps": [
+        {
+            "num": "01",
+            "title": "Sophiie Captures Booking Requests",
+            "desc": "When customers call, email, or text to book pool maintenance or repairs, Sophiie's AI captures all the details—address, service type, pool size, urgency, and preferred time windows. The system checks your team's availability and suggests optimal appointment slots based on existing routes and workload.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "num": "02",
+            "title": "AI Schedules and Optimises Routes",
+            "desc": "Sophiie automatically books the job into your calendar, clusters it with nearby appointments, and optimises the day's route to minimise travel time. Recurring services are batched by service area and frequency. You see a clean, colour-coded schedule for each technician, with travel times calculated between stops.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "num": "03",
+            "title": "Automated Reminders Reduce No-Shows",
+            "desc": "24 hours before each appointment, Sophiie sends an automated SMS reminder to the customer. They can confirm, reschedule, or add gate codes and access notes. If they reschedule, the AI updates the calendar instantly and notifies your team. No-shows drop by ~32% on average.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "num": "04",
+            "title": "Real-Time Updates Keep Everyone Informed",
+            "desc": "When urgent jobs come in or weather delays routes, Sophiie reshuffles the schedule and sends live updates to affected customers and your team. Technicians get push notifications on their phones. Customers receive SMS alerts with new arrival windows. Everyone stays coordinated without phone tag.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can Sophiie handle recurring pool maintenance schedules?",
+            "a": "Yes. Sophiie automatically generates recurring appointments for weekly, fortnightly, or monthly pool service visits. The system flags conflicts, adjusts for public holidays, and sends reminders before each service. You can customise recurrence rules per customer and service type."
+        },
+        {
+            "q": "How does route optimisation work for pool service runs?",
+            "a": "Sophiie's AI analyses your appointments by suburb and postcode, then clusters jobs to minimise travel time between stops. It suggests optimal daily routes and recalculates travel windows when you reschedule. This cuts fuel costs and increases the number of pools you can service per day."
+        },
+        {
+            "q": "What happens if a customer needs to reschedule their pool service?",
+            "a": "Customers can reply to Sophiie's reminder SMS to reschedule, or call/email your business. The AI updates the calendar in real-time, notifies your team, and sends the customer a new confirmation. The system automatically finds the next available slot based on your team's schedule and route efficiency."
+        },
+        {
+            "q": "Can I manage multiple pool technicians in one calendar?",
+            "a": "Absolutely. Sophiie gives each technician their own calendar view, synced to the master schedule. You can set individual availability, assign jobs by skill level or equipment, and track who's where in real-time. The AI suggests which tech should take which jobs based on location, workload, and expertise."
+        }
+    ],
+    "otherTrades": [
+        {
+            "href": "/industries-why-sophiies/pool-service-app",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+            "alt": "Pool Service App",
+            "title": "Pool Service App",
+            "description": "24/7 AI Office Manager for Pool Service Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/pool-service-software",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+            "alt": "Pool Service Software",
+            "title": "Pool Service Software",
+            "description": "24/7 AI Office Manager for Pool Service Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "Smart Scheduling Software Built for Solar Installers",
+            "title": "Smart Scheduling Software Built for Solar Installers",
+            "description": "Stop juggling site visits, inspections, and install dates—Sophiie's AI handles your calendar so you can focus on getting panels on roofs."
+        },
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-mold-water-damage",
+            "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+            "alt": "Smart Scheduling for Mold & Water Damage Restoration Businesses",
+            "title": "Smart Scheduling for Mold & Water Damage Restoration Businesses",
+            "description": "Sophiie's AI-powered scheduling handles emergency call-outs, multi-day projects, and follow-up inspections—so you're always first on site when it matters most."
+        },
+        {
+            "href": "/industries-why-sophiies/cleaning-services-scheduling-software",
+            "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+            "alt": "Cleaning Services Scheduling Software",
+            "title": "Cleaning Services Scheduling Software",
+            "description": "24/7 AI Office Manager for Cleaning Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/electrician-scheduling-software",
+            "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+            "alt": "Electrician Scheduling Software",
+            "title": "Electrician Scheduling Software",
+            "description": "24/7 AI Office Manager for Electrical Contractors"
+        },
+        {
+            "href": "/industries-why-sophiies/flooring-scheduling-software",
+            "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+            "alt": "Flooring Scheduling Software",
+            "title": "Flooring Scheduling Software",
+            "description": "24/7 AI Office Manager for Flooring Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/handyman-scheduling-software",
+            "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+            "alt": "Handyman Scheduling Software",
+            "title": "Handyman Scheduling Software",
+            "description": "24/7 AI Office Manager for Handyman Businesses"
+        },
+        {
+            "href": "/industries-why-sophiies/hvac-scheduling-software",
+            "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+            "alt": "HVAC Scheduling Software",
+            "title": "HVAC Scheduling Software",
+            "description": "24/7 AI Office Manager for HVAC Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/marketing-for-pool-service",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+            "alt": "Pool Service Business Software",
+            "title": "Pool Service Business Software",
+            "description": "24/7 AI Office Manager for Pool Service Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/pool-service-accounting-software",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+            "alt": "Pool Service Accounting Software",
+            "title": "Pool Service Accounting Software",
+            "description": "24/7 AI Office Manager for Pool Service Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/pool-service-crm",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+            "alt": "Pool Service CRM",
+            "title": "Pool Service CRM",
+            "description": "24/7 AI Office Manager for Pool Service Companies"
+        }
+    ]
+}

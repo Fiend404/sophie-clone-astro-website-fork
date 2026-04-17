@@ -1,0 +1,74 @@
+{
+  "title": "Real Estate Lead Response Revenue Calculator",
+  "icon": "🏡",
+  "inputs": [
+    {
+      "id": "monthlyLeads",
+      "label": "Monthly leads",
+      "type": "number",
+      "default": 80.0,
+      "min": 0.0,
+      "max": 2000.0,
+      "step": 5.0,
+      "prefix": null,
+      "suffix": "leads",
+      "hint": "Worked example uses 80 leads/month"
+    },
+    {
+      "id": "avgCommission",
+      "label": "Average commission per deal",
+      "type": "number",
+      "default": 8000.0,
+      "min": 0.0,
+      "max": 100000.0,
+      "step": 500.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": "Article baseline is $8,000"
+    },
+    {
+      "id": "currentConversion",
+      "label": "Current conversion rate",
+      "type": "slider",
+      "default": 4.0,
+      "min": 1.0,
+      "max": 20.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Industry average is 2-4% on portal leads"
+    },
+    {
+      "id": "targetConversion",
+      "label": "Target conversion rate (sub-5-min response)",
+      "type": "slider",
+      "default": 10.0,
+      "min": 1.0,
+      "max": 20.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Top performers achieve 8-12% on portals"
+    },
+    {
+      "id": "sophieeCost",
+      "label": "AI receptionist monthly cost",
+      "type": "number",
+      "default": 400.0,
+      "min": 0.0,
+      "max": 2000.0,
+      "step": 50.0,
+      "prefix": "$",
+      "suffix": "/mo",
+      "hint": "Sophiie costs $300-400/month"
+    }
+  ],
+  "formula": "(monthlyLeads * (targetConversion/100) * avgCommission) - (monthlyLeads * (currentConversion/100) * avgCommission) - sophieeCost",
+  "result": {
+    "label": "Monthly revenue recovered",
+    "format": "money",
+    "tone": "primary",
+    "sublabel": "Net of AI receptionist subscription — multiply by 12 for annual impact"
+  },
+  "notes": "Formula from 'How to Calculate Your Lead Response Cost' section: Monthly leads x (Target conversion - Current conversion) x Average commission. Baselines from worked example: 80 leads/month, 4% current conversion, 10% target, $8,000 commission = $38,400/month gap. AI cost of $300-400/mo from FAQ 'How much revenue do slow response times cost'."
+}

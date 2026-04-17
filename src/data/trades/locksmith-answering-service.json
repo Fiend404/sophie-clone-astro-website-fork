@@ -20,7 +20,7 @@
     },
     {
       "title": "AI Contact Hub for Locksmith Companies",
-      "desc": "Centralise every customer interaction\u2014calls, SMS, emails and web enquiries\u2014in one searchable timeline. Access lock details, security codes, property notes and job history instantly from your phone or laptop, ensuring you arrive prepared with the right tools and blanks.",
+      "desc": "Centralise every customer interaction—calls, SMS, emails and web enquiries—in one searchable timeline. Access lock details, security codes, property notes and job history instantly from your phone or laptop, ensuring you arrive prepared with the right tools and blanks.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "title": "AI Website Chatbot for Locksmith Services",
-      "desc": "Capture after-hours enquiries directly from your website with Sophiie, a smart AI Chatbot solution. She qualifies leads, answers pricing questions for standard services, and books appointments\u2014turning panicked late-night browsing into confirmed jobs before competitors even wake up.",
+      "desc": "Capture after-hours enquiries directly from your website with Sophiie, a smart AI Chatbot solution. She qualifies leads, answers pricing questions for standard services, and books appointments—turning panicked late-night browsing into confirmed jobs before competitors even wake up.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg"
     }
   ],
@@ -78,5 +78,90 @@
       "a": "Yes. Once trained on your pricing structure (service call fees, after-hours rates, rekeying costs), Sophiie can provide accurate quotes during the initial call, setting clear expectations before you arrive on site."
     }
   ],
-  "otherTrades": []
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/locksmith-app",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith App",
+      "title": "Locksmith App",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Business Software",
+      "title": "Locksmith Business Software",
+      "description": "24/7 AI Office Manager for Locksmith Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-software",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Software",
+      "title": "Locksmith Software",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-answering-service-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI Answering Service for Plumbers",
+      "title": "AI Answering Service for Plumbers",
+      "description": "24/7 AI Office Manager for Plumbing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/answering-service-for-electricians",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "Answering Service for Electricians",
+      "title": "Answering Service for Electricians",
+      "description": "24/7 AI Receptionist for Electrical Contractors"
+    },
+    {
+      "href": "/industries-why-sophiies/answering-service-for-landscapers",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "Answering Service for Landscapers",
+      "title": "Answering Service for Landscapers",
+      "description": "24/7 AI Receptionist for Landscaping Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/answering-service-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "Answering Service for Plumbers",
+      "title": "Answering Service for Plumbers",
+      "description": "24/7 AI Office Manager for Plumbing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/answering-service-for-roofers",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "Answering Service for Roofers",
+      "title": "Answering Service for Roofers",
+      "description": "24/7 AI Office Manager for Roofing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/hvac-answering-service",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "HVAC Answering Service",
+      "title": "HVAC Answering Service",
+      "description": "24/7 AI Office Manager for HVAC Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/landscaper-answering-service",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Landscaper Answering Service",
+      "title": "Landscaper Answering Service",
+      "description": "24/7 AI Office Manager for Landscaping Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-assistant",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Assistant",
+      "title": "Locksmith Assistant",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-crm",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith CRM Software",
+      "title": "Locksmith CRM Software",
+      "description": "24/7 AI Office Manager for Locksmith Businesses"
+    }
+  ]
 }

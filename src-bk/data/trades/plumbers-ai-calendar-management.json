@@ -1,0 +1,159 @@
+{
+  "slug": "ai-calendar-management/plumbers",
+  "pageTitle": "AI Calendar Management for Plumbers | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps plumbers businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Plumbers",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Plumbers",
+  "featuresHeading": "Why Plumbers Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "Emergency and Scheduled Job Balancing",
+      "desc": "A burst pipe cannot wait. But neither can the bathroom renovation you promised to start on Monday. Sophiie reserves emergency capacity in your calendar, <a href=\"/trade/plumbers/ai-call-handling\">routes urgent calls</a> to on-call plumbers, and reshuffles displaced scheduled work to the next available slot — all without your office team scrambling to make calls.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "AI Plumber Dispatch by Licence and Specialisation",
+      "desc": "Gas fitting needs a licensed gas fitter. Backflow testing needs a certified tester. Bathroom renovations need an experienced team. Sophiie matches each job to the right plumber based on licence type, specialisation, and availability — then dispatches them with the shortest route to the customer.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Route Optimisation for Multi-Stop Service Days",
+      "desc": "Your plumbers handle 4 to 7 jobs per day ranging from quick tap repairs to half-day hot water replacements. Sophiie sequences these jobs by location and duration, clusters small repairs in the same area, and builds in travel time so your plumbers actually arrive when they say they will.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/plumbers/3.png"
+    },
+    {
+      "title": "Compliance Certificate and Inspection Scheduling",
+      "desc": "Gas compliance certificates, backflow prevention testing, and thermostatic mixing valve inspections have annual renewal requirements. Sophiie tracks these deadlines across your client base, sends renewal reminders, and schedules inspection appointments — turning compliance into recurring revenue.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/plumbers/4.png"
+    },
+    {
+      "title": "Apprentice Supervision and Training Hour Tracking",
+      "desc": "Plumbing apprentices need supervised hours across different job types. Sophiie pairs apprentices with qualified supervisors, tracks their hours by category, and ensures supervision ratios comply with state regulations. It rotates apprentices through different job types for well-rounded training.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/plumbers/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Plumbing Services and Team",
+      "desc": "Add your service types, plumber profiles with licence details, apprentice pairings, coverage areas, and emergency callout rules. Define job durations by type.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Phone System and Calendar",
+      "desc": "Link your business phone, website booking form, and existing calendar. Sophiie starts routing calls and managing your schedule immediately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Dispatches Plumbers, Balances Emergencies, Plans Routes",
+      "desc": "Sophiie assigns the right plumber to every job, reserves emergency capacity, builds efficient daily routes, and manages compliance scheduling.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Compliance, Crew Hours, and Job Pipeline",
+      "desc": "Monitor plumber utilisation, compliance renewals, apprentice hours, and revenue from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Plumbers: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI calendar management work for plumbing businesses?",
+      "a": "Sophiie balances emergency callouts against scheduled work, dispatches plumbers by licence and specialisation, optimises daily routes, and tracks compliance deadlines — all from one calendar."
+    },
+    {
+      "q": "Can it handle emergency plumbing calls without disrupting scheduled work?",
+      "a": "Yes. Sophiie reserves emergency capacity and routes urgent calls to on-call plumbers. Displaced scheduled jobs are automatically moved to the next available slot with customer notifications."
+    },
+    {
+      "q": "Does it manage gas fitting licence requirements?",
+      "a": "Absolutely. Gas fitting, backflow testing, and other licensed work is only assigned to plumbers who hold the relevant credentials. Sophiie tracks licence expiry dates and alerts you before renewals are due."
+    },
+    {
+      "q": "How does it track apprentice supervision hours?",
+      "a": "Sophiie <a href=\"/trade/plumbers/ai-custom-training\">pairs apprentices with qualified supervisors</a>, logs hours by job category, and ensures supervision ratios comply with regulations. It rotates apprentices through different work types for balanced training."
+    },
+    {
+      "q": "Can it schedule annual compliance inspections?",
+      "a": "Yes. Gas compliance certificates, backflow tests, and TMV inspections are tracked with automated reminders and <a href=\"/trade/plumbers/ai-appointment-booking\">appointment scheduling</a>. Compliance work becomes predictable recurring revenue."
+    },
+    {
+      "q": "How much does route optimisation save plumbing businesses?",
+      "a": "Most plumbing businesses gain 45 to 90 minutes per plumber per day with optimised routing. That translates to one to two additional billable jobs per day."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Appointment Booking for Plumbers",
+      "description": "Discover how Sophiie's ai appointment booking helps plumbers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI CRM for Plumbers",
+      "description": "Discover how Sophiie's ai crm helps plumbers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Billing for Plumbers",
+      "description": "Discover how Sophiie's ai billing helps plumbers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Calendar Management for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI Calendar Management for Handyman Services",
+      "description": "See how handyman services businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/water-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/water-damage-restoration/hero.png",
+      "alt": "Water Damage Restoration",
+      "title": "AI Calendar Management for Water Damage Restoration",
+      "description": "See how water damage restoration businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/mold-remediation",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/mold-remediation/hero.png",
+      "alt": "Mold Remediation",
+      "title": "AI Calendar Management for Mold Remediation",
+      "description": "See how mold remediation businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/sewer-drain-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/sewer-drain-cleaning/hero.png",
+      "alt": "Sewer Drain Cleaning",
+      "title": "AI Calendar Management for Sewer Drain Cleaning",
+      "description": "See how sewer drain cleaning businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/phone.png",
+  "seo": {
+    "primary_keyword": "what is the best job scheduling app for plumbers?",
+    "secondary_keywords": [
+      "ai calendar management for plumbers",
+      "ai scheduling for plumbers",
+      "job dispatch for plumbers",
+      "job scheduling app for plumbers"
+    ],
+    "total_sv": 15,
+    "keyword_count": 2
+  }
+}

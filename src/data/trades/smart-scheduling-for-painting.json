@@ -1,0 +1,172 @@
+{
+    "slug": "smart-scheduling-for-painting",
+    "pageTitle": "Smart Scheduling for Painting | 24/7 AI Office Manager | Sophiie AI",
+    "metaDescription": "AI-powered scheduling for painting businesses. Sophiie manages your calendar, sends reminders, optimises job routes, and reduces no-shows by 32%.",
+    "heroTitle": "Smart Scheduling for Painting Businesses That Never Misses a Brushstroke",
+    "heroSubtitle": "Sophiie's AI scheduling engine manages your jobs, team calendar, and customer appointments so you can focus on delivering perfect finishes.",
+    "featuresHeading": "Why choose Smart Scheduling for Painting?",
+    "heroSideImg": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+    "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/painting/sec-image.jpg",
+    "features": [
+        {
+            "title": "Intelligent Multi-Crew Calendar Management",
+            "desc": "Sophiie's Smart Scheduling gives you real-time visibility across all your painters and projects. Drag-and-drop jobs between crew members, see who's available for urgent touch-ups, and balance workload across interior, exterior, and commercial jobs. The AI tracks each painter's skills (spray, heritage restoration, wallpaper) and suggests the best crew for each booking. No more double-bookings, no more painters sitting idle while others are overloaded. Perfect for painting businesses managing 2-10 crew members across multiple sites.",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/content-5.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "title": "Weather-Aware Job Rescheduling",
+            "desc": "Exterior painting work stops when rain arrives. Sophiie's Smart Scheduling monitors Australian weather forecasts and automatically flags at-risk jobs. When rain is forecast, the system suggests alternative dates and sends rescheduling options to customers via SMS. You can swap outdoor jobs with interior work or move crews to undercover projects without losing the day. The AI learns your rescheduling preferences over time and handles 80% of weather disruptions without you lifting a finger. Purpose-built for Australian painting businesses where weather can make or break your week.",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/content-3.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "title": "Route-Optimised Job Sequencing",
+            "desc": "Sophiie's Smart Scheduling plots your jobs on a map and sequences them to minimise drive time between sites. The AI groups nearby properties, schedules prep-and-paint combos efficiently, and factors in drying times between coats. Your painters spend less time in the ute and more time on the brush. Route optimisation saves Australian painting businesses an average of 6-8 hours per week in travel time. The system adjusts routes dynamically when urgent jobs come in or when a customer reschedules. Smart scheduling that thinks like an experienced painting foreman.",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/ai-office.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "title": "Automated Customer Appointment Reminders",
+            "desc": "Sophiie sends SMS reminders 48 hours and 2 hours before each scheduled painting job. Customers get a text with the painter's name, arrival window, and job details. This automated system reduces no-shows by 32% across our customer base. For multi-day jobs like full exterior repaints, Sophiie sends a daily message to keep customers informed. Customers can confirm, reschedule, or ask questions via text, and every response feeds back into your calendar. Less time chasing customers, fewer wasted trips, and better cash flow for your painting business.",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/ai-msg.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        },
+        {
+            "title": "Prep Work and Material Delivery Tracking",
+            "desc": "Painting jobs involve multiple stages: site inspection, prep, priming, painting, touch-ups. Sophiie's Smart Scheduling tracks each stage as a separate calendar event and sends reminders to your crew. The system coordinates material deliveries with job start dates so paint and supplies arrive the day before you need them. You can schedule prep crews independently from painters and track who's responsible for each phase. The AI flags jobs where prep is running behind and suggests calendar adjustments. Perfect for painting businesses that want to avoid delays caused by missing materials or unfinished prep work.",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/improve-customer.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        }
+    ],
+    "steps": [
+        {
+            "num": "01",
+            "title": "Sophiie Captures Job Details and Preferred Dates",
+            "desc": "When a customer calls about a painting job, Sophiie's AI answers the phone and gathers all the details: property type, interior or exterior, number of rooms, colour preferences, and timeframe. The system checks your crew availability in real-time and offers booking slots that match the job size. For a 3-bedroom interior repaint, Sophiie might suggest a 2-day booking with your experienced interior crew. The customer confirms the date over the phone, and the job is locked into your calendar before they hang up.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "num": "02",
+            "title": "AI Optimises Your Weekly Painting Schedule",
+            "desc": "Every Monday morning, Sophiie reviews your upcoming week and suggests schedule optimisations. The AI groups jobs in the same suburb to reduce travel time, sequences exterior jobs around forecast sunny days, and balances workload across your crew. You review the suggested changes in 2 minutes and approve with one click. The system then sends updated job assignments to each painter via SMS, including property address, customer contact, job notes, and materials list. Your crew starts the week knowing exactly where they're headed and what they're painting.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "num": "03",
+            "title": "Automated Reminders Keep Customers Informed",
+            "desc": "Sophiie sends SMS reminders 48 hours and 2 hours before each scheduled job. For a residential exterior repaint starting Monday, the customer gets a Saturday afternoon text confirming the crew will arrive Monday at 8am. Monday morning at 6am, they get a second reminder with your painter's name and mobile number. This cuts no-shows by a third and reduces the number of calls asking if you're still coming. For multi-day jobs, Sophiie sends a daily update so customers know when to expect your crew each morning.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "num": "04",
+            "title": "Drag-and-Drop Rescheduling When Plans Change",
+            "desc": "When a customer needs to reschedule or rain delays an exterior job, you drag the booking to a new date in Sophiie's calendar. The AI instantly checks crew availability, flags any conflicts, and suggests alternative slots. Once you confirm, Sophiie sends an automated SMS to the customer with the new date and asks them to confirm. The system updates job assignments for your painters, adjusts material delivery schedules, and logs the change in the job timeline. Rescheduling a painting job takes 30 seconds instead of 10 minutes of phone tag.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can Sophiie's Smart Scheduling handle multi-day painting jobs?",
+            "a": "Yes. Sophiie treats multi-day jobs like full exterior repaints as a single booking that spans multiple days. You can assign different crew members to different days if needed (e.g., prep crew on day 1, painters on days 2-3). The system sends daily SMS reminders to the customer and tracks progress through each phase. You can log daily notes, mark stages complete, and reschedule remaining days if weather or site issues cause delays."
+        },
+        {
+            "q": "How does Smart Scheduling reduce no-shows for painting appointments?",
+            "a": "Sophiie sends automated SMS reminders 48 hours and 2 hours before each job. These reminders include the painter's name, arrival time, and job details. Customers can reply to confirm or reschedule. Across our customer base, automated reminders reduce no-shows by 32%. For painting businesses, this means fewer wasted trips and better crew utilisation. You can customise reminder timing and messaging to match your workflow."
+        },
+        {
+            "q": "Can Sophiie schedule around weather forecasts for exterior painting work?",
+            "a": "Yes. Sophiie monitors Australian weather forecasts and flags exterior jobs at risk from rain. The system suggests alternative dates and can send rescheduling options to customers automatically. You can set weather sensitivity by job type (e.g., exterior work cancelled if more than 50% chance of rain, but interior work unaffected). The AI learns your rescheduling preferences and handles most weather disruptions without requiring manual intervention."
+        },
+        {
+            "q": "Does Smart Scheduling help coordinate prep work and material deliveries?",
+            "a": "Yes. Sophiie tracks painting jobs in multiple stages: site inspection, prep, priming, painting, touch-ups. Each stage is scheduled separately, and the system sends reminders to the right crew members. You can schedule material deliveries to arrive the day before a job starts and track delivery status in the calendar. The AI flags jobs where prep is running behind and suggests calendar adjustments. This reduces delays caused by missing materials or unfinished prep."
+        }
+    ],
+    "otherTrades": [
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-roofing",
+            "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+            "alt": "Smart Scheduling for Roofing Businesses That Never Miss a Booking",
+            "title": "Smart Scheduling for Roofing Businesses That Never Miss a Booking",
+            "description": "Sophiie's AI-powered calendar optimises your crew's time, sends automated reminders, and fills your schedule while you're on the roof."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-email-responder-for-painting",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+            "alt": "AI Email Responder for Painting Businesses That Never Sleeps",
+            "title": "AI Email Responder for Painting Businesses That Never Sleeps",
+            "description": "Sophiie answers every customer email instantly, captures painting enquiries, and keeps your pipeline moving while you're on the brush."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-email-responder-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "AI Email Responder That Never Misses a Window Cleaning Enquiry",
+            "title": "AI Email Responder That Never Misses a Window Cleaning Enquiry",
+            "description": "Sophiie's AI responds to customer emails instantly, books jobs, sends quotes, and follows up automatically—so you can focus on delivering spotless results."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-phone-answering-for-arborist",
+            "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+            "alt": "AI Phone Answering for Arborist & Tree Services That Never Misses a Call",
+            "title": "AI Phone Answering for Arborist & Tree Services That Never Misses a Call",
+            "description": "Sophiie answers every enquiry while you're up a tree, on site, or with your crew — capturing leads, booking quotes, and qualifying emergency jobs 24/7."
+        },
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-arborist",
+            "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+            "alt": "Smart Scheduling for Arborist & Tree Services That Works Around Your Workflow",
+            "title": "Smart Scheduling for Arborist & Tree Services That Works Around Your Workflow",
+            "description": "Sophiie's AI-powered scheduling eliminates double bookings, optimises travel between sites, and sends automated SMS reminders so you can focus on the trees, not the diary."
+        },
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-pool-service",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/trade-banner.jpg",
+            "alt": "Smart Scheduling for Pool Service Businesses",
+            "title": "Smart Scheduling for Pool Service Businesses",
+            "description": "Sophiie's AI scheduling eliminates double-bookings, reduces no-shows by 32%, and optimises your pool service routes automatically."
+        },
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-pressure-washing",
+            "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+            "alt": "Smart Scheduling for Pressure Washing Businesses — Never Miss a Booking Again",
+            "title": "Smart Scheduling for Pressure Washing Businesses — Never Miss a Booking Again",
+            "description": "Sophiie's AI scheduling engine books jobs automatically, sends reminders, and optimises your daily run sheet so you can focus on cleaning, not calendar chaos."
+        },
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-carpentry",
+            "img": "https://sophie-trade-images.b-cdn.net/carpentry/trade-banner.jpg",
+            "alt": "Smart Scheduling for Carpentry Businesses — Never Double-Book or Miss a Job Again",
+            "title": "Smart Scheduling for Carpentry Businesses — Never Double-Book or Miss a Job Again",
+            "description": "Sophiie's AI-powered scheduling optimises your carpentry calendar, sends automated reminders, and keeps your jobs running on time."
+        },
+        {
+            "href": "/industries-why-sophiies/customer-crm-for-mold-water-damage",
+            "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+            "alt": "Customer CRM for Mold & Water Damage Restoration That Never Misses a Follow-Up",
+            "title": "Customer CRM for Mold & Water Damage Restoration That Never Misses a Follow-Up",
+            "description": "Sophiie's AI-powered CRM tracks every emergency call, remediation job, and insurance claim so you never lose track of a customer or miss a critical follow-up."
+        },
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-fencing",
+            "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+            "alt": "Smart Scheduling for Fencing Contractors—Never Double-Book or Miss a Job Again",
+            "title": "Smart Scheduling for Fencing Contractors—Never Double-Book or Miss a Job Again",
+            "description": "Sophiie's AI-powered scheduling engine organises your fencing jobs, crew availability, and customer appointments so you can focus on building great fences."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-handyman",
+            "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+            "alt": "AI Chatbot for Handyman Businesses That Never Sleeps",
+            "title": "AI Chatbot for Handyman Businesses That Never Sleeps",
+            "description": "Capture more leads, book more jobs, and answer customer questions instantly—even when you're on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "Smart Scheduling Software Built for Solar Installers",
+            "title": "Smart Scheduling Software Built for Solar Installers",
+            "description": "Stop juggling site visits, inspections, and install dates—Sophiie's AI handles your calendar so you can focus on getting panels on roofs."
+        }
+    ]
+}

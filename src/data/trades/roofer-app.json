@@ -78,5 +78,27 @@
       "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and weather forecasts are checked so jobs are scheduled safely and efficiently."
     }
   ],
-  "otherTrades": []
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/roofer-crm",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Roofer CRM",
+      "title": "Roofer CRM",
+      "description": "24/7 AI Office Manager for Roofing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/roofer-leads",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Roofer Leads",
+      "title": "Roofer Leads",
+      "description": "24/7 AI Office Manager for Roofing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/roofer-quotes",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Roofer Quotes",
+      "title": "Roofer Quotes",
+      "description": "24/7 AI Office Manager for Roofing Companies"
+    }
+  ]
 }

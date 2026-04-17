@@ -1,0 +1,574 @@
+---
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import industriesData from '../../data/industries.json';
+
+const tradeFiles = import.meta.glob('../../data/trades/*.json', { eager: true });
+const allTrades = Object.values(tradeFiles).map((m: any) => m.default).filter(t => t.slug.includes('/'));
+const industryMap = new Map();
+for (const t of allTrades) {
+    const [feature, industry] = t.slug.split('/');
+    if (!industryMap.has(industry)) {
+        industryMap.set(industry, {
+            slug: industry,
+            label: industry.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '),
+            href: `/services/ai-receptionist/${industry}`,
+            img: t.heroSideImg || '',
+        });
+    }
+}
+const allIndustries = [...industryMap.values()].sort((a, b) => a.label.localeCompare(b.label));
+
+export function getStaticPaths() {
+    return industriesData.map(industry => ({
+        params: { slug: industry.slug },
+        props: { industry },
+    }));
+}
+
+const { industry } = Astro.props;
+const isIndustry = industry.type === 'industry';
+
+const featuredTrades = [
+    { title: 'AI Tools for Electricians', desc: 'AI solutions that help electricians respond instantly to urgent fault calls, automate scheduling, and capture more high-value jobs.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924501205a9a3c71accb77a_electri-img.jpg', href: '/services/ai-receptionist/electricians' },
+    { title: 'AI for Plumbers', desc: 'AI for plumbers that captures emergency calls instantly, automates job scheduling, and helps you secure more high-value plumbing work.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69254715b77c21d1739f3e5e_image%20(82).jpg', href: '/services/ai-receptionist/plumbers' },
+    { title: 'AI for HVAC Business', desc: 'AI tools that help HVAC and air-conditioning technicians answer calls instantly, manage bookings, and respond faster to urgent cooling and heating jobs.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692466d89b4cc953fd32bdc3_air-conditionar-card.jpg', href: '/services/ai-receptionist/air-duct-cleaning' },
+];
+
+const sectors = [
+    { label: 'Automotive Services', slug: 'automotive' },
+    { label: 'Financial Services', slug: 'financial' },
+    { label: 'Health and Wellness', slug: 'health' },
+    { label: 'Legal', slug: 'legal' },
+    { label: 'Medical and Healthcare', slug: 'medical-and-healthcare' },
+    { label: 'Professional Services', slug: 'professional-services' },
+    { label: 'Technology and IT', slug: 'technology' },
+    { label: 'Tourism', slug: 'tourism' },
+];
+
+const tradesFaqs = [
+    { q: 'Is this an AI Virtual Receptionist or a chatbot?', a: 'Our solution is a fully conversational AI Virtual Receptionist that uses voice recognition to answer phone calls 24/7, just like a human, handling bookings and qualifying leads instantly. However, we also have an AI chatbot that you can install on your website and capture leads.' },
+    { q: 'How much does an AI Office Manager save me?', a: 'An AI Office Manager costs significantly less than a full-time employee, offering 24/7 availability for a fraction of the cost. The system scales instantly with your call volume, avoiding lost revenue from missed calls.' },
+    { q: 'Can the AI book jobs in my scheduling software?', a: 'Yes. Our AI integrates seamlessly with platforms like ServiceM8, Google Workspace, Outlook, Xero etc.), allowing it to check your real-time technician availability and book jobs directly.' },
+    { q: 'What happens if a customer needs a human?', a: 'The system is designed with clear escalation paths. For complex or sensitive issues, the AI Virtual Receptionist can transfer the call to a human team member or log a priority callback request.' },
+    { q: 'Can I customise my quotes?', a: 'Yes. You can customise pricing, services, templates, and branding so every quote reflects your business.' },
+];
+
+const pageFaqs = isIndustry ? (industry.faqs || []) : tradesFaqs;
+const pageTitle = isIndustry ? industry.title : 'AI Office Manager for Trade Businesses';
+const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist designed specifically for Plumbers, Electricians, HVAC and other trades companies. Sophiie automates calls, scheduling, and admin for massive efficiency gains.';
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDesc}/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Geist', 'Inter', 'sans-serif'] },
+                    colors: {
+                        brand: { 50: '#eef8ff', 100: '#d9efff', light: '#9adcff', DEFAULT: '#36a5e1', dark: '#2b84b4', navy: '#081245' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style is:global>
+        [x-cloak] { display: none !important; }
+        .nav-dropdown { position: static; }
+        .nav-dropdown .nav-dropdown-menu { display: block; opacity: 0; visibility: hidden; pointer-events: none; transition: 0.3s; position: absolute; top: 100%; left: 0; right: 0; padding-top: 30px; }
+        .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
+        .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
+        .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Tag filter */
+        .filter-radio { position: absolute; opacity: 0; pointer-events: none; }
+        .filter-tag { display: inline-block; padding: 8px 18px; font-size: 14px; font-weight: 600; border-radius: 7px; cursor: pointer; background: #f7f8f9; color: #1f2937; transition: all 0.2s; user-select: none; }
+        .filter-tag:hover { background: #e5e7eb; }
+
+        /* Active tag highlight */
+        .trades-filter:has(#filter-all:checked) label[for="filter-all"],
+        .trades-filter:has(#filter-ai-receptionist:checked) label[for="filter-ai-receptionist"],
+        .trades-filter:has(#filter-ai-chatbot:checked) label[for="filter-ai-chatbot"],
+        .trades-filter:has(#filter-ai-call-handling:checked) label[for="filter-ai-call-handling"],
+        .trades-filter:has(#filter-ai-email-responder:checked) label[for="filter-ai-email-responder"],
+        .trades-filter:has(#filter-ai-appointment-booking:checked) label[for="filter-ai-appointment-booking"],
+        .trades-filter:has(#filter-ai-billing:checked) label[for="filter-ai-billing"],
+        .trades-filter:has(#filter-ai-calendar-management:checked) label[for="filter-ai-calendar-management"],
+        .trades-filter:has(#filter-ai-contact-hub:checked) label[for="filter-ai-contact-hub"],
+        .trades-filter:has(#filter-ai-crm:checked) label[for="filter-ai-crm"],
+        .trades-filter:has(#filter-ai-custom-training:checked) label[for="filter-ai-custom-training"] {
+            background: #2b84b4; color: white;
+        }
+
+        /* Hide non-matching cards when a specific filter is selected */
+        .trades-filter:has(#filter-ai-receptionist:checked) .trade-card:not(.trade-card--ai-receptionist),
+        .trades-filter:has(#filter-ai-chatbot:checked) .trade-card:not(.trade-card--ai-chatbot),
+        .trades-filter:has(#filter-ai-call-handling:checked) .trade-card:not(.trade-card--ai-call-handling),
+        .trades-filter:has(#filter-ai-email-responder:checked) .trade-card:not(.trade-card--ai-email-responder),
+        .trades-filter:has(#filter-ai-appointment-booking:checked) .trade-card:not(.trade-card--ai-appointment-booking),
+        .trades-filter:has(#filter-ai-billing:checked) .trade-card:not(.trade-card--ai-billing),
+        .trades-filter:has(#filter-ai-calendar-management:checked) .trade-card:not(.trade-card--ai-calendar-management),
+        .trades-filter:has(#filter-ai-contact-hub:checked) .trade-card:not(.trade-card--ai-contact-hub),
+        .trades-filter:has(#filter-ai-crm:checked) .trade-card:not(.trade-card--ai-crm),
+        .trades-filter:has(#filter-ai-custom-training:checked) .trade-card:not(.trade-card--ai-custom-training) {
+            display: none;
+        }
+    </style>
+</head>
+<body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false, activeFaq: null }" @scroll.window="scrolled = (window.scrollY > 20)">
+
+<Header />
+
+{isIndustry ? (
+<!-- ============ INDUSTRY LAYOUT ============ -->
+<Fragment>
+
+<!-- Hero -->
+<section style="padding: 130px 0 60px;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-10">
+            <h1 class="text-[48px] font-bold text-[#1f2937] leading-[57.6px] mb-4">{industry.heroH1}</h1>
+            <h2 class="text-[24px] font-semibold text-[#4b5563] leading-[33.6px] mb-4">{industry.heroH2}</h2>
+            <p class="text-base text-[#4b5563] leading-6 max-w-2xl mx-auto mb-6">{industry.heroSubtitle}</p>
+            <a href="/free-demo-alt" class="inline-flex items-center px-6 py-[14px] bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Learn More</a>
+        </div>
+        <div class="flex justify-center mt-10">
+            <img src={industry.heroImg} alt={industry.heroH1} class="w-full max-w-[700px] h-auto rounded-2xl"/>
+        </div>
+    </div>
+</section>
+
+<!-- About / Tailored Section -->
+<section style="padding: 80px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2">
+                <img src={industry.aboutImg} alt={industry.aboutTitle} class="w-full h-auto rounded-2xl"/>
+            </div>
+            <div class="lg:w-1/2">
+                <h2 class="text-[36px] font-bold text-[#1f2937] leading-[43.2px] mb-4">{industry.aboutTitle}</h2>
+                <p class="text-base text-[#4b5563] leading-6">{industry.aboutText}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How Sophiie Enhances -->
+<section style="padding: 80px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-12">
+            <h2 class="text-[36px] font-bold text-[#1f2937] leading-[43.2px] mb-4">{industry.enhancesTitle}</h2>
+            <p class="text-base text-[#4b5563] leading-6 max-w-2xl mx-auto">{industry.enhancesSubtitle}</p>
+        </div>
+    </div>
+</section>
+
+<!-- Alternating Feature Sections -->
+{industry.features && industry.features.map((feature, idx) => (
+<section class={idx % 2 === 0 ? 'bg-[#f0f7ff]' : ''} style="padding: 40px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class={`flex flex-col lg:flex-row items-center gap-12 ${idx % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
+            <div class="lg:w-1/2">
+                <img src={feature.img} alt={feature.title} class="w-full h-auto rounded-2xl"/>
+            </div>
+            <div class="lg:w-1/2">
+                <h3 class="text-[30px] font-bold text-[#1f2937] leading-[36px] mb-4">{feature.title}</h3>
+                <p class="text-base text-[#4b5563] leading-6">{feature.desc}</p>
+            </div>
+        </div>
+    </div>
+</section>
+))}
+
+<!-- Dark CTA -->
+{industry.darkCta && (
+<section style="padding: 80px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2">
+                <h2 class="text-[36px] font-bold text-white leading-[43.2px] mb-4">{industry.darkCta.title}</h2>
+                <p class="text-lg text-gray-300 leading-[27px] mb-8">{industry.darkCta.text}</p>
+                <a href="/free-demo-alt" class="inline-flex items-center px-8 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Learn More</a>
+            </div>
+            <div class="lg:w-1/2 flex justify-center">
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp" alt="Sophiie phone" class="max-w-[360px] w-full h-auto"/>
+            </div>
+        </div>
+    </div>
+</section>
+)}
+
+<!-- Benefits -->
+{industry.benefits && industry.benefits.length > 0 && (
+<section style="padding: 80px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-12">
+            <h2 class="text-[36px] font-bold text-[#1f2937] leading-[43.2px] mb-4">{industry.benefitsTitle}</h2>
+            <p class="text-base text-[#4b5563] leading-6 max-w-2xl mx-auto">{industry.benefitsSubtitle}</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {industry.benefits.map(benefit => (
+                <div class="p-6 bg-gray-50 rounded-xl">
+                    {benefit.icon && <img src={benefit.icon} alt="" class="w-12 h-12 mb-4"/>}
+                    <h3 class="text-[20px] font-semibold text-[#1f2937] leading-[24px] mb-3">{benefit.title}</h3>
+                    <p class="text-sm text-[#4b5563] leading-5">{benefit.desc}</p>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
+)}
+
+<!-- Areas / Sub-categories -->
+{industry.areas && industry.areas.length > 0 && (
+<section style="padding: 80px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-12">
+            <h2 class="text-[36px] font-bold text-[#1f2937] leading-[43.2px]">{industry.areasTitle}</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {industry.areas.map(area => (
+                <div class="rounded-2xl overflow-hidden shadow-sm relative group">
+                    <img src={area.img} alt={area.title} class="w-full h-[280px] object-cover"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex items-end p-5">
+                        <h3 class="text-[18px] font-semibold text-white leading-[21.6px]">{area.title}</h3>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
+)}
+
+<!-- FAQ -->
+{pageFaqs.length > 0 && (
+<section style="padding: 80px 0;" x-data="{ activeFaq: null }">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row gap-0">
+            <div style="width: 603px; flex-shrink: 0;">
+                <h2 class="text-[36px] font-semibold text-[#182230] leading-[43.2px] mb-4">Frequently asked questions</h2>
+                <p class="text-base text-[#4b5563] leading-6">Find quick answers to common questions about how Sophiie AI works</p>
+            </div>
+            <div style="width: 513px; flex-shrink: 0;" class="space-y-3">
+                {pageFaqs.map((faq, idx) => (
+                    <div class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden">
+                        <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} class="w-full flex justify-between items-center p-5 text-left">
+                            <span class="font-medium text-[#111827] text-lg leading-[28px] pr-4">{faq.q}</span>
+                            <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="px-5 pb-5 text-gray-500 text-sm leading-relaxed">
+                            {faq.a}
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </div>
+</section>
+)}
+
+<!-- Bottom CTA -->
+{industry.bottomCta && (
+<section style="padding: 80px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
+    <div class="max-w-[1140px] mx-auto px-3 text-center">
+        <h2 class="text-[36px] font-bold text-white leading-[43.2px] mb-4">{industry.bottomCta.title}</h2>
+        <p class="text-lg text-gray-300 leading-[27px] max-w-2xl mx-auto mb-8">{industry.bottomCta.text}</p>
+        <a href="/free-demo-alt" class="inline-flex items-center px-8 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Learn More</a>
+    </div>
+</section>
+)}
+
+</Fragment>
+) : (
+<!-- ============ TRADES LAYOUT ============ -->
+<Fragment>
+
+<!-- Hero -->
+<section class="relative overflow-hidden" style="height: 631px; padding-top: 140px;">
+    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692ea073fa3e4dae1b674151_image%20-%202025-12-02T134644.393.webp" alt="" class="absolute inset-0 w-full h-full object-cover" style="z-index: 0;"/>
+    <div class="absolute inset-0" style="z-index: 1; background: linear-gradient(to right, rgba(15,25,51,0.85) 0%, rgba(15,25,51,0.5) 60%, rgba(15,25,51,0.2) 100%);"></div>
+    <div class="max-w-[1140px] mx-auto px-3 relative" style="z-index: 2;">
+        <div class="lg:w-1/2">
+            <h1 class="text-[55px] font-semibold text-white leading-[63.25px] mb-5">The Right Tool for Every Trade</h1>
+            <p class="text-lg text-gray-300 leading-[27px] mb-8">AI virtual receptionist designed specifically for Plumbers, Electricians, HVAC and other trades companies. Sophiie automates calls, scheduling, and admin for massive efficiency gains.</p>
+            <a href="/free-demo-alt" class="inline-flex items-center px-6 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Chat to Sophiie</a>
+        </div>
+    </div>
+</section>
+
+<!-- Receive a Phone Call -->
+<section style="padding: 80px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-center">
+            <div class="lg:w-1/2 flex justify-center mb-8 lg:mb-0">
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692ea318db83190b26a8f335_image%20-%202025-12-02T135755.429.webp" alt="Trade worker" class="w-full max-w-[540px] h-auto object-contain rounded-2xl"/>
+            </div>
+            <div class="lg:w-1/2 lg:pl-4">
+        <div class="rounded-[28px] p-[10px]" style="background-color: #57ace5;">
+            <div class="bg-white rounded-[28px] p-8">
+                <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[39.6px] mb-6">Receive a phone call from <span class="text-brand">Sophiie</span></h2>
+                <form class="space-y-4">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-base font-normal text-[#182230] mb-1.5">First Name<span class="text-red-500">*</span></label>
+                            <input type="text" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                        </div>
+                        <div>
+                            <label class="block text-base font-normal text-[#182230] mb-1.5">Last Name<span class="text-red-500">*</span></label>
+                            <input type="text" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-base font-normal text-[#182230] mb-1.5">Email<span class="text-red-500">*</span></label>
+                            <input type="email" placeholder="Enter your email" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                        </div>
+                        <div>
+                            <label class="block text-base font-normal text-[#182230] mb-1.5">Phone Number<span class="text-red-500">*</span></label>
+                            <input type="tel" placeholder="+61" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-base font-normal text-[#182230] mb-1.5">Business Name<span class="text-red-500">*</span></label>
+                        <input type="text" placeholder="Enter your business name" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none"/>
+                    </div>
+                    <div>
+                        <label class="block text-base font-normal text-[#182230] mb-1.5">Industry<span class="text-red-500">*</span></label>
+                        <select class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required>
+                            <option value="">Select your business industry</option>
+                            <option>Plumbing</option>
+                            <option>Electrical</option>
+                            <option>HVAC</option>
+                            <option>Construction &amp; Trades</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full py-[14.4px] px-5 bg-[#2b84b4] text-white text-sm font-semibold rounded-lg hover:bg-brand-dark transition-all">Get Sophiie to Call Me</button>
+                    <p class="text-xs text-center text-gray-400">No credit card required. No obligation. Just results.</p>
+                </form>
+            </div>
+        </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- All Services Grid with Tag Filter -->
+<section style="padding: 48px 0 96px;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-10">
+            <h2 class="text-[36px] font-bold text-[#1f2937] leading-[43.2px]">{industry.gridTitle || 'AI Office Manager for Your Trade'}</h2>
+        </div>
+
+        <div class="trades-filter">
+            <input type="radio" name="feature-filter" id="filter-all" class="filter-radio" checked/>
+            <input type="radio" name="feature-filter" id="filter-ai-receptionist" class="filter-radio"/>
+            <input type="radio" name="feature-filter" id="filter-ai-chatbot" class="filter-radio"/>
+            <input type="radio" name="feature-filter" id="filter-ai-call-handling" class="filter-radio"/>
+            <input type="radio" name="feature-filter" id="filter-ai-email-responder" class="filter-radio"/>
+            <input type="radio" name="feature-filter" id="filter-ai-appointment-booking" class="filter-radio"/>
+            <input type="radio" name="feature-filter" id="filter-ai-billing" class="filter-radio"/>
+            <input type="radio" name="feature-filter" id="filter-ai-calendar-management" class="filter-radio"/>
+            <input type="radio" name="feature-filter" id="filter-ai-contact-hub" class="filter-radio"/>
+            <input type="radio" name="feature-filter" id="filter-ai-crm" class="filter-radio"/>
+            <input type="radio" name="feature-filter" id="filter-ai-custom-training" class="filter-radio"/>
+
+            <div class="flex flex-wrap justify-center gap-3 mb-12">
+                <label for="filter-all" class="filter-tag">All</label>
+                <label for="filter-ai-receptionist" class="filter-tag">AI Receptionist</label>
+                <label for="filter-ai-chatbot" class="filter-tag">AI Chatbot</label>
+                <label for="filter-ai-call-handling" class="filter-tag">AI Call Handling</label>
+                <label for="filter-ai-email-responder" class="filter-tag">AI Email Responder</label>
+                <label for="filter-ai-appointment-booking" class="filter-tag">Appointment Booking</label>
+                <label for="filter-ai-billing" class="filter-tag">AI Billing</label>
+                <label for="filter-ai-calendar-management" class="filter-tag">Calendar Management</label>
+                <label for="filter-ai-contact-hub" class="filter-tag">Contact Hub</label>
+                <label for="filter-ai-crm" class="filter-tag">AI CRM</label>
+                <label for="filter-ai-custom-training" class="filter-tag">Custom Training</label>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {allTrades.sort((a, b) => a.slug.localeCompare(b.slug)).map(t => {
+                    const [feature, ind] = t.slug.split('/');
+                    const indLabel = ind.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+                    const featLabel = feature.replace('ai-', 'AI ').split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ').replace('Ai ', 'AI ');
+                    return (
+                        <div class={`trade-card trade-card--${feature} bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow`}>
+                            <img src={t.heroSideImg || ''} alt={indLabel} class="w-full h-[220px] object-cover rounded-t-2xl" loading="lazy"/>
+                            <div class="p-6">
+                                <span class="inline-block px-2.5 py-1 text-xs font-semibold text-brand bg-brand-50 rounded-full mb-3">{featLabel}</span>
+                                <h3 class="text-[22px] font-semibold text-[#1f2937] leading-[28px] mb-3">{t.heroTitle}</h3>
+                                <p class="text-sm text-[#4b5563] leading-5 mb-4 line-clamp-2">{t.metaDescription}</p>
+                                <a href={`/services/${t.slug}`} class="text-[16px] font-semibold text-[#206387] hover:text-brand transition-colors">View Solution</a>
+                            </div>
+                        </div>
+                    );
+                })}
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Other Sectors -->
+<section style="padding: 48px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-10">
+            <h2 class="text-[32px] font-semibold text-[#1f2937] leading-[38.4px]">Other Sectors We Serve</h2>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3">
+            {sectors.map(sector => (
+                <a href={`/industries/${sector.slug}`} class={`inline-block px-5 py-3 text-[16px] font-semibold rounded-[7px] transition-colors ${sector.slug === industry.slug ? 'bg-[#2b84b4] text-white' : 'bg-[#f7f8f9] text-[#1f2937] hover:bg-gray-200'}`}>{sector.label}</a>
+            ))}
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<script is:inline>
+    document.addEventListener('alpine:init', function() {
+        Alpine.store('testimonials', {
+            active: 0,
+            items: [
+                { name: 'Tracey Franco', company: 'Finance Corp', avatar: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f0e493101b0407cf1a716c_68d6857aef3f46c0a87919e7_finance.png', quote: "I've been using Sophiie AI since January 2025, and I am beyond impressed with its capabilities. The call quality, the intelligence, and the way Sophiie understands and responds are simply top-notch. It has significantly streamlined my workflow, handling calls with precision and professionalism." },
+                { name: 'Moira Scott', company: 'Your Local Termite and Pest Control', avatar: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f0e4c61cb9944ec2ebcf2e_68d6857abf8c0e239b7d9b28_pest-control.png', quote: "Sophiie has been an absolute game-changer for our pest control business!" },
+                { name: 'Chris Keast', company: 'Keast Blinds', avatar: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f0e4fa8c3d167cb56c715c_68d6857aef3f46c0a8791a11_keast.png', quote: "Great product, super handy if you're a busy small business owner like me" }
+            ],
+            get current() { return this.items[this.active]; },
+            next() { this.active = this.active === this.items.length - 1 ? 0 : this.active + 1; },
+            prev() { this.active = this.active === 0 ? this.items.length - 1 : this.active - 1; }
+        });
+    });
+</script>
+<section class="py-20" x-data>
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-center">
+            <div class="lg:w-[47.5%] mb-10 lg:mb-0">
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d5397a17e3ca3571f7f958_five-star.svg" alt="5 stars" class="w-[114px] h-5 mb-[15px]"/>
+                <p class="text-[30px] font-normal text-[#182230] leading-[39px] mb-2.5" x-text="$store.testimonials.current.quote"></p>
+                <div class="flex items-center gap-3 mt-[47px]">
+                    <img :src="$store.testimonials.current.avatar" :alt="$store.testimonials.current.name" class="w-[54px] h-[54px] rounded-full object-cover"/>
+                    <div>
+                        <div class="text-2xl font-medium text-[#182230]" x-text="$store.testimonials.current.name"></div>
+                        <p class="text-xl text-[#182230]" x-text="$store.testimonials.current.company"></p>
+                    </div>
+                </div>
+                <div class="flex gap-5 mt-8">
+                    <button @click="$store.testimonials.prev()" class="w-14 h-14 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-50 transition">
+                        <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                    </button>
+                    <button @click="$store.testimonials.next()" class="w-14 h-14 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-50 transition">
+                        <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+            <div class="lg:w-[52.5%]">
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d5397af9266dfacc8d0d70_testimonials-rgt-img.webp" alt="Sophiie testimonials" class="w-full"/>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Location CTA -->
+<section style="padding: 26px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-center gap-12 py-16">
+            <div class="lg:w-1/2">
+                <h2 class="text-[48px] font-medium text-white leading-[36px] mb-6">Still losing customers?</h2>
+                <p class="text-lg text-gray-300 leading-[27px]">Just stop it. Don't let them go to your competitor.</p>
+            </div>
+            <div class="lg:w-1/2">
+                <div class="bg-white rounded-[28px] p-8">
+                    <h3 class="text-[24px] font-semibold text-[#1f2937] leading-[28.8px] mb-6">Receive a phone call from <span class="text-brand">Sophiie</span></h3>
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-base font-normal text-[#182230] mb-1.5">First Name<span class="text-red-500">*</span></label>
+                                <input type="text" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                            </div>
+                            <div>
+                                <label class="block text-base font-normal text-[#182230] mb-1.5">Last Name<span class="text-red-500">*</span></label>
+                                <input type="text" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-base font-normal text-[#182230] mb-1.5">Email<span class="text-red-500">*</span></label>
+                                <input type="email" placeholder="Enter your email" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                            </div>
+                            <div>
+                                <label class="block text-base font-normal text-[#182230] mb-1.5">Phone Number<span class="text-red-500">*</span></label>
+                                <input type="tel" placeholder="+61" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-base font-normal text-[#182230] mb-1.5">Business Name<span class="text-red-500">*</span></label>
+                            <input type="text" placeholder="Enter your business name" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none"/>
+                        </div>
+                        <div>
+                            <label class="block text-base font-normal text-[#182230] mb-1.5">Industry<span class="text-red-500">*</span></label>
+                            <select class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required>
+                                <option value="">Select your business industry</option>
+                                <option>Plumbing</option>
+                                <option>Electrical</option>
+                                <option>HVAC</option>
+                                <option>Construction &amp; Trades</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full py-[14.4px] px-5 bg-[#2b84b4] text-white text-sm font-semibold rounded-lg hover:bg-brand-dark transition-all">Get Sophiie to Call Me</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding: 80px 0;" x-data="{ activeFaq: null }">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row gap-0">
+            <div style="width: 603px; flex-shrink: 0;">
+                <h2 class="text-[36px] font-semibold text-[#182230] leading-[43.2px] mb-4">Common Questions About AI Office Manager</h2>
+                <p class="text-base text-[#4b5563] leading-6">Find quick answers to questions about how Sophiie AI works specifically for electricians and electrical contractors.</p>
+            </div>
+            <div style="width: 513px; flex-shrink: 0;" class="space-y-3">
+                {tradesFaqs.map((faq, idx) => (
+                    <div class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden">
+                        <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} class="w-full flex justify-between items-center p-5 text-left">
+                            <span class="font-medium text-[#111827] text-lg leading-[28px] pr-4">{faq.q}</span>
+                            <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="px-5 pb-5 text-gray-500 text-sm leading-relaxed">
+                            {faq.a}
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </div>
+</section>
+
+</Fragment>
+)}
+
+<Footer />
+
+</body>
+</html>

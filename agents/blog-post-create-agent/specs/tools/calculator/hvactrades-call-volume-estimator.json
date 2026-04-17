@@ -1,0 +1,62 @@
+{
+  "title": "HVAC Call Volume & Missed Revenue Estimator",
+  "icon": "📞",
+  "inputs": [
+    {
+      "id": "knownCalls",
+      "label": "Known calls per month (from phone log)",
+      "type": "number",
+      "default": 100.0,
+      "min": 0.0,
+      "max": 2000.0,
+      "step": 5.0,
+      "prefix": null,
+      "suffix": "calls",
+      "hint": "Pull the last 3 months from your phone provider and average"
+    },
+    {
+      "id": "missedPct",
+      "label": "Estimated % of calls missed",
+      "type": "slider",
+      "default": 35.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Industry average is 30-40% during business hours"
+    },
+    {
+      "id": "avgJobValue",
+      "label": "Average job value",
+      "type": "number",
+      "default": 350.0,
+      "min": 0.0,
+      "max": 10000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": "HVAC service calls typically generate $250-500"
+    },
+    {
+      "id": "conversionPct",
+      "label": "Conversion rate on answered calls",
+      "type": "slider",
+      "default": 30.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": null
+    }
+  ],
+  "formula": "(knownCalls * 1.4) * (missedPct/100) * avgJobValue * (conversionPct/100)",
+  "result": {
+    "label": "Monthly revenue lost to missed calls",
+    "format": "money",
+    "tone": "warning",
+    "sublabel": "Based on estimated total inbound = known calls × 1.4 missed-call multiplier"
+  },
+  "notes": "Formula derived from 'How to Estimate Your HVAC Call Volume' section: Step 2 uses 1.4x multiplier on known calls to estimate true inbound volume; Step 4 multiplies missed calls × avg job value × conversion rate. Default values drawn from the worked example in the article (100 known calls, 35% miss rate, $350 avg job, 30% conversion = $5,145/month)."
+}

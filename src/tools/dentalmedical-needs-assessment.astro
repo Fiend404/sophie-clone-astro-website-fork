@@ -1,0 +1,257 @@
+---
+// Auto-generated from specs/tools/quiz/dentalmedical-needs-assessment.json
+// Quiz notes: Questions map directly to the five-factor needs assessment in the article's 'Take Our Free Dental and Medical Needs Assessment' section. Score bands align with the article's three-tier recommendation model (under/middle/over).
+import ToolCard from "./_shared/ToolCard.astro";
+
+const title = "Dental \u0026 Medical Practice Phone Solution Needs Assessment";
+const description = "Find out whether your dental or medical practice needs a virtual receptionist, answering service, or AI phone solution \u2014 and which option fits your patient volume, budget, and after-hours requirements.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83e\uddb7">
+  <p class="text-sm text-[#4b5563] mb-6">Answer 5 quick questions to find out whether your practice needs an AI receptionist, human answering service, hybrid model, or just an after-hours top-up.</p>
+
+  <div class="flex flex-col gap-5">
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">1</span>
+        How many inbound calls does your practice receive per month?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Under 100</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>100-300</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="callVolume"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>300+</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">2</span>
+        What percentage of your calls arrive outside business hours?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="afterHoursDemand"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Under 10%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="afterHoursDemand"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>10-30%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="afterHoursDemand"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>30% or more</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">3</span>
+        What percentage of calls currently go to voicemail or are abandoned?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCallRate"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Under 10%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCallRate"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>10-25%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="missedCallRate"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>25% or more</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">4</span>
+        What is your current appointment no-show rate?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="noShowRate"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Under 5%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="noShowRate"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>5-15%</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="noShowRate"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>15% or more</span>
+        </label>
+      </div>
+    </fieldset>
+    <fieldset class="bg-white rounded-xl border border-[#e5e7eb] p-5">
+      <legend class="px-2 text-sm font-semibold text-[#101828]">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#36a5e1] text-white text-xs mr-2">5</span>
+        During peak hours, does your receptionist miss calls because they're busy with in-person patients?
+      </legend>
+      <div class="flex flex-col gap-2 mt-3">
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="frontDeskBottleneck"
+            value=1
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Rarely</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="frontDeskBottleneck"
+            value=3
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Sometimes</span>
+        </label>
+        <label class="flex items-center gap-3 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+          <input
+            type="radio"
+            name="frontDeskBottleneck"
+            value=5
+            class="quiz-radio w-4 h-4 accent-[#36a5e1]"
+          />
+          <span>Frequently</span>
+        </label>
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="mt-6 p-5 bg-white rounded-xl border border-[#e5e7eb]">
+    <div class="flex items-baseline justify-between mb-2">
+      <div class="text-sm text-[#4b5563]">Your practice phone-solution fit score</div>
+      <div class="text-sm text-[#9ca3af]">
+        <span id="quiz-answered">0</span>/5 answered
+      </div>
+    </div>
+    <div class="flex items-baseline gap-2">
+      <div id="quiz-score" class="text-[40px] font-bold leading-none text-[#36a5e1]">0</div>
+      <div class="text-sm text-[#9ca3af]">points</div>
+    </div>
+    <div id="quiz-tier" class="mt-3 text-base font-semibold text-[#101828]">—</div>
+    <div id="quiz-recommendation" class="mt-1 text-sm text-[#4b5563] leading-6">
+      Select an option above to begin.
+    </div>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var QUESTION_IDS = ["callVolume", "afterHoursDemand", "missedCallRate", "noShowRate", "frontDeskBottleneck"];
+      var THRESHOLDS = [{"min": 5, "max": 10, "tier": "Front desk is coping", "recommendation": "Your current front desk handles demand well. Consider a low-cost after-hours AI service for weekend and evening coverage so you don't lose emergency or new-patient calls.", "tone": "success"}, {"min": 11, "max": 18, "tier": "Strong fit for AI virtual receptionist", "recommendation": "You're losing patients to missed calls and no-shows. An AI virtual medical receptionist at $200-400/month will capture missed calls and cut no-shows with automated SMS reminders \u2014 typically paying for itself within the first month.", "tone": "primary"}, {"min": 19, "max": 25, "tier": "Urgent: hybrid solution needed", "recommendation": "Your practice has outgrown single-receptionist coverage and is leaking significant revenue. Deploy a hybrid AI + human answering solution this month to handle routine calls automatically while humans manage complex triage and anxious patients.", "tone": "warning"}];
+      var TONE_TEXT = {
+        primary: "#36a5e1",
+        success: "#10b981",
+        warning: "#f59e0b"
+      };
+
+      var compute = function () {
+        var total = 0;
+        var answered = 0;
+        QUESTION_IDS.forEach(function (qid) {
+          var nodes = document.querySelectorAll('input[name="' + qid + '"]:checked');
+          if (nodes.length) {
+            total += parseInt(nodes[0].value, 10) || 0;
+            answered += 1;
+          }
+        });
+        var scoreEl = document.getElementById("quiz-score");
+        var ansEl = document.getElementById("quiz-answered");
+        var tierEl = document.getElementById("quiz-tier");
+        var recEl = document.getElementById("quiz-recommendation");
+        if (scoreEl) scoreEl.textContent = total;
+        if (ansEl) ansEl.textContent = answered;
+        if (answered === 0) {
+          if (tierEl) tierEl.textContent = "—";
+          if (recEl) recEl.textContent = "Select an option above to begin.";
+          if (scoreEl) scoreEl.style.color = TONE_TEXT.primary;
+          return;
+        }
+        var match = THRESHOLDS.find(function (t) { return total >= t.min && total <= t.max; });
+        if (!match) match = THRESHOLDS[THRESHOLDS.length - 1];
+        var color = TONE_TEXT[match.tone] || TONE_TEXT.primary;
+        if (scoreEl) scoreEl.style.color = color;
+        if (tierEl) {
+          tierEl.textContent = match.tier;
+          tierEl.style.color = color;
+        }
+        if (recEl) recEl.textContent = match.recommendation;
+      };
+
+      document.querySelectorAll(".quiz-radio").forEach(function (el) {
+        el.addEventListener("change", compute);
+      });
+      compute();
+    })();
+  </script>
+</ToolCard>

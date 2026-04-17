@@ -1,0 +1,32 @@
+---
+export function getStaticPaths() {
+    const files = import.meta.glob('../../data/trades/*.json', { eager: true });
+    const allData = Object.values(files).map((m: any) => m.default);
+    return allData.filter(i => i.slug.includes('/')).map(i => {
+        const [feature, industry] = i.slug.split('/');
+        return {
+            params: { slug: `${industry}/${feature}` },
+            props: { newUrl: `/services/${feature}/${industry}/` },
+        };
+    });
+}
+
+const { newUrl } = Astro.props;
+const redirectContent = `0;url=${newUrl}`;
+---
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <meta http-equiv="refresh" content={redirectContent}/>
+    <link rel="canonical" href={newUrl}/>
+    <title>Redirecting...</title>
+</head>
+<body>
+    <p>Redirecting to <a href={newUrl}>{newUrl}</a>...</p>
+    <script define:vars={{ newUrl }}>
+        window.location.replace(newUrl);
+    </script>
+</body>
+</html>

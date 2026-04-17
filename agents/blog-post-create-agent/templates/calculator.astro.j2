@@ -1,0 +1,96 @@
+---
+// Auto-generated from specs/tools/{{ spec.slug }}.json
+// Generator notes: {{ spec.notes | replace('\n', ' ') | replace('"', '\\"') }}
+// Formula: {{ spec.formula }}
+import ToolCard from "./_shared/ToolCard.astro";
+import NumberInput from "./_shared/NumberInput.astro";
+import Slider from "./_shared/Slider.astro";
+import ResultPanel from "./_shared/ResultPanel.astro";
+
+const title = {{ spec.title | tojson }};
+const description = {{ spec.description | tojson }};
+---
+
+<ToolCard title={title} description={description} icon={{ spec.icon | tojson }}>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+{%- for inp in spec.inputs %}
+{%- if inp.type == 'slider' %}
+    <Slider
+      id={{ inp.id | tojson }}
+      label={{ inp.label | tojson }}
+      value={{ "{" ~ inp.default ~ "}" }}
+      min={{ "{" ~ (inp.min if inp.min is not none else 0) ~ "}" }}
+      max={{ "{" ~ (inp.max if inp.max is not none else 100) ~ "}" }}
+      step={{ "{" ~ (inp.step if inp.step is not none else 1) ~ "}" }}
+      suffix={{ (inp.suffix or '') | tojson }}
+    />
+{%- else %}
+    <NumberInput
+      id={{ inp.id | tojson }}
+      label={{ inp.label | tojson }}
+      value={{ "{" ~ inp.default ~ "}" }}
+      {%- if inp.min is not none %} min={{ "{" ~ inp.min ~ "}" }}{% endif %}
+      {%- if inp.max is not none %} max={{ "{" ~ inp.max ~ "}" }}{% endif %}
+      {%- if inp.step is not none %} step={{ "{" ~ inp.step ~ "}" }}{% endif %}
+      {%- if inp.prefix %} prefix={{ inp.prefix | tojson }}{% endif %}
+      {%- if inp.suffix %} suffix={{ inp.suffix | tojson }}{% endif %}
+      {%- if inp.hint %} hint={{ inp.hint | tojson }}{% endif %}
+    />
+{%- endif %}
+{%- endfor %}
+  </div>
+
+  <ResultPanel
+    id="tool-result"
+    label={{ spec.result.label | tojson }}
+    initial="–"
+    tone={{ spec.result.tone | tojson }}
+    {%- if spec.result.sublabel %}
+    sublabel={{ spec.result.sublabel | tojson }}
+    {%- endif %}
+  />
+
+  <script is:inline>
+    (function () {
+      var IDS = {{ input_ids_json }};
+      var fmt = {
+        money:   function (n) { return '$' + Math.round(Math.max(0, n)).toLocaleString(); },
+        percent: function (n) { return (Math.round(Math.max(0, n) * 10) / 10).toFixed(1) + '%'; },
+        number:  function (n) { return Math.round(Math.max(0, n)).toLocaleString(); },
+        hours:   function (n) { return (Math.round(Math.max(0, n) * 10) / 10) + ' hrs'; },
+        days:    function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' days'; },
+        calls:   function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' calls'; }
+      };
+      var getNum = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return 0;
+        var v = parseFloat(el.value);
+        return isFinite(v) ? v : 0;
+      };
+      var compute = function () {
+        {%- for inp in spec.inputs %}
+        var {{ inp.id }} = getNum({{ inp.id | tojson }});
+        {%- endfor %}
+        var result;
+        try {
+          result = ({{ spec.formula }});
+          if (!isFinite(result)) result = 0;
+        } catch (e) {
+          result = 0;
+        }
+        var out = document.getElementById('tool-result');
+        if (out) out.textContent = fmt[{{ spec.result.format | tojson }}](result);
+      };
+      IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', compute);
+      });
+      // Defer initial compute so inputs are ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', compute);
+      } else {
+        compute();
+      }
+    })();
+  </script>
+</ToolCard>

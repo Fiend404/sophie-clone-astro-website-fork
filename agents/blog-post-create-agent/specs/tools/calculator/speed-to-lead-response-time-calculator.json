@@ -1,0 +1,62 @@
+{
+  "title": "Speed-to-Lead Revenue Loss Calculator",
+  "icon": "⏱️",
+  "inputs": [
+    {
+      "id": "leads",
+      "label": "Monthly inbound leads",
+      "type": "number",
+      "default": 120.0,
+      "min": 0.0,
+      "max": 10000.0,
+      "step": 5.0,
+      "prefix": null,
+      "suffix": "leads/mo",
+      "hint": "Calls, form submissions, emails, chat enquiries"
+    },
+    {
+      "id": "avgJobValue",
+      "label": "Average job / deal value",
+      "type": "number",
+      "default": 450.0,
+      "min": 0.0,
+      "max": 100000.0,
+      "step": 50.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": "Trades avg $450; real estate commission $8,000–$25,000+"
+    },
+    {
+      "id": "currentConversion",
+      "label": "Current conversion rate",
+      "type": "slider",
+      "default": 18.0,
+      "min": 1.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Trades example in article: 18% at 35-min response time"
+    },
+    {
+      "id": "fastConversion",
+      "label": "Conversion rate with sub-1-minute response",
+      "type": "slider",
+      "default": 35.0,
+      "min": 1.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Trades example in article: 35% with instant response"
+    }
+  ],
+  "formula": "leads * avgJobValue * ((fastConversion/100) - (currentConversion/100))",
+  "result": {
+    "label": "Monthly revenue lost to slow response",
+    "format": "money",
+    "tone": "warning",
+    "sublabel": "Revenue recoverable by responding within 60 seconds"
+  },
+  "notes": "Formula based on the 'How to Calculate Your Speed-to-Lead Cost' section: monthly leads × avg job value × (fast conversion% − current conversion%). Defaults (120 leads, $450 avg job, 18% current, 35% fast) come directly from the trades worked example, which yields the $9,180/month gap cited in the article and FAQ."
+}

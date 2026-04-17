@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/auto-detailing",
+  "pageTitle": "AI Calendar Management for Auto Detailing | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps auto detailing businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Auto Detailing",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Auto Detailing",
+  "featuresHeading": "Why Auto Detailing Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "AI Bay and Mobile Unit Scheduling",
+      "desc": "Sophiie manages your fixed-bay schedule and mobile detailing units simultaneously. It allocates express washes to quick bays, reserves full-day bays for paint corrections and ceramic coatings, and dispatches mobile units to dealership or corporate fleet clients — all from one calendar. No more juggling spreadsheets and whiteboards to track who is where.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Job Duration Intelligence for Accurate Booking Windows",
+      "desc": "A basic interior clean takes 90 minutes. A full paint correction with ceramic coating takes 8 hours. Sophiie knows the difference and books accurate time windows for each service package. It learns from your actual completion times and adjusts estimates over time, preventing the overbooking that leaves customers waiting and your team stressed.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Route Optimisation for Mobile Detailing Crews",
+      "desc": "Mobile detailing runs across dealership lots, corporate car parks, and residential driveways. Sophiie sequences your mobile crew's day by location, factors in setup and pack-down time at each stop, and accounts for water and power access requirements. Your detailers spend more time polishing and less time driving.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Automated Customer Scheduling and Reminders",
+      "desc": "Customers <a href=\"/trade/auto-detailing/ai-appointment-booking\">book online</a> and Sophiie slots them into the next available window based on their chosen service package, vehicle size, and preferred location. Automated SMS reminders go out 24 hours and 2 hours before the appointment, cutting no-show rates and keeping your bays fully utilised.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Fleet and Dealership Contract Calendar Management",
+      "desc": "<a href=\"/trade/auto-detailing/ai-crm\">Recurring fleet contracts</a> and dealership partnerships need dedicated time blocks each week. Sophiie reserves capacity for your contract clients, schedules individual vehicle rotations within those blocks, and fills remaining availability with retail bookings — maximising revenue without short-changing your best accounts.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Service Packages and Resources",
+      "desc": "Add your detailing packages, bay configurations, mobile units, detailer profiles, and coverage areas. Define job durations, equipment requirements, and pricing tiers.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Booking Channels",
+      "desc": "Link your website booking form, phone system, and existing calendar. Sophiie imports current appointments and starts accepting new bookings immediately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Allocates Bays, Dispatches Mobile Units, Optimises Routes",
+      "desc": "Sophiie assigns each booking to the right bay or mobile unit, sequences mobile jobs by location, and pushes the daily schedule to every detailer with live updates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Monitor Bay Utilisation and Revenue Metrics",
+      "desc": "Track bay occupancy rates, mobile crew productivity, and revenue per detailer from the Sophiie dashboard. Identify peak periods and adjust capacity planning.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Auto Detailing: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI calendar management work for auto detailing?",
+      "a": "Sophiie automates your scheduling by matching bookings to available bays or mobile units based on service type, vehicle size, and detailer availability. It optimises mobile routes, manages recurring fleet contracts, and sends automated customer reminders."
+    },
+    {
+      "q": "Can Sophiie handle both shop-based and mobile detailing?",
+      "a": "Yes. Bay schedules and mobile unit dispatches are managed on the same calendar. The AI allocates jobs to the right resource type and optimises mobile routes while keeping shop bays fully utilised."
+    },
+    {
+      "q": "How does it prevent overbooking during peak periods?",
+      "a": "Sophiie tracks real job durations for each service package and blocks accurate time windows. It accounts for setup, cleaning, and changeover time between jobs so your schedule reflects actual capacity."
+    },
+    {
+      "q": "Can I reserve capacity for dealership and fleet contracts?",
+      "a": "Absolutely. You set recurring time blocks for contract clients and Sophiie protects that capacity. Retail bookings fill remaining availability automatically."
+    },
+    {
+      "q": "Does it send appointment reminders to customers?",
+      "a": "Yes. Automated SMS and <a href=\"/trade/auto-detailing/ai-email-responder\">email reminders</a> go out at intervals you configure — typically 24 hours and 2 hours before the appointment. This reduces no-shows and keeps your calendar running on time."
+    },
+    {
+      "q": "What happens when a mobile job runs over time?",
+      "a": "Sophiie detects the delay, pushes subsequent appointments forward, and notifies affected customers with updated arrival windows. If a job needs to be rescheduled, the AI offers the next available slot."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/auto-detailing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/auto-detailing/hero.png",
+      "alt": "Auto Detailing",
+      "title": "AI Appointment Booking for Auto Detailing",
+      "description": "Discover how Sophiie's ai appointment booking helps auto detailing businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/auto-detailing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/auto-detailing/hero.png",
+      "alt": "Auto Detailing",
+      "title": "AI CRM for Auto Detailing",
+      "description": "Discover how Sophiie's ai crm helps auto detailing businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/auto-detailing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/auto-detailing/hero.png",
+      "alt": "Auto Detailing",
+      "title": "AI Billing for Auto Detailing",
+      "description": "Discover how Sophiie's ai billing helps auto detailing businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Calendar Management for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Calendar Management for Carpet Cleaners",
+      "description": "See how carpet cleaners businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/window-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/hero.png",
+      "alt": "Window Cleaners",
+      "title": "AI Calendar Management for Window Cleaners",
+      "description": "See how window cleaners businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/junk-removal",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/junk-removal/hero.png",
+      "alt": "Junk Removal",
+      "title": "AI Calendar Management for Junk Removal",
+      "description": "See how junk removal businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/cleaning-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/hero.png",
+      "alt": "Cleaning Services",
+      "title": "AI Calendar Management for Cleaning Services",
+      "description": "See how cleaning services businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/auto-detailing/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/auto-detailing/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for auto detailing",
+    "secondary_keywords": [
+      "ai calendar management for auto detailing",
+      "ai scheduling for auto detailing",
+      "job dispatch for auto detailing"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

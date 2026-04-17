@@ -1,0 +1,218 @@
+{
+  "title": "Appointment Scheduling Software Comparison 2026",
+  "icon": "📅",
+  "intro": "Tick the features your business actually needs and see which scheduling platform fits best in 2026.",
+  "criteria": [
+    {
+      "id": "freeTier",
+      "label": "Usable free tier",
+      "description": "Permanent free plan, not just a trial"
+    },
+    {
+      "id": "smsReminders",
+      "label": "SMS reminders included",
+      "description": "Reduces no-shows by 30-40%"
+    },
+    {
+      "id": "calendarSync",
+      "label": "Two-way calendar sync",
+      "description": "Google, Outlook, or Apple Calendar"
+    },
+    {
+      "id": "onlinePayments",
+      "label": "Online payment / deposit collection",
+      "description": "Collect deposits at booking"
+    },
+    {
+      "id": "intakeForms",
+      "label": "Custom intake forms",
+      "description": "Capture job details at booking"
+    },
+    {
+      "id": "bufferTime",
+      "label": "Buffer / travel time",
+      "description": "Block time between appointments"
+    },
+    {
+      "id": "multiUser",
+      "label": "Multi-user team support",
+      "description": "Multiple staff on one calendar"
+    },
+    {
+      "id": "aiPhoneBooking",
+      "label": "AI phone answering & booking",
+      "description": "Captures phone bookings automatically"
+    },
+    {
+      "id": "mobileApp",
+      "label": "Full-featured mobile access",
+      "description": "Works well on a phone at a job site"
+    },
+    {
+      "id": "auPaymentSupport",
+      "label": "Australian payment support",
+      "description": "EFTPOS, Stripe AU, or local processors"
+    }
+  ],
+  "vendors": [
+    {
+      "name": "Calendly",
+      "tagline": "Polished 1:1 meeting scheduler for professional services",
+      "price": "Free – paid tiers available",
+      "best_for": "Consultants, coaches, and SaaS sales teams",
+      "features": {
+        "freeTier": true,
+        "smsReminders": false,
+        "calendarSync": true,
+        "onlinePayments": true,
+        "intakeForms": true,
+        "bufferTime": true,
+        "multiUser": true,
+        "aiPhoneBooking": false,
+        "mobileApp": true,
+        "auPaymentSupport": true
+      },
+      "pros": [
+        "Fast to set up",
+        "Integrates with virtually every business tool via Zapier"
+      ],
+      "cons": [
+        "Designed for meetings, not jobs",
+        "No variable job durations or travel time logic"
+      ]
+    },
+    {
+      "name": "Acuity Scheduling",
+      "tagline": "Deepest customisation of any standalone scheduler",
+      "price": "$16 USD/month",
+      "best_for": "Service businesses needing more than a basic calendar link",
+      "features": {
+        "freeTier": false,
+        "smsReminders": true,
+        "calendarSync": true,
+        "onlinePayments": true,
+        "intakeForms": true,
+        "bufferTime": true,
+        "multiUser": true,
+        "aiPhoneBooking": false,
+        "mobileApp": true,
+        "auPaymentSupport": true
+      },
+      "pros": [
+        "Multiple appointment types with varied durations",
+        "Intake forms and buffer time built in",
+        "Supports class/group bookings"
+      ],
+      "cons": [
+        "No free tier",
+        "Steeper learning curve"
+      ]
+    },
+    {
+      "name": "Square Appointments",
+      "tagline": "Strongest free tier for solo operators in the Square ecosystem",
+      "price": "Free for 1 user; paid for teams",
+      "best_for": "Sole traders already using Square for payments",
+      "features": {
+        "freeTier": true,
+        "smsReminders": true,
+        "calendarSync": true,
+        "onlinePayments": true,
+        "intakeForms": true,
+        "bufferTime": true,
+        "multiUser": true,
+        "aiPhoneBooking": false,
+        "mobileApp": true,
+        "auPaymentSupport": true
+      },
+      "pros": [
+        "Genuinely usable free tier with SMS reminders",
+        "No monthly cap on bookings",
+        "Seamless free-to-paid upgrade"
+      ],
+      "cons": [
+        "Locked into Square for payment processing"
+      ]
+    },
+    {
+      "name": "Setmore",
+      "tagline": "Free tier that supports small teams, not just solo users",
+      "price": "Free for 4 users; paid tiers available",
+      "best_for": "Small teams wanting free multi-user scheduling",
+      "features": {
+        "freeTier": true,
+        "smsReminders": false,
+        "calendarSync": true,
+        "onlinePayments": true,
+        "intakeForms": true,
+        "bufferTime": true,
+        "multiUser": true,
+        "aiPhoneBooking": false,
+        "mobileApp": true,
+        "auPaymentSupport": true
+      },
+      "pros": [
+        "Free tier supports 4 users",
+        "Email reminders included"
+      ],
+      "cons": [
+        "SMS reminders require paid plan"
+      ]
+    },
+    {
+      "name": "Fresha",
+      "tagline": "Unlimited users and bookings with a transaction-fee model",
+      "price": "Free (transaction fees on payments)",
+      "best_for": "Beauty, wellness, and salon-style businesses",
+      "features": {
+        "freeTier": true,
+        "smsReminders": true,
+        "calendarSync": true,
+        "onlinePayments": true,
+        "intakeForms": true,
+        "bufferTime": true,
+        "multiUser": true,
+        "aiPhoneBooking": false,
+        "mobileApp": true,
+        "auPaymentSupport": true
+      },
+      "pros": [
+        "Unlimited users and bookings on free tier",
+        "SMS reminders included free",
+        "Effectively free if you handle payments separately"
+      ],
+      "cons": [
+        "Built for salons — terminology may not suit trades",
+        "Revenue model relies on payment transaction fees"
+      ]
+    },
+    {
+      "name": "Sophiie",
+      "tagline": "AI phone answering + scheduling + office management in one",
+      "price": "$300 AUD/month",
+      "best_for": "Australian trades businesses where most bookings come via phone",
+      "features": {
+        "freeTier": false,
+        "smsReminders": true,
+        "calendarSync": true,
+        "onlinePayments": false,
+        "intakeForms": true,
+        "bufferTime": true,
+        "multiUser": true,
+        "aiPhoneBooking": true,
+        "mobileApp": true,
+        "auPaymentSupport": true
+      },
+      "pros": [
+        "AI receptionist books phone calls directly into the calendar",
+        "Built-in CRM ties bookings to customer records",
+        "Reduces no-shows by 32% with automated SMS"
+      ],
+      "cons": [
+        "Higher monthly cost than standalone schedulers",
+        "No free tier"
+      ]
+    }
+  ],
+  "notes": "Vendors extracted from the 'Best Scheduling Software Compared for 2026', 'Free Appointment Scheduling Software Worth Using', and FAQ sections of the article. Feature grid built from 'Scheduling App for Business: Features That Matter' and the small-business evaluation checklist."
+}

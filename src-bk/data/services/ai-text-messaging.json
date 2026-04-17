@@ -1,0 +1,105 @@
+{
+  "slug": "ai-text-messaging",
+  "pageTitle": "Artificial Intelligence Texts Messaging | Sophiie AI",
+  "metaDescription": "Automate text replies, confirmations, and reminders. Sophiie keeps the conversation going, so you don't have to.",
+  "heroTitle": "AI Text Messaging",
+  "heroSubtitle": "Instant AI Text Messaging That Replies to Customers Automatically",
+  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee23cc6a0497e26f5ae15b_hero-at.png",
+  "heroLottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ee267554e19c16d1108b07_animh4.json",
+  "meetTitle": "Meet Sophiie, Your Text-Savvy Sidekick",
+  "meetDesc": "Managing customer texts doesn't have to be a hassle. Sophiie simplifies the process, letting you handle all your messages in one place while using AI to help you craft perfect responses.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f77ec132843a488e3ff887_68ee26b5c256f9574fce6366_at-img0.webp",
+  "featuresTitle": "What Can Sophiie Do for Your Texts?",
+  "whyChooseTitle": "Why Choose Sophiie for Your Text Management?",
+  "ctaImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f77ec72f430c0905b8e67b_68ee51bc6b5c35209961be57_at-img1.webp",
+  "faqSubtitle": "Find quick answers to common questions about Sophiie's AI text messaging.",
+  "bottomCtaTitle": "Ready to Simplify Your Texting?",
+  "bottomCtaDesc": "Discover how Sophiie's AI Text Responder can revolutionise the way you handle customer communication. Centralised, efficient, and always on point!",
+  "features": [
+    {
+      "title": "Write Smarter, Not Harder",
+      "desc": "Use Sophiie's AI to draft professional, friendly, or casual replies tailored to your brand and customer needs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d2beb9b5c23e0a70d80_anim23.json"
+    },
+    {
+      "title": "Keep Everything in One Place",
+      "desc": "Manage all your text conversations directly from your Sophiie dashboard\u2014no need to jump between devices or apps.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29dae2d7ac2cbdfb23_anim12.json"
+    },
+    {
+      "title": "Save Time with Suggestions",
+      "desc": "Sophiie's AI suggests responses based on the conversation, making it easy for you to reply faster.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d2af2def17941d0348a_anim24.json"
+    },
+    {
+      "title": "Customised Messaging",
+      "desc": "Add your personal touch to AI-drafted texts to ensure every reply feels authentic and on-brand.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29871ba60d51a1014b_anim13.json"
+    }
+  ],
+  "whyChoose": [
+    {
+      "title": "Centralised Messaging",
+      "desc": "Keep all customer texts organised in one place for easy management.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2abc04e45f37b005f6e1_icon25.png"
+    },
+    {
+      "title": "Professional Replies, Every Time",
+      "desc": "Use AI to help you create polished, thoughtful responses with minimal effort.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2ae5297b245f1b5d472a_icon24.png"
+    },
+    {
+      "title": "Flexible and Adaptable",
+      "desc": "Whether it's a quick update or a detailed explanation, Sophiie helps you get it just right.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2b0951e250b78037cc9f_icon13.png"
+    },
+    {
+      "title": "Better Customer Experience",
+      "desc": "Quick, clear communication keeps customers happy and engaged.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee234cfb32ffc9bebcfee4_icon16.png"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does Sophiie's AI text messaging work?",
+      "a": "Sophiie connects to your business phone number and automatically handles incoming text messages, drafting replies based on your preferences and knowledge base."
+    },
+    {
+      "q": "Can I send and receive texts directly from Sophiie?",
+      "a": "Yes. You can manage all text conversations directly from the Sophiie dashboard without switching between apps."
+    },
+    {
+      "q": "Can Sophiie help write text responses?",
+      "a": "Yes. Sophiie's AI suggests contextually appropriate replies that you can send with one tap or customise first."
+    },
+    {
+      "q": "Will Sophiie be able to answer text messages automatically?",
+      "a": "Yes. Sophiie can auto-reply to common queries, send confirmations, and follow up with customers automatically."
+    },
+    {
+      "q": "Can I use Sophiie's text messaging for appointment confirmations?",
+      "a": "Absolutely. Sophiie sends automated booking confirmations and reminders via text to reduce no-shows."
+    },
+    {
+      "q": "Does Sophiie support group texting?",
+      "a": "Yes. You can send bulk texts to customer groups for announcements, promotions, or updates."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "AI Phone Answering",
+      "desc": "Never miss a call again\u2014Sophiie answers, qualifies leads, and routes inquiries seamlessly.",
+      "href": "/services/ai-phone-answering"
+    },
+    {
+      "title": "AI Email Responder",
+      "desc": "Let Sophiie handle your email inquiries with speed and precision, keeping your inbox organised.",
+      "href": "/services/ai-email-responder"
+    },
+    {
+      "title": "AI Chatbot",
+      "desc": "Engage website visitors instantly with Sophiie's smart chatbot, answering FAQs and capturing leads.",
+      "href": "/services/ai-chatbot"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+    "slug": "jobs-manager-for-pool-service",
+    "pageTitle": "Jobs Manager for Pool Service | 24/7 AI Office Manager | Sophiie AI",
+    "metaDescription": "Track every pool service job from enquiry to invoice. Sophiie's Jobs Manager organises maintenance schedules, chemical logs, and customer history in one place.",
+    "heroTitle": "Jobs Manager Built for Pool Service Professionals",
+    "heroSubtitle": "Track every maintenance visit, chemical treatment, and repair from first call to final invoice—all in one centralised system.",
+    "featuresHeading": "Why choose Jobs Manager for Pool Service?",
+    "heroSideImg": "https://sophie-trade-images.b-cdn.net/pool-service/trade-banner.jpg",
+    "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pool-service/sec-image.jpg",
+    "features": [
+        {
+            "title": "Complete Job Timeline from Enquiry to Invoice",
+            "desc": "Every pool service job gets a dedicated timeline tracking the entire lifecycle. From initial customer call about cloudy water or equipment issues, through site assessment, quote acceptance, scheduled maintenance visits, chemical treatments, equipment repairs, and final invoicing—everything lives in one place. Your team can see exactly what's been done, what's pending, and who's responsible. Photos of pool conditions, water test results, and equipment readings attach directly to each job stage. No more scattered notes across clipboards, phones, and paper service sheets. Hand over jobs between technicians cleanly with full context and history.",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/content-5.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "title": "Seasonal Maintenance Scheduling That Actually Works",
+            "desc": "Pool service is cyclical—weekly maintenance in summer, fortnightly in winter, monthly chemical balancing, quarterly equipment checks. Jobs Manager tracks recurring service schedules for each customer and automatically creates upcoming jobs based on their service plan. When a customer switches from weekly to fortnightly over winter, the system adjusts future jobs instantly. Track chemical usage per property, identify pools that consistently need extra attention, and flag equipment due for replacement before it fails. Your maintenance rounds stay organised even when you're managing 50+ properties across different service frequencies and treatment requirements.",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/content-3.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "title": "Chemical and Equipment History by Property",
+            "desc": "Every pool has unique chemistry and equipment quirks. Jobs Manager maintains a complete service history for each property—every chemical added, pH and chlorine readings, filter cleans, pump repairs, and equipment replacements. When a customer calls about algae growth, you can instantly see their last service date, recent chemical treatments, and historical problem patterns. Track warranty periods on installed equipment, monitor recurring issues that might need system upgrades, and maintain accurate records for insurance claims or equipment manufacturer warranties. New technicians covering routes can see exactly how each pool has been maintained and what products have been used.",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/ai-office.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "title": "Team Coordination Across Multiple Routes",
+            "desc": "When you're running multiple pool techs across different service areas, Jobs Manager keeps everyone synchronised. Assign jobs to specific technicians, track who's servicing which properties on which days, and see real-time progress as teams complete their routes. If someone's sick or a route needs covering, reassign jobs instantly with full service history visible to the covering tech. Notes and photos from each visit feed directly into the job timeline, so office staff can answer customer queries without chasing technicians for updates. Track individual technician productivity, identify training opportunities, and ensure consistent service quality across your entire team.",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/ai-msg.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        },
+        {
+            "title": "Automated Status Updates and Customer Communication",
+            "desc": "Customers want to know their pool's been serviced without having to call and ask. Jobs Manager automatically sends service completion notifications with treatment details, water test results, and any issues identified. When you identify equipment problems or recommend system upgrades during routine maintenance, the system flags the job for follow-up and tracks quote status. Generate monthly service reports showing chemical usage, readings history, and maintenance performed. Link completed maintenance jobs directly to invoices, ensuring every service visit gets billed and customers receive clear documentation of work performed. Reduce follow-up calls and improve customer confidence in your service quality.",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-service/improve-customer.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        }
+    ],
+    "steps": [
+        {
+            "num": "01",
+            "title": "Customer Enquiry Creates New Job",
+            "desc": "When Sophiie answers a call from a potential customer about pool maintenance, cleaning, or equipment issues, it automatically creates a new job in your Jobs Manager. The job captures property details, pool type and size, current issues, and service requirements. For existing customers calling about algae, cloudy water, or equipment problems, Sophiie links the new job to their service history so you can see recent treatments and maintenance patterns before you even call them back.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "num": "02",
+            "title": "Site Visit and Service Completion",
+            "desc": "Your technician arrives at the property and updates the job status to 'In Progress' from their phone. They take photos of pool condition, log water test readings (pH, chlorine, alkalinity), record chemicals added, note any equipment issues, and attach images of faulty pumps or filters. All details feed directly into the job timeline. When service is complete, they mark the job as 'Serviced' and Jobs Manager automatically logs completion time, sends the customer a service summary, and flags any follow-up work required like equipment repairs or chemical rebalancing.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "num": "03",
+            "title": "Recurring Maintenance Auto-Scheduling",
+            "desc": "For customers on weekly, fortnightly, or monthly maintenance plans, Jobs Manager automatically creates upcoming service jobs based on their schedule. If Mrs. Chen is on weekly summer service, the system creates next week's job as soon as this week's is marked complete. When seasons change and she switches to fortnightly winter service, update her service plan once and future jobs adjust automatically. You'll never miss a scheduled visit or double-book a property. The system also flags when it's time for quarterly equipment checks or annual pool acid washes.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "num": "04",
+            "title": "Service to Invoice in One Click",
+            "desc": "When the maintenance visit is complete, Jobs Manager links directly to Sophiie's invoicing system. Generate an invoice from the completed job with one click—all service details, chemicals used, equipment repairs, and labour time populate automatically. For recurring maintenance customers, batch-invoice all completed services at month-end. Send invoices immediately or on your standard billing cycle. Track which jobs have been invoiced, flag overdue payments, and maintain clean records for year-end BAS reporting. Every service visit becomes revenue without manual data entry.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can Jobs Manager track chemical usage and water test results for each pool?",
+            "a": "Yes. Every service visit can log water test readings (pH, chlorine, alkalinity, stabiliser, calcium hardness), chemicals added with quantities, and treatment notes. This builds a complete chemical and treatment history for each property. You can see historical trends, identify pools that consistently need extra chemicals, and provide customers with detailed service records. Photos of test results and pool conditions attach directly to each job entry."
+        },
+        {
+            "q": "How does Jobs Manager handle recurring weekly or fortnightly pool maintenance?",
+            "a": "Set up each customer's service frequency (weekly, fortnightly, monthly) and Jobs Manager automatically creates upcoming maintenance jobs on their schedule. When a job is marked complete, the next one generates automatically for the following service date. Change service frequency seasonally—from weekly summer to fortnightly winter—and future jobs adjust instantly. You'll never manually create recurring maintenance jobs again."
+        },
+        {
+            "q": "Can multiple pool technicians access and update jobs from their phones?",
+            "a": "Absolutely. Your entire team can access Jobs Manager from their phones while on service routes. Technicians see their assigned jobs for the day, update status in real-time, add photos and notes, log chemical treatments, and mark jobs complete—all from the field. Office staff can monitor progress, reassign jobs if someone's running behind or off sick, and answer customer queries with live job information."
+        },
+        {
+            "q": "Does Jobs Manager integrate with pool service invoicing and accounting software?",
+            "a": "Yes. Jobs Manager links directly to Sophiie's invoicing system—generate invoices from completed jobs with one click. For accounting integration, Sophiie connects with Xero, MYOB, and QuickBooks. Completed and invoiced jobs flow through to your accounting platform automatically, ensuring your books stay up-to-date without double-handling data. Track revenue by customer, service type, and time period for better business visibility."
+        }
+    ],
+    "otherTrades": [
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-fencing",
+            "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Fencing Businesses",
+            "title": "Jobs Manager Built for Fencing Businesses",
+            "description": "Track every fence installation, repair, and maintenance job from enquiry to completion with Sophiie's intelligent Jobs Manager."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-flooring",
+            "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Flooring Businesses",
+            "title": "Jobs Manager Built for Flooring Businesses",
+            "description": "Track every installation from measure-up to final walkthrough—no more juggling spreadsheets, texts, and paper dockets."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-roofing",
+            "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Roofing Businesses",
+            "title": "Jobs Manager Built for Roofing Businesses",
+            "description": "Track every job from first enquiry to final invoice with Sophiie's AI-powered Jobs Manager designed for roofing contractors."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-appliance-repair",
+            "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Appliance Repair Businesses",
+            "title": "Jobs Manager Built for Appliance Repair Businesses",
+            "description": "Track every fridge, washer, and dishwasher repair from first call to final invoice with Sophiie's AI-powered jobs manager."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-arborist",
+            "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Arborist & Tree Service Businesses",
+            "title": "Jobs Manager Built for Arborist & Tree Service Businesses",
+            "description": "Track every tree removal, pruning job, and stump grind from enquiry to invoice with Sophiie's AI-powered Jobs Manager."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-auto-detailing",
+            "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Auto Detailing Businesses",
+            "title": "Jobs Manager Built for Auto Detailing Businesses",
+            "description": "Track every vehicle detail, polish, ceramic coating, and correction job from first call to final payment — all in one place."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-concrete-paving",
+            "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Concrete & Paving Businesses",
+            "title": "Jobs Manager Built for Concrete & Paving Businesses",
+            "description": "Track every slab, driveway, and patio job from enquiry to final pour with Sophiie's AI-powered Jobs Manager."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-painting",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Painting Contractors",
+            "title": "Jobs Manager Built for Painting Contractors",
+            "description": "Track every prep, coat, and finish stage with AI-powered job timelines that keep your crew in sync and customers informed."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-pressure-washing",
+            "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Pressure Washing Businesses",
+            "title": "Jobs Manager Built for Pressure Washing Businesses",
+            "description": "Track every driveway, roof, deck, and commercial job from first enquiry to final payment—no more lost notes or forgotten follow-ups."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Solar Installers",
+            "title": "Jobs Manager Built for Solar Installers",
+            "description": "Track every solar job from first enquiry to final invoice with Sophiie's AI-powered job management system."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "Jobs Manager for Window Cleaning Businesses",
+            "title": "Jobs Manager for Window Cleaning Businesses",
+            "description": "Track every residential and commercial window cleaning job from first enquiry to final invoice—all in one place."
+        },
+        {
+            "href": "/industries-why-sophiies/pool-service-app",
+            "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+            "alt": "Pool Service App",
+            "title": "Pool Service App",
+            "description": "24/7 AI Office Manager for Pool Service Companies"
+        }
+    ]
+}

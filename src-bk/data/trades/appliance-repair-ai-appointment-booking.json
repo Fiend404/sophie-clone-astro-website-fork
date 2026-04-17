@@ -1,0 +1,160 @@
+{
+  "slug": "ai-appointment-booking/appliance-repair",
+  "pageTitle": "AI Appointment Booking for Appliance Repair | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps appliance repair businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Appliance Repair",
+  "heroSubtitle": "Let Customers Book Fridge, Washer, and Oven Repairs Online — Anytime",
+  "featuresHeading": "Why Appliance Repair Businesses Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Every Appliance Type",
+      "desc": "Customers need repairs urgently — a broken fridge on a Friday night, a leaking dishwasher before guests arrive. Sophiie's <a href=\"/trade/appliance-repair/ai-receptionist\">booking widget</a> lets them select the appliance type, describe the fault, upload a photo, and book the next available slot. No voicemail, no callback wait. You wake up to a full schedule with every detail you need to prepare.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Smart Calendar Sync with Travel Time Buffers",
+      "desc": "Appliance repairs range from a 30-minute thermostat swap to a 3-hour compressor replacement. Sophiie factors in job duration by appliance type, adds travel time between postcodes, and prevents overbooking. <a href=\"/trade/appliance-repair/ai-calendar-management\">Your calendar</a> reflects reality — not optimistic guesswork that leaves customers waiting and technicians rushing.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated Appointment Reminders That Cut No-Shows",
+      "desc": "A missed appointment costs you the callout fee and the next job you could have booked. Sophiie sends SMS and email reminders 24 hours and 2 hours before the visit, including the technician's name and ETA window. Customers can confirm, reschedule, or cancel with one tap — freeing the slot for someone else instantly.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Waitlist Backfilling for Cancelled Slots",
+      "desc": "When a customer cancels their washing machine repair, Sophiie doesn't leave a gap. The slot is offered to the next person on your waitlist within seconds. During peak periods — summer for fridges, winter for heaters — this alone can recover thousands in revenue that would otherwise evaporate.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Recurring Service Plans for Warranty and Maintenance",
+      "desc": "Offer annual maintenance packages for commercial kitchens, rental properties, or warranty service agreements. Sophiie schedules recurring visits automatically, sends reminders when the next service is due, and tracks completion. Recurring revenue grows while your admin workload stays flat.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Appliance Repair Services",
+      "desc": "Add appliance types, fault categories, job durations, service areas, and technician availability. Sophiie builds your booking calendar to match your real capacity.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Add the Booking Widget to Your Website",
+      "desc": "Embed the Sophiie widget on your site or share a direct booking link via Google Business Profile, social media, or email. Customers see live availability.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Describe the Fault",
+      "desc": "The customer selects their appliance, describes the issue, picks a time slot, and gets instant SMS confirmation. You receive a job brief with all the details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Jobs from Your Dashboard",
+      "desc": "View all bookings, technician assignments, cancellations, and waitlist activity. Drag and drop to adjust schedules — Sophiie handles all customer notifications.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Appliance Repair: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for appliance repair?",
+      "a": "Customers visit your <a href=\"/trade/appliance-repair/ai-chatbot\">booking widget</a>, select the appliance type and fault, choose an available slot from your live calendar, and confirm. You get a job summary with all details; the customer gets instant SMS confirmation."
+    },
+    {
+      "q": "Can customers upload photos of the faulty appliance?",
+      "a": "Yes. The booking form includes an optional photo upload field so customers can show the issue — a cracked seal, error code, or leak — helping your technician prepare the right parts before arriving."
+    },
+    {
+      "q": "Does it handle different job durations for different appliances?",
+      "a": "Absolutely. You set estimated durations per appliance and fault type. A dishwasher door latch might be 45 minutes; a compressor swap might be 3 hours. Sophiie blocks the right amount of calendar time automatically."
+    },
+    {
+      "q": "How does the waitlist work?",
+      "a": "When a customer cancels, Sophiie instantly offers the freed slot to the next person on your waitlist via SMS. They confirm with one tap. Your schedule stays full without any manual intervention."
+    },
+    {
+      "q": "Can I offer recurring maintenance plans?",
+      "a": "Yes. Set up annual or quarterly service intervals for commercial clients, rental properties, or warranty agreements. Sophiie schedules each visit automatically and sends reminders when service is due."
+    },
+    {
+      "q": "Will it integrate with my existing job management software?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, ServiceM8, Xero, and other trade apps via Zapier or direct API. Bookings flow into your existing workflow automatically."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/appliance-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/appliance-repair/hero.png",
+      "alt": "Appliance Repair",
+      "title": "AI Calendar Management for Appliance Repair",
+      "description": "Discover how Sophiie's ai calendar management helps appliance repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/appliance-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/appliance-repair/hero.png",
+      "alt": "Appliance Repair",
+      "title": "AI Call Handling for Appliance Repair",
+      "description": "Discover how Sophiie's ai call handling helps appliance repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/appliance-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/appliance-repair/hero.png",
+      "alt": "Appliance Repair",
+      "title": "AI Receptionist for Appliance Repair",
+      "description": "Discover how Sophiie's ai receptionist helps appliance repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Appointment Booking for Plumbers",
+      "description": "See how plumbers businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Appointment Booking for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI Appointment Booking for Hot Tub Repair",
+      "description": "See how hot tub repair businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI Appointment Booking for Pool Services",
+      "description": "See how pool services businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/generator-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+      "alt": "Generator Repair",
+      "title": "AI Appointment Booking for Generator Repair",
+      "description": "See how generator repair businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/appliance-repair/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/appliance-repair/phone.png",
+  "seo": {
+    "primary_keyword": "appliance repair booking software",
+    "secondary_keywords": [
+      "appliance repair business booking software",
+      "appliance repair service booking software",
+      "ai appointment booking for appliance repair",
+      "online booking for appliance repair",
+      "ai scheduling for appliance repair"
+    ],
+    "total_sv": 220,
+    "keyword_count": 3
+  }
+}

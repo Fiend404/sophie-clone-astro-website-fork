@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/generator-repair",
+  "pageTitle": "AI Calendar Management for Generator Repair | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps generator repair businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Generator Repair",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Generator Repair",
+  "featuresHeading": "Why Generator Repair Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "Preventive Maintenance Schedule Automation",
+      "desc": "Generators need servicing every 200 hours or 6 months, whichever comes first. Sophiie tracks run hours and calendar intervals for every unit in your client base, automatically generates service reminders, and <a href=\"/trade/generator-repair/ai-appointment-booking\">schedules maintenance appointments</a> before warranties lapse or reliability drops.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Emergency Repair Dispatch During Power Events",
+      "desc": "When a storm knocks out power, every generator that fails needs immediate attention. Sophiie identifies your nearest available technician with the right diagnostic tools and parts, dispatches them to the highest-priority client first, and manages the queue of emergency calls in order of criticality — hospitals and aged care facilities before residential backup units.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Parts and Diagnostic Equipment Tracking",
+      "desc": "Different generator brands need different filters, belts, and diagnostic connectors. Sophiie checks your technicians' van stock against each job's requirements before scheduling. Jobs needing specialist parts are held until stock arrives, preventing wasted trips and frustrated customers.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Route Planning for Maintenance Run Days",
+      "desc": "Preventive maintenance visits are typically 60 to 90 minutes each. Sophiie clusters scheduled services by location and plans efficient run days where your technician handles 5 to 7 maintenance visits in the same area, maximising the number of units serviced per day.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Client Asset Register and Service History Tracking",
+      "desc": "Sophiie maintains a service register for every generator you manage — make, model, serial number, installation date, service history, and next-due date. Your technicians see the full service history on their phone before arriving on-site, and clients receive professional service reports after each visit.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Generator Services and Client Assets",
+      "desc": "Add your service types, technician profiles, parts inventory, and client generator registers. Configure maintenance intervals and emergency response priorities.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Emergency Line and Calendar",
+      "desc": "Link your phone system, client notification channels, and existing calendar. Sophiie imports your maintenance schedules and starts managing the service pipeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Schedules Maintenance, Dispatches Emergencies, Plans Routes",
+      "desc": "Sophiie generates maintenance reminders, dispatches emergency repairs by priority and proximity, and builds efficient service run days for your technicians.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Fleet Health and Service Compliance",
+      "desc": "Monitor generator service status, overdue maintenance, technician utilisation, and parts consumption from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Generator Repair: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling work for generator repair businesses?",
+      "a": "Sophiie automates preventive maintenance scheduling based on run hours and calendar intervals, dispatches emergency repairs by priority and proximity, and manages your client asset register with full service history tracking."
+    },
+    {
+      "q": "Can it prioritise emergency calls during power events?",
+      "a": "Yes. Sophiie <a href=\"/trade/generator-repair/ai-call-handling\">ranks emergency calls</a> by client priority level — critical facilities like hospitals first — and dispatches your nearest available technician with the right tools and parts."
+    },
+    {
+      "q": "Does it track maintenance schedules for every generator?",
+      "a": "Absolutely. Each generator in your client base has a service register with maintenance intervals, run hours, and next-due dates. Sophiie generates reminders and schedules appointments automatically."
+    },
+    {
+      "q": "Can it check parts availability before booking?",
+      "a": "Yes. Sophiie checks van stock and warehouse inventory against each job's requirements. Jobs needing specialist parts are held until stock is confirmed."
+    },
+    {
+      "q": "How does it plan efficient maintenance run days?",
+      "a": "Sophiie clusters scheduled services by location and builds dedicated maintenance days where your technician handles multiple visits in the same area, maximising units serviced per day."
+    },
+    {
+      "q": "Does it provide service reports to clients?",
+      "a": "Yes. After each visit, Sophiie can generate professional service reports with work completed, parts used, and next-due dates that are <a href=\"/trade/generator-repair/ai-email-responder\">sent directly to the client</a>."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/generator-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+      "alt": "Generator Repair",
+      "title": "AI Appointment Booking for Generator Repair",
+      "description": "Discover how Sophiie's ai appointment booking helps generator repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/generator-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+      "alt": "Generator Repair",
+      "title": "AI CRM for Generator Repair",
+      "description": "Discover how Sophiie's ai crm helps generator repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/generator-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+      "alt": "Generator Repair",
+      "title": "AI Billing for Generator Repair",
+      "description": "Discover how Sophiie's ai billing helps generator repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Calendar Management for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/solar-installers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/solar-installers/hero.png",
+      "alt": "Solar Installers",
+      "title": "AI Calendar Management for Solar Installers",
+      "description": "See how solar installers businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI Calendar Management for Pool Services",
+      "description": "See how pool services businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI Calendar Management for Hot Tub Repair",
+      "description": "See how hot tub repair businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Calendar Management for Plumbers",
+      "description": "See how plumbers businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for generator repair",
+    "secondary_keywords": [
+      "ai calendar management for generator repair",
+      "ai scheduling for generator repair",
+      "job dispatch for generator repair"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

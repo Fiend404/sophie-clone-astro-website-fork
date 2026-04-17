@@ -1,6 +1,8 @@
 ---
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import SEO from '../components/SEO.astro';
+import Tracking from '../components/Tracking.astro';
 
 const checklist = [
     'See Sophiie in action, live',
@@ -31,7 +33,7 @@ const testimonials = [
     {
         quote: "Sophiie has been an absolute game-changer for our pest control business! For the past month, this digital assistant has seamlessly integrated into our call handling process, ensuring we never miss a potential customer. Before Sophiie, we struggled to keep up with incoming calls during peak hours.",
         name: 'Moira Scott',
-        img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f0e4c61cb9944ec2ebcf2e_68d6857abf8c0e239b7d9b28_pest-contr.png',
+        img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f0e4c61cb9944ec2ebcf2e_68d6857abf8c0e239b7d9b28_pest-control.png',
     },
     {
         quote: "Great product, super handy if you're a busy small business owner like me, not only are calls answered but the clients name and needs are listed so when you finish your task you can contact the client back with everything they need to progress forward.",
@@ -62,8 +64,11 @@ const faqs = [
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>AI Office Manager - Sophiie AI</title>
-    <meta name="description" content="Book more work without lifting a finger. Discover how Sophiie can handle your admin, calls and scheduling, so you can focus on the work that matters."/>
+    <SEO
+        title="AI Office Manager | Sophiie AI"
+        description="Book more work without lifting a finger. Sophiie handles your admin, calls and scheduling, so you can focus on the work that matters."
+    />
+    <Tracking />
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>

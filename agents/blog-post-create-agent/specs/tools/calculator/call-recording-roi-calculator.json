@@ -1,0 +1,86 @@
+{
+  "title": "Call Recording ROI Calculator",
+  "icon": "🎙️",
+  "inputs": [
+    {
+      "id": "callsPerMonth",
+      "label": "Calls per month",
+      "type": "number",
+      "default": 200.0,
+      "min": 0.0,
+      "max": 10000.0,
+      "step": 10.0,
+      "prefix": null,
+      "suffix": "calls",
+      "hint": "Typical service business handles 100-500 calls/month"
+    },
+    {
+      "id": "avgJobValue",
+      "label": "Average job value",
+      "type": "number",
+      "default": 400.0,
+      "min": 0.0,
+      "max": 100000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": null
+    },
+    {
+      "id": "disputesPerQuarter",
+      "label": "Billing/scope disputes per quarter",
+      "type": "number",
+      "default": 2.0,
+      "min": 0.0,
+      "max": 50.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "disputes",
+      "hint": "Typical businesses see 2-4 disputes/quarter"
+    },
+    {
+      "id": "avgDisputeAmount",
+      "label": "Average disputed amount",
+      "type": "number",
+      "default": 1500.0,
+      "min": 0.0,
+      "max": 50000.0,
+      "step": 100.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": "Industry average is $1,500-5,000 per incident"
+    },
+    {
+      "id": "conversionLiftPct",
+      "label": "Conversion lift from call review",
+      "type": "slider",
+      "default": 3.0,
+      "min": 0.0,
+      "max": 5.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Reviewing recordings typically lifts conversion by 2-5%"
+    },
+    {
+      "id": "recordingCost",
+      "label": "Monthly recording software cost",
+      "type": "number",
+      "default": 200.0,
+      "min": 0.0,
+      "max": 5000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": "/mo",
+      "hint": "Typical range $50-300/month for small business"
+    }
+  ],
+  "formula": "((disputesPerQuarter * avgDisputeAmount * 0.5) / 3) + 300 + 500 + (callsPerMonth * (conversionLiftPct/100) * 0.30 * avgJobValue) - recordingCost",
+  "result": {
+    "label": "Net monthly ROI from call recording",
+    "format": "money",
+    "tone": "success",
+    "sublabel": "Dispute savings (50% prevention) + $300 training + $500 compliance + revenue intelligence − software cost"
+  },
+  "notes": "Step 2 formula from Section 'How to Calculate Your Call Recording ROI': disputes/quarter × avg amount × 50% prevention, divided by 3 to monthly. Step 3 training gains fixed at $300/month from worked example (3 hires × 1.5 weeks × $800 ÷ 12). Step 4 compliance value conservative $500/month from article. Step 5 revenue intelligence uses calls × conversion lift % × 30% baseline conversion × avg job value, per the 200 calls × 30% × $400 × 3% = $720 worked example. Recording cost subtracted per Step 6 formula."
+}

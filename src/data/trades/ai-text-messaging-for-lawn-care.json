@@ -1,0 +1,167 @@
+{
+  "slug": "ai-text-messaging-for-lawn-care",
+  "pageTitle": "AI Text Messaging for Lawn Care | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's AI Text Messaging handles customer SMS 24/7 for lawn care businesses. Automate bookings, reminders, and follow-ups. Never miss a text again.",
+  "heroTitle": "AI Text Messaging for Lawn Care Businesses",
+  "heroSubtitle": "Let Sophiie handle every customer text message automatically, so you can focus on mowing, edging, and growing your lawn care business.",
+  "featuresHeading": "Why choose AI Text Messaging for Lawn Care?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
+  "features": [
+    {
+      "title": "Unified SMS Inbox for All Customer Conversations",
+      "desc": "Every customer text lands in one centralised inbox, threaded by contact and job. No more scrolling through your personal phone or losing messages across multiple devices. Sophiie organises all SMS conversations by customer, links them to job records, and keeps your team in sync. Reply from desktop or mobile, and every message history is searchable. Perfect for lawn care businesses juggling dozens of weekly mowing clients, seasonal fertilising bookings, and one-off landscaping enquiries.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg"
+    },
+    {
+      "title": "Automated Appointment Confirmations and Reminders",
+      "desc": "Sophiie sends SMS confirmations the moment a mowing or garden maintenance job is booked, then follows up with reminders 24 hours and 2 hours before arrival. Customers can confirm, reschedule, or cancel via text. This automation reduces no-shows by up to 32% and cuts down on the admin burden of manual reminder calls. Lawn care businesses often run tight weekly routes—automated reminders keep schedules on track and customers informed without lifting a finger.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts and Real-Time Updates",
+      "desc": "When your crew is 15 minutes out, Sophiie automatically texts the customer with an ETA. No more customers wondering when you'll arrive or calling to check progress. These on-the-way alerts build trust, reduce cancellations, and make your lawn care service feel premium. You can also send progress updates mid-job—like 'fertiliser applied, lawn looking great'—to keep customers engaged and informed, especially during multi-hour landscaping or turf installation projects.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg"
+    },
+    {
+      "title": "AI-Powered Reply Suggestions and Templates",
+      "desc": "Sophiie analyses incoming customer texts and suggests pre-written replies based on common lawn care scenarios: 'When can you mow next?', 'Can you quote for hedge trimming?', 'Is fertiliser pet-safe?'. You tap to send, or customise the message in seconds. For recurring questions—like lawn care pricing, pet-friendly products, or seasonal services—set up SMS templates that Sophiie auto-sends when triggered. This saves hours per week and ensures consistent, professional communication with every customer.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg"
+    },
+    {
+      "title": "Post-Job Follow-Ups and Review Requests",
+      "desc": "After every completed lawn care job, Sophiie sends a thank-you text and a link to leave a Google review. This automation turns happy customers into 5-star reviewers without awkward in-person asks. You can also use post-job SMS to upsell seasonal services—like 'Your lawn's looking great! Want a quote for autumn fertilising?'—or remind customers to book their next mow. Automated follow-ups boost repeat business and online reputation with zero manual effort.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer texts enquiry or booking request",
+      "desc": "A new or existing customer sends an SMS asking about lawn mowing availability, pricing, or to reschedule their regular service. Sophiie receives the message in the unified inbox, identifies the customer by phone number, and links the conversation to their contact record and job history. If it's a new enquiry, Sophiie creates a lead record instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie suggests reply or auto-responds",
+      "desc": "Based on the message content, Sophiie suggests a reply using your saved templates or AI-generated responses trained on your lawn care business. For common questions—like 'When's my next mow?' or 'Do you do hedge trimming?'—Sophiie can auto-respond immediately. For complex queries, it flags the message for your review and drafts a suggested reply you can edit and send.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated confirmations and reminders sent",
+      "desc": "Once a lawn care job is booked, Sophiie automatically sends an SMS confirmation with date, time, and service details. Then it schedules reminder texts for 24 hours and 2 hours before arrival. On the day, when your crew is en route, Sophiie sends an 'on-the-way' alert with ETA. All messages are logged in the job timeline, so you and your team always know what the customer's been told.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Post-job follow-up and review request",
+      "desc": "After the lawn care job is marked complete, Sophiie waits a few hours then sends a thank-you SMS with a Google review link. If the customer leaves a 5-star review, Sophiie logs it and celebrates. If the customer raises an issue via text, Sophiie flags it for immediate follow-up. You can also set Sophiie to send seasonal upsell messages—like 'Ready for spring fertilising?'—to past customers at the perfect time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle SMS for multiple lawn care crews at once?",
+      "a": "Yes. Sophiie's unified SMS inbox threads messages by customer and job, not by phone number or crew. You can assign conversations to specific team members, and everyone sees the full message history. This is perfect for lawn care businesses running multiple mowing crews or servicing different suburbs—no more messages lost between crew leaders or office admin."
+    },
+    {
+      "q": "What if a customer texts an urgent job request after hours?",
+      "a": "Sophiie monitors your SMS inbox 24/7. If a customer texts an urgent request—like 'Can you mow tomorrow morning?'—Sophiie logs the enquiry, sends an auto-reply acknowledging receipt, and flags it for your attention first thing. You can also set Sophiie to auto-book simple requests (like regular mowing slots) if you enable that rule, or escalate urgent messages via push notification."
+    },
+    {
+      "q": "Does Sophiie integrate with my existing lawn care scheduling or invoicing software?",
+      "a": "Sophiie's AI Text Messaging syncs with the Jobs Manager, Smart Scheduling, and Invoicing modules. Every SMS is linked to the relevant job and customer record. When a customer confirms a booking via text, Sophiie updates the calendar. When you mark a job complete, Sophiie triggers the post-job SMS. It also integrates with Xero, MYOB, and QuickBooks for invoicing follow-ups, so overdue invoice reminders can be sent via SMS too."
+    },
+    {
+      "q": "Can I customise the SMS templates for different lawn care services?",
+      "a": "Absolutely. You can create custom SMS templates for mowing, edging, fertilising, hedge trimming, turf installation, and any other service you offer. Sophiie uses these templates when auto-responding or suggesting replies. You can also set up conditional logic—like sending a different reminder message for first-time customers versus regulars, or including pet-friendly lawn care tips when relevant. All templates use Australian English and your business tone."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-lawn-care",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI Lawn Care",
+      "title": "AI Lawn Care",
+      "description": "24/7 AI Office Manager for Lawn Care Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/lawn-care-app",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Lawn Care App",
+      "title": "Lawn Care App",
+      "description": "24/7 AI Office Manager for Lawn Care Professionals"
+    },
+    {
+      "href": "/industries-why-sophiies/lawn-care-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "Lawn Care Business Software",
+      "title": "Lawn Care Business Software",
+      "description": "24/7 AI Office Manager for Lawn Care Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/lawn-care-software",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "Lawn Care Software",
+      "title": "Lawn Care Software",
+      "description": "24/7 AI Office Manager for Lawn Care Businesses"
+    },
+    {
+      "href": "/industries-why-sophiies/tools-for-lawn-care",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Tools for Lawn Care",
+      "title": "Tools for Lawn Care",
+      "description": "24/7 AI Office Manager & Business Software for Lawn Care Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-marketing-for-lawn-care",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI Marketing for Lawn Care",
+      "title": "AI Marketing for Lawn Care",
+      "description": "24/7 AI Marketing Automation for Lawn Care Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-carpentry",
+      "img": "https://sophie-trade-images.b-cdn.net/carpentry/trade-banner.jpg",
+      "alt": "AI Text Messaging for Carpentry Businesses",
+      "title": "AI Text Messaging for Carpentry Businesses",
+      "description": "Let Sophiie handle your SMS communication so you can focus on delivering quality carpentry work."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "AI Text Messaging for Fencing Businesses",
+      "title": "AI Text Messaging for Fencing Businesses",
+      "description": "Sophiie's AI Text Messaging responds to customer texts instantly, books jobs, follows up on quotes, and keeps clients updated—so you can focus on building fences."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Text Messaging for Flooring Businesses",
+      "title": "AI Text Messaging for Flooring Businesses",
+      "description": "Never miss a customer message again with Sophiie's AI-powered SMS that handles enquiries, confirmations, and follow-ups 24/7."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Text Messaging for HVAC Businesses",
+      "title": "AI Text Messaging for HVAC Businesses",
+      "description": "Let Sophiie handle your SMS conversations while you focus on installations, repairs, and servicing air conditioning systems."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-locksmith",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Text Messaging for Locksmith Businesses",
+      "title": "AI Text Messaging for Locksmith Businesses",
+      "description": "Let Sophiie handle every customer text message with intelligent, instant responses that book jobs and keep clients informed around the clock."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-painting",
+      "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+      "alt": "AI Text Messaging for Painting Businesses",
+      "title": "AI Text Messaging for Painting Businesses",
+      "description": "Sophiie's AI-powered messaging keeps your painting customers informed with automated quotes, job confirmations, and reminders — no manual typing required."
+    }
+  ]
+}

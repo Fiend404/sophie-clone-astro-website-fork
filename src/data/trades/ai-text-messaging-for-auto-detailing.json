@@ -1,0 +1,167 @@
+{
+  "slug": "ai-text-messaging-for-auto-detailing",
+  "pageTitle": "AI Text Messaging for Auto Detailing | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's AI Text Messaging handles bookings, confirmations, and customer enquiries for auto detailing businesses. Never miss a message again.",
+  "heroTitle": "AI Text Messaging for Auto Detailing Businesses",
+  "heroSubtitle": "Sophiie's AI Text Messaging manages every customer conversation, from booking enquiries to service reminders, so you can focus on detailing vehicles.",
+  "featuresHeading": "Why choose AI Text Messaging for Auto Detailing?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
+  "features": [
+    {
+      "title": "Automated Booking Confirmations and Reminders",
+      "desc": "Sophiie automatically sends SMS confirmations when customers book a detail, ceramic coating, or paint correction service. Follow-up reminders go out 24 hours before the appointment, reducing no-shows by up to 32%. Customers can reply to confirm, reschedule, or ask questions, and Sophiie responds instantly with your availability. All messages thread back to the customer record and job timeline, so your team always has context when a vehicle arrives.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
+    },
+    {
+      "title": "Instant Enquiry Responses for Service Packages",
+      "desc": "When a potential customer texts asking about your detail packages, ceramic coating prices, or paint correction services, Sophiie replies immediately with tailored information from your knowledge base. It answers questions about service levels, pricing tiers, turnaround times, and add-ons like leather conditioning or headlight restoration. If the enquiry is complex or requires a custom quote, Sophiie hands off to your team with full conversation history already captured and logged in the CRM.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
+    },
+    {
+      "title": "Unified Inbox for All Customer Messages",
+      "desc": "Every SMS, enquiry, and customer reply lands in one unified inbox, threaded by customer and job. Your team sees the full conversation history, whether it's a new booking request, a follow-up about paint swirls, or a question about ceramic coating warranties. Sophiie flags urgent messages and suggests AI-powered replies, so your team can respond fast without typing from scratch. Messages sync to the customer record and job timeline automatically, keeping everyone on the same page.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
+    },
+    {
+      "title": "On-the-Way and Job Status Updates",
+      "desc": "Sophiie sends automated 'on-the-way' messages to customers before mobile detailing appointments, complete with your team member's name and estimated arrival time. When a job is running longer than expected, Sophiie can send proactive updates about the delay. After service completion, it triggers review request messages and thank-you notes. All outbound messages are branded to your business and use templates you control, so every message feels personal and professional without manual effort.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
+    },
+    {
+      "title": "Follow-Up Sequences for Repeat Bookings",
+      "desc": "Sophiie tracks when customers are due for their next detail or ceramic coating maintenance and automatically sends reminder messages. For customers who had paint correction six months ago, it suggests a maintenance detail. For ceramic coating clients, it reminds them when the annual top-up is due. These automated follow-up sequences turn one-off jobs into recurring customers without you lifting a finger. Every follow-up is personalised with the customer's service history and vehicle details.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer texts to book a detail",
+      "desc": "A customer messages your business number asking about availability for a full detail on their BMW. Sophiie reads the message, checks your calendar, and replies instantly with available time slots. The customer picks a time, and Sophiie books the job, creates the customer record, and sends a confirmation SMS with service details and your address.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automated reminders reduce no-shows",
+      "desc": "24 hours before the appointment, Sophiie sends an SMS reminder with the date, time, and service booked. The customer replies to confirm. On the morning of the job, Sophiie sends an 'on-the-way' message when your team member is 15 minutes out. The customer is ready when you arrive, and the job starts on time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie answers enquiries while you work",
+      "desc": "While you're detailing a vehicle, three new messages come in: one asking about ceramic coating prices, one requesting a mobile detail quote, and one asking if you do headlight restoration. Sophiie replies to all three instantly, sending pricing information, booking a mobile assessment, and confirming your restoration service. All conversations are logged and ready for your team to review.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Follow-ups turn one-off jobs into repeat customers",
+      "desc": "Three months after a full detail, Sophiie automatically sends a follow-up message suggesting a maintenance wash. Six months after a ceramic coating, it reminds the customer it's time for an annual top-up. Customers reply to rebook, and Sophiie schedules them in. Your calendar fills with repeat work without you chasing anyone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle booking requests via SMS?",
+      "a": "Yes. When a customer texts asking to book a detail, ceramic coating, or paint correction, Sophiie checks your calendar, offers available time slots, and books the job once the customer confirms. It sends an automated confirmation message and creates the customer record and job in your system."
+    },
+    {
+      "q": "What happens if a customer asks a question Sophiie can't answer?",
+      "a": "Sophiie hands off complex enquiries to your team with full conversation history attached. You'll see the entire message thread in the unified inbox, so you have context before replying. Sophiie flags the handoff and notifies you in real-time, so urgent enquiries never sit unanswered."
+    },
+    {
+      "q": "Can I customise the messages Sophiie sends?",
+      "a": "Absolutely. You control the templates for confirmations, reminders, on-the-way messages, and follow-ups. Sophiie uses your business name, tone, and branding in every message. You can also set specific service descriptions, pricing information, and FAQs that Sophiie references when responding to customer questions."
+    },
+    {
+      "q": "Does Sophiie integrate with my existing business number?",
+      "a": "Yes. Sophiie works with your existing mobile or business number, so customers continue texting the number they know. All messages route through Sophiie's unified inbox, where your team can see every conversation threaded by customer and job. There's no need to change your number or ask customers to contact a new one."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "Auto Detailing Business Software",
+      "title": "Auto Detailing Business Software",
+      "description": "24/7 AI Office Manager for Auto Detailing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/auto-detailing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "Auto Detailing Business Software",
+      "title": "Auto Detailing Business Software",
+      "description": "24/7 AI Office Manager for Auto Detailing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/software-for-auto-detailing",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Auto Detailing Business Software",
+      "title": "Auto Detailing Business Software",
+      "description": "24/7 AI Office Manager for Auto Detailing Businesses"
+    },
+    {
+      "href": "/industries-why-sophiies/accounting-software-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "Accounting Software for Auto Detailing",
+      "title": "Accounting Software for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-carpentry",
+      "img": "https://sophie-trade-images.b-cdn.net/carpentry/trade-banner.jpg",
+      "alt": "AI Text Messaging for Carpentry Businesses",
+      "title": "AI Text Messaging for Carpentry Businesses",
+      "description": "Let Sophiie handle your SMS communication so you can focus on delivering quality carpentry work."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "AI Text Messaging for Fencing Businesses",
+      "title": "AI Text Messaging for Fencing Businesses",
+      "description": "Sophiie's AI Text Messaging responds to customer texts instantly, books jobs, follows up on quotes, and keeps clients updated—so you can focus on building fences."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Text Messaging for Flooring Businesses",
+      "title": "AI Text Messaging for Flooring Businesses",
+      "description": "Never miss a customer message again with Sophiie's AI-powered SMS that handles enquiries, confirmations, and follow-ups 24/7."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Text Messaging for HVAC Businesses",
+      "title": "AI Text Messaging for HVAC Businesses",
+      "description": "Let Sophiie handle your SMS conversations while you focus on installations, repairs, and servicing air conditioning systems."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-locksmith",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Text Messaging for Locksmith Businesses",
+      "title": "AI Text Messaging for Locksmith Businesses",
+      "description": "Let Sophiie handle every customer text message with intelligent, instant responses that book jobs and keep clients informed around the clock."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-painting",
+      "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+      "alt": "AI Text Messaging for Painting Businesses",
+      "title": "AI Text Messaging for Painting Businesses",
+      "description": "Sophiie's AI-powered messaging keeps your painting customers informed with automated quotes, job confirmations, and reminders — no manual typing required."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-pool-service",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-service/trade-banner.jpg",
+      "alt": "AI Text Messaging for Pool Service Businesses",
+      "title": "AI Text Messaging for Pool Service Businesses",
+      "description": "Sophiie's AI-powered SMS platform handles customer messages, appointment confirmations, and service updates automatically—so you can focus on keeping pools crystal clear."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-roofing",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI Text Messaging for Roofing Businesses",
+      "title": "AI Text Messaging for Roofing Businesses",
+      "description": "Never miss another customer text while you're on the roof — Sophiie's AI handles SMS conversations, appointment confirmations, and follow-ups automatically."
+    }
+  ]
+}

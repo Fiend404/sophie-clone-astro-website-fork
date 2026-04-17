@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/pressure-washing",
+  "pageTitle": "AI Calendar Management for Pressure Washing | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps pressure washing businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Pressure Washing",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Pressure Washing",
+  "featuresHeading": "Why Pressure Washing Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "High-Volume Job Sequencing for Pressure Washing Crews",
+      "desc": "A driveway clean takes 45 minutes. A full house wash takes 3 hours. Sophiie <a href=\"/trade/pressure-washing/ai-appointment-booking\">packs your daily schedule</a> with the right mix of quick and long jobs, estimates duration based on surface area, and builds in equipment setup and pack-down time at each stop. Your crews handle more jobs per day without the stress of running behind.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Weather-Smart Scheduling for Outdoor Work",
+      "desc": "Pressure washing needs dry conditions — rain makes surfaces slippery and dilutes cleaning solutions. Sophiie monitors weather forecasts, reschedules affected jobs automatically, and notifies customers of changes. Equipment maintenance and admin tasks fill bad weather days.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Route Optimisation with Water Access Planning",
+      "desc": "Pressure washing needs water supply at every site. Sophiie plans routes that account for water access availability, sequences jobs to minimise hose and equipment setup changes, and clusters nearby properties for efficient suburb-based run days.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Automated Customer Booking and Reminders",
+      "desc": "Customers book online or by phone and Sophiie slots them into the next available window based on job type, property size, and location. Automated SMS reminders reduce no-shows and ensure customers prepare their property — moving cars, clearing access, and turning on water supply.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Recurring Commercial Cleaning Contract Management",
+      "desc": "Car parks, retail frontages, and commercial buildings need regular pressure cleaning. Sophiie manages recurring contracts, schedules treatments at required intervals, and reserves capacity for your commercial clients while filling remaining availability with residential bookings.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Pressure Washing Services and Equipment",
+      "desc": "Add your service types, crew profiles, equipment specifications, coverage areas, and job duration estimates by surface type and area.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Booking System and Calendar",
+      "desc": "Link your phone, website booking form, and existing calendar. Sophiie imports your schedule and starts accepting new bookings with real-time availability.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Plans Routes, Manages Weather, Fills Your Calendar",
+      "desc": "Sophiie sequences jobs by location and duration, monitors weather impacts, handles recurring contracts, and pushes daily route updates to your operators.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Crew Productivity and Revenue Metrics",
+      "desc": "Monitor jobs per day, route efficiency, weather-related reschedules, and revenue from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Pressure Washing: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling help pressure washing businesses?",
+      "a": "Sophiie maximises daily job counts through route optimisation, manages weather-dependent scheduling automatically, handles customer bookings and reminders, and <a href=\"/trade/pressure-washing/ai-crm\">manages recurring commercial contracts</a>."
+    },
+    {
+      "q": "How does weather affect pressure washing schedules?",
+      "a": "Sophiie monitors forecasts and reschedules outdoor work when rain is expected. Equipment maintenance and admin tasks fill bad weather days, and customers are notified of changes automatically."
+    },
+    {
+      "q": "Can it manage recurring commercial pressure cleaning contracts?",
+      "a": "Yes. Recurring treatments are scheduled automatically at your chosen frequency. Commercial capacity is reserved while residential bookings fill remaining availability."
+    },
+    {
+      "q": "Does route optimisation account for water access at each site?",
+      "a": "Yes. Sophiie factors in water supply availability when planning routes and sends reminders to customers to prepare their property before the appointment."
+    },
+    {
+      "q": "How many pressure washing jobs can a crew do per day?",
+      "a": "With optimised scheduling, most crews handle 5 to 8 residential jobs per day depending on property size, compared to 3 to 5 without route optimisation."
+    },
+    {
+      "q": "Does it send appointment reminders to customers?",
+      "a": "Yes. <a href=\"/trade/pressure-washing/ai-receptionist\">Automated SMS reminders</a> go out at intervals you configure, prompting customers to move vehicles, clear access, and turn on water supply before your crew arrives."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Appointment Booking for Pressure Washing",
+      "description": "Discover how Sophiie's ai appointment booking helps pressure washing businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI CRM for Pressure Washing",
+      "description": "Discover how Sophiie's ai crm helps pressure washing businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Billing for Pressure Washing",
+      "description": "Discover how Sophiie's ai billing helps pressure washing businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/window-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/window-cleaners/hero.png",
+      "alt": "Window Cleaners",
+      "title": "AI Calendar Management for Window Cleaners",
+      "description": "See how window cleaners businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/gutter-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/gutter-cleaning/hero.png",
+      "alt": "Gutter Cleaning",
+      "title": "AI Calendar Management for Gutter Cleaning",
+      "description": "See how gutter cleaning businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/roofers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+      "alt": "Roofers",
+      "title": "AI Calendar Management for Roofers",
+      "description": "See how roofers businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Calendar Management for Deck Builders",
+      "description": "See how deck builders businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/painters",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+      "alt": "Painters",
+      "title": "AI Calendar Management for Painters",
+      "description": "See how painters businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for pressure washing",
+    "secondary_keywords": [
+      "ai calendar management for pressure washing",
+      "ai scheduling for pressure washing",
+      "job dispatch for pressure washing"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

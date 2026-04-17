@@ -1,0 +1,167 @@
+{
+  "slug": "jobs-manager-for-flooring",
+  "pageTitle": "Jobs Manager for Flooring | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Track every flooring job from quote to completion. Sophiie's Jobs Manager centralises timber, vinyl, carpet & tile installations in one dashboard.",
+  "heroTitle": "Jobs Manager Built for Flooring Businesses",
+  "heroSubtitle": "Track every installation from measure-up to final walkthrough—no more juggling spreadsheets, texts, and paper dockets.",
+  "featuresHeading": "Why choose Jobs Manager for Flooring?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
+  "features": [
+    {
+      "title": "End-to-End Job Tracking from Measure to Final Snag",
+      "desc": "Sophiie's Jobs Manager creates a digital timeline for every flooring job—from initial measure-up through substrate prep, installation, and final inspection. Attach photos of subfloor moisture readings, material delivery dockets, and completed rooms. Status updates auto-sync with your team so everyone knows whether a job is awaiting screed cure, ready for lay, or flagged for a callback. No more hunting through text threads or photo rolls on install day.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg"
+    },
+    {
+      "title": "Material and Subcontractor Coordination in One Place",
+      "desc": "Link supplier invoices, product batch numbers, and subcontractor schedules directly to each job card. When you order engineered oak from one supplier and underlay from another, Sophiie tracks delivery dates and flags mismatches before your crew arrives on-site. If a tiler subbie needs access codes or a plumber must finish before you lay vinyl, add those notes and due dates to the job timeline so nothing gets missed.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg"
+    },
+    {
+      "title": "Handover Notes for Multi-Day Installs",
+      "desc": "Flooring jobs often span multiple days and crew rotations. Sophiie's Jobs Manager lets your lead installer log end-of-day progress—rooms completed, adhesive cure times, any substrate issues—so the next crew picks up exactly where they left off. Attach voice memos or photos of tricky transitions. New apprentices or relief staff can read the job history in seconds, reducing mistakes and rework on complex LVT or herringbone timber layouts.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg"
+    },
+    {
+      "title": "Warranty and Snag List Management",
+      "desc": "After final installation, create a digital snag list for minor touch-ups—scuffed skirting, grout haze, or a loose tile. Assign tasks to specific crew members and set due dates. Once the job moves to 'complete', Sophiie archives all photos, material specs, and installation notes for warranty claims. If a customer reports a plank lifting six months later, you have batch numbers, acclimatisation records, and installer sign-off at your fingertips.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
+    },
+    {
+      "title": "Real-Time Job Profitability and Stage Alerts",
+      "desc": "Sophiie calculates actual costs—labour hours, material invoices, waste allowances—against your original quote as the job progresses. If a hybrid flooring install is trending over budget due to extra levelling compound, you'll see the alert before final invoice. Track which job types (polished concrete vs engineered timber) deliver the best margins, and flag jobs stuck in 'awaiting client decision' for automated follow-up.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Enquiry Captured, Job Card Created",
+      "desc": "A homeowner calls about replacing carpet with hybrid flooring. Sophiie answers, captures room dimensions and substrate type, then auto-generates a job card tagged 'Quote Required'. You receive a summary with the customer's photos of the existing floor.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Quote Sent, Job Status Auto-Updates",
+      "desc": "You measure on-site and send a quote through Sophiie. When the customer accepts, the job card moves to 'Accepted—Awaiting Materials'. You order the hybrid planks and underlay; Sophiie logs supplier delivery dates and notifies your installer when stock arrives.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Install Day Progress Logged",
+      "desc": "Your crew starts the install. At the end of day one, they upload a photo of the completed living area and note that the hallway subfloor needs minor patching. The job card updates to 'In Progress—Day 2 Scheduled'. The next crew sees the patch requirement before they arrive.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Job Completed, Invoice Issued",
+      "desc": "Final walkthrough is done. Your installer marks the job 'Complete' and attaches before-and-after photos. Sophiie auto-generates an invoice, sends it to the customer, and archives all install documentation—batch numbers, substrate readings, warranty terms—for future reference.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I attach material batch numbers and supplier dockets to each flooring job?",
+      "a": "Yes. Sophiie's Jobs Manager lets you upload PDFs, photos, and invoices directly to the job card. Link product batch numbers, moisture meter readings, and delivery dockets so you have a complete audit trail for warranty claims or quality disputes. Everything lives in one place, searchable by job or customer name."
+    },
+    {
+      "q": "How does Jobs Manager handle multi-room installs that span several days?",
+      "a": "Each job card includes a day-by-day timeline. Your crew can log progress notes, attach room-specific photos, and flag any substrate or transition issues. The next crew—or a relief installer—reads the timeline before starting, so they know exactly which rooms are done, what adhesive cure time remains, and any special client requests (e.g. furniture to move)."
+    },
+    {
+      "q": "Does Sophiie track which flooring job types are most profitable?",
+      "a": "Absolutely. Sophiie compares your quoted price against actual material costs, labour hours, and waste for every job. You'll see which services—polished concrete, engineered timber, LVT—deliver the best margins, and where you're consistently underquoting. Use that data to refine pricing and focus on high-margin work."
+    },
+    {
+      "q": "Can I assign snag list tasks to specific crew members after installation?",
+      "a": "Yes. Once the main install is complete, create a snag list for minor touch-ups—grout cleaning, skirting paint, or a loose plank. Assign each task to a crew member, set a due date, and Sophiie sends them a reminder. When they mark it done, the job moves to 'Fully Complete' and you can issue the final invoice with confidence."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Fencing Businesses",
+      "title": "Jobs Manager Built for Fencing Businesses",
+      "description": "Track every fence installation, repair, and maintenance job from enquiry to completion with Sophiie's intelligent Jobs Manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-roofing",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Roofing Businesses",
+      "title": "Jobs Manager Built for Roofing Businesses",
+      "description": "Track every job from first enquiry to final invoice with Sophiie's AI-powered Jobs Manager designed for roofing contractors."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Appliance Repair Businesses",
+      "title": "Jobs Manager Built for Appliance Repair Businesses",
+      "description": "Track every fridge, washer, and dishwasher repair from first call to final invoice with Sophiie's AI-powered jobs manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-arborist",
+      "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Arborist & Tree Service Businesses",
+      "title": "Jobs Manager Built for Arborist & Tree Service Businesses",
+      "description": "Track every tree removal, pruning job, and stump grind from enquiry to invoice with Sophiie's AI-powered Jobs Manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Auto Detailing Businesses",
+      "title": "Jobs Manager Built for Auto Detailing Businesses",
+      "description": "Track every vehicle detail, polish, ceramic coating, and correction job from first call to final payment — all in one place."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Concrete & Paving Businesses",
+      "title": "Jobs Manager Built for Concrete & Paving Businesses",
+      "description": "Track every slab, driveway, and patio job from enquiry to final pour with Sophiie's AI-powered Jobs Manager."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-painting",
+      "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Painting Contractors",
+      "title": "Jobs Manager Built for Painting Contractors",
+      "description": "Track every prep, coat, and finish stage with AI-powered job timelines that keep your crew in sync and customers informed."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-pool-service",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-service/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Pool Service Professionals",
+      "title": "Jobs Manager Built for Pool Service Professionals",
+      "description": "Track every maintenance visit, chemical treatment, and repair from first call to final invoice—all in one centralised system."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Pressure Washing Businesses",
+      "title": "Jobs Manager Built for Pressure Washing Businesses",
+      "description": "Track every driveway, roof, deck, and commercial job from first enquiry to final payment—no more lost notes or forgotten follow-ups."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-solar",
+      "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Solar Installers",
+      "title": "Jobs Manager Built for Solar Installers",
+      "description": "Track every solar job from first enquiry to final invoice with Sophiie's AI-powered job management system."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-window-cleaning",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+      "alt": "Jobs Manager for Window Cleaning Businesses",
+      "title": "Jobs Manager for Window Cleaning Businesses",
+      "description": "Track every residential and commercial window cleaning job from first enquiry to final invoice—all in one place."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Business Software",
+      "title": "Flooring Business Software",
+      "description": "24/7 AI Office Manager for Flooring Companies"
+    }
+  ]
+}

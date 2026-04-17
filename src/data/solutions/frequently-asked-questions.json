@@ -1,0 +1,33 @@
+{
+  "slug": "frequently-asked-questions",
+  "pageTitle": "AI Automated Question Answering & Response | Sophiie AI",
+  "metaDescription": "Automate answers to common customer questions with Sophiie AI's FAQ solutions for faster support.",
+  "heroTitle": "AI FAQ Assistant",
+  "heroSubtitle": "An AI FAQ and Info Assistant That Answers Customer Questions Automatically",
+  "meetTitle": "Streamline FAQ Responses with Sophiie",
+  "meetDesc": "Stop repeating the same answers to the same questions. Sophiie uses your knowledge base to answer FAQs instantly and accurately — over the phone, via email or through chat — freeing your team to focus on complex enquiries.",
+  "featuresTitle": "How Sophiie Handles FAQs",
+  "features": [
+    { "title": "Knowledge Hub Integration", "desc": "Sophiie pulls answers directly from your centralised knowledge base so responses are always accurate and consistent." },
+    { "title": "Customised Responses", "desc": "Tailor how Sophiie answers common questions to match your brand voice and communication style." },
+    { "title": "Efficient Management", "desc": "Update your FAQ database in one place and Sophiie applies the changes across all channels instantly." },
+    { "title": "Save Time", "desc": "Automate the most repetitive part of customer communication so your team can focus on high-value work." }
+  ],
+  "whyChooseTitle": "Why Use Sophiie for FAQ Handling?",
+  "whyChoose": [
+    { "title": "Provide Instant Answers", "desc": "Customers get immediate responses without waiting on hold or for an email reply." },
+    { "title": "Boost Customer Satisfaction", "desc": "Fast, accurate answers keep customers happy and reduce frustration." },
+    { "title": "Stay Organised", "desc": "All FAQ content is managed from a single knowledge base — easy to update, impossible to forget." },
+    { "title": "Reduce Support Tickets", "desc": "By answering common questions automatically, Sophiie dramatically reduces the volume of support requests your team handles." }
+  ],
+  "faqs": [
+    { "q": "How does Sophiie answer FAQs over the phone?", "a": "Sophiie listens to the caller's question, matches it against your knowledge base, and delivers a clear, natural-sounding answer in real time." },
+    { "q": "What types of FAQs can Sophiie handle?", "a": "Pricing, service details, opening hours, location, booking processes, policies — anything you add to your knowledge base." },
+    { "q": "Can Sophiie handle complex customer questions?", "a": "For complex questions outside the knowledge base, Sophiie escalates to a human team member with full context." },
+    { "q": "How does Sophiie ensure answers are accurate?", "a": "All answers come from your verified knowledge base. You control the content, so accuracy is guaranteed." },
+    { "q": "Can Sophiie answer FAQs outside of business hours?", "a": "Yes. Sophiie works 24/7, so customers always get answers regardless of when they call." },
+    { "q": "What happens if Sophiie doesn't have an answer?", "a": "Sophiie lets the caller know, takes their details, and flags the question for your team to follow up." }
+  ],
+  "ctaTitle": "Ready to Upgrade Your FAQ Handling?",
+  "ctaDesc": "Let Sophiie answer the repetitive questions so your team can tackle the big ones. Book a free demo and see how fast your FAQ handling can be."
+}

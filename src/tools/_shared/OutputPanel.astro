@@ -1,0 +1,50 @@
+---
+export interface Props {
+  id: string;         // DOM id of the <pre> holding the output text
+  label: string;      // heading above the output
+  copyId?: string;    // DOM id of the copy button (auto-computed if omitted)
+}
+const { id, label, copyId = `${Astro.props.id}-copy` } = Astro.props;
+---
+
+<div class="mt-6">
+  <div class="flex items-center justify-between mb-2">
+    <div class="text-sm font-semibold text-[#182230]">{label}</div>
+    <button
+      id={copyId}
+      type="button"
+      class="inline-flex items-center gap-1 text-xs font-semibold text-[#36a5e1] hover:text-[#2b84b4] transition-colors px-3 py-1.5 rounded-lg border border-[#e5e7eb] hover:bg-[#f0f7ff]"
+    >
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="9" y="9" width="13" height="13" rx="2"/>
+        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+      </svg>
+      <span data-copy-label>Copy</span>
+    </button>
+  </div>
+  <pre
+    id={id}
+    class="w-full min-h-[160px] bg-white border border-[#e5e7eb] rounded-xl p-4 text-sm text-[#101828] whitespace-pre-wrap break-words font-sans leading-6"
+  ></pre>
+</div>
+
+<script is:inline define:vars={{ id, copyId }}>
+  (function () {
+    var btn = document.getElementById(copyId);
+    var pre = document.getElementById(id);
+    if (!btn || !pre) return;
+    btn.addEventListener("click", function () {
+      var text = pre.textContent || "";
+      var label = btn.querySelector("[data-copy-label]");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          if (label) {
+            var orig = label.textContent;
+            label.textContent = "Copied!";
+            setTimeout(function () { label.textContent = orig; }, 1500);
+          }
+        });
+      }
+    });
+  })();
+</script>

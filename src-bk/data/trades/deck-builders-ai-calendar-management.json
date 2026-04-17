@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/deck-builders",
+  "pageTitle": "AI Calendar Management for Deck Builders | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps deck builders businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Deck Builders",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Deck Builders",
+  "featuresHeading": "Why Deck Builders Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "Multi-Day Project Scheduling for Deck Builds",
+      "desc": "A standard deck build runs 3 to 5 days. A large entertaining area with a pergola takes 2 weeks. Sophiie tracks each project phase — demolition, framing, decking, balustrades, finishing — and schedules your crew across the full timeline. It prevents double-booking your team and ensures materials arrive before each phase begins.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Weather-Dependent Build Schedule Management",
+      "desc": "Rain stops outdoor construction. Sophiie monitors BOM forecasts and automatically reschedules weather-affected build days, notifies customers of delays, and shifts indoor prep work or smaller covered jobs into wet weather slots. Your crew stays productive even when the weather does not cooperate.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Subcontractor and Supplier Calendar Coordination",
+      "desc": "Concreters pour footings before you frame. Electricians wire outdoor lighting after you finish. Sophiie coordinates subcontractor availability with your build schedule, sends booking confirmations to subbies, and adjusts timelines when one trade runs over — keeping the whole project on track.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Materials Delivery Scheduling Tied to Build Phases",
+      "desc": "Timber delivery needs to arrive before framing day. Hardware and balustrades need to be on-site for finishing. Sophiie ties material delivery dates to project phases and <a href=\"/trade/deck-builders/ai-email-responder\">sends order reminders</a> to your suppliers with enough lead time to avoid delays that push out your schedule.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Quote-to-Build Pipeline Calendar",
+      "desc": "Sophiie <a href=\"/trade/deck-builders/ai-crm\">manages your pipeline</a> from initial site visit through to build completion. Quote appointments, measure-ups, council submissions, and build start dates all live on one calendar. You see exactly how many jobs are in each stage and when your next available build slot opens up.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Build Services and Crew",
+      "desc": "Add your project types, crew profiles, subcontractor contacts, material suppliers, and service areas. Define build phases and typical durations for each project size.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Calendar and Project Pipeline",
+      "desc": "Link your existing calendar, quote system, and booking channels. Sophiie imports your current projects and starts managing the pipeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Schedules Builds, Coordinates Subbies, Tracks Weather",
+      "desc": "Sophiie plans multi-day build schedules, coordinates subcontractor bookings, monitors weather forecasts, and pushes daily plans to your crew with real-time adjustments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Project Progress and Pipeline Capacity",
+      "desc": "Monitor active builds, upcoming start dates, and pipeline stages from the Sophiie dashboard. Plan crew allocation weeks ahead and identify when you can take on new projects.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Deck Builders: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling work for deck building businesses?",
+      "a": "Sophiie manages multi-day build schedules, coordinates subcontractors and material deliveries, monitors weather forecasts, and keeps your pipeline organised from quote through to completion — all on one calendar."
+    },
+    {
+      "q": "Can Sophiie coordinate subcontractor schedules with my builds?",
+      "a": "Yes. The AI <a href=\"/trade/deck-builders/ai-appointment-booking\">books subcontractors</a> for their required phases, sends confirmations, and adjusts the timeline if any trade runs over. Everyone stays aligned without you playing phone tag."
+    },
+    {
+      "q": "How does weather-dependent scheduling work?",
+      "a": "Sophiie checks BOM forecasts daily and flags build days at risk from rain or extreme weather. It automatically suggests reschedule dates and shifts indoor prep or covered work into wet weather slots."
+    },
+    {
+      "q": "Can it track material deliveries against build phases?",
+      "a": "Absolutely. You tie delivery dates to project phases and Sophiie sends order reminders to suppliers with enough lead time. If a delivery is delayed, the AI adjusts the build schedule accordingly."
+    },
+    {
+      "q": "Does it manage the quote-to-build pipeline?",
+      "a": "Yes. Site visits, quotes, council submissions, and build start dates all live on one calendar. You can see your pipeline at a glance and know exactly when your next available build slot opens."
+    },
+    {
+      "q": "How far in advance can I schedule builds?",
+      "a": "As far as you need. Sophiie manages your forward pipeline and shows crew availability weeks or months ahead, so you can commit to start dates with confidence."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Appointment Booking for Deck Builders",
+      "description": "Discover how Sophiie's ai appointment booking helps deck builders businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI CRM for Deck Builders",
+      "description": "Discover how Sophiie's ai crm helps deck builders businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Billing for Deck Builders",
+      "description": "Discover how Sophiie's ai billing helps deck builders businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/landscapers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+      "alt": "Landscapers",
+      "title": "AI Calendar Management for Landscapers",
+      "description": "See how landscapers businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Calendar Management for Outdoor Lighting",
+      "description": "See how outdoor lighting businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/painters",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+      "alt": "Painters",
+      "title": "AI Calendar Management for Painters",
+      "description": "See how painters businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Calendar Management for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI Calendar Management for Handyman Services",
+      "description": "See how handyman services businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for deck builders",
+    "secondary_keywords": [
+      "ai calendar management for deck builders",
+      "ai scheduling for deck builders",
+      "job dispatch for deck builders"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

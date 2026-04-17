@@ -1,0 +1,97 @@
+{
+  "slug": "quoting",
+  "pageTitle": "AI Quoting Software | Sophiie AI",
+  "metaDescription": "Create professional quotes instantly using Sophiie AI. Build quotes from your service list, send them to customers, and convert accepted quotes into jobs automatically.",
+  "heroTitle": "AI Quoting Software",
+  "heroSubtitle": "Create, Send and Track Professional Quotes in Seconds",
+  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee44596fa457fc11e431ac_file.svg",
+  "heroLottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/69b7d84a8fcf053632919a4e_Cq33zCHWbg%20(1).json",
+  "meetTitle": "Meet Sophiie, Your AI Quote Assistant",
+  "meetDesc": "Stop losing jobs because your quotes take too long. Sophiie builds professional quotes from your service and product list, sends them to customers instantly, and converts accepted quotes straight into scheduled jobs.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee44596fa457fc11e431ac_file.svg",
+  "featuresTitle": "What Can Sophiie Do for Quoting?",
+  "whyChooseTitle": "Why Choose Sophiie for Quoting?",
+  "ctaImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee44596fa457fc11e431ac_file.svg",
+  "faqSubtitle": "Find quick answers to common questions about Sophiie's quoting features.",
+  "bottomCtaTitle": "Ready to Win More Work?",
+  "bottomCtaDesc": "Let Sophiie turn every enquiry into a professional quote and every accepted quote into a booked job. Quote faster, win more, grow your business.",
+  "features": [
+    {
+      "title": "Quote Jobs in Seconds",
+      "desc": "Select services from your pre-built list, add quantities and Sophiie generates a professional quote instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/69b7d84a8fcf053632919a4e_Cq33zCHWbg%20(1).json"
+    },
+    {
+      "title": "Built From Your Product and Service List",
+      "desc": "Your services, pricing and descriptions are pre-loaded so every quote is accurate and consistent.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/69b7d84a8fcf053632919a4e_Cq33zCHWbg%20(1).json"
+    },
+    {
+      "title": "Send Quotes to Customers Instantly",
+      "desc": "Quotes are emailed or texted to customers the moment they're ready — no delays, no forgotten follow-ups.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/69b7d84a8fcf053632919a4e_Cq33zCHWbg%20(1).json"
+    },
+    {
+      "title": "From Quote to Job",
+      "desc": "When a customer accepts, Sophiie automatically creates the job, schedules it and sends confirmation — zero manual steps.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/69b7d84a8fcf053632919a4e_Cq33zCHWbg%20(1).json"
+    }
+  ],
+  "whyChoose": [
+    {
+      "title": "Built From Your Services",
+      "desc": "Quotes pull directly from your service catalogue so pricing is always consistent and up to date.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69b7d3e4393191054dbf1f61_quote-why-choose-icon1.png"
+    },
+    {
+      "title": "Faster Quotes",
+      "desc": "Generate and send professional quotes in under 30 seconds — before your competitor even picks up the phone.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69b7d4003725bec184ab6b1a_quote-why-choose-icon2.png"
+    },
+    {
+      "title": "Consistent Pricing",
+      "desc": "No more guessing or misquoting. Every quote uses your pre-set prices, margins and GST settings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69b7d41d4b970168848906f7_quote-why-choose-icon3.png"
+    },
+    {
+      "title": "Ready for the Next Step",
+      "desc": "Accepted quotes automatically become jobs with scheduling, invoicing and customer notifications handled.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69b7d4347d4ab8af4c4e9b0d_quote-why-choose-icon4.png"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does AI quoting work?",
+      "a": "Sophiie uses your pre-loaded service and product list to build quotes. Select the items, adjust quantities, and she generates a professional quote ready to send."
+    },
+    {
+      "q": "Can I customise my quotes?",
+      "a": "Yes. Add your logo, terms and conditions, payment details and custom notes. Every quote looks professional and on-brand."
+    },
+    {
+      "q": "Can Sophiie send quotes to customers automatically?",
+      "a": "Yes. Quotes can be sent via email or SMS the moment they are created, with automatic follow-up reminders if the customer hasn't responded."
+    },
+    {
+      "q": "What happens when a customer accepts a quote?",
+      "a": "Sophiie automatically creates the job, schedules it based on crew availability, and sends the customer a confirmation — no manual data entry."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Jobs Manager",
+      "desc": "Track every job from booking to completion with real-time updates and crew assignment.",
+      "href": "/services/jobs-manager"
+    },
+    {
+      "title": "AI Phone Answering",
+      "desc": "Never miss a call again — Sophiie answers, qualifies leads, and routes inquiries seamlessly.",
+      "href": "/services/ai-phone-answering"
+    },
+    {
+      "title": "AI Email Responder",
+      "desc": "Let Sophiie handle your email inquiries with speed and precision, keeping your inbox organised.",
+      "href": "/services/ai-email-responder"
+    }
+  ]
+}

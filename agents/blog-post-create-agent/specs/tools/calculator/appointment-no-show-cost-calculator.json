@@ -1,0 +1,62 @@
+{
+  "title": "Appointment No-Show Cost Calculator",
+  "icon": "📅",
+  "inputs": [
+    {
+      "id": "appointments",
+      "label": "Monthly appointments",
+      "type": "number",
+      "default": 120.0,
+      "min": 0.0,
+      "max": 5000.0,
+      "step": 5.0,
+      "prefix": null,
+      "suffix": "appts/mo",
+      "hint": "Total bookings per month"
+    },
+    {
+      "id": "noShowRate",
+      "label": "Current no-show rate",
+      "type": "slider",
+      "default": 12.0,
+      "min": 0.0,
+      "max": 30.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Industry average is 10-15%, rising to 20-30% without confirmation"
+    },
+    {
+      "id": "avgValue",
+      "label": "Average appointment value",
+      "type": "number",
+      "default": 350.0,
+      "min": 0.0,
+      "max": 10000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": "Revenue per completed appointment"
+    },
+    {
+      "id": "reductionPct",
+      "label": "No-show reduction with reminders",
+      "type": "slider",
+      "default": 32.0,
+      "min": 0.0,
+      "max": 42.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Sophiie Smart Scheduling reduces no-shows by up to 32%; SMS reminders up to 38-42%"
+    }
+  ],
+  "formula": "appointments * (noShowRate/100) * avgValue * (reductionPct/100)",
+  "result": {
+    "label": "Monthly revenue recovered from reduced no-shows",
+    "format": "money",
+    "tone": "success",
+    "sublabel": "Based on your no-show rate x appointments x value x reduction %"
+  },
+  "notes": "Baselines from article: 120 appointments/month, 12% no-show rate, $350 average job value = $5,040/month loss (paragraph 2 of 'How Much Do Appointment No-Shows Cost'). No-show rate range 10-15% (up to 20-30% without confirmation) cited in industry benchmarks paragraph. Reduction percentages: Sophiie Smart Scheduling up to 32%, SMS reminders 38-42%, automated reminder software 30-40% (multiple sections). Formula: appointments x no-show rate x value x reduction = monthly savings."
+}

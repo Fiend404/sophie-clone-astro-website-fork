@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/landscapers",
+  "pageTitle": "AI Calendar Management for Landscapers | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps landscapers businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Landscapers",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Landscapers",
+  "featuresHeading": "Why Landscapers Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "AI Crew Scheduling for Projects and Maintenance",
+      "desc": "Your construction crew builds a retaining wall this week while your maintenance team runs 40 weekly mowing rounds. Sophiie <a href=\"/trade/landscapers/ai-crm\">manages both workstreams</a> on one calendar, allocating project crews to multi-day builds and maintenance teams to optimised weekly routes. When a project needs extra hands, it temporarily reassigns maintenance staff and adjusts their rounds.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Weather-Smart Scheduling for Outdoor Work",
+      "desc": "Rain cancels paving. Extreme heat limits planting. Sophiie monitors BOM forecasts, flags weather-affected jobs, and reshuffles your schedule to move indoor prep, nursery pickups, and planning tasks into bad weather days. Outdoor work is automatically rescheduled to the next suitable day with <a href=\"/trade/landscapers/ai-email-responder\">customer notifications sent</a>.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Route Optimisation for Maintenance Rounds",
+      "desc": "Weekly mowing and garden maintenance runs cover dozens of properties per crew. Sophiie optimises these routes by suburb, accounts for job duration at each property, and builds efficient run sequences that save 30 to 60 minutes of driving per crew per day. It also reoptimises when new clients are added to the round.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Multi-Week Project Phase Management",
+      "desc": "A full landscape transformation takes 3 to 6 weeks across earthworks, hardscaping, irrigation, planting, and finishing. Sophiie schedules each phase with material delivery coordination, subcontractor bookings, and crew allocation. It tracks progress and adjusts timelines when weather or supply delays push phases back.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Seasonal Capacity Planning and Upsell Scheduling",
+      "desc": "Spring brings a surge in new landscaping projects. Winter slows maintenance. Sophiie forecasts seasonal demand, helps you plan crew hiring and equipment purchases months ahead, and promotes seasonal services — mulching in autumn, winter pruning, spring planting packages — to keep revenue steady year-round.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Landscaping Services and Crews",
+      "desc": "Add your service types, crew profiles, equipment inventory, subcontractor contacts, and coverage areas. Set up maintenance rounds and project phase templates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Import Your Client Base and Maintenance Rounds",
+      "desc": "Connect your existing calendar and client list. Sophiie imports weekly maintenance rounds, active projects, and pipeline enquiries.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Optimises Routes, Schedules Projects, Manages Weather",
+      "desc": "Sophiie builds optimised maintenance routes, schedules multi-week projects with phase tracking, and adjusts the calendar for weather impacts — all with real-time crew updates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Crew Utilisation and Seasonal Revenue",
+      "desc": "Monitor maintenance round efficiency, project timelines, crew hours, and seasonal booking trends from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Landscapers: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI calendar management help landscaping businesses?",
+      "a": "Sophiie manages both maintenance rounds and construction projects on one calendar. It optimises routes, <a href=\"/trade/landscapers/ai-appointment-booking\">schedules multi-week builds</a>, adjusts for weather, and coordinates crews, equipment, and subcontractors."
+    },
+    {
+      "q": "Can it handle both weekly maintenance and project work?",
+      "a": "Yes. Maintenance teams run optimised weekly routes while construction crews are allocated to multi-day projects. Sophiie manages both workstreams and can temporarily reassign staff between them when needed."
+    },
+    {
+      "q": "How does weather affect the scheduling?",
+      "a": "Sophiie monitors BOM forecasts and reschedules outdoor work when conditions are unsafe or unsuitable. Indoor prep and planning tasks are moved into bad weather days to keep crews productive."
+    },
+    {
+      "q": "Does it optimise maintenance routes when new clients are added?",
+      "a": "Absolutely. When a new client joins a round, Sophiie reoptimises the route sequence to incorporate them efficiently without adding unnecessary driving time."
+    },
+    {
+      "q": "Can it manage multi-week landscaping projects?",
+      "a": "Yes. Each project phase — earthworks, hardscaping, irrigation, planting — is scheduled with material deliveries and subcontractor coordination. Sophiie tracks progress and adjusts timelines as needed."
+    },
+    {
+      "q": "How does seasonal capacity planning work?",
+      "a": "Sophiie forecasts demand based on historical booking patterns and helps you plan crew hiring, equipment, and seasonal service promotions months ahead."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/landscapers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+      "alt": "Landscapers",
+      "title": "AI Appointment Booking for Landscapers",
+      "description": "Discover how Sophiie's ai appointment booking helps landscapers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/landscapers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+      "alt": "Landscapers",
+      "title": "AI CRM for Landscapers",
+      "description": "Discover how Sophiie's ai crm helps landscapers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/landscapers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+      "alt": "Landscapers",
+      "title": "AI Billing for Landscapers",
+      "description": "Discover how Sophiie's ai billing helps landscapers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI Calendar Management for Lawn Care",
+      "description": "See how lawn care businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/arborists",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+      "alt": "Arborists",
+      "title": "AI Calendar Management for Arborists",
+      "description": "See how arborists businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/stump-grinding",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/stump-grinding/hero.png",
+      "alt": "Stump Grinding",
+      "title": "AI Calendar Management for Stump Grinding",
+      "description": "See how stump grinding businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Calendar Management for Deck Builders",
+      "description": "See how deck builders businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Calendar Management for Outdoor Lighting",
+      "description": "See how outdoor lighting businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/phone.png",
+  "seo": {
+    "primary_keyword": "crew scheduling software for landscapers",
+    "secondary_keywords": [
+      "ai calendar management for landscapers",
+      "ai scheduling for landscapers",
+      "job dispatch for landscapers"
+    ],
+    "total_sv": 40,
+    "keyword_count": 1
+  }
+}

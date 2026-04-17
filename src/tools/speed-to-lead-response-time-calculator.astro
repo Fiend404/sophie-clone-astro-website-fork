@@ -1,0 +1,98 @@
+---
+// Auto-generated from specs/tools/speed-to-lead-response-time-calculator.json
+// Generator notes: Formula based on the 'How to Calculate Your Speed-to-Lead Cost' section: monthly leads × avg job value × (fast conversion% − current conversion%). Defaults (120 leads, $450 avg job, 18% current, 35% fast) come directly from the trades worked example, which yields the $9,180/month gap cited in the article and FAQ.
+// Formula: leads * avgJobValue * ((fastConversion/100) - (currentConversion/100))
+import ToolCard from "./_shared/ToolCard.astro";
+import NumberInput from "./_shared/NumberInput.astro";
+import Slider from "./_shared/Slider.astro";
+import ResultPanel from "./_shared/ResultPanel.astro";
+
+const title = "Speed-to-Lead Revenue Loss Calculator";
+const description = "Calculate how much revenue your business loses to slow lead follow-up. Use our free speed-to-lead calculator to measure response time costs and see the ROI of answering every enquiry within 60 seconds.";
+---
+
+<ToolCard title={title} description={description} icon="\u23f1\ufe0f">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+    <NumberInput
+      id="leads"
+      label="Monthly inbound leads"
+      value={120.0} min={0.0} max={10000.0} step={5.0} suffix="leads/mo" hint="Calls, form submissions, emails, chat enquiries"
+    />
+    <NumberInput
+      id="avgJobValue"
+      label="Average job / deal value"
+      value={450.0} min={0.0} max={100000.0} step={50.0} prefix="$" hint="Trades avg $450; real estate commission $8,000\u2013$25,000+"
+    />
+    <Slider
+      id="currentConversion"
+      label="Current conversion rate"
+      value={18.0}
+      min={1.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+    <Slider
+      id="fastConversion"
+      label="Conversion rate with sub-1-minute response"
+      value={35.0}
+      min={1.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+  </div>
+
+  <ResultPanel
+    id="tool-result"
+    label="Monthly revenue lost to slow response"
+    initial="–"
+    tone="warning"
+    sublabel="Revenue recoverable by responding within 60 seconds"
+  />
+
+  <script is:inline>
+    (function () {
+      var IDS = ["leads", "avgJobValue", "currentConversion", "fastConversion"];
+      var fmt = {
+        money:   function (n) { return '$' + Math.round(Math.max(0, n)).toLocaleString(); },
+        percent: function (n) { return (Math.round(Math.max(0, n) * 10) / 10).toFixed(1) + '%'; },
+        number:  function (n) { return Math.round(Math.max(0, n)).toLocaleString(); },
+        hours:   function (n) { return (Math.round(Math.max(0, n) * 10) / 10) + ' hrs'; },
+        days:    function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' days'; },
+        calls:   function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' calls'; }
+      };
+      var getNum = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return 0;
+        var v = parseFloat(el.value);
+        return isFinite(v) ? v : 0;
+      };
+      var compute = function () {
+        var leads = getNum("leads");
+        var avgJobValue = getNum("avgJobValue");
+        var currentConversion = getNum("currentConversion");
+        var fastConversion = getNum("fastConversion");
+        var result;
+        try {
+          result = (leads * avgJobValue * ((fastConversion/100) - (currentConversion/100)));
+          if (!isFinite(result)) result = 0;
+        } catch (e) {
+          result = 0;
+        }
+        var out = document.getElementById('tool-result');
+        if (out) out.textContent = fmt["money"](result);
+      };
+      IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', compute);
+      });
+      // Defer initial compute so inputs are ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', compute);
+      } else {
+        compute();
+      }
+    })();
+  </script>
+</ToolCard>

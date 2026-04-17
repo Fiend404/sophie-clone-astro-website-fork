@@ -1,0 +1,114 @@
+---
+// Auto-generated from specs/tools/business-automation-savings-calculator.json
+// Generator notes: Constants sourced from article: 85% missed-call capture rate (Section 'How Much Does Business Automation Save' + Example 1), 30% baseline missed call rate, $400 avg job value and 35% conversion (Section 'How Much Does Business Automation Save'), 15-20 admin hrs/week and $95/hr electrician benchmark, 10-20 calls/day, and ~$300/mo Sophiie platform cost. Monthly calls = callsPerDay * 22 working days. Admin savings conservatively halved per article's 'even if only half of that recovered time converts to paid jobs' guidance.
+// Formula: ((callsPerDay * 22 * (missedPct/100) * 0.85 * (conversionPct/100) * avgJobValue) + (adminHours * 4 * hourlyRate * 0.5)) - 300
+import ToolCard from "./_shared/ToolCard.astro";
+import NumberInput from "./_shared/NumberInput.astro";
+import Slider from "./_shared/Slider.astro";
+import ResultPanel from "./_shared/ResultPanel.astro";
+
+const title = "Business Automation Savings Calculator";
+const description = "Use our free calculator to estimate how much time and money your business could save by automating phone answering, scheduling, invoicing, and customer follow-ups. Backed by industry benchmarks from real trades and service businesses.";
+---
+
+<ToolCard title={title} description={description} icon="\u2699\ufe0f">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+    <NumberInput
+      id="callsPerDay"
+      label="Calls received per day"
+      value={15.0} min={0.0} max={200.0} step={1.0} suffix="calls/day" hint="Typical trades business gets 10-20 calls/day"
+    />
+    <Slider
+      id="missedPct"
+      label="% of calls currently missed"
+      value={30.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+    <NumberInput
+      id="avgJobValue"
+      label="Average job value"
+      value={400.0} min={0.0} max={50000.0} step={10.0} prefix="$"
+    />
+    <Slider
+      id="conversionPct"
+      label="Lead \u2192 booking conversion rate"
+      value={35.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+    <Slider
+      id="adminHours"
+      label="Admin hours per week"
+      value={15.0}
+      min={0.0}
+      max={40.0}
+      step={1.0}
+      suffix="hrs/week"
+    />
+    <NumberInput
+      id="hourlyRate"
+      label="Your hourly rate"
+      value={95.0} min={0.0} max={500.0} step={5.0} prefix="$" suffix="/hr"
+    />
+  </div>
+
+  <ResultPanel
+    id="tool-result"
+    label="Estimated monthly savings"
+    initial="–"
+    tone="success"
+    sublabel="Net of ~$300/mo Sophiie platform cost \u2014 combines recovered missed-call revenue (85% capture) and 50% of admin time converted to billable hours"
+  />
+
+  <script is:inline>
+    (function () {
+      var IDS = ["callsPerDay", "missedPct", "avgJobValue", "conversionPct", "adminHours", "hourlyRate"];
+      var fmt = {
+        money:   function (n) { return '$' + Math.round(Math.max(0, n)).toLocaleString(); },
+        percent: function (n) { return (Math.round(Math.max(0, n) * 10) / 10).toFixed(1) + '%'; },
+        number:  function (n) { return Math.round(Math.max(0, n)).toLocaleString(); },
+        hours:   function (n) { return (Math.round(Math.max(0, n) * 10) / 10) + ' hrs'; },
+        days:    function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' days'; },
+        calls:   function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' calls'; }
+      };
+      var getNum = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return 0;
+        var v = parseFloat(el.value);
+        return isFinite(v) ? v : 0;
+      };
+      var compute = function () {
+        var callsPerDay = getNum("callsPerDay");
+        var missedPct = getNum("missedPct");
+        var avgJobValue = getNum("avgJobValue");
+        var conversionPct = getNum("conversionPct");
+        var adminHours = getNum("adminHours");
+        var hourlyRate = getNum("hourlyRate");
+        var result;
+        try {
+          result = (((callsPerDay * 22 * (missedPct/100) * 0.85 * (conversionPct/100) * avgJobValue) + (adminHours * 4 * hourlyRate * 0.5)) - 300);
+          if (!isFinite(result)) result = 0;
+        } catch (e) {
+          result = 0;
+        }
+        var out = document.getElementById('tool-result');
+        if (out) out.textContent = fmt["money"](result);
+      };
+      IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', compute);
+      });
+      // Defer initial compute so inputs are ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', compute);
+      } else {
+        compute();
+      }
+    })();
+  </script>
+</ToolCard>

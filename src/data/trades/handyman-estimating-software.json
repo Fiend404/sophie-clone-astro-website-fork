@@ -78,5 +78,90 @@
       "a": "Yes. Sophiie calculates estimates based on your predefined rates, materials and labour, then emails professional quotes to customers instantly."
     }
   ],
-  "otherTrades": []
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-handyman",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "AI Handyman Business Software",
+      "title": "AI Handyman Business Software",
+      "description": "24/7 AI Office Manager for Handyman Services"
+    },
+    {
+      "href": "/industries-why-sophiies/handyman-business-app",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "Handyman Business App",
+      "title": "Handyman Business App",
+      "description": "24/7 AI Office Manager for Handyman Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/handyman-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "Handyman Business Software",
+      "title": "Handyman Business Software",
+      "description": "24/7 AI Office Manager for Handyman Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/handyman-software",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "Handyman Software",
+      "title": "Handyman Software",
+      "description": "24/7 AI Office Manager for Handyman Services"
+    },
+    {
+      "href": "/industries-why-sophiies/carpentry-estimating-software",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "Carpentry Estimating Software",
+      "title": "Carpentry Estimating Software",
+      "description": "24/7 AI Office Manager for Carpenters"
+    },
+    {
+      "href": "/industries-why-sophiies/estimating-software-for-electricians",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "Estimating Software for Electricians",
+      "title": "Estimating Software for Electricians",
+      "description": "24/7 AI Office Manager for Electrical Contractors"
+    },
+    {
+      "href": "/industries-why-sophiies/estimating-software-for-landscapers",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "Estimating Software for Landscapers",
+      "title": "Estimating Software for Landscapers",
+      "description": "24/7 AI Office Manager for Landscaping Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/estimating-software-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "Estimating Software for Painters",
+      "title": "Estimating Software for Painters",
+      "description": "24/7 AI Office Manager for Painting Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/estimating-software-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "Estimating Software for Plumbers",
+      "title": "Estimating Software for Plumbers",
+      "description": "24/7 AI Office Manager for Plumbing Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring-estimating-software",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "Flooring Estimating Software",
+      "title": "Flooring Estimating Software",
+      "description": "24/7 AI Office Manager for Flooring Contractors"
+    },
+    {
+      "href": "/industries-why-sophiies/handyman-accounting-software",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "Handyman Accounting Software",
+      "title": "Handyman Accounting Software",
+      "description": "24/7 AI Office Manager for Handymen"
+    },
+    {
+      "href": "/industries-why-sophiies/handyman-booking-software",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "Handyman Booking Software",
+      "title": "Handyman Booking Software",
+      "description": "24/7 AI Office Manager for Handyman Businesses"
+    }
+  ]
 }

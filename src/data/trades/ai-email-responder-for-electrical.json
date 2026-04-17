@@ -1,0 +1,167 @@
+{
+  "slug": "ai-email-responder-for-electrical",
+  "pageTitle": "AI Email Responder for Electrical | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's AI Email Responder handles customer enquiries, quotes, and follow-ups for electrical businesses 24/7. Never miss another job.",
+  "heroTitle": "AI Email Responder for Electrical Businesses",
+  "heroSubtitle": "Let Sophiie's AI handle your customer emails around the clock while you're on the tools, so every enquiry gets a professional response instantly.",
+  "featuresHeading": "Why choose AI Email Responder for Electrical?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
+  "features": [
+    {
+      "title": "Instant Responses to Service Enquiries",
+      "desc": "When a homeowner or property manager emails asking about switchboard upgrades, lighting installations, or urgent fault finding, Sophiie's AI Email Responder replies immediately with relevant information from your service catalogue. It captures job details like property type, electrical issue description, and preferred timing, then creates a lead record in your Jobs Manager. No more losing enquiries because you were in a roof cavity or under a house for hours without phone reception.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
+    },
+    {
+      "title": "Automated Quote Follow-Ups",
+      "desc": "Sophiie tracks every quote you send and automatically follows up with customers who haven't responded within your set timeframe. The AI crafts professional, friendly reminder emails asking if they have questions or need adjustments to the quote for their electrical work. It logs every interaction in the customer's timeline and alerts you when a customer replies or shows renewed interest. This persistent follow-up turns more quotes into confirmed jobs without you having to remember who to chase.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
+    },
+    {
+      "title": "After-Hours Email Management",
+      "desc": "Electrical emergencies don't wait for business hours, and neither do customer enquiries. Sophiie's AI Email Responder works 24/7, handling emails that arrive at 9pm on a Friday or 6am on a Sunday. For urgent fault or safety issues, it can trigger an emergency protocol and send you an SMS alert. For routine enquiries about LED upgrades or new power points, it captures details and promises a call-back during business hours. Every email gets acknowledged immediately, building trust with customers.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
+    },
+    {
+      "title": "Answers Common Electrical Questions",
+      "desc": "Sophiie learns your business's knowledge base and can answer frequently asked questions about your services, pricing structure, safety certificate requirements, and availability. When a customer emails asking if you're licensed to install EV chargers or whether you service their suburb, the AI provides accurate answers instantly. Complex technical queries or quote requests are flagged for your personal review, while routine questions get handled immediately. This frees you from repetitive admin and keeps customers informed.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
+    },
+    {
+      "title": "Seamless Handover to Your Team",
+      "desc": "When an email conversation needs human expertise or a customer requests to speak with you directly, Sophiie hands over the thread seamlessly with full context. The AI summarises what's been discussed, what the customer needs, and any commitments made. If you're working with a team, it routes emails to the right person based on job type, location, or availability. All correspondence threads back to the customer record and job timeline, so everyone stays in sync without forwarding emails or duplicate conversations.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Sends an Email Enquiry",
+      "desc": "A property manager emails asking for a quote on rewiring a rental property's switchboard. Sophiie's AI Email Responder receives the message and immediately acknowledges receipt with a professional reply.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Captures Job Details",
+      "desc": "Sophiie asks clarifying questions in the email thread: property address, age of existing switchboard, number of circuits needed, and urgency. The customer replies with details, and the AI creates a job record with all information captured.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "You Review and Send Quote",
+      "desc": "Sophiie alerts you to the new enquiry with a summary of what's needed. You review the job details, prepare a quote, and send it through Sophiie's platform. The AI logs the quote and sets a follow-up reminder for 48 hours later.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Up Closes the Job",
+      "desc": "Two days later, Sophiie emails the property manager asking if they have questions about the quote. The customer accepts via email, and Sophiie notifies you, creates the job in your schedule, and sends a booking confirmation with expected start date.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle technical electrical questions in emails?",
+      "a": "Sophiie's AI Email Responder can answer common questions about your services, licensing, availability, and general electrical work based on your knowledge base. For complex technical queries requiring calculations or site-specific advice, it flags the email for your review and lets the customer know you'll provide a detailed response shortly. You control what the AI can answer automatically and what gets escalated to you."
+    },
+    {
+      "q": "What happens if a customer emails about an urgent electrical fault?",
+      "a": "Sophiie can identify urgent keywords like 'sparking', 'no power', 'safety switch tripping', or 'burning smell' in emails. When detected, it triggers your emergency protocol: sends you an immediate SMS or push notification, replies to the customer acknowledging urgency and providing your emergency contact number, and creates a high-priority job record. You stay in control of how urgent matters are handled while ensuring customers feel heard instantly."
+    },
+    {
+      "q": "Does Sophiie integrate with my existing email address?",
+      "a": "Yes. Sophiie connects to your current business email (Gmail, Outlook, or custom domain) so all emails flow through your existing address. Customers never know they're interacting with AI unless you choose to tell them. All sent and received emails are logged in each customer's record and job timeline, and you can jump into any conversation at any time to take over manually."
+    },
+    {
+      "q": "How does the AI know what to say about my electrical services?",
+      "a": "During setup, Sophiie learns your business by ingesting your service list, pricing structure, service area, common job types, and FAQs. You can update this knowledge base anytime as your services evolve. The AI uses this information to craft accurate, on-brand responses. You can also review and approve AI-suggested replies before they're sent if you want extra control initially, then switch to fully automated once you're confident."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-carpentry",
+      "img": "https://sophie-trade-images.b-cdn.net/carpentry/trade-banner.jpg",
+      "alt": "AI Email Responder for Carpentry Businesses",
+      "title": "AI Email Responder for Carpentry Businesses",
+      "description": "Never miss an email enquiry again with Sophiie's AI-powered email responder that handles carpentry quotes, job questions and bookings around the clock."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Email Responder for Flooring Businesses",
+      "title": "AI Email Responder for Flooring Businesses",
+      "description": "Let Sophiie's AI respond to customer emails instantly while you're on the tools, converting more enquiries into booked flooring jobs."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Email Responder for HVAC Businesses",
+      "title": "AI Email Responder for HVAC Businesses",
+      "description": "Let Sophiie's AI handle every customer email—from service enquiries to maintenance bookings—while you're on the tools."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-landscaping",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "AI Email Responder for Landscaping Businesses",
+      "title": "AI Email Responder for Landscaping Businesses",
+      "description": "Let Sophiie handle your landscaping enquiries while you're on the tools — reply to emails instantly, book jobs automatically, and never lose a lead."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-plumbing",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI Email Responder for Plumbing Businesses",
+      "title": "AI Email Responder for Plumbing Businesses",
+      "description": "Let Sophiie reply to customer emails instantly while you focus on fixing leaks and installing hot water systems."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-roofing",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI Email Responder for Roofing Businesses",
+      "title": "AI Email Responder for Roofing Businesses",
+      "description": "Never miss a roofing enquiry again — Sophiie replies to emails instantly, captures job details, and books inspections while you're on the roof."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Email Responder for Appliance Repair Businesses",
+      "title": "AI Email Responder for Appliance Repair Businesses",
+      "description": "Let Sophiie reply to customer emails instantly while you're under a dishwasher or on another job."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI Email Responder for Concrete & Paving Businesses",
+      "title": "AI Email Responder for Concrete & Paving Businesses",
+      "description": "Let Sophiie reply to customer emails instantly while you're on-site, so you never lose a driveway, slab, or paving job to a competitor who answered first."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "AI Email Responder for Fencing Contractors",
+      "title": "AI Email Responder for Fencing Contractors",
+      "description": "Let Sophiie reply to customer emails instantly while you focus on installing fences, not checking your inbox every hour."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-junk-removal",
+      "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
+      "alt": "AI Email Responder for Junk Removal Businesses",
+      "title": "AI Email Responder for Junk Removal Businesses",
+      "description": "Let Sophiie reply to customer emails instantly while you're on the road, clearing sites, or after hours—so you never lose another job to slow responses."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI Email Responder for Pressure Washing Businesses",
+      "title": "AI Email Responder for Pressure Washing Businesses",
+      "description": "Sophiie replies to customer emails instantly—day or night—so you never lose a job while you're on site blasting driveways and facades."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Email Responder for Mold & Water Damage Restoration",
+      "title": "AI Email Responder for Mold & Water Damage Restoration",
+      "description": "Sophiie's AI Email Responder handles urgent restoration enquiries instantly, day or night—so you never lose a job to a delayed reply."
+    }
+  ]
+}

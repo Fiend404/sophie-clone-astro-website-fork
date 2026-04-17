@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/pool-services",
+  "pageTitle": "AI Calendar Management for Pool Services | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps pool services businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Pool Services",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Pool Services",
+  "featuresHeading": "Why Pool Services Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "AI-Optimised Weekly Pool Service Rounds",
+      "desc": "Your technicians service 12 to 18 pools per day on set weekly rounds. Sophiie builds these rounds for maximum efficiency, clustering pools by suburb, accounting for service duration by pool type, and building in travel time. When new clients join, <a href=\"/trade/pool-services/ai-appointment-booking\">the AI</a> slots them into the optimal position on an existing round.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Equipment Repair Scheduling Alongside Maintenance",
+      "desc": "Pump replacements, filter repairs, and heater servicing are urgent jobs that need to fit around regular maintenance rounds. Sophiie schedules <a href=\"/trade/pool-services/ai-call-handling\">repair callouts</a> between maintenance stops or on dedicated repair days, dispatching technicians with the right parts and diagnostic tools.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Route Optimisation for Pool Service Technicians",
+      "desc": "Pool service is inherently route-based. Sophiie optimises your rounds by geography, minimises driving between properties, and rebalances routes when clients are added or removed. Most pool service businesses save 30 to 45 minutes per technician per day.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Seasonal Demand Management for Pool Businesses",
+      "desc": "Spring pool openings, summer chemical demand, and winter shutdowns create predictable seasonal patterns. Sophiie manages seasonal service schedules, ramps up capacity for spring opening season, and reduces round frequency during winter months.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Water Quality Compliance and Testing Schedules",
+      "desc": "Commercial pools require regular water quality testing with logged results. Sophiie schedules testing visits at required intervals, tracks <a href=\"/trade/pool-services/ai-crm\">compliance records</a>, and alerts you when test results indicate issues that need follow-up treatment.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Pool Services and Technician Rounds",
+      "desc": "Add your service types, technician profiles, coverage suburbs, and equipment inventory. Configure weekly round templates and seasonal service adjustments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Import Your Client Base and Weekly Rounds",
+      "desc": "Connect your calendar and client list. Sophiie imports your existing rounds and starts optimising routes immediately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Manages Rounds, Schedules Repairs, Tracks Compliance",
+      "desc": "Sophiie runs optimised weekly rounds, fits repair callouts into available capacity, manages seasonal adjustments, and tracks water quality compliance for commercial clients.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Round Efficiency and Seasonal Revenue",
+      "desc": "Monitor pools per technician, route efficiency, seasonal booking trends, and compliance status from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Pool Services: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling help pool service businesses?",
+      "a": "Sophiie optimises weekly maintenance rounds by geography, fits equipment repair callouts around regular service, manages seasonal demand, and tracks water quality compliance for commercial pools."
+    },
+    {
+      "q": "Can it add new clients to existing rounds efficiently?",
+      "a": "Yes. New clients are slotted into the optimal position on existing rounds based on location, minimising additional driving time without disrupting your established route."
+    },
+    {
+      "q": "How does it handle equipment repair callouts?",
+      "a": "Repair jobs are scheduled between maintenance stops or on dedicated repair days. Sophiie checks parts availability and dispatches technicians with the right diagnostic tools."
+    },
+    {
+      "q": "Does it manage seasonal service schedule changes?",
+      "a": "Absolutely. Spring openings, summer treatments, and winter reductions are managed automatically. Sophiie adjusts round frequency and staffing based on the season."
+    },
+    {
+      "q": "Can it track water quality compliance for commercial pools?",
+      "a": "Yes. Testing visits are scheduled at required intervals, results are logged, and follow-up treatments are triggered when water quality falls outside acceptable parameters."
+    },
+    {
+      "q": "How much driving time does route optimisation save?",
+      "a": "Most pool service businesses save 30 to 45 minutes per technician per day. Over a week, that is enough time for additional service stops or repair callouts."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI Appointment Booking for Pool Services",
+      "description": "Discover how Sophiie's ai appointment booking helps pool services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI CRM for Pool Services",
+      "description": "Discover how Sophiie's ai crm helps pool services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI Billing for Pool Services",
+      "description": "Discover how Sophiie's ai billing helps pool services businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI Calendar Management for Hot Tub Repair",
+      "description": "See how hot tub repair businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Calendar Management for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/landscapers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+      "alt": "Landscapers",
+      "title": "AI Calendar Management for Landscapers",
+      "description": "See how landscapers businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Calendar Management for Outdoor Lighting",
+      "description": "See how outdoor lighting businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Calendar Management for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for pool services",
+    "secondary_keywords": [
+      "ai calendar management for pool services",
+      "ai scheduling for pool services",
+      "job dispatch for pool services"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

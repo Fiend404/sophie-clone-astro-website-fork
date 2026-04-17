@@ -1,0 +1,158 @@
+{
+  "slug": "ai-appointment-booking/roofers",
+  "pageTitle": "AI Appointment Booking for Roofers | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps roofers businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Roofers",
+  "heroSubtitle": "Online Booking for Roof Inspections, Repairs, and Replacements",
+  "featuresHeading": "Why Roofing Companies Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Roof Inspections and Repairs",
+      "desc": "A leaking roof during a storm, missing tiles after high winds, a pre-purchase building inspection — homeowners want a roofer booked now, not a callback next week. Sophiie lets them describe the issue, upload a photo, and book the next available inspection. You <a href=\"/trade/roofers/ai-receptionist\">capture every urgent lead</a> while your crew is on another roof.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Weather-Aware Calendar Scheduling",
+      "desc": "Roofing work depends on weather. Sophiie <a href=\"/trade/roofers/ai-calendar-management\">manages your calendar</a> with realistic job durations — a tile repair takes 2 hours, a full re-roof takes a week — and allows for weather buffer days. When rain postpones a job, the reschedule is handled automatically.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated Reminders with Safety and Access Notes",
+      "desc": "Customers receive SMS with the inspection date, roofer's name, and preparation notes — ensure roof access, secure pets, note any skylights or solar panels. A 24-hour reminder means your crew arrives to a site that's ready.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Storm Season Waitlist",
+      "desc": "After a major storm, every roofer in the region is booked for weeks. Sophiie's waitlist captures all overflow enquiries and fills cancellations automatically. Emergency tarp jobs are prioritised; standard repairs fill remaining capacity.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Annual Inspection and Maintenance Scheduling",
+      "desc": "Commercial buildings, strata complexes, and older homes need annual roof inspections. Sophiie schedules recurring checks, sends reminders to property managers, and <a href=\"/trade/roofers/ai-crm\">tracks maintenance history</a>. Preventive maintenance revenue grows alongside reactive repairs.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Roofing Services",
+      "desc": "Add service types — inspection, tile repair, re-roof, gutter replacement, emergency tarp — with durations, crew sizes, and service areas.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Embed the Booking Widget",
+      "desc": "Add to your website or Google Business Profile. Homeowners describe the issue, upload a photo, and book without calling.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Get Confirmation",
+      "desc": "They select the service, describe the issue, pick a time, and get SMS confirmation with safety instructions. You get a job brief with photos.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Your Roofing Schedule",
+      "desc": "View inspections, active jobs, storm season waitlist, and recurring maintenance from one dashboard. Sophiie handles all notifications.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Roofers: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for roofers?",
+      "a": "Customers describe their roofing issue, optionally upload a photo, and book an inspection from your live calendar. They get SMS confirmation; you get a job brief with all details."
+    },
+    {
+      "q": "Can it handle storm damage demand?",
+      "a": "Yes. Emergency tarp jobs get priority slots. Overflow enquiries join the waitlist and are served as capacity opens. No lead is lost during peak storm periods."
+    },
+    {
+      "q": "Does it account for weather?",
+      "a": "Sophiie includes weather buffer days in project scheduling. When rain postpones a job, the customer is notified and rescheduled automatically."
+    },
+    {
+      "q": "Can I schedule annual roof inspections?",
+      "a": "Absolutely. Set annual or biannual intervals for commercial and strata properties. Sophiie sends reminders and tracks inspection history."
+    },
+    {
+      "q": "Does it sync with my calendar?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, ServiceM8, and other tools via direct integration or Zapier."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Sophiie starts from a fraction of a part-time admin's cost with no lock-in. Try it free."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/roofers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+      "alt": "Roofers",
+      "title": "AI Calendar Management for Roofers",
+      "description": "Discover how Sophiie's ai calendar management helps roofers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/roofers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+      "alt": "Roofers",
+      "title": "AI Call Handling for Roofers",
+      "description": "Discover how Sophiie's ai call handling helps roofers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/roofers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+      "alt": "Roofers",
+      "title": "AI Receptionist for Roofers",
+      "description": "Discover how Sophiie's ai receptionist helps roofers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/gutter-cleaning",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/gutter-cleaning/hero.png",
+      "alt": "Gutter Cleaning",
+      "title": "AI Appointment Booking for Gutter Cleaning",
+      "description": "See how gutter cleaning businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/chimney-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/chimney-services/hero.png",
+      "alt": "Chimney Services",
+      "title": "AI Appointment Booking for Chimney Services",
+      "description": "See how chimney services businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/water-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/water-damage-restoration/hero.png",
+      "alt": "Water Damage Restoration",
+      "title": "AI Appointment Booking for Water Damage Restoration",
+      "description": "See how water damage restoration businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Appointment Booking for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/painters",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/painters/hero.png",
+      "alt": "Painters",
+      "title": "AI Appointment Booking for Painters",
+      "description": "See how painters businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/roofers/phone.png",
+  "seo": {
+    "primary_keyword": "roofing appointment booking ai",
+    "secondary_keywords": [
+      "ai appointment booking for roofers",
+      "online booking for roofers",
+      "ai scheduling for roofers"
+    ],
+    "total_sv": 10,
+    "keyword_count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "survey-and-insights",
+  "pageTitle": "AI for Survey & Insights Collection | Sophiie AI",
+  "metaDescription": "Collect valuable feedback and insights from customers using Sophiie AI's survey and analytics tools.",
+  "heroTitle": "AI Survey Analysis",
+  "heroSubtitle": "An AI Survey Analysis Tool That Turns Responses Into Instant Insights",
+  "meetTitle": "Collect Valuable Insights from Inbound Calls",
+  "meetDesc": "Every customer call is an opportunity to learn. Sophiie weaves short survey prompts into natural conversation, collecting feedback and insights without making the caller feel like they're filling out a form.",
+  "featuresTitle": "How Sophiie Handles Surveys During Calls",
+  "features": [
+    { "title": "Real-Time Survey Prompts", "desc": "Sophiie asks survey questions naturally during or after calls, capturing feedback while the experience is fresh." },
+    { "title": "Customised Questions", "desc": "Design your own survey questions or choose from templates — Sophiie adapts to your feedback goals." },
+    { "title": "Flexible Interaction", "desc": "Surveys can happen during the call, after the call via SMS, or through follow-up emails — whatever suits your customers." },
+    { "title": "Call Outcome Integration", "desc": "Survey responses are linked to the call record so you can correlate feedback with specific interactions." }
+  ],
+  "whyChooseTitle": "Why Use Sophiie for Surveys?",
+  "whyChoose": [
+    { "title": "Non-Intrusive Feedback", "desc": "Sophiie collects feedback naturally without disrupting the customer experience." },
+    { "title": "Customised Experience", "desc": "Tailor survey content, timing and delivery method to match your business goals." },
+    { "title": "Real-Time Insights", "desc": "See results as they come in — no waiting for batch reports or manual data entry." },
+    { "title": "Improved Engagement", "desc": "Higher response rates than traditional surveys because feedback is collected in context." }
+  ],
+  "faqs": [
+    { "q": "How does Sophiie conduct surveys over the phone?", "a": "Sophiie asks brief, natural-sounding questions during or after the call. Responses are recorded and linked to the customer record automatically." },
+    { "q": "What types of phone surveys can Sophiie handle?", "a": "Customer satisfaction, service quality, NPS scores, feedback on specific interactions, and custom questions you define." },
+    { "q": "How does Sophiie analyse survey responses?", "a": "Responses are aggregated in your dashboard with trends, averages and flagged outliers so you can spot patterns instantly." },
+    { "q": "Can I customise the survey questions?", "a": "Yes. Write your own questions, set the order, choose rating scales, and decide when each question is triggered." },
+    { "q": "Can Sophiie direct customers based on their responses?", "a": "Yes. If a customer reports a negative experience, Sophiie can escalate immediately to a manager or log a priority follow-up." },
+    { "q": "What happens if a customer gives negative feedback?", "a": "Sophiie flags it in real time and can trigger an immediate escalation, callback request or follow-up email based on your rules." }
+  ],
+  "ctaTitle": "Ready to Gain Customer Insights?",
+  "ctaDesc": "Start collecting actionable feedback from every customer interaction. Book a free demo and see how Sophiie turns calls into insights."
+}

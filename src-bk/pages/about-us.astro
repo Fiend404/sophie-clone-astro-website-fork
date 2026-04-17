@@ -1,0 +1,151 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const stats = [
+    { value: '24/7', label: 'Availability', desc: 'Sophiie answers calls and enquiries instantly, ensuring your business never misses an opportunity—even after hours.' },
+    { value: '10,000', label: 'Calls at Once', desc: 'No more busy lines! Sophiie can handle up to 10,000 calls simultaneously, keeping customers happy and engaged.' },
+    { value: '90%', label: 'Faster Response Time', desc: 'Sophiie handles enquiries, providing quick answers and boosting customer satisfaction.' },
+    { value: '6297', label: 'cups of coffee', desc: 'To bring Sophiie to life our team had to be on point!' },
+];
+
+const uniqueCards = [
+    { title: 'AI That Feels Human', desc: 'Sophiie engages in natural, professional conversations, providing a seamless customer experience without the robotic awkwardness.', img: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d65c05410033f758a48d2b_unique-img1.webp' },
+    { title: 'No More Admin', desc: 'Say goodbye to missed calls and manual data entry. Sophiie automates the busywork, so you can focus on growing your business without the admin!', img: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d65c05a01e9b53b6212fb8_unique-img2.webp' },
+    { title: 'Industry-Specific Intelligence', desc: 'Built for trade, medical, legal, and service-based businesses, Sophiie understands industry nuances and adapts accordingly.', img: 'https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d65c0474fb14ff1804f36d_unique-img3.webp' },
+];
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>About Sophiie AI | Our Story</title>
+    <meta name="description" content="Sophiie AI is designed to help businesses streamline operations, capture every opportunity, and enhance customer experiences."/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Geist', 'Inter', 'sans-serif'] },
+                    colors: {
+                        brand: { 50: '#eef8ff', 100: '#d9efff', light: '#9adcff', DEFAULT: '#36a5e1', dark: '#2b84b4', navy: '#081245' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style is:global>
+        .nav-dropdown { position: static; }
+        .nav-dropdown .nav-dropdown-menu { display: block; opacity: 0; visibility: hidden; pointer-events: none; transition: 0.3s; position: absolute; top: 100%; left: 0; right: 0; padding-top: 30px; }
+        .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
+        .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
+        .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
+    </style>
+</head>
+<body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false }" @scroll.window="scrolled = (window.scrollY > 20)">
+
+<Header />
+
+<!-- ============ HERO BANNER ============ -->
+<section style="padding: 140px 0 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+            <!-- Left: Text -->
+            <div class="lg:w-1/2">
+                <h1 class="text-[48px] font-semibold text-[#1e2939] leading-[52.8px] mb-4">Innovators in AI-Powered Business Solutions</h1>
+                <p class="text-lg text-[#1e2939] leading-[27px] mb-6">Sophiie AI is designed to help businesses streamline operations, capture every opportunity, and enhance customer experiences & eliminate admin!</p>
+                <a href="/free-demo-alt" class="inline-flex items-center px-6 py-[14px] bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Learn More</a>
+            </div>
+            <!-- Right: Image -->
+            <div class="lg:w-1/2 flex justify-center">
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d64fa38f57365cd451e2e1_about-bnr-img.webp" alt="About Sophiie" style="width: 678px; height: 592px; object-fit: contain;"/>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ STATS / MILESTONES ============ -->
+<section style="padding: 64px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            {stats.map(stat => (
+                <div class="text-center p-4">
+                    <div class="text-[30px] font-semibold text-brand leading-tight mb-1">{stat.value}</div>
+                    <h2 class="text-[20px] font-semibold text-[#101828] leading-[22px] mb-2">{stat.label}</h2>
+                    <p class="text-[14px] text-[#4a5565] leading-5">{stat.desc}</p>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
+
+<!-- ============ WORK SMARTER ============ -->
+<section style="padding: 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-center">
+            <!-- Left: Image -->
+            <div class="lg:w-1/2 flex-shrink-0">
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d657580099e7f2993debcf_abt-mison-img.webp" alt="Work Smarter" style="width: 502px; height: 477px; object-fit: contain;"/>
+            </div>
+            <!-- Right: Text -->
+            <div class="lg:w-1/2">
+                <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[39.6px] mb-4">Work Smarter, Not Harder – Sophiie's Got This</h2>
+                <p class="text-base text-[#475467] leading-6">A world where service businesses run effortlessly—no admin, No missed opportunities, just seamless growth and innovation.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ WHAT MAKES US UNIQUE ============ -->
+<section style="padding: 96px 0;">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="text-center mb-12">
+            <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[52.8px] mb-4">What makes us unique</h2>
+            <p class="text-base text-[#475467] leading-6 max-w-2xl mx-auto">Sophiie AI isn't just another virtual receptionist—it's a business powerhouse built for service industries that thrive on efficiency.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {uniqueCards.map(card => (
+                <div class="p-8">
+                    <div class="mb-6">
+                        <img src={card.img} alt={card.title} class="w-full h-auto rounded-xl"/>
+                    </div>
+                    <h3 class="text-[20px] font-semibold text-[#101828] leading-[22px] mb-3">{card.title}</h3>
+                    <p class="text-base text-[#475467] leading-6">{card.desc}</p>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
+
+<!-- ============ JUST GETTING STARTED ============ -->
+<section style="padding: 96px 0; background: linear-gradient(to left bottom, #ffffff 0%, #4aa9ff 100%);">
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="flex flex-col lg:flex-row items-center">
+            <!-- Left: Text -->
+            <div style="width: 587px; flex-shrink: 0;">
+                <h2 class="text-[36px] font-semibold text-[#1e2939] leading-[39.6px] mb-4">We're just getting started</h2>
+                <p class="text-base text-[#475467] leading-6 mb-6">Our philosophy is simple — hire a team of diverse, passionate people and foster a culture that empowers you to do your best work.</p>
+                <a href="mailto:hi@sophiie.ai" class="inline-flex items-center px-6 py-[14px] bg-white text-black font-semibold rounded-[10px] hover:bg-gray-100 transition-all text-base">We're hiring!</a>
+            </div>
+            <!-- Right: Image -->
+            <div style="width: 529px; flex-shrink: 0;">
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d65ee7855fb8adeef892f0_just-get-img.png" alt="Just getting started" style="width: 100%; height: 380px; object-fit: contain;"/>
+            </div>
+        </div>
+    </div>
+</section>
+
+<Footer />
+
+</body>
+</html>

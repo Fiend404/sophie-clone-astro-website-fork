@@ -1,23 +1,158 @@
 ---
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
-import industriesData from '../../data/industries.json';
-
+import SEO from '../../components/SEO.astro';
+import Tracking from '../../components/Tracking.astro';
 export function getStaticPaths() {
+    const industryFiles = import.meta.glob('../../data/industries/*.json', { eager: true });
+    const industriesData = Object.values(industryFiles).map((m: any) => m.default);
     return industriesData.map(industry => ({
         params: { slug: industry.slug },
         props: { industry },
     }));
 }
 
+const tradeFiles = import.meta.glob('../../data/trades/*.json', { eager: true });
+const allTrades = Object.values(tradeFiles)
+    .map((m: any) => m.default)
+    .filter((t: any) => t.slug && !t.slug.includes('/'));
+
+function categorize(slug: string): string {
+    if (/ai-receptionist|virtual-receptionist|answering-service|call-center|call-handling|\bphone\b|phone-\w|assistant|\bbot\b/.test(slug)) return 'receptionist';
+    if (/scheduling|scheduler|booking|appointment|calendar/.test(slug)) return 'scheduling';
+    if (/dispatch|\brouting|route-/.test(slug)) return 'dispatch';
+    if (/\bcrm\b|customer-management|customer-service|customer-crm/.test(slug)) return 'crm';
+    if (/invoic|billing|invoice-/.test(slug)) return 'invoicing';
+    if (/estimat|\bquot|\bbid\b|proposal|pricing/.test(slug)) return 'estimating';
+    if (/marketing|\blead|reputation|sales-software|\bsms\b/.test(slug)) return 'marketing';
+    if (/account|bookkeep|payroll/.test(slug)) return 'accounting';
+    if (/invent|asset-track|tool-track|tool-management|fleet|equipment/.test(slug)) return 'inventory';
+    if (/field-service|work-order|takeoff|inspection|time-and-expense|daily-log|change-order|training|measure|load-calculation|job-costing|job-management|job-tracking|\boperations\b|logistics|portal|\bsystem\b|service-agreement|reporting|\bcenter\b|automation|workflow/.test(slug)) return 'field-service';
+    if (/management-software|business-software|contractor-software|platform|\btool\b|\btools\b|software|\bapps?\b|^ai-|conversational-ai|ai-agent|ai-tools/.test(slug)) return 'management';
+    return 'other';
+}
+
+const CATEGORY_ORDER = ['receptionist','scheduling','dispatch','crm','invoicing','estimating','marketing','accounting','inventory','field-service','management'];
+
+const CATEGORY_LABELS: Record<string, string> = {
+    receptionist: 'AI Receptionist',
+    scheduling: 'Scheduling & Booking',
+    dispatch: 'Dispatch & Routing',
+    crm: 'CRM',
+    invoicing: 'Invoicing & Billing',
+    estimating: 'Estimating & Quotes',
+    marketing: 'Marketing & Leads',
+    accounting: 'Accounting & Payroll',
+    inventory: 'Inventory & Assets',
+    'field-service': 'Field Service',
+    management: 'Management & Software',
+    other: 'Other',
+};
+
+function tradeCategorize(slug: string): string {
+    if (/plumb(er|ing|ers)?/.test(slug)) return 'plumbing';
+    if (/electric(ian|ians|al)?/.test(slug)) return 'electrical';
+    if (/hvac|air-condition/.test(slug)) return 'hvac';
+    if (/pest-control|pest-/.test(slug)) return 'pest-control';
+    if (/landscap/.test(slug)) return 'landscaping';
+    if (/lawn-care|lawn-/.test(slug)) return 'lawn-care';
+    if (/cleaning|carpet-cleaner/.test(slug)) return 'cleaning';
+    if (/roofer|roofing/.test(slug)) return 'roofing';
+    if (/handyman/.test(slug)) return 'handyman';
+    if (/painter|painting/.test(slug)) return 'painting';
+    if (/carpent/.test(slug)) return 'carpentry';
+    if (/concret|paving/.test(slug)) return 'concrete-paving';
+    if (/flooring/.test(slug)) return 'flooring';
+    if (/fenc(e|ing)/.test(slug)) return 'fencing';
+    if (/locksmith/.test(slug)) return 'locksmith';
+    if (/junk-removal/.test(slug)) return 'junk-removal';
+    if (/pool-/.test(slug)) return 'pool-service';
+    if (/pressure-washing/.test(slug)) return 'pressure-washing';
+    if (/mold-|water-damage/.test(slug)) return 'mold-water-damage';
+    if (/window-cleaner/.test(slug)) return 'window-cleaning';
+    if (/appliance-repair/.test(slug)) return 'appliance-repair';
+    if (/solar/.test(slug)) return 'solar';
+    if (/auto-detail/.test(slug)) return 'auto-detailing';
+    if (/arborist|tree-/.test(slug)) return 'arborist';
+    if (/^tradie|^tradies|^software-for-tradies|invoicing-software-for-tradies/.test(slug)) return 'tradies-general';
+    return 'trade-other';
+}
+
+const TRADE_ORDER = ['plumbing','electrical','hvac','pest-control','landscaping','lawn-care','cleaning','roofing','handyman','painting','carpentry','concrete-paving','flooring','fencing','locksmith','junk-removal','pool-service','pressure-washing','mold-water-damage','window-cleaning','appliance-repair','solar','auto-detailing','arborist','tradies-general'];
+
+const TRADE_LABELS: Record<string, string> = {
+    plumbing: 'Plumbing',
+    electrical: 'Electrical',
+    hvac: 'HVAC',
+    'pest-control': 'Pest Control',
+    landscaping: 'Landscaping',
+    'lawn-care': 'Lawn Care',
+    cleaning: 'Cleaning',
+    roofing: 'Roofing',
+    handyman: 'Handyman',
+    painting: 'Painting',
+    carpentry: 'Carpentry',
+    'concrete-paving': 'Concrete & Paving',
+    flooring: 'Flooring',
+    fencing: 'Fencing',
+    locksmith: 'Locksmith',
+    'junk-removal': 'Junk Removal',
+    'pool-service': 'Pool Service',
+    'pressure-washing': 'Pressure Washing',
+    'mold-water-damage': 'Mold & Water Damage',
+    'window-cleaning': 'Window Cleaning',
+    'appliance-repair': 'Appliance Repair',
+    solar: 'Solar',
+    'auto-detailing': 'Auto Detailing',
+    arborist: 'Arborist',
+    'tradies-general': 'Tradies (General)',
+    'trade-other': 'Other',
+};
+
+const sortedTrades = [...allTrades].sort((a: any, b: any) => a.slug.localeCompare(b.slug));
+const catCounters: Record<string, number> = {};
+const tradeCounters: Record<string, number> = {};
+const indexedTrades = sortedTrades.map((t: any, i: number) => {
+    const cat = categorize(t.slug);
+    const tr = tradeCategorize(t.slug);
+    catCounters[cat] = (catCounters[cat] || 0) + 1;
+    tradeCounters[tr] = (tradeCounters[tr] || 0) + 1;
+    return { ...t, _cat: cat, _trade: tr, _globalIdx: i + 1, _catIdx: catCounters[cat], _tradeIdx: tradeCounters[tr] };
+});
+
+const CATEGORY_COUNTS: Record<string, number> = { all: indexedTrades.length };
+for (const cat of [...CATEGORY_ORDER, 'other']) CATEGORY_COUNTS[cat] = catCounters[cat] || 0;
+
+const TRADE_COUNTS: Record<string, number> = { all: indexedTrades.length };
+for (const tr of [...TRADE_ORDER, 'trade-other']) TRADE_COUNTS[tr] = tradeCounters[tr] || 0;
+
+const LIMIT = 12;
+const idxList = (n: number) => Array.from({ length: n }, (_, i) => `[data-global-idx="${i + 1}"]`).join(',');
+const catIdxList = (n: number) => Array.from({ length: n }, (_, i) => `[data-cat-idx="${i + 1}"]`).join(',');
+const tradeIdxList = (n: number) => Array.from({ length: n }, (_, i) => `[data-trade-idx="${i + 1}"]`).join(',');
+
+const gridCssRules = [
+    `.trades-filter .trade-card { display: none; }`,
+    // feature=all + trade=all → first 12 by global-idx
+    `.trades-filter:has(#filter-all:checked):has(#trade-all:checked) .trade-card:where(${idxList(LIMIT)}) { display: block; }`,
+    `.trades-filter:has(#filter-all:checked):has(#trade-all:checked):has(#show-all:checked) .trade-card { display: block; }`,
+    // feature=X + trade=all → first 12 by cat-idx within feature
+    ...CATEGORY_ORDER.map(cat => `.trades-filter:has(#filter-${cat}:checked):has(#trade-all:checked) .trade-card--${cat}:where(${catIdxList(LIMIT)}) { display: block; }`),
+    ...CATEGORY_ORDER.map(cat => `.trades-filter:has(#filter-${cat}:checked):has(#trade-all:checked):has(#show-all:checked) .trade-card--${cat} { display: block; }`),
+    // feature=all + trade=Y → first 12 by trade-idx within trade
+    ...TRADE_ORDER.map(tr => `.trades-filter:has(#filter-all:checked):has(#trade-${tr}:checked) .trade-card--trade-${tr}:where(${tradeIdxList(LIMIT)}) { display: block; }`),
+    ...TRADE_ORDER.map(tr => `.trades-filter:has(#filter-all:checked):has(#trade-${tr}:checked):has(#show-all:checked) .trade-card--trade-${tr} { display: block; }`),
+    // feature=X + trade=Y → show all intersection (no limit — these sets are tiny)
+    ...CATEGORY_ORDER.flatMap(cat => TRADE_ORDER.map(tr => `.trades-filter:has(#filter-${cat}:checked):has(#trade-${tr}:checked) .trade-card--${cat}.trade-card--trade-${tr} { display: block; }`)),
+    // Trade row active-pill highlight
+    ...['all', ...TRADE_ORDER].map(tr => `.trades-filter:has(#trade-${tr}:checked) label[for="trade-${tr}"] { background: #2b84b4; color: white; border-color: #2b84b4; }`),
+    ...['all', ...TRADE_ORDER].map(tr => `.trades-filter:has(#trade-${tr}:checked) label[for="trade-${tr}"] .filter-count { background: rgba(255,255,255,0.25); color: white; }`),
+    `.trades-filter:has(#show-all:checked) .show-all-btn { display: none; }`,
+    `.trades-filter:has(#show-all:checked) .collapse-btn { display: inline-flex; }`,
+].join('\n');
+
 const { industry } = Astro.props;
 const isIndustry = industry.type === 'industry';
-
-const featuredTrades = [
-    { title: 'AI Tools for Electricians', desc: 'AI solutions that help electricians respond instantly to urgent fault calls, automate scheduling, and capture more high-value jobs.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924501205a9a3c71accb77a_electri-img.jpg', href: '/trade/electricians' },
-    { title: 'AI for Plumbers', desc: 'AI for plumbers that captures emergency calls instantly, automates job scheduling, and helps you secure more high-value plumbing work.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69254715b77c21d1739f3e5e_image%20(82).jpg', href: '/trade/plumber' },
-    { title: 'AI for HVAC Business', desc: 'AI tools that help HVAC and air-conditioning technicians answer calls instantly, manage bookings, and respond faster to urgent cooling and heating jobs.', img: 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692466d89b4cc953fd32bdc3_air-conditionar-card.jpg', href: '/trade/air-conditioning-hvac' },
-];
 
 const sectors = [
     { label: 'Automotive Services', slug: 'automotive' },
@@ -44,12 +179,12 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
 ---
 
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>{pageTitle}</title>
-    <meta name="description" content={pageDesc}/>
+    <SEO title={pageTitle} description={pageDesc} image={industry.heroImg}/>
+    <Tracking />
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -72,6 +207,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
     </script>
 
     <style is:global>
+        html, body { scroll-behavior: auto !important; overflow-anchor: none; }
         [x-cloak] { display: none !important; }
         .nav-dropdown { position: static; }
         .nav-dropdown .nav-dropdown-menu { display: block; opacity: 0; visibility: hidden; pointer-events: none; transition: 0.3s; position: absolute; top: 100%; left: 0; right: 0; padding-top: 30px; }
@@ -80,7 +216,49 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
         .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
         .hide-scrollbar::-webkit-scrollbar { display: none; }
         .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Tag filter */
+        .filter-radio { position: fixed; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+        .filter-tag { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; font-size: 14px; font-weight: 600; border-radius: 999px; cursor: pointer; background: #f7f8f9; color: #1f2937; transition: all 0.2s; user-select: none; border: 1px solid #e5e7eb; }
+        .filter-tag:hover { background: #e5e7eb; }
+        .filter-tag .filter-count { font-size: 12px; font-weight: 500; color: #6b7280; background: #e5e7eb; padding: 1px 8px; border-radius: 999px; }
+        .filter-row-label { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #6b7280; text-align: center; margin-bottom: 10px; }
+        .trades-filter:has(#filter-all:checked) label[for="filter-all"],
+        .trades-filter:has(#filter-receptionist:checked) label[for="filter-receptionist"],
+        .trades-filter:has(#filter-scheduling:checked) label[for="filter-scheduling"],
+        .trades-filter:has(#filter-dispatch:checked) label[for="filter-dispatch"],
+        .trades-filter:has(#filter-crm:checked) label[for="filter-crm"],
+        .trades-filter:has(#filter-invoicing:checked) label[for="filter-invoicing"],
+        .trades-filter:has(#filter-estimating:checked) label[for="filter-estimating"],
+        .trades-filter:has(#filter-marketing:checked) label[for="filter-marketing"],
+        .trades-filter:has(#filter-accounting:checked) label[for="filter-accounting"],
+        .trades-filter:has(#filter-inventory:checked) label[for="filter-inventory"],
+        .trades-filter:has(#filter-field-service:checked) label[for="filter-field-service"],
+        .trades-filter:has(#filter-management:checked) label[for="filter-management"] {
+            background: #2b84b4; color: white; border-color: #2b84b4;
+        }
+        .trades-filter:has(#filter-all:checked) label[for="filter-all"] .filter-count,
+        .trades-filter:has(#filter-receptionist:checked) label[for="filter-receptionist"] .filter-count,
+        .trades-filter:has(#filter-scheduling:checked) label[for="filter-scheduling"] .filter-count,
+        .trades-filter:has(#filter-dispatch:checked) label[for="filter-dispatch"] .filter-count,
+        .trades-filter:has(#filter-crm:checked) label[for="filter-crm"] .filter-count,
+        .trades-filter:has(#filter-invoicing:checked) label[for="filter-invoicing"] .filter-count,
+        .trades-filter:has(#filter-estimating:checked) label[for="filter-estimating"] .filter-count,
+        .trades-filter:has(#filter-marketing:checked) label[for="filter-marketing"] .filter-count,
+        .trades-filter:has(#filter-accounting:checked) label[for="filter-accounting"] .filter-count,
+        .trades-filter:has(#filter-inventory:checked) label[for="filter-inventory"] .filter-count,
+        .trades-filter:has(#filter-field-service:checked) label[for="filter-field-service"] .filter-count,
+        .trades-filter:has(#filter-management:checked) label[for="filter-management"] .filter-count {
+            background: rgba(255,255,255,0.25); color: white;
+        }
+
+        .show-all-wrapper { text-align: center; margin-top: 48px; }
+        .show-all-btn, .collapse-btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 28px; font-size: 15px; font-weight: 600; border-radius: 10px; cursor: pointer; background: #2b84b4; color: white; transition: all 0.2s; user-select: none; border: none; }
+        .show-all-btn:hover, .collapse-btn:hover { background: #206387; }
+        .collapse-btn { display: none; background: #f7f8f9; color: #1f2937; border: 1px solid #e5e7eb; }
+        .collapse-btn:hover { background: #e5e7eb; }
     </style>
+    <style is:global set:html={gridCssRules}></style>
 </head>
 <body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false, activeFaq: null }" @scroll.window="scrolled = (window.scrollY > 20)">
 
@@ -100,7 +278,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
             <a href="/free-demo-alt" class="inline-flex items-center px-6 py-[14px] bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Learn More</a>
         </div>
         <div class="flex justify-center mt-10">
-            <img src={industry.heroImg} alt={industry.heroH1} class="w-full max-w-[700px] h-auto rounded-2xl"/>
+            <img src={industry.heroImg} alt={industry.heroH1} width="700" height="460" class="w-full max-w-[700px] h-auto rounded-2xl"/>
         </div>
     </div>
 </section>
@@ -110,7 +288,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
     <div class="max-w-[1140px] mx-auto px-3">
         <div class="flex flex-col lg:flex-row items-center gap-12">
             <div class="lg:w-1/2">
-                <img src={industry.aboutImg} alt={industry.aboutTitle} class="w-full h-auto rounded-2xl"/>
+                <img src={industry.aboutImg} alt={industry.aboutTitle} width="560" height="400" loading="lazy" class="w-full h-auto rounded-2xl"/>
             </div>
             <div class="lg:w-1/2">
                 <h2 class="text-[36px] font-bold text-[#1f2937] leading-[43.2px] mb-4">{industry.aboutTitle}</h2>
@@ -136,7 +314,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
     <div class="max-w-[1140px] mx-auto px-3">
         <div class={`flex flex-col lg:flex-row items-center gap-12 ${idx % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
             <div class="lg:w-1/2">
-                <img src={feature.img} alt={feature.title} class="w-full h-auto rounded-2xl"/>
+                <img src={feature.img} alt={feature.title} width="560" height="400" loading="lazy" class="w-full h-auto rounded-2xl"/>
             </div>
             <div class="lg:w-1/2">
                 <h3 class="text-[30px] font-bold text-[#1f2937] leading-[36px] mb-4">{feature.title}</h3>
@@ -158,7 +336,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
                 <a href="/free-demo-alt" class="inline-flex items-center px-8 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Learn More</a>
             </div>
             <div class="lg:w-1/2 flex justify-center">
-                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp" alt="Sophiie phone" class="max-w-[360px] w-full h-auto"/>
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp" alt="Sophiie phone" width="360" height="752" loading="lazy" class="max-w-[360px] w-full h-auto"/>
             </div>
         </div>
     </div>
@@ -176,7 +354,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {industry.benefits.map(benefit => (
                 <div class="p-6 bg-gray-50 rounded-xl">
-                    {benefit.icon && <img src={benefit.icon} alt="" class="w-12 h-12 mb-4"/>}
+                    {benefit.icon && <img src={benefit.icon} alt={`${benefit.title} icon`} width="48" height="48" loading="lazy" class="w-12 h-12 mb-4"/>}
                     <h3 class="text-[20px] font-semibold text-[#1f2937] leading-[24px] mb-3">{benefit.title}</h3>
                     <p class="text-sm text-[#4b5563] leading-5">{benefit.desc}</p>
                 </div>
@@ -196,7 +374,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {industry.areas.map(area => (
                 <div class="rounded-2xl overflow-hidden shadow-sm relative group">
-                    <img src={area.img} alt={area.title} class="w-full h-[280px] object-cover"/>
+                    <img src={area.img} alt={area.title} width="280" height="280" loading="lazy" class="w-full h-[280px] object-cover"/>
                     <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex items-end p-5">
                         <h3 class="text-[18px] font-semibold text-white leading-[21.6px]">{area.title}</h3>
                     </div>
@@ -252,7 +430,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
 
 <!-- Hero -->
 <section class="relative overflow-hidden" style="height: 631px; padding-top: 140px;">
-    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692ea073fa3e4dae1b674151_image%20-%202025-12-02T134644.393.webp" alt="" class="absolute inset-0 w-full h-full object-cover" style="z-index: 0;"/>
+    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692ea073fa3e4dae1b674151_image%20-%202025-12-02T134644.393.webp" alt="Trade workers on the job" width="1920" height="631" class="absolute inset-0 w-full h-full object-cover" style="z-index: 0;"/>
     <div class="absolute inset-0" style="z-index: 1; background: linear-gradient(to right, rgba(15,25,51,0.85) 0%, rgba(15,25,51,0.5) 60%, rgba(15,25,51,0.2) 100%);"></div>
     <div class="max-w-[1140px] mx-auto px-3 relative" style="z-index: 2;">
         <div class="lg:w-1/2">
@@ -268,7 +446,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
     <div class="max-w-[1140px] mx-auto px-3">
         <div class="flex flex-col lg:flex-row items-center">
             <div class="lg:w-1/2 flex justify-center mb-8 lg:mb-0">
-                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692ea318db83190b26a8f335_image%20-%202025-12-02T135755.429.webp" alt="Trade worker" class="w-full max-w-[540px] h-auto object-contain rounded-2xl"/>
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692ea318db83190b26a8f335_image%20-%202025-12-02T135755.429.webp" alt="Trade worker" width="540" height="400" loading="lazy" class="w-full max-w-[540px] h-auto object-contain rounded-2xl"/>
             </div>
             <div class="lg:w-1/2 lg:pl-4">
         <div class="rounded-[28px] p-[10px]" style="background-color: #57ace5;">
@@ -320,52 +498,59 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
     </div>
 </section>
 
-<!-- Featured Trades -->
-<section style="padding: 96px 0;">
-    <div class="max-w-[1140px] mx-auto px-3">
-        <div class="text-center mb-16">
-            <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[60px]">AI Office Manager for Your Trade</h2>
-            <p class="text-base text-[#4b5563] leading-6 mt-4">Automate your front office, streamline scheduling, and save money.</p>
-        </div>
-        <div class="space-y-20">
-            {featuredTrades.map((trade, idx) => (
-                <div class={`flex flex-col lg:flex-row items-center gap-12 ${idx % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
-                    <div class="lg:w-1/2">
-                        <img src={trade.img} alt={trade.title} class="w-full h-auto rounded-[40px]"/>
-                    </div>
-                    <div class="lg:w-1/2">
-                        <h3 class="text-[36px] font-semibold text-[#1f2937] leading-[43.2px] mb-4">{trade.title}</h3>
-                        <p class="text-base text-[#4b5563] leading-6 mb-4">{trade.desc}</p>
-                        <a href={trade.href} class="text-[16px] font-semibold text-[#206387] hover:text-brand transition-colors">View Solution</a>
-                    </div>
-                </div>
-            ))}
-        </div>
-    </div>
-</section>
-
-<!-- Grid Trades (Dynamic) -->
-{industry.gridTrades.length > 0 && (
+<!-- All Services Grid with Tag Filter -->
 <section style="padding: 48px 0 96px;">
     <div class="max-w-[1140px] mx-auto px-3">
-        <div class="text-center mb-16">
-            <h2 class="text-[36px] font-bold text-[#1f2937] leading-[43.2px]">{industry.gridTitle}</h2>
+        <div class="text-center mb-10">
+            <h2 class="text-[36px] font-bold text-[#1f2937] leading-[43.2px]">{industry.gridTitle || 'AI Office Manager for Your Trade'}</h2>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {industry.gridTrades.map(trade => (
-                <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                    <Fragment set:html={`<img src="${trade.img}" alt="${trade.title}" class="w-full h-[220px] object-cover rounded-t-2xl"/>`} />
-                    <div class="p-6">
-                        <h3 class="text-[30px] font-semibold text-[#1f2937] leading-[36px] mb-3">{trade.title}</h3>
-                        <p class="text-base text-[#4b5563] leading-6 mb-4">{trade.desc}</p>
-                        <a href={trade.href} class="text-[16px] font-semibold text-[#206387] hover:text-brand transition-colors">View Solution</a>
-                    </div>
-                </div>
+
+        <div class="trades-filter">
+            <input type="radio" name="feature-filter" id="filter-all" class="filter-radio" tabindex="-1" checked/>
+            {CATEGORY_ORDER.map(cat => (
+                <input type="radio" name="feature-filter" id={`filter-${cat}`} class="filter-radio" tabindex="-1"/>
             ))}
+            <input type="radio" name="trade-filter" id="trade-all" class="filter-radio" tabindex="-1" checked/>
+
+            <div class="flex flex-wrap justify-center gap-2 mb-6">
+                <label for="filter-all" class="filter-tag">
+                    All <span class="filter-count">{CATEGORY_COUNTS.all}</span>
+                </label>
+                {CATEGORY_ORDER.map(cat => (
+                    <label for={`filter-${cat}`} class="filter-tag">
+                        {CATEGORY_LABELS[cat]} <span class="filter-count">{CATEGORY_COUNTS[cat]}</span>
+                    </label>
+                ))}
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-6">
+                {indexedTrades.map((t: any) => (
+                    <div class={`trade-card trade-card--${t._cat} trade-card--trade-${t._trade} bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow`} data-global-idx={t._globalIdx} data-cat-idx={t._catIdx} data-trade-idx={t._tradeIdx}>
+                        <img src={t.heroSideImg || ''} alt={t.heroTitle} width="360" height="220" class="w-full h-[220px] object-cover rounded-t-2xl" loading="lazy" decoding="async"/>
+                        <div class="p-6">
+                            <span class="inline-block px-2.5 py-1 text-xs font-semibold text-brand bg-brand-50 rounded-full mb-3">{CATEGORY_LABELS[t._cat]}</span>
+                            <h3 class="text-[22px] font-semibold text-[#1f2937] leading-[28px] mb-3">{t.heroTitle}</h3>
+                            <p class="text-sm text-[#4b5563] leading-5 mb-4 line-clamp-2">{t.metaDescription}</p>
+                            <a href={`/industries-why-sophiies/${t.slug}`} class="text-[16px] font-semibold text-[#206387] hover:text-brand transition-colors">View Solution</a>
+                        </div>
+                    </div>
+                ))}
+            </div>
+
+            <input type="checkbox" id="show-all" class="filter-radio" tabindex="-1"/>
+            <div class="show-all-wrapper">
+                <label for="show-all" class="show-all-btn">
+                    Show all
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </label>
+                <label for="show-all" class="collapse-btn">
+                    Show less
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+                </label>
+            </div>
         </div>
     </div>
 </section>
-)}
 
 <!-- Other Sectors -->
 <section style="padding: 48px 0;">
@@ -401,10 +586,10 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
     <div class="max-w-[1140px] mx-auto px-3">
         <div class="flex flex-col lg:flex-row items-center">
             <div class="lg:w-[47.5%] mb-10 lg:mb-0">
-                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d5397a17e3ca3571f7f958_five-star.svg" alt="5 stars" class="w-[114px] h-5 mb-[15px]"/>
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d5397a17e3ca3571f7f958_five-star.svg" alt="Five-star customer rating" width="114" height="20" loading="lazy" class="w-[114px] h-5 mb-[15px]"/>
                 <p class="text-[30px] font-normal text-[#182230] leading-[39px] mb-2.5" x-text="$store.testimonials.current.quote"></p>
                 <div class="flex items-center gap-3 mt-[47px]">
-                    <img :src="$store.testimonials.current.avatar" :alt="$store.testimonials.current.name" class="w-[54px] h-[54px] rounded-full object-cover"/>
+                    <img :src="$store.testimonials.current.avatar" :alt="$store.testimonials.current.name" alt="Testimonial avatar" width="54" height="54" class="w-[54px] h-[54px] rounded-full object-cover"/>
                     <div>
                         <div class="text-2xl font-medium text-[#182230]" x-text="$store.testimonials.current.name"></div>
                         <p class="text-xl text-[#182230]" x-text="$store.testimonials.current.company"></p>
@@ -420,7 +605,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
                 </div>
             </div>
             <div class="lg:w-[52.5%]">
-                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d5397af9266dfacc8d0d70_testimonials-rgt-img.webp" alt="Sophiie testimonials" class="w-full"/>
+                <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68d5397af9266dfacc8d0d70_testimonials-rgt-img.webp" alt="Sophiie customer testimonials" width="598" height="460" loading="lazy" class="w-full"/>
             </div>
         </div>
     </div>

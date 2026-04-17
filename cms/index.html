@@ -4,6 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Sophiie CMS</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; height: 100vh; display: grid; grid-template-columns: 220px 1fr; }
@@ -39,7 +40,8 @@ tr:hover td { background: #1a1a1a; }
 /* Buttons */
 .btn { padding: 6px 12px; font-size: 12px; border-radius: 6px; border: 1px solid #333; background: #1a1a1a; color: #e0e0e0; cursor: pointer; }
 .btn:hover { border-color: #5b8def; color: #7db4ff; }
-.btn-primary { background: #1e3a5f; border-color: #2a5a8f; color: #7db4ff; }
+.btn-primary { background: #5f1e1e; border-color: #8f2a2a; color: #ff7d7d; }
+.btn-primary:hover { background: #3a1a1a; border-color: #bf2a2a; color: #ff9d9d; }
 .btn-danger { border-color: #5f1e1e; color: #bf7d7d; }
 .btn-danger:hover { background: #3a1a1a; border-color: #8f2a2a; }
 
@@ -68,6 +70,27 @@ textarea.code { font-family: 'SF Mono', 'Fira Code', monospace; min-height: 300p
 pre.output { background: #0a0a0a; border: 1px solid #2a2a2a; border-radius: 6px; padding: 12px; font-size: 11px; max-height: 300px; overflow: auto; white-space: pre-wrap; color: #999; }
 
 .hidden { display: none; }
+
+/* Link Graph */
+.graph-container { position: relative; width: 100%; height: calc(100vh - 200px); background: #0a0a0a; border: 1px solid #2a2a2a; border-radius: 8px; overflow: hidden; }
+.graph-container svg { width: 100%; height: 100%; }
+.graph-toolbar { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; flex-wrap: wrap; font-size: 12px; }
+.graph-toolbar label { color: #888; display: flex; align-items: center; gap: 4px; cursor: pointer; }
+.graph-toolbar select { background: #1a1a1a; border: 1px solid #333; color: #e0e0e0; padding: 4px 8px; border-radius: 4px; font-size: 12px; }
+.graph-stats { display: flex; gap: 6px; font-size: 12px; color: #888; margin-bottom: 12px; flex-wrap: wrap; }
+.graph-stats span { color: #5b8def; font-weight: 500; }
+.graph-legend { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.graph-legend-item { display: flex; align-items: center; gap: 4px; font-size: 11px; color: #888; }
+.graph-legend-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.graph-tooltip { position: absolute; background: rgba(20,20,30,0.95); border: 1px solid #444; border-radius: 6px; padding: 8px 12px; font-size: 11px; color: #ccc; pointer-events: none; z-index: 10; max-width: 300px; backdrop-filter: blur(4px); }
+.graph-sidebar { position: absolute; top: 0; right: 0; width: 280px; height: 100%; background: #141414; border-left: 1px solid #2a2a2a; overflow-y: auto; padding: 12px; font-size: 12px; }
+.graph-sidebar h4 { color: #fff; font-size: 13px; margin-bottom: 8px; }
+.graph-sidebar .link-item { padding: 4px 0; border-bottom: 1px solid #1e1e1e; color: #999; font-size: 11px; word-break: break-all; }
+.graph-sidebar .link-text { color: #666; font-size: 10px; }
+.context-badge { display: inline-block; padding: 1px 6px; border-radius: 3px; font-size: 10px; margin-left: 4px; }
+.context-content { background: #1a3a1a; color: #7dbf7d; }
+.context-header { background: #1e3a5f; color: #7db4ff; }
+.context-footer { background: #3a2a1a; color: #bf9f7d; }
 </style>
 </head>
 <body>
@@ -76,10 +99,12 @@ pre.output { background: #0a0a0a; border: 1px solid #2a2a2a; border-radius: 6px;
     <h1>Sophiie CMS</h1>
     <nav>
         <button onclick="showView('pages')" id="nav-pages" class="active">Pages</button>
+        <button onclick="showView('clusters')" id="nav-clusters">Clusters</button>
         <button onclick="showView('articles')" id="nav-articles">Articles</button>
         <button onclick="showView('industries')" id="nav-industries">Industries</button>
         <button onclick="showView('services')" id="nav-services">Services</button>
         <button onclick="showView('trades')" id="nav-trades">Trades</button>
+        <button onclick="showView('linkgraph')" id="nav-linkgraph">Link Graph</button>
     </nav>
     <div class="build-section">
         <button onclick="runBuild()">Build</button>
@@ -94,6 +119,8 @@ pre.output { background: #0a0a0a; border: 1px solid #2a2a2a; border-radius: 6px;
     <div id="view-industries" class="hidden"></div>
     <div id="view-services" class="hidden"></div>
     <div id="view-trades" class="hidden"></div>
+    <div id="view-clusters" class="hidden"></div>
+    <div id="view-linkgraph" class="hidden"></div>
     <div id="view-editor" class="hidden"></div>
 </div>
 
@@ -115,6 +142,8 @@ function showView(name) {
     else if (name === 'industries') loadIndustries();
     else if (name === 'services') loadServices();
     else if (name === 'trades') loadTrades();
+    else if (name === 'clusters') loadClusters();
+    else if (name === 'linkgraph') loadLinkGraph();
 }
 
 function showEditor(html) {
@@ -274,18 +303,124 @@ async function loadIndustries() {
 async function editGeneric(type, slug) {
     const r = await fetch(API + `/api/${type}/${slug}`);
     const data = await r.json();
+    const cluster = data._cluster;
+    if (cluster) delete data._cluster;
 
     showEditor(`
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
-            <h2>Edit: ${data.pageTitle || data.gridTitle || slug}</h2>
+            <h2>Edit: ${esc(data.pageTitle || data.gridTitle || slug)}</h2>
             <button class="btn" onclick="showView('${type}')">Back</button>
         </div>
         <div id="generic-status"></div>
+        ${cluster ? renderKeywordResearchBlock(cluster) : ''}
         <div class="form-group"><label>JSON Data</label>
-            <textarea id="generic-json" class="code" style="min-height:500px">${JSON.stringify(data, null, 2)}</textarea>
+            <textarea id="generic-json" class="code" style="min-height:500px">${esc(JSON.stringify(data, null, 2))}</textarea>
         </div>
         <button class="btn btn-primary" onclick="saveGeneric('${type}','${slug}')" style="margin-top:8px">Save</button>
     `);
+}
+
+function renderKeywordResearchBlock(c) {
+    const services = (c.sophie_services || []).map(s =>
+        `<span class="badge badge-service" style="margin-right:4px;font-family:ui-monospace,monospace">${esc(s)}</span>`
+    ).join('');
+    const variants = (c.variants || []).map(v =>
+        `<li style="font-family:ui-monospace,monospace;font-size:12px;padding:2px 0;color:#999">${esc(v.keyword)}<span style="color:#666;margin-left:8px">sv ${v.sv}</span></li>`
+    ).join('');
+    return `
+        <details open style="background:#1a1a1a;border:1px solid #2a2a2a;border-radius:8px;padding:12px;margin-bottom:16px">
+            <summary style="cursor:pointer;color:#7db4ff;font-weight:500">
+                Keyword research — ${esc(c.subtopic)} · combined sv ${c.combined_sv}
+            </summary>
+            <div style="margin-top:12px;font-size:13px;color:#ccc">
+                <div style="margin-bottom:8px"><span style="color:#666">Industry:</span> ${esc(c.industry)}</div>
+                <div style="margin-bottom:8px"><span style="color:#666">Page topic:</span> ${esc(c.page_topic)}</div>
+                <div style="margin-bottom:8px"><span style="color:#666">Sophie services:</span> ${services || '<em style="color:#666">none</em>'}</div>
+                <div style="margin-top:8px"><span style="color:#666">Variants (${(c.variants||[]).length}):</span>
+                    <ul style="list-style:none;margin:4px 0 0 0;padding-left:12px;border-left:2px solid #2a2a2a">${variants}</ul>
+                </div>
+            </div>
+        </details>
+    `;
+}
+
+// ── Clusters ──
+let clustersData = null;
+
+async function loadClusters() {
+    const r = await fetch(API + '/api/clusters');
+    clustersData = await r.json();
+    renderClusters();
+}
+
+function renderClusters() {
+    const d = clustersData;
+    const industryOptions = Object.entries(d.industries).map(([i, n]) =>
+        `<option value="${esc(i)}">${esc(i)} (${n})</option>`
+    ).join('');
+    document.getElementById('view-clusters').innerHTML = `
+        <h2>Keyword Clusters (${d.stats.total_clusters})</h2>
+        <div class="graph-stats">
+            Clusters: <span>${d.stats.total_clusters}</span> |
+            Trade pages: <span>${d.stats.total_trades}</span> |
+            Matched: <span>${d.stats.matched}</span> |
+            Orphan trades: <span>${d.stats.orphans}</span>
+            ${d.uncovered_cluster_slugs.length ? ' | Uncovered clusters: <span>' + d.uncovered_cluster_slugs.length + '</span>' : ''}
+        </div>
+        <div class="graph-toolbar">
+            <input id="cluster-search" placeholder="Filter by slug or keyword..." oninput="renderClustersTable()"
+                   style="background:#1a1a1a;border:1px solid #333;color:#e0e0e0;padding:6px 10px;border-radius:4px;font-size:12px;flex:1;max-width:320px">
+            <select id="cluster-industry" onchange="renderClustersTable()">
+                <option value="">All industries</option>
+                ${industryOptions}
+            </select>
+        </div>
+        <div id="clusters-table-wrap"></div>
+        ${d.orphan_trade_slugs.length ? `
+            <h3 style="margin-top:24px">Orphan trade pages (${d.orphan_trade_slugs.length})</h3>
+            <p style="color:#888;font-size:12px;margin-bottom:8px">These trade pages have no matching keyword cluster — no keyword research backing.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+                ${d.orphan_trade_slugs.map(s =>
+                    `<a href="#" onclick="editGeneric('trades','${esc(s)}');return false" class="badge badge-trade" style="text-decoration:none;font-family:ui-monospace,monospace">${esc(s)}</a>`
+                ).join('')}
+            </div>
+        ` : ''}
+    `;
+    renderClustersTable();
+}
+
+function renderClustersTable() {
+    const q = (document.getElementById('cluster-search')?.value || '').toLowerCase();
+    const ind = document.getElementById('cluster-industry')?.value || '';
+    const rows = clustersData.clusters.filter(c => {
+        if (ind && c.industry !== ind) return false;
+        if (!q) return true;
+        if (c.slug.toLowerCase().includes(q)) return true;
+        if (c.page_topic.toLowerCase().includes(q)) return true;
+        if ((c.variants||[]).some(v => v.keyword.toLowerCase().includes(q))) return true;
+        return false;
+    }).map(c => {
+        const services = (c.sophie_services || []).slice(0,3).map(s =>
+            `<span class="badge badge-service" style="font-family:ui-monospace,monospace;font-size:10px;margin-right:2px">${esc(s)}</span>`
+        ).join('');
+        const variants = (c.variants || []).map(v =>
+            `<li style="font-family:ui-monospace,monospace;font-size:11px;padding:2px 0;color:#999">${esc(v.keyword)}<span style="color:#666;margin-left:6px">sv ${v.sv}</span></li>`
+        ).join('');
+        return `<tr>
+            <td style="color:#bf9f7d;white-space:nowrap">${esc(c.industry)}</td>
+            <td style="color:#999;white-space:nowrap">${esc(c.subtopic)}</td>
+            <td><a href="#" onclick="editGeneric('trades','${esc(c.slug)}');return false" style="color:#7db4ff;text-decoration:none;font-family:ui-monospace,monospace;font-size:12px">${esc(c.slug)}</a></td>
+            <td class="num" style="text-align:right;font-variant-numeric:tabular-nums">${c.combined_sv}</td>
+            <td>${services}</td>
+            <td><details><summary style="cursor:pointer;color:#5b8def;font-size:11px">${(c.variants||[]).length} variants</summary>
+                <ul style="list-style:none;margin:4px 0 0 0;padding-left:10px;border-left:2px solid #2a2a2a">${variants}</ul></details></td>
+        </tr>`;
+    }).join('');
+    document.getElementById('clusters-table-wrap').innerHTML = `
+        <table><thead><tr>
+            <th>Industry</th><th>Subtopic</th><th>Slug</th><th style="text-align:right">SV</th><th>Sophie services</th><th>Variants</th>
+        </tr></thead><tbody>${rows}</tbody></table>
+    `;
 }
 
 async function saveGeneric(type, slug) {
@@ -331,6 +466,340 @@ async function runDeploy() {
 // ── Helpers ──
 function esc(s) { return (s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 function slugify(t) { return t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+
+// ── Link Graph ──
+const PAGE_TYPE_COLORS = {
+    static: '#5b8def',
+    article: '#7dbf7d',
+    industry: '#bf9f7d',
+    service: '#9f7dbf',
+    trade: '#bf7d7d',
+    'industry-why': '#e0c060',
+};
+
+let linkGraphData = null;
+let linkGraphSimulation = null;
+
+async function loadLinkGraph() {
+    const el = document.getElementById('view-linkgraph');
+    try {
+        const r = await fetch(API + '/api/link-graph');
+        if (r.ok) {
+            linkGraphData = await r.json();
+            renderLinkGraphView(el);
+            return;
+        }
+    } catch (_) {}
+    el.innerHTML = `
+        <h2>Link Graph</h2>
+        <p style="color:#888;margin-bottom:16px">No link graph data. Build the site first, then click Process Links.</p>
+        <button class="btn btn-primary" onclick="processLinks()">Process Links</button>
+    `;
+}
+
+async function processLinks() {
+    const el = document.getElementById('view-linkgraph');
+    el.innerHTML = '<h2>Link Graph</h2><div class="status status-info">Crawling pages...</div>';
+    try {
+        const r = await fetch(API + '/api/link-graph/crawl', { method: 'POST' });
+        if (r.ok) {
+            linkGraphData = await r.json();
+            renderLinkGraphView(el);
+        } else {
+            const err = await r.json();
+            el.innerHTML = '<h2>Link Graph</h2><div class="status status-err">' + (err.detail || 'Crawl failed') + '</div><button class="btn" onclick="processLinks()" style="margin-top:8px">Retry</button>';
+        }
+    } catch (e) {
+        el.innerHTML = '<h2>Link Graph</h2><div class="status status-err">Crawl failed: ' + e.message + '</div>';
+    }
+}
+
+function renderLinkGraphView(el) {
+    const d = linkGraphData;
+    const generated = new Date(d.generated).toLocaleString();
+
+    el.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <h2>Link Graph</h2>
+            <button class="btn btn-primary" onclick="processLinks()">Re-process</button>
+        </div>
+        <div class="graph-stats">
+            Pages: <span>${d.stats.total_pages}</span> |
+            Links: <span>${d.stats.total_links}</span> |
+            Content: <span>${d.stats.content_links}</span> |
+            Header: <span>${d.stats.header_links}</span> |
+            Footer: <span>${d.stats.footer_links}</span> |
+            Crawled: ${generated}
+        </div>
+        <div class="graph-toolbar">
+            <label><input type="checkbox" id="showHeader" checked onchange="updateGraph()"> Header</label>
+            <label><input type="checkbox" id="showContent" checked onchange="updateGraph()"> Content</label>
+            <label><input type="checkbox" id="showFooter" checked onchange="updateGraph()"> Footer</label>
+            <select id="filterType" onchange="updateGraph()">
+                <option value="">All types</option>
+                ${Object.keys(PAGE_TYPE_COLORS).map(t => '<option value="' + t + '">' + t + '</option>').join('')}
+            </select>
+            <select id="filterDirection" onchange="updateGraph()">
+                <option value="">Both directions</option>
+                <option value="outbound">Outbound only</option>
+                <option value="inbound">Inbound only</option>
+            </select>
+        </div>
+        <div class="graph-legend">
+            ${Object.entries(PAGE_TYPE_COLORS).map(([t, c]) =>
+                '<div class="graph-legend-item"><div class="graph-legend-dot" style="background:' + c + '"></div>' + t + '</div>'
+            ).join('')}
+        </div>
+        <div class="graph-container" id="graphContainer">
+            <svg id="graphSvg"></svg>
+            <div class="graph-tooltip hidden" id="graphTooltip"></div>
+            <div class="graph-sidebar hidden" id="graphSidebar"></div>
+        </div>
+    `;
+    renderForceGraph();
+}
+
+function getFilteredData() {
+    const showHeader = document.getElementById('showHeader')?.checked ?? true;
+    const showContent = document.getElementById('showContent')?.checked ?? true;
+    const showFooter = document.getElementById('showFooter')?.checked ?? true;
+    const filterType = document.getElementById('filterType')?.value || '';
+    const direction = document.getElementById('filterDirection')?.value || '';
+
+    let filteredLinks = linkGraphData.links.filter(l => {
+        if (l.context === 'header' && !showHeader) return false;
+        if (l.context === 'content' && !showContent) return false;
+        if (l.context === 'footer' && !showFooter) return false;
+        return true;
+    });
+
+    let pages = linkGraphData.pages;
+    if (filterType) {
+        const typeUrls = new Set(pages.filter(p => p.type === filterType).map(p => p.url));
+
+        if (direction === 'outbound') {
+            filteredLinks = filteredLinks.filter(l => typeUrls.has(l.source));
+        } else if (direction === 'inbound') {
+            filteredLinks = filteredLinks.filter(l => typeUrls.has(l.target));
+        }
+
+        const connected = new Set(typeUrls);
+        filteredLinks.forEach(l => { connected.add(l.source); connected.add(l.target); });
+        pages = pages.filter(p => connected.has(p.url));
+        filteredLinks = filteredLinks.filter(l => connected.has(l.source) && connected.has(l.target));
+    } else if (direction) {
+        // No type selected — filter all pages by link direction
+        const allUrls = new Set(pages.map(p => p.url));
+        if (direction === 'outbound') {
+            const hasOutbound = new Set();
+            filteredLinks.forEach(l => { if (allUrls.has(l.source)) hasOutbound.add(l.source); });
+            const connected = new Set(hasOutbound);
+            filteredLinks.forEach(l => { if (hasOutbound.has(l.source)) connected.add(l.target); });
+            pages = pages.filter(p => connected.has(p.url));
+            filteredLinks = filteredLinks.filter(l => hasOutbound.has(l.source));
+        } else if (direction === 'inbound') {
+            const hasInbound = new Set();
+            filteredLinks.forEach(l => { if (allUrls.has(l.target)) hasInbound.add(l.target); });
+            const connected = new Set(hasInbound);
+            filteredLinks.forEach(l => { if (hasInbound.has(l.target)) connected.add(l.source); });
+            pages = pages.filter(p => connected.has(p.url));
+            filteredLinks = filteredLinks.filter(l => hasInbound.has(l.target));
+        }
+    }
+
+    return { pages, links: filteredLinks };
+}
+
+function renderForceGraph() {
+    const { pages, links } = getFilteredData();
+    const container = document.getElementById('graphContainer');
+    if (!container) return;
+    const W = container.clientWidth;
+    const H = container.clientHeight;
+
+    const svg = d3.select('#graphSvg');
+    svg.selectAll('*').remove();
+    svg.attr('viewBox', [0, 0, W, H].join(' '));
+
+    const nodeUrls = new Set(pages.map(p => p.url));
+    const d3Links = links
+        .filter(l => nodeUrls.has(l.source) && nodeUrls.has(l.target))
+        .map(l => ({ source: l.source, target: l.target, context: l.context, text: l.text }));
+
+    const inbound = {};
+    d3Links.forEach(l => { inbound[l.target] = (inbound[l.target] || 0) + 1; });
+    const maxIn = Math.max(...Object.values(inbound), 1);
+    const rScale = d3.scaleSqrt().domain([0, maxIn]).range([4, 18]);
+
+    const nodes = pages.map(p => ({
+        id: p.url,
+        title: p.title,
+        type: p.type,
+        inbound: inbound[p.url] || 0,
+    }));
+
+    const CONTEXT_COLORS = { content: '#7dbf7d', header: '#5b8def', footer: '#bf9f7d' };
+
+    const simulation = d3.forceSimulation(nodes)
+        .force('link', d3.forceLink(d3Links).id(d => d.id).distance(80).strength(0.12))
+        .force('charge', d3.forceManyBody().strength(-120))
+        .force('center', d3.forceCenter(W / 2, H / 2))
+        .force('collision', d3.forceCollide().radius(d => rScale(d.inbound) + 4))
+        .force('x', d3.forceX(W / 2).strength(0.03))
+        .force('y', d3.forceY(H / 2).strength(0.03));
+    linkGraphSimulation = simulation;
+
+    const g = svg.append('g');
+    svg.call(d3.zoom().scaleExtent([0.2, 5]).on('zoom', (event) => g.attr('transform', event.transform)));
+
+    const linkElements = g.append('g')
+        .selectAll('line')
+        .data(d3Links)
+        .join('line')
+        .attr('stroke', d => CONTEXT_COLORS[d.context] || '#333')
+        .attr('stroke-opacity', 0.08)
+        .attr('stroke-width', 0.5);
+
+    let lockedId = null;
+
+    function getConnected(nid) {
+        const c = new Set([nid]);
+        d3Links.forEach(l => {
+            const s = typeof l.source === 'object' ? l.source.id : l.source;
+            const t = typeof l.target === 'object' ? l.target.id : l.target;
+            if (s === nid) c.add(t);
+            if (t === nid) c.add(s);
+        });
+        return c;
+    }
+
+    function highlight(nid) {
+        if (nid) {
+            const c = getConnected(nid);
+            nodeEls.attr('opacity', n => c.has(n.id) ? 1 : 0.1);
+            linkElements
+                .attr('stroke-opacity', l => {
+                    const s = typeof l.source === 'object' ? l.source.id : l.source;
+                    const t = typeof l.target === 'object' ? l.target.id : l.target;
+                    return (s === nid || t === nid) ? 0.6 : 0.02;
+                })
+                .attr('stroke-width', l => {
+                    const s = typeof l.source === 'object' ? l.source.id : l.source;
+                    const t = typeof l.target === 'object' ? l.target.id : l.target;
+                    return (s === nid || t === nid) ? 1.5 : 0.5;
+                });
+            labelEls.attr('opacity', n => c.has(n.id) ? 1 : 0);
+        } else {
+            nodeEls.attr('opacity', 1);
+            linkElements.attr('stroke-opacity', 0.08).attr('stroke-width', 0.5);
+            labelEls.attr('opacity', 0);
+        }
+    }
+
+    function showSidebar(node) {
+        const sb = document.getElementById('graphSidebar');
+        sb.classList.remove('hidden');
+        const outLinks = d3Links.filter(l => (typeof l.source === 'object' ? l.source.id : l.source) === node.id);
+        const inLinks = d3Links.filter(l => (typeof l.target === 'object' ? l.target.id : l.target) === node.id);
+
+        let html = '<h4>' + esc(node.title) + '</h4>';
+        html += '<div style="color:#666;margin-bottom:6px;word-break:break-all">' + esc(node.id) + '</div>';
+        html += '<div style="margin-bottom:6px"><span class="badge badge-' + node.type + '">' + node.type + '</span></div>';
+        html += '<div style="color:#888;margin-bottom:10px">Out: ' + outLinks.length + ' | In: ' + inLinks.length + '</div>';
+
+        if (outLinks.length) {
+            html += '<div style="color:#ccc;font-weight:500;margin-bottom:4px">Outbound (' + outLinks.length + ')</div>';
+            outLinks.forEach(l => {
+                const tid = typeof l.target === 'object' ? l.target.id : l.target;
+                html += '<div class="link-item">' + esc(tid) + '<span class="context-badge context-' + l.context + '">' + l.context + '</span>';
+                if (l.text) html += '<div class="link-text">' + esc(l.text) + '</div>';
+                html += '</div>';
+            });
+        }
+        if (inLinks.length) {
+            html += '<div style="color:#ccc;font-weight:500;margin:8px 0 4px">Inbound (' + inLinks.length + ')</div>';
+            inLinks.forEach(l => {
+                const sid = typeof l.source === 'object' ? l.source.id : l.source;
+                html += '<div class="link-item">' + esc(sid) + '<span class="context-badge context-' + l.context + '">' + l.context + '</span>';
+                if (l.text) html += '<div class="link-text">' + esc(l.text) + '</div>';
+                html += '</div>';
+            });
+        }
+        sb.innerHTML = html;
+    }
+
+    function hideSidebar() {
+        document.getElementById('graphSidebar')?.classList.add('hidden');
+    }
+
+    const nodeEls = g.append('g')
+        .selectAll('circle')
+        .data(nodes)
+        .join('circle')
+        .attr('r', d => rScale(d.inbound))
+        .attr('fill', d => PAGE_TYPE_COLORS[d.type] || '#666')
+        .attr('stroke', '#0a0a0a')
+        .attr('stroke-width', 1)
+        .style('cursor', 'pointer')
+        .call(d3.drag()
+            .on('start', (e, d) => { if (!e.active) simulation.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; })
+            .on('drag', (e, d) => { d.fx = e.x; d.fy = e.y; })
+            .on('end', (e, d) => { if (!e.active) simulation.alphaTarget(0); d.fx = null; d.fy = null; })
+        )
+        .on('mouseover', function(event, d) {
+            if (lockedId !== null) return;
+            highlight(d.id);
+            const tt = document.getElementById('graphTooltip');
+            const rect = container.getBoundingClientRect();
+            tt.innerHTML = '<div style="color:#fff;font-weight:600">' + esc(d.title) + '</div>' +
+                '<div style="color:#666">' + esc(d.id) + '</div>' +
+                '<div><span class="badge badge-' + d.type + '">' + d.type + '</span> | ' + d.inbound + ' inbound</div>';
+            tt.classList.remove('hidden');
+            tt.style.left = (event.clientX - rect.left + 15) + 'px';
+            tt.style.top = (event.clientY - rect.top + 15) + 'px';
+        })
+        .on('mouseout', function() {
+            if (lockedId !== null) return;
+            highlight(null);
+            document.getElementById('graphTooltip')?.classList.add('hidden');
+        })
+        .on('click', function(event, d) {
+            event.stopPropagation();
+            document.getElementById('graphTooltip')?.classList.add('hidden');
+            if (lockedId === d.id) { lockedId = null; highlight(null); hideSidebar(); }
+            else { lockedId = d.id; highlight(d.id); showSidebar(d); }
+        });
+
+    const labelEls = g.append('g')
+        .selectAll('text')
+        .data(nodes)
+        .join('text')
+        .attr('fill', '#888')
+        .attr('font-size', '9px')
+        .attr('text-anchor', 'middle')
+        .attr('dy', d => -rScale(d.inbound) - 4)
+        .attr('opacity', 0)
+        .attr('pointer-events', 'none')
+        .text(d => {
+            const label = d.id === '/' ? 'Home' : d.id.split('/').filter(Boolean).pop() || '';
+            return label.length > 25 ? label.slice(0, 23) + '..' : label;
+        });
+
+    svg.on('click', function(event) {
+        if (event.target === svg.node()) { lockedId = null; highlight(null); hideSidebar(); }
+    });
+
+    simulation.on('tick', () => {
+        linkElements.attr('x1', d => d.source.x).attr('y1', d => d.source.y).attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+        nodeEls.attr('cx', d => d.x).attr('cy', d => d.y);
+        labelEls.attr('x', d => d.x).attr('y', d => d.y);
+    });
+}
+
+function updateGraph() {
+    if (linkGraphSimulation) linkGraphSimulation.stop();
+    renderForceGraph();
+}
 
 // Init
 loadPages();

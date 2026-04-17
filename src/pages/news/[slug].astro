@@ -2,25 +2,57 @@
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import FromTheBlog from '../../components/FromTheBlog.astro';
-import articles from '../../data/articles.json';
-
-const bodyFiles = import.meta.glob('../../data/bodies/*.html', { query: '?raw', import: 'default' });
-
-export function getStaticPaths() {
-    return articles.map((article: any) => ({
-        params: { slug: article.slug },
-        props: { article },
-    }));
+import SEO from '../../components/SEO.astro';
+import Tracking from '../../components/Tracking.astro';
+function slugify(text: string) {
+    return text.toLowerCase().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim();
 }
 
-const { article } = Astro.props;
+const bodyFiles = import.meta.glob('../../data/bodies/**/*.html', { query: '?raw', import: 'default' });
 
-const bodyPath = `../../data/bodies/${article.slug}.html`;
-const body = bodyFiles[bodyPath] ? await bodyFiles[bodyPath]() : '';
+// Eagerly import every tool component so SSG can pick the right one per article.
+const toolFiles = import.meta.glob('../../tools/*.astro', { eager: true });
 
-const relatedArticles = article.relatedSlugs
-    .map((s: string) => articles.find((a: any) => a.slug === s))
-    .filter(Boolean);
+export function getStaticPaths() {
+    const articleFiles = import.meta.glob('../../data/articles/*.json', { eager: true });
+    const bodyFilePaths = Object.keys(import.meta.glob('../../data/bodies/**/*.html', { eager: true }));
+    const articles = Object.values(articleFiles).map((m: any) => m.default);
+    const withBody = articles.filter((a: any) => bodyFilePaths.some((p: string) => p.endsWith(`/${a.slug}.html`)));
+    return withBody.map((article: any) => {
+        const related = (article.relatedSlugs || [])
+            .map((s: string) => withBody.find((a: any) => a.slug === s))
+            .filter(Boolean);
+        return { params: { slug: article.slug }, props: { article, related } };
+    });
+}
+
+const authorFiles = import.meta.glob('../../data/authors/*.json', { eager: true });
+const authors = Object.values(authorFiles).map((m: any) => m.default);
+
+const { article, related: relatedArticles } = Astro.props;
+
+const authorObj = authors.find((a: any) => a.name === article.author);
+
+const bodyEntry = Object.entries(bodyFiles).find(([path]) => path.endsWith(`/${article.slug}.html`));
+const bodyRaw = bodyEntry ? await bodyEntry[1]() : '';
+// Strip in-body duplicate of the hero image (article.heroImg). Every
+// body HTML re-renders the hero inside `<p><img src=heroImg/></p>` at
+// the start of the first <h2>. Regex is anchored on heroImg so only
+// the hero wrapper is removed; other section images are untouched.
+function escapeRegex(s: string) {
+    return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+const heroUrl = article.heroImg ?? '';
+const dupePattern = heroUrl
+    ? new RegExp(`<p\\b[^>]*>\\s*<img\\b[^>]*\\bsrc="${escapeRegex(heroUrl)}"[^>]*/?>\\s*</p>`, 'g')
+    : null;
+const body = dupePattern ? bodyRaw.replace(dupePattern, '') : bodyRaw;
+
+// Resolve the tool component for this article, if any.
+// `article.tool` holds the slug of the component under src/tools/{slug}.astro
+const ToolComponent: any = article.tool
+    ? (toolFiles[`../../tools/${article.tool}.astro`] as any)?.default ?? null
+    : null;
 ---
 
 <!DOCTYPE html>
@@ -28,8 +60,8 @@ const relatedArticles = article.relatedSlugs
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>{article.title}</title>
-    <meta name="description" content={article.subtitle}/>
+    <SEO title={article.title} description={article.subtitle} image={article.heroImg} type="article"/>
+    <Tracking />
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -63,7 +95,7 @@ const relatedArticles = article.relatedSlugs
 <Header />
 
 <div class="relative">
-<img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e4bb3b79d1daf24cb8e700_bg-hero.svg" alt="" class="absolute top-0 left-0 w-full" style="z-index: -1; pointer-events: none;"/>
+<img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e4bb3b79d1daf24cb8e700_bg-hero.svg" alt="" role="presentation" width="1920" height="600" class="absolute top-0 left-0 w-full" style="z-index: -1; pointer-events: none;"/>
 
 <!-- ============ HERO BANNER ============ -->
 <section style="padding: 140px 0 0;">
@@ -73,12 +105,23 @@ const relatedArticles = article.relatedSlugs
                 <div class="text-base text-[#475467] mb-3">{article.category}</div>
                 <h1 class="text-[48px] font-semibold text-[#182230] leading-[57.6px] mb-4">{article.title}</h1>
                 <p class="text-lg text-[#4b5563] leading-[27px]">{article.subtitle}</p>
+                {article.tags && article.tags.length > 0 && (
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        {article.tags.map((tag: string) => (
+                            <a href={`/news#${slugify(tag)}`} class="inline-block px-3 py-1 text-sm font-medium text-brand bg-brand-50 rounded-full hover:bg-brand-100 transition-colors">{tag}</a>
+                        ))}
+                    </div>
+                )}
             </div>
             <div class="lg:w-[200px] flex-shrink-0">
                 <div class="space-y-4">
                     <div>
                         <div class="text-sm text-[#6b7280] mb-1">Written by</div>
-                        <div class="text-base font-medium text-[#182230]">{article.author}</div>
+                        {authorObj ? (
+                            <a href={`/author/${authorObj.slug}`} class="text-base font-medium text-brand hover:underline">{article.author}</a>
+                        ) : (
+                            <div class="text-base font-medium text-[#182230]">{article.author}</div>
+                        )}
                     </div>
                     <div>
                         <div class="text-sm text-[#6b7280] mb-1">Published on</div>
@@ -89,7 +132,7 @@ const relatedArticles = article.relatedSlugs
         </div>
 
         <div class="rounded-xl overflow-hidden">
-            <img src={article.heroImg} alt={article.title} class="w-full h-auto" style="max-height: 513px; object-fit: cover;"/>
+            <img src={article.heroImg} alt={article.title} width="1140" height="640" class="w-full h-auto"/>
         </div>
     </div>
 </section>
@@ -98,9 +141,9 @@ const relatedArticles = article.relatedSlugs
 <section style="padding: 60px 0 80px;">
     <div class="max-w-[1140px] mx-auto px-3">
         <div class="flex gap-0">
-            <!-- Left: Table of Contents -->
+            <!-- Left: Table of Contents (desktop only) -->
             {article.toc.length > 0 && (
-                <div style="width: 290px; flex-shrink: 0;">
+                <div class="hidden lg:block" style="width: 290px; flex-shrink: 0;">
                     <div class="sticky top-24" style="width: 240px;">
                         <h3 class="text-base font-semibold text-brand leading-[20.8px] mb-4">Table of contents</h3>
                         <nav class="space-y-3">
@@ -113,14 +156,14 @@ const relatedArticles = article.relatedSlugs
             )}
 
             <!-- Right: Article Content -->
-            <div style={article.toc.length > 0 ? "width: 826px; flex-shrink: 0;" : "max-width: 826px; margin: 0 auto;"}>
-                {body
-                    ? <div class="prose max-w-none" set:html={body}></div>
-                    : <div class="text-center py-16">
-                        <p class="text-lg text-[#6b7280] mb-4">This article is coming soon.</p>
-                        <a href="/news" class="text-brand hover:underline">Back to all articles</a>
-                      </div>
-                }
+            <div class="w-full min-w-0 lg:max-w-[826px] lg:flex-shrink-0 mx-auto">
+                {ToolComponent && (
+                    <section id="tool" class="mb-10">
+                        <ToolComponent article={article} />
+                    </section>
+                )}
+
+                <div class="prose max-w-none" set:html={body}></div>
             </div>
         </div>
     </div>

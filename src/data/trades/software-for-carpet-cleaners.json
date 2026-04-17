@@ -78,5 +78,20 @@
       "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time, job duration and drying-time requirements are checked so appointments fit your day."
     }
   ],
-  "otherTrades": []
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/window-cleaners-tools",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "Window Cleaners Tools",
+      "title": "Window Cleaners Tools",
+      "description": "24/7 AI Office Manager for Window Cleaning Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-window-cleaning",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+      "alt": "Get Paid Faster with AI Invoicing Built for Window Cleaners",
+      "title": "Get Paid Faster with AI Invoicing Built for Window Cleaners",
+      "description": "Sophiie automates invoicing, payment reminders, and accounting sync so you spend less time chasing payments and more time on the glass."
+    }
+  ]
 }

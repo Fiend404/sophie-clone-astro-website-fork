@@ -1,0 +1,278 @@
+---
+// Auto-generated from specs/tools/comparison/business-phone-system-cost-comparison.json
+// Notes: Vendors sourced from 'Business Phone Service Providers Compared', 'Cheapest VoIP Business Phone Service Options', 'VoIP Business Phone Service Pricing Breakdown', and 'What Is the Best Phone System for a Small Business' sections.
+import ToolCard from "./_shared/ToolCard.astro";
+
+const title = "Business Phone System Cost Comparison";
+const description = "Compare the real cost of business phone systems side by side \u2014 landlines, VoIP, virtual phone systems, and AI-powered alternatives. See what you will actually pay per month based on your team size and call volume.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83d\udcde">
+  <p class="text-sm text-[#4b5563] mb-5">Tick the features your business actually needs and see which phone system provider fits your team size and budget.</p>
+
+  <div class="bg-white rounded-xl border border-[#e5e7eb] p-4 mb-6">
+    <div class="flex items-center justify-between mb-3">
+      <div class="text-sm font-semibold text-[#101828]">Must-have features</div>
+      <button
+        id="cmp-reset"
+        type="button"
+        class="text-xs font-semibold text-[#36a5e1] hover:text-[#2b84b4]"
+      >Reset</button>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="unlimitedDomestic"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Unlimited Australian calling</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Unlimited calls to local numbers and mobiles</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="autoAttendant"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Auto-attendant / IVR menu</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Greets and routes callers automatically</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="callRecording"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Call recording</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">For training, compliance, or disputes</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="voicemailTranscription"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Voicemail transcription</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Voicemails converted to text and emailed</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="mobileApp"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Mobile app with business number</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Take your business line on the road</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="crmIntegration"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">CRM integration</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Logs calls into your customer records</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="aiAnswering"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">AI answers calls for you</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Conversational AI picks up so you don't have to</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="appointmentBooking"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Books appointments automatically</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Captures enquiries and fills your calendar</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="flatRatePricing"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Flat-rate pricing (not per-user)</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Predictable bill regardless of team size</span>
+          
+        </span>
+      </label>
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion="freeTier"
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">Free tier available</span>
+          
+          <span class="block text-xs text-[#9ca3af] mt-0.5">Usable free plan for light use</span>
+          
+        </span>
+      </label>
+    </div>
+  </div>
+
+  <div class="flex items-baseline justify-between mb-3">
+    <div class="text-sm font-semibold text-[#101828]" id="cmp-result-heading">All vendors</div>
+    <div class="text-xs text-[#9ca3af]">Ranked by match score</div>
+  </div>
+
+  <div id="cmp-list" class="flex flex-col gap-3"></div>
+
+  <script is:inline>
+    (function () {
+      var CRITERIA = [{"id": "unlimitedDomestic", "label": "Unlimited Australian calling", "description": "Unlimited calls to local numbers and mobiles"}, {"id": "autoAttendant", "label": "Auto-attendant / IVR menu", "description": "Greets and routes callers automatically"}, {"id": "callRecording", "label": "Call recording", "description": "For training, compliance, or disputes"}, {"id": "voicemailTranscription", "label": "Voicemail transcription", "description": "Voicemails converted to text and emailed"}, {"id": "mobileApp", "label": "Mobile app with business number", "description": "Take your business line on the road"}, {"id": "crmIntegration", "label": "CRM integration", "description": "Logs calls into your customer records"}, {"id": "aiAnswering", "label": "AI answers calls for you", "description": "Conversational AI picks up so you don't have to"}, {"id": "appointmentBooking", "label": "Books appointments automatically", "description": "Captures enquiries and fills your calendar"}, {"id": "flatRatePricing", "label": "Flat-rate pricing (not per-user)", "description": "Predictable bill regardless of team size"}, {"id": "freeTier", "label": "Free tier available", "description": "Usable free plan for light use"}];
+      var VENDORS = [{"name": "RingCentral", "tagline": "Full-featured cloud VoIP for desk-based teams", "price": "From $20/user/mo", "best_for": "2-20 person teams with someone to answer calls", "features": {"unlimitedDomestic": true, "autoAttendant": true, "callRecording": true, "voicemailTranscription": true, "mobileApp": true, "crmIntegration": true, "aiAnswering": false, "appointmentBooking": false, "flatRatePricing": false, "freeTier": false}, "pros": ["Strong feature set at Standard tier", "Fast 1-2 day setup", "Extensions, routing and recording included"], "cons": ["Add-ons push real bill 30-50% above sticker", "Still need staff to answer calls"]}, {"name": "Zoom Phone", "tagline": "Low-cost cloud VoIP from the Zoom ecosystem", "price": "From $13/user/mo (metered)", "best_for": "Small teams wanting best feature-to-price ratio", "features": {"unlimitedDomestic": true, "autoAttendant": true, "callRecording": true, "voicemailTranscription": true, "mobileApp": true, "crmIntegration": true, "aiAnswering": false, "appointmentBooking": false, "flatRatePricing": false, "freeTier": false}, "pros": ["Cheapest real VoIP entry point", "Integrates with Zoom meetings", "Good for 5-20 user teams"], "cons": ["Metered plan causes overages at higher call volumes", "Nobody to answer the phone for you"]}, {"name": "Dialpad", "tagline": "AI-enhanced cloud VoIP platform", "price": "Standard tier ~$20-35/user/mo", "best_for": "Teams wanting VoIP with AI call summaries", "features": {"unlimitedDomestic": true, "autoAttendant": true, "callRecording": true, "voicemailTranscription": true, "mobileApp": true, "crmIntegration": true, "aiAnswering": false, "appointmentBooking": false, "flatRatePricing": false, "freeTier": false}, "pros": ["Includes AI-powered call summaries", "Solid mid-market feature set"], "cons": ["Per-user pricing scales quickly", "Your team still has to pick up"]}, {"name": "Grasshopper", "tagline": "Virtual number that forwards to your mobile", "price": "$14/mo flat (1 number, 3 extensions)", "best_for": "Sole traders needing a professional number cheap", "features": {"unlimitedDomestic": false, "autoAttendant": true, "callRecording": false, "voicemailTranscription": true, "mobileApp": true, "crmIntegration": false, "aiAnswering": false, "appointmentBooking": false, "flatRatePricing": true, "freeTier": false}, "pros": ["Cheap flat rate", "Separates personal and business lines", "Professional auto-attendant"], "cons": ["Not true VoIP \u2014 forwards to your mobile", "Still pay mobile airtime", "No call recording or CRM"]}, {"name": "OpenPhone", "tagline": "Simple modern business line for small teams", "price": "$19/user/mo", "best_for": "1-3 user micro-businesses wanting essentials", "features": {"unlimitedDomestic": true, "autoAttendant": true, "callRecording": true, "voicemailTranscription": true, "mobileApp": true, "crmIntegration": true, "aiAnswering": false, "appointmentBooking": false, "flatRatePricing": false, "freeTier": false}, "pros": ["Clean modern app", "Good low-cost entry point", "Includes key features at base price"], "cons": ["Per-user cost adds up as team grows", "You still answer every call"]}, {"name": "Google Voice", "tagline": "Free personal VoIP tier from Google", "price": "Free (personal tier)", "best_for": "Occasional light use \u2014 not a real business phone", "features": {"unlimitedDomestic": false, "autoAttendant": false, "callRecording": false, "voicemailTranscription": true, "mobileApp": true, "crmIntegration": false, "aiAnswering": false, "appointmentBooking": false, "flatRatePricing": true, "freeTier": true}, "pros": ["Genuinely free", "Voicemail transcription included"], "cons": ["No Australian numbers", "No team features", "No auto-attendant or business support"]}, {"name": "Sophiie", "tagline": "AI receptionist that answers, books, and follows up", "price": "$300 AUD/mo flat", "best_for": "Tradies and field-based businesses who can't answer calls", "features": {"unlimitedDomestic": true, "autoAttendant": true, "callRecording": true, "voicemailTranscription": true, "mobileApp": true, "crmIntegration": true, "aiAnswering": true, "appointmentBooking": true, "flatRatePricing": true, "freeTier": false}, "pros": ["Answers every call 24/7 with conversational AI", "Books appointments and sends SMS confirmations", "Includes CRM, quoting and invoicing \u2014 flat price regardless of team size"], "cons": ["Higher monthly cost than a basic VoIP line", "Overkill if you already have a receptionist"]}];
+
+      var listEl = document.getElementById("cmp-list");
+      var headingEl = document.getElementById("cmp-result-heading");
+      var resetBtn = document.getElementById("cmp-reset");
+
+      var selectedIds = function () {
+        var sel = [];
+        document.querySelectorAll(".cmp-filter:checked").forEach(function (el) {
+          sel.push(el.getAttribute("data-criterion"));
+        });
+        return sel;
+      };
+
+      var scoreVendor = function (vendor, sel) {
+        if (sel.length === 0) return { score: 0, total: 0 };
+        var hits = 0;
+        for (var i = 0; i < sel.length; i++) {
+          if (vendor.features[sel[i]] === true) hits++;
+        }
+        return { score: hits, total: sel.length };
+      };
+
+      var esc = function (s) {
+        return (s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+      };
+
+      var render = function () {
+        var sel = selectedIds();
+        var scored = VENDORS.map(function (v) {
+          return { v: v, s: scoreVendor(v, sel) };
+        });
+        if (sel.length > 0) {
+          scored.sort(function (a, b) { return b.s.score - a.s.score; });
+          headingEl.textContent = "Ranked by your " + sel.length + " must-have feature"
+            + (sel.length === 1 ? "" : "s");
+        } else {
+          headingEl.textContent = "All vendors";
+        }
+
+        var html = scored.map(function (entry, i) {
+          var v = entry.v; var s = entry.s;
+          var rank = i + 1;
+          var isTop = sel.length > 0 && s.score === sel.length;
+          var borderClr = isTop ? "#36a5e1" : "#e5e7eb";
+          var bg = isTop ? "#f0f7ff" : "#ffffff";
+          var matchBadge = "";
+          if (sel.length > 0) {
+            var tone = isTop ? "#10b981" : (s.score === 0 ? "#f59e0b" : "#36a5e1");
+            matchBadge = '<span style="color:' + tone + '" class="text-xs font-bold">'
+              + s.score + "/" + s.total + " match" + (s.score === 1 ? "" : "es") + "</span>";
+          }
+          // Feature chips
+          var chips = CRITERIA.map(function (c) {
+            var has = v.features[c.id] === true;
+            var selected = sel.indexOf(c.id) !== -1;
+            var chipBg = selected
+              ? (has ? "#10b981" : "#f3f4f6")
+              : (has ? "#e0f2ff" : "#f3f4f6");
+            var chipFg = selected
+              ? (has ? "#ffffff" : "#9ca3af")
+              : (has ? "#2b84b4" : "#9ca3af");
+            var icon = has ? "✓" : "✕";
+            return '<span class="inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full"'
+              + ' style="background:' + chipBg + ';color:' + chipFg + '">'
+              + '<span style="opacity:.8">' + icon + '</span>' + esc(c.label) + '</span>';
+          }).join("");
+          var pros = (v.pros || []).map(function (p) {
+            return '<li class="text-xs text-[#4b5563] leading-5">' + esc(p) + '</li>';
+          }).join("");
+          var cons = (v.cons || []).map(function (c) {
+            return '<li class="text-xs text-[#9ca3af] leading-5">' + esc(c) + '</li>';
+          }).join("");
+
+          return ''
+            + '<div class="rounded-xl border p-4 transition-colors" style="border-color:' + borderClr + ';background:' + bg + '">'
+            +   '<div class="flex items-start justify-between gap-3 mb-2">'
+            +     '<div>'
+            +       '<div class="flex items-center gap-2">'
+            +         '<span class="text-xs font-bold text-[#9ca3af]">#' + rank + '</span>'
+            +         '<span class="text-base font-bold text-[#101828]">' + esc(v.name) + '</span>'
+            +         (v.price ? '<span class="text-xs text-[#9ca3af]">' + esc(v.price) + '</span>' : '')
+            +       '</div>'
+            +       (v.tagline ? '<div class="text-sm text-[#4b5563] mt-0.5">' + esc(v.tagline) + '</div>' : '')
+            +     '</div>'
+            +     '<div class="flex-shrink-0 text-right">' + matchBadge + '</div>'
+            +   '</div>'
+            +   (v.best_for ? '<div class="text-xs text-[#6b7280] mb-2"><b>Best for:</b> ' + esc(v.best_for) + '</div>' : '')
+            +   '<div class="flex flex-wrap gap-1.5 mb-2">' + chips + '</div>'
+            +   ((pros || cons)
+                ? '<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 mt-2">'
+                  + (pros ? '<ul class="list-disc pl-4">' + pros + '</ul>' : '<div></div>')
+                  + (cons ? '<ul class="list-disc pl-4">' + cons + '</ul>' : '<div></div>')
+                + '</div>'
+                : '')
+            + '</div>';
+        }).join("");
+        listEl.innerHTML = html;
+      };
+
+      document.querySelectorAll(".cmp-filter").forEach(function (el) {
+        el.addEventListener("change", render);
+      });
+      if (resetBtn) {
+        resetBtn.addEventListener("click", function () {
+          document.querySelectorAll(".cmp-filter").forEach(function (el) { el.checked = false; });
+          render();
+        });
+      }
+      render();
+    })();
+  </script>
+</ToolCard>

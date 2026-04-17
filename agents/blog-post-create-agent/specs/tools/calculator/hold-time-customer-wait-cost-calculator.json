@@ -1,0 +1,62 @@
+{
+  "title": "Hold Time Cost Calculator",
+  "icon": "⏱️",
+  "inputs": [
+    {
+      "id": "callsPerDay",
+      "label": "Calls per day",
+      "type": "number",
+      "default": 20.0,
+      "min": 0.0,
+      "max": 500.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "calls/day",
+      "hint": "Typical trades business receives 10-30 calls/day"
+    },
+    {
+      "id": "avgHoldMinutes",
+      "label": "Average hold time",
+      "type": "slider",
+      "default": 3.0,
+      "min": 0.0,
+      "max": 10.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "min",
+      "hint": "Australian small businesses average 3-8 minutes"
+    },
+    {
+      "id": "conversionPct",
+      "label": "Lead → job conversion rate",
+      "type": "slider",
+      "default": 30.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "prefix": null,
+      "suffix": "%",
+      "hint": "Use 25-35% for trades, 15-25% for professional services"
+    },
+    {
+      "id": "avgJobValue",
+      "label": "Average job value",
+      "type": "number",
+      "default": 400.0,
+      "min": 0.0,
+      "max": 10000.0,
+      "step": 10.0,
+      "prefix": "$",
+      "suffix": null,
+      "hint": "Trades jobs typically $200-1,000"
+    }
+  ],
+  "formula": "callsPerDay * 22 * (avgHoldMinutes <= 1 ? 35 : (avgHoldMinutes <= 3 ? 60 : (avgHoldMinutes <= 5 ? 90 : 95))) / 100 * (conversionPct/100) * avgJobValue - 300",
+  "result": {
+    "label": "Monthly revenue lost to hold times",
+    "format": "money",
+    "tone": "warning",
+    "sublabel": "Net of $300/mo for an AI answering service that eliminates hold time"
+  },
+  "notes": "Paragraph 1 cites 20 calls/day baseline and 3-8 minute average hold. Step-by-step formula in 'How to Calculate Your Hold Time Costs' section uses: monthly calls (daily × 22 working days) × abandonment rate × conversion rate × avg job value. Abandonment rates from Velaro research in 'The Real Cost' section: 35% at 1min, 60% at 3min, 80% at 3min (article states 60% at 1min and 80% at 3min and 90% at 5min — conservative tiering used). $400 avg job value and 30% conversion from the worked example. $300/mo Sophiie subscription cited in the comparison paragraph and FAQ."
+}

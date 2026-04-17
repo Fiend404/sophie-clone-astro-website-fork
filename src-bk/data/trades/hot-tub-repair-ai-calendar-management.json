@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/hot-tub-repair",
+  "pageTitle": "AI Calendar Management for Hot Tub Repair | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps hot tub repair businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Hot Tub Repair",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Hot Tub Repair",
+  "featuresHeading": "Why Hot Tub Repair Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "AI Dispatch Based on Hot Tub Brand and Fault Type",
+      "desc": "Jacuzzi control boards need different expertise than Sundance pumps. Sophiie matches each service call to a technician who has experience with the specific brand and fault type, checks they carry the common parts for that manufacturer, and dispatches them with the shortest travel time to the customer.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Recurring Maintenance Schedule Management",
+      "desc": "Hot tubs need regular water chemistry checks, filter replacements, and seasonal servicing. Sophiie manages maintenance schedules for your entire client base, sends automated service reminders, and <a href=\"/trade/hot-tub-repair/ai-appointment-booking\">books appointments</a> at the right intervals — turning one-off repairs into ongoing service contracts.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Parts Availability Verification Before Scheduling",
+      "desc": "Sophiie checks your warehouse and van stock before confirming repair appointments. If a control board or pump needs ordering, the job stays in your pipeline until the part arrives. Your technicians only visit when they can complete the repair on the first visit.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Route Optimisation for Service and Repair Runs",
+      "desc": "Hot tub service calls cover wide suburban and semi-rural areas. Sophiie clusters maintenance visits by postcode, plans efficient routes for repair calls, and builds dedicated service run days that maximise the number of units serviced per technician per day.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Commercial and Holiday Rental Priority Scheduling",
+      "desc": "Hotels, resorts, and Airbnb properties cannot have their hot tubs offline for days. Sophiie prioritises commercial clients, <a href=\"/trade/hot-tub-repair/ai-receptionist\">schedules same-day or next-day service</a> for high-value accounts, and tracks SLA commitments for your hospitality contracts.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Hot Tub Services and Technician Profiles",
+      "desc": "Add your service types, technician expertise by brand, parts inventory, maintenance intervals, and coverage areas. Configure priority rules for commercial clients.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Booking System and Calendar",
+      "desc": "Link your phone, website, and existing calendar. Import your client base and recurring maintenance schedules into Sophiie.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Dispatches Techs, Checks Parts, Plans Service Routes",
+      "desc": "Sophiie assigns each job to the right technician, verifies parts availability, sequences daily routes, and manages recurring maintenance reminders for your client base.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Service Compliance and Client Asset Health",
+      "desc": "Monitor maintenance schedules, first-time fix rates, and commercial SLA compliance from the Sophiie dashboard. Identify units overdue for service.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Hot Tub Repair: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling help hot tub repair businesses?",
+      "a": "Sophiie automates technician dispatch by brand expertise, <a href=\"/trade/hot-tub-repair/ai-crm\">manages recurring maintenance schedules</a>, verifies parts availability before booking, and optimises service routes to maximise daily productivity."
+    },
+    {
+      "q": "Can it manage maintenance schedules for my whole client base?",
+      "a": "Yes. Every hot tub in your system has a maintenance schedule based on manufacturer recommendations. Sophiie sends reminders, books appointments, and tracks service history automatically."
+    },
+    {
+      "q": "Does it check parts availability before scheduling repairs?",
+      "a": "Absolutely. Sophiie verifies that required parts are in stock before confirming the appointment. If parts need ordering, the job is held until delivery is confirmed."
+    },
+    {
+      "q": "Can it prioritise hotel and resort clients?",
+      "a": "Yes. Commercial accounts are flagged for priority scheduling with same-day or next-day service windows. Sophiie tracks SLA commitments for your hospitality contracts."
+    },
+    {
+      "q": "How does it match technicians to specific hot tub brands?",
+      "a": "Each technician's brand expertise and training history is tracked. Sophiie assigns jobs to the technician with the most relevant experience and confirmed parts for that manufacturer."
+    },
+    {
+      "q": "Does it handle seasonal demand for hot tub servicing?",
+      "a": "Yes. Sophiie manages the pre-winter surge in servicing requests, fills your calendar efficiently, and keeps maintenance visits flowing during quieter periods through proactive reminders."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI Appointment Booking for Hot Tub Repair",
+      "description": "Discover how Sophiie's ai appointment booking helps hot tub repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI CRM for Hot Tub Repair",
+      "description": "Discover how Sophiie's ai crm helps hot tub repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI Billing for Hot Tub Repair",
+      "description": "Discover how Sophiie's ai billing helps hot tub repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI Calendar Management for Pool Services",
+      "description": "See how pool services businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Calendar Management for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Calendar Management for Plumbers",
+      "description": "See how plumbers businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Calendar Management for Deck Builders",
+      "description": "See how deck builders businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Calendar Management for Outdoor Lighting",
+      "description": "See how outdoor lighting businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for hot tub repair",
+    "secondary_keywords": [
+      "ai calendar management for hot tub repair",
+      "ai scheduling for hot tub repair",
+      "job dispatch for hot tub repair"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

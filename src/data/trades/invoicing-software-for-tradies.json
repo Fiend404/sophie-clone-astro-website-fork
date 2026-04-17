@@ -78,5 +78,90 @@
       "a": "Yes. Sophiie handles mixed service offerings (e.g., handyman services covering carpentry, painting and repairs) with flexible pricing and categorisation for each trade."
     }
   ],
-  "otherTrades": []
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/tradies-app",
+      "img": "https://sophie-trade-images.b-cdn.net/tradies/trade-banner.jpg",
+      "alt": "Tradies App",
+      "title": "Tradies App",
+      "description": "24/7 AI Office Manager for Trade Businesses"
+    },
+    {
+      "href": "/industries-why-sophiies/carpenter-invoicing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "Carpenter Invoicing Software",
+      "title": "Carpenter Invoicing Software",
+      "description": "24/7 AI Office Manager for Carpenters"
+    },
+    {
+      "href": "/industries-why-sophiies/handyman-invoicing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "Handyman Invoicing Software",
+      "title": "Handyman Invoicing Software",
+      "description": "24/7 AI Office Manager for Handyman Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/plumber-invoicing",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Plumber Invoicing Software",
+      "title": "Plumber Invoicing Software",
+      "description": "24/7 AI Office Manager for Plumbing Billing & Invoicing"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-invoicing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Invoicing Software",
+      "title": "Appliance Repair Invoicing Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/concrete-contractor-invoicing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/concreting/trade-banner.jpg",
+      "alt": "Concrete Contractor Invoicing Software",
+      "title": "Concrete Contractor Invoicing Software",
+      "description": "24/7 AI Office Manager for Concrete Contractors"
+    },
+    {
+      "href": "/industries-why-sophiies/fence-contractor-invoicing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "Fence Contractor Invoicing Software",
+      "title": "Fence Contractor Invoicing Software",
+      "description": "24/7 AI Office Manager for Fencing Contractors"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-software-for-appliance-repair",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Invoicing Software for Appliance Repair",
+      "title": "Invoicing Software for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-software-for-pest-control",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Invoicing Software for Pest Control",
+      "title": "Invoicing Software for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/junk-removal-invoicing-software",
+      "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
+      "alt": "Junk Removal Invoicing Software",
+      "title": "Junk Removal Invoicing Software",
+      "description": "24/7 AI Office Manager for Junk Removal Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI-Powered Invoicing for Appliance Repair Businesses",
+      "title": "AI-Powered Invoicing for Appliance Repair Businesses",
+      "description": "Get paid faster with automated invoicing that creates, sends, and tracks every job from your ute to the bank."
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI-Powered Invoicing for Flooring Contractors",
+      "title": "AI-Powered Invoicing for Flooring Contractors",
+      "description": "Sophiie automates your invoicing workflow from job completion to payment, so you spend less time chasing money and more time laying floors."
+    }
+  ]
 }

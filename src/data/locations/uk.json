@@ -1,0 +1,30 @@
+{
+  "slug": "uk",
+  "countryName": "United Kingdom",
+  "countryCode": "UK",
+  "flag": "/flags/gb.svg",
+  "pageTitle": "AI Virtual Receptionist for UK Service Businesses | 24/7 Call Answering & Booking",
+  "metaDescription": "Sophiie is the UK's leading AI virtual receptionist. Automate 24/7 call answering, job booking, message management and customer communication for service businesses.",
+  "heroTitle": "The UK's Best AI Virtual Receptionist for Service Businesses",
+  "heroSubtitle": "The AI office manager trusted by UK service businesses — answers calls 24/7, books appointments, sends quotes and manages customer communication.",
+  "workflowTitle": "What Sophiie Does for UK Businesses",
+  "workflowItems": [
+    { "title": "24/7 Call Answering", "desc": "Sophiie answers every call across the UK — from London to Edinburgh, Birmingham to Cardiff." },
+    { "title": "Appointment Booking", "desc": "Customers are booked directly into your calendar based on availability and service areas." },
+    { "title": "Automated Quoting", "desc": "Professional quotes generated and sent to customers the moment a job is discussed on the call." },
+    { "title": "Smart Scheduling", "desc": "Manages diaries, avoids conflicts and keeps your team running efficiently across multiple sites." }
+  ],
+  "coverageTitle": "Serving Service Businesses Across the UK",
+  "coverageDesc": "From London tradespeople to Manchester service providers, Glasgow contractors to Bristol businesses — Sophiie supports service industries across England, Scotland, Wales and Northern Ireland.",
+  "solutionsTitle": "Tailored AI-Powered Solutions for Every Service Industry Across the UK",
+  "solutions": [
+    { "title": "AI Phone Answering", "desc": "Every call answered professionally, every time.", "href": "/services/ai-phone-answering" },
+    { "title": "Smart Scheduling", "desc": "Appointments booked and teams dispatched automatically.", "href": "/services/smart-scheduling" },
+    { "title": "Customer CRM", "desc": "Every customer interaction tracked in one place.", "href": "/services/customer-crm" },
+    { "title": "Jobs Manager", "desc": "Create, assign and track jobs from start to finish.", "href": "/services/jobs-manager" },
+    { "title": "Invoicing", "desc": "Generate invoices and sync with accounting software.", "href": "/services/invoicing" },
+    { "title": "Quoting", "desc": "Professional quotes sent in seconds, not days.", "href": "/services/quoting" }
+  ],
+  "ctaTitle": "Still losing customers?",
+  "ctaDesc": "UK service businesses are booking more appointments and growing faster with Sophiie. Book a free demo and see why."
+}

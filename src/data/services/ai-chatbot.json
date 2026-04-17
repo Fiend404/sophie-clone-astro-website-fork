@@ -1,0 +1,106 @@
+{
+  "slug": "ai-chatbot",
+  "pageTitle": "AI Chatbot | Sophiie AI",
+  "metaDescription": "Sophiie chats with website visitors, answers questions, books jobs, and captures leads\u2014even while you're asleep.",
+  "heroTitle": "AI Chat Bot",
+  "heroSubtitle": "An AI Chat Bot That Automates Customer Conversations 24/7",
+  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2fedc14f34e8918fc4b1_hero-ac.png",
+  "heroLottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0987eb714a42499275_anim4.json",
+  "meetTitle": "Sophiie, the Chatbot That Never Sleeps",
+  "meetDesc": "Bring your website to life with Sophiie, your dedicated AI chatbot. Designed to seamlessly integrate with your website, Sophiie ensures every visitor gets the information they need—instantly and accurately.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f77f1b5da7b08e91b99ac3_68ee1e9f54d64e9b4b11e353_ae-img0-p-1600.webp",
+  "featuresTitle": "What Can Sophiie Do on Your Website?",
+  "whyChooseTitle": "Why Sophiie is the Chatbot You've Been Waiting For",
+  "ctaImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f77f23b83572778915737f_68ee516adbc82e5636fdf252_ae-img1.webp",
+  "faqSubtitle": "Find quick answers to common questions about Sophiie's AI chatbot.",
+  "bottomCtaTitle": "Get Sophiie on Your Website Today",
+  "bottomCtaDesc": "Discover how Sophiie's AI chatbot can transform your website into an interactive, customer-friendly hub. Let Sophiie do the talking while you focus on growing your business!",
+  "features": [
+    {
+      "title": "Answering FAQs",
+      "desc": "Visitors get instant answers to common questions, from pricing to service details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "title": "Booking Appointments",
+      "desc": "Sophiie can guide customers through the booking process seamlessly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "title": "Collecting Enquiries",
+      "desc": "Capture leads by gathering names, emails, and service needs in real-time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "title": "Redirecting Complex Queries",
+      "desc": "When a human touch is needed, Sophiie flags enquiries for your team to follow up.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "whyChoose": [
+    {
+      "title": "Knowledge Hub Integration",
+      "desc": "Sophiie pulls information directly from your centralised knowledge base, ensuring responses are accurate.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee34b1c11de1624e071c0a_icon10.png"
+    },
+    {
+      "title": "Customised Responses",
+      "desc": "Every interaction reflects your business's unique voice and values.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee34da008f19fb97074932_icon6.png"
+    },
+    {
+      "title": "Always Available",
+      "desc": "Sophiie works 24/7, making sure your website visitors are never left waiting.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee35026fa457fc11dde858_icon12.png"
+    },
+    {
+      "title": "User-Friendly Installation",
+      "desc": "Setting up Sophiie on your website is quick, simple, and hassle-free.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2f4c29ef9cd689c76e06_icon14.png"
+    },
+    {
+      "title": "Lead Capture Made Easy",
+      "desc": "Sophiie collects visitor details and enquiries, sending them straight to your dashboard for follow-up.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee35586d9b37aad1b6ab8b_icon18.png"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does Sophiie's chatbot handle customer enquiries?",
+      "a": "Sophiie uses your knowledge base to provide instant, accurate answers to visitor questions on your website."
+    },
+    {
+      "q": "Can Sophiie's chatbot help reduce my workload?",
+      "a": "Yes. By handling FAQs, booking requests, and lead capture automatically, Sophiie frees up your time for higher-value tasks."
+    },
+    {
+      "q": "Can I customise the chatbot's responses?",
+      "a": "Absolutely. You can train Sophiie with your own knowledge base and set the tone to match your brand."
+    },
+    {
+      "q": "Where does the chatbot store conversations and customer details?",
+      "a": "All conversations and captured details are stored securely in your Sophiie dashboard for easy access and follow-up."
+    },
+    {
+      "q": "Can Sophiie handle after-hours and weekend enquiries?",
+      "a": "Yes. Sophiie works 24/7 so your website visitors always get a response, no matter when they visit."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "AI Phone Answering",
+      "desc": "Never miss a call again\u2014Sophiie answers, qualifies leads, and routes inquiries seamlessly.",
+      "href": "/services/ai-phone-answering"
+    },
+    {
+      "title": "AI Email Responder",
+      "desc": "Let Sophiie handle your email inquiries with speed and precision, keeping your inbox organised.",
+      "href": "/services/ai-email-responder"
+    },
+    {
+      "title": "AI Text Messaging",
+      "desc": "Reach your customers on the go with personalised text responses\u2014because quick replies matter.",
+      "href": "/services/ai-text-messaging"
+    }
+  ]
+}

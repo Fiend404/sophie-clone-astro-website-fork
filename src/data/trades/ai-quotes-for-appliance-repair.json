@@ -1,0 +1,167 @@
+{
+  "slug": "ai-quotes-for-appliance-repair",
+  "pageTitle": "AI Quotes for Appliance Repair | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Sophiie's AI Quotes for appliance repair businesses generates professional quotes instantly, tracks conversions, and automates follow-ups.",
+  "heroTitle": "AI-Powered Quoting That Wins More Appliance Repair Jobs",
+  "heroSubtitle": "Sophiie generates professional quotes in minutes, follows up automatically, and helps you convert more enquiries into paying customers.",
+  "featuresHeading": "Why choose AI Quotes for Appliance Repair?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
+  "features": [
+    {
+      "title": "Instant Quote Generation from Call Details",
+      "desc": "When Sophiie answers a customer call about a faulty dishwasher or broken fridge, it captures all the details—make, model, fault symptoms, urgency—and generates a professional quote immediately. No more scribbling notes on the back of invoices or waiting until you're back at the ute to price a job. Sophiie pulls from your custom pricing templates for common repairs like washing machine drum replacements, oven element faults, or rangehood motor repairs, and emails the quote to the customer before you've even hung up.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
+    },
+    {
+      "title": "Appliance-Specific Pricing Templates",
+      "desc": "Set up quote templates for every appliance type you service—front loaders, top loaders, fridges, freezers, ovens, cooktops, rangehoods, dryers, and dishwashers. Sophiie knows your pricing for diagnostics, common part replacements, labour rates, call-out fees, and after-hours surcharges. Whether it's a simple door seal replacement or a compressor swap on a commercial fridge, Sophiie calculates accurate quotes based on job complexity, parts availability, and your margin targets. Templates adapt to brand-specific nuances like Miele, Bosch, Fisher & Paykel, or LG.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
+    },
+    {
+      "title": "Automated Follow-Ups on Unanswered Quotes",
+      "desc": "The average appliance repair quote sits unanswered for 3–5 days while customers compare prices or forget to reply. Sophiie sends automated follow-up messages via SMS or email 48 hours after a quote is sent, then again at day 5 if there's still no response. Messages are friendly and conversational, not pushy—just checking if you had any questions about the washing machine repair quote we sent through on Tuesday. This gentle nudge converts 23% more quotes into booked jobs without you lifting a finger.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
+    },
+    {
+      "title": "Live Quote-to-Job Conversion Tracking",
+      "desc": "Sophiie tracks every quote you send—how many are opened, how many convert to jobs, which appliance types have the highest acceptance rates, and where quotes are getting stuck. If your fridge repair quotes convert at 68% but dryer quotes only hit 41%, you'll know to review your dryer pricing or response time. You can filter by appliance brand, job type, quote value, and customer postcode to spot patterns. Real-time dashboards show quote pipeline value and forecast monthly revenue based on current conversion trends.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
+    },
+    {
+      "title": "Seamless Integration with Jobs and Invoicing",
+      "desc": "Once a customer accepts a quote, Sophiie automatically creates the job in your Jobs Manager, schedules it into your calendar, and sends the customer a booking confirmation with arrival window and tech details. When the repair is complete, Sophiie converts the accepted quote into an invoice with one click, tracks payment status, and sends reminders for overdue accounts. All financial data syncs with Xero or MYOB for BAS time. No duplicate data entry, no lost paperwork, no chasing payments manually.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls About a Faulty Appliance",
+      "desc": "A customer rings about a leaking dishwasher while you're mid-repair at another job. Sophiie answers, asks diagnostic questions (brand, model, age, fault description), and captures urgency. If it's an urgent leak causing water damage, Sophiie flags it as priority. All details are logged to the customer's record instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Generates a Professional Quote",
+      "desc": "Based on the appliance type and fault symptoms, Sophiie pulls your pricing template—diagnostic fee, estimated parts cost (e.g. dishwasher pump replacement), labour, and call-out charge. The quote is formatted as a PDF with your logo, ABN, and payment terms. Sophiie emails it to the customer within 2 minutes of the call ending.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Follow-Ups Keep Quotes Warm",
+      "desc": "If the customer hasn't responded in 48 hours, Sophiie sends a friendly SMS: just checking if you had any questions about the dishwasher repair quote, we can usually fit you in this week. If still no reply by day 5, Sophiie sends a final follow-up offering a small discount or flexible scheduling. You never have to remember to chase.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Quote Converts to Job and Invoice Automatically",
+      "desc": "Customer accepts the quote via SMS reply. Sophiie books the repair into your calendar, sends a confirmation with your ETA, and creates the job card with all diagnostic notes. After you complete the repair, Sophiie converts the quote to an invoice, emails it to the customer, and tracks payment. Overdue reminders go out automatically at 7 and 14 days.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie quote for both domestic and commercial appliance repairs?",
+      "a": "Yes. You can set up separate pricing templates for domestic and commercial jobs. Sophiie asks qualifying questions during the call (e.g. home or business address, appliance size, brand) and applies the correct template. Commercial jobs can have higher call-out fees, after-hours rates, or priority service surcharges built into the quote automatically."
+    },
+    {
+      "q": "What if I need to inspect the appliance before quoting accurately?",
+      "a": "Sophiie can generate a diagnostic quote (e.g. $120 call-out and inspection fee) first, then send a detailed repair quote after you've assessed the appliance on-site. You can update the quote via the Jobs Manager with actual parts needed and labour hours, and Sophiie will send the revised quote to the customer with a single click."
+    },
+    {
+      "q": "Does Sophiie track which appliance brands or fault types convert best?",
+      "a": "Absolutely. Sophiie's quote analytics show conversion rates by appliance brand (e.g. Bosch vs. Samsung), fault type (motor failure vs. door seal), job value, and customer postcode. If your washing machine quotes convert at 71% but fridge quotes only hit 52%, you can adjust pricing, messaging, or response time to improve results."
+    },
+    {
+      "q": "Can I customise quote templates for different service areas or seasonal pricing?",
+      "a": "Yes. You can create multiple quote templates for different postcodes (e.g. higher call-out fees for regional areas), seasonal demand (e.g. aircon repairs in summer), or service tiers (standard vs. express same-day repairs). Sophiie applies the right template based on the job details captured during the call."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-quotes-for-arborist",
+      "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+      "alt": "AI Quotes for Arborist & Tree Services That Win More Jobs",
+      "title": "AI Quotes for Arborist & Tree Services That Win More Jobs",
+      "description": "Sophiie generates professional, accurate quotes for tree removal, pruning, and stump grinding jobs while you're on site — no office time needed."
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI-Powered Invoicing for Appliance Repair Businesses",
+      "title": "AI-Powered Invoicing for Appliance Repair Businesses",
+      "description": "Get paid faster with automated invoicing that creates, sends, and tracks every job from your ute to the bank."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-quotes-for-solar",
+      "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+      "alt": "AI-Powered Quoting for Solar Installers",
+      "title": "AI-Powered Quoting for Solar Installers",
+      "description": "Generate accurate solar quotes in minutes, follow up automatically, and convert more enquiries into confirmed installations."
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Jobs Manager Built for Appliance Repair Businesses",
+      "title": "Jobs Manager Built for Appliance Repair Businesses",
+      "description": "Track every fridge, washer, and dishwasher repair from first call to final invoice with Sophiie's AI-powered jobs manager."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI for Appliance Repair",
+      "title": "AI for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Business Software",
+      "title": "Appliance Repair Business Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-chatbot-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Chatbot for Appliance Repair That Captures Leads While You're on the Tools",
+      "title": "AI Chatbot for Appliance Repair That Captures Leads While You're on the Tools",
+      "description": "Sophiie's AI chatbot answers website visitors instantly, books repair jobs 24/7, and turns browsers into booked customers—no office staff needed."
+    },
+    {
+      "href": "/industries-why-sophiies/ai-marketing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Marketing for Appliance Repair",
+      "title": "AI Marketing for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Businesses"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-quotes-for-pool-service",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-service/trade-banner.jpg",
+      "alt": "AI Quotes for Pool Service That Close Jobs While You're Still Poolside",
+      "title": "AI Quotes for Pool Service That Close Jobs While You're Still Poolside",
+      "description": "Sophiie generates, sends, and follows up on pool service quotes automatically—turning enquiries into booked jobs without you lifting a finger."
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-accounting-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Accounting Software",
+      "title": "Appliance Repair Accounting Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-answering-service",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Answering Service",
+      "title": "Appliance Repair Answering Service",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair-booking-software",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "Appliance Repair Booking Software",
+      "title": "Appliance Repair Booking Software",
+      "description": "24/7 AI Office Manager for Appliance Repair Companies"
+    }
+  ]
+}

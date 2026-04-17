@@ -1,0 +1,159 @@
+{
+  "slug": "ai-appointment-booking/lawn-care",
+  "pageTitle": "AI Appointment Booking for Lawn Care | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps lawn care businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Lawn Care",
+  "heroSubtitle": "Online Booking That Keeps Your Mowing Routes Full Every Week",
+  "featuresHeading": "Why Lawn Care Businesses Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Mowing, Edging, and Lawn Treatments",
+      "desc": "Homeowners searching for a lawn mowing service want to book immediately — not leave a voicemail. Sophiie lets customers select the service — regular mow, edging, fertilising, weed treatment, aeration — enter their property size, and lock in a recurring or one-off slot. You <a href=\"/trade/lawn-care/ai-receptionist\">capture every lead 24/7</a>.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Route-Optimised Scheduling",
+      "desc": "Lawn care runs on efficient routes. Sophiie groups bookings by suburb and <a href=\"/trade/lawn-care/ai-calendar-management\">schedules them consecutively</a>, adding minimal travel time between properties. Your crew spends more time mowing and less time driving. Multiple crews? Sophiie allocates jobs across teams by zone.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated Confirmations and Day-Before Reminders",
+      "desc": "Customers receive SMS with their mowing day, crew name, and any notes — leave the gate unlocked, move the trampoline, mark any new garden beds. A day-before reminder ensures access and prevents wasted trips to locked properties.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Waitlist for Busy Growing Seasons",
+      "desc": "Spring and summer fill your routes fast. Sophiie's waitlist captures every new enquiry and fills cancellations or dropped clients automatically. Your routes stay full even as individual customers come and go.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Recurring Weekly and Fortnightly Scheduling",
+      "desc": "Most lawn care is recurring — weekly or fortnightly. Sophiie manages all ongoing schedules, groups them by route, handles one-off skips (rainy week, holiday), and lets clients reschedule without disrupting the series. Recurring revenue grows with zero admin.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Lawn Services",
+      "desc": "Add services — mow, edge, fertilise, aerate — with property-size-based durations, pricing, and service zones. Sophiie groups bookings by route.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Embed the Booking Widget",
+      "desc": "Add to your website or Google Business Profile. Customers select their lawn size, choose a service, and book in under a minute.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Get Confirmation",
+      "desc": "They select the service and frequency, enter their address, and get SMS confirmation with their assigned mowing day and access instructions.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Your Routes from the Dashboard",
+      "desc": "View route schedules, recurring clients, waitlist, and one-off jobs in one place. Sophiie handles all reminders and schedule adjustments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Lawn Care: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for lawn care?",
+      "a": "Customers select their service and frequency, enter their property size and address, and book from your live calendar. Sophiie assigns them to an optimised route and sends SMS confirmation."
+    },
+    {
+      "q": "Does it optimise mowing routes?",
+      "a": "Yes. Sophiie groups bookings by suburb and schedules them consecutively to minimise travel time. Multiple crews are allocated by zone for maximum efficiency."
+    },
+    {
+      "q": "Can customers set up recurring mowing?",
+      "a": "Absolutely. Weekly, fortnightly, or custom frequencies. Customers can skip individual visits without disrupting the ongoing schedule."
+    },
+    {
+      "q": "How does the waitlist work?",
+      "a": "When your routes are full, <a href=\"/trade/lawn-care/ai-contact-hub\">new enquiries</a> join the waitlist. If a client drops off or a slot opens, the next waitlisted customer is added automatically."
+    },
+    {
+      "q": "Does it sync with my calendar?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, and job management tools. Your route schedule is always current."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Sophiie costs a fraction of a part-time admin, with no lock-in. Try it free and scale as your client base grows."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI Calendar Management for Lawn Care",
+      "description": "Discover how Sophiie's ai calendar management helps lawn care businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI Call Handling for Lawn Care",
+      "description": "Discover how Sophiie's ai call handling helps lawn care businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/lawn-care",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+      "alt": "Lawn Care",
+      "title": "AI Receptionist for Lawn Care",
+      "description": "Discover how Sophiie's ai receptionist helps lawn care businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/landscapers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/landscapers/hero.png",
+      "alt": "Landscapers",
+      "title": "AI Appointment Booking for Landscapers",
+      "description": "See how landscapers businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/arborists",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/arborists/hero.png",
+      "alt": "Arborists",
+      "title": "AI Appointment Booking for Arborists",
+      "description": "See how arborists businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/stump-grinding",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/stump-grinding/hero.png",
+      "alt": "Stump Grinding",
+      "title": "AI Appointment Booking for Stump Grinding",
+      "description": "See how stump grinding businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Appointment Booking for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/pest-control",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pest-control/hero.png",
+      "alt": "Pest Control",
+      "title": "AI Appointment Booking for Pest Control",
+      "description": "See how pest control businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/lawn-care/phone.png",
+  "seo": {
+    "primary_keyword": "lawn care service booking software",
+    "secondary_keywords": [
+      "lawn care booking software",
+      "ai appointment booking for lawn care",
+      "online booking for lawn care",
+      "ai scheduling for lawn care"
+    ],
+    "total_sv": 70,
+    "keyword_count": 2
+  }
+}

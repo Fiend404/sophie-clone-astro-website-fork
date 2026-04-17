@@ -1,0 +1,2167 @@
+{
+  "Interactive Tools": {
+    "type": "theme",
+    "pillars": [
+      {
+        "pillar": "Calculators",
+        "clusters": [
+          {
+            "cluster": "Answering Service Cost Calculator",
+            "total_sv": 23170,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 299,
+            "top_keywords": [
+              "answering service cost",
+              "answering service pricing",
+              "how much does an answering service cost",
+              "answering service rates",
+              "cheap answering service"
+            ],
+            "source_analyses": [],
+            "conversion": "very high",
+            "complexity": "medium",
+            "cta": "See how much you'd save with Sophiie",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Hold Time / Customer Wait Cost Calculator",
+            "total_sv": 12500,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 12,
+            "top_keywords": [
+              "call waiting",
+              "what is call waiting",
+              "call on hold",
+              "how to put someone on hold"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "simple",
+            "cta": "Sophiie answers instantly - zero hold time, zero lost customers.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Receptionist Salary / Hiring Cost Calculator",
+            "total_sv": 8080,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 97,
+            "top_keywords": [
+              "receptionist salary",
+              "front desk receptionist salary",
+              "medical receptionist salary",
+              "how much does a receptionist make",
+              "receptionist pay"
+            ],
+            "source_analyses": [],
+            "conversion": "very high",
+            "complexity": "medium",
+            "cta": "This receptionist costs $35K+/year. Sophiie handles the same duties for a fraction.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Appointment No-Show Cost Calculator",
+            "total_sv": 5450,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 4,
+            "top_keywords": [
+              "no call no show",
+              "appointment reminder template",
+              "appointment reminder app",
+              "appointment reminder software"
+            ],
+            "source_analyses": [],
+            "conversion": "very high",
+            "complexity": "simple",
+            "cta": "Sophiie automatically confirms appointments and reduces no-shows by 40%.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Call Recording ROI Calculator",
+            "total_sv": 4100,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 28,
+            "top_keywords": [
+              "call recording software",
+              "call recording for business",
+              "is call recording worth it",
+              "call recording roi"
+            ],
+            "source_analyses": [],
+            "conversion": "medium",
+            "complexity": "simple",
+            "cta": "Get AI call recording with Sophiie",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "CSAT Score Calculator",
+            "total_sv": 3200,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 22,
+            "top_keywords": [
+              "csat score",
+              "customer satisfaction score",
+              "csat calculator",
+              "how to calculate csat"
+            ],
+            "source_analyses": [],
+            "conversion": "medium",
+            "complexity": "simple",
+            "cta": "Improve CSAT with Sophiie's AI receptionist",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Business Automation Savings Calculator",
+            "total_sv": 2600,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 18,
+            "top_keywords": [
+              "business automation",
+              "automation roi calculator",
+              "how much does automation save",
+              "small business automation"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "simple",
+            "cta": "Automate your phones with Sophiie",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "HVAC/Trades Call Volume Estimator",
+            "total_sv": 2290,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 27,
+            "top_keywords": [
+              "hvac call answering service",
+              "hvac phone answering service",
+              "plumber call answering service",
+              "hvac call center",
+              "hvac call scripts"
+            ],
+            "source_analyses": [],
+            "conversion": "very high",
+            "complexity": "medium",
+            "cta": "During peak season, Sophiie handles the overflow.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "AI Phone Answering for HVAC",
+                "theme": "Sophiie Product Pages",
+                "pillar": "AI Phone Answering"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Jobs Manager for HVAC",
+                "theme": "Sophiie Product Pages",
+                "pillar": "Jobs Manager"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Jobs Manager for Plumbers",
+                "theme": "Sophiie Product Pages",
+                "pillar": "Jobs Manager"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "AI Quotes for HVAC",
+                "theme": "Sophiie Product Pages",
+                "pillar": "AI Quotes"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Invoicing for HVAC",
+                "theme": "Sophiie Product Pages",
+                "pillar": "Invoicing"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Missed Call Revenue Loss Calculator",
+            "total_sv": 1970,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 18,
+            "top_keywords": [
+              "missed call",
+              "missed calls today",
+              "missed call marketing",
+              "missed call service",
+              "cost of a missed call"
+            ],
+            "source_analyses": [],
+            "conversion": "very high",
+            "complexity": "simple",
+            "cta": "Sophiie ensures zero missed calls. See your savings.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Real Estate Lead Response Calculator",
+            "total_sv": 1800,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 14,
+            "top_keywords": [
+              "real estate lead response time",
+              "real estate lead conversion",
+              "speed to lead real estate",
+              "real estate answering service"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "simple",
+            "cta": "Respond to leads instantly with Sophiie",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Speed-to-Lead Response Time Calculator",
+            "total_sv": 1750,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 5,
+            "top_keywords": [
+              "speed to lead",
+              "lead follow up",
+              "real estate lead follow up script"
+            ],
+            "source_analyses": [],
+            "conversion": "very high",
+            "complexity": "simple",
+            "cta": "Sophiie responds to every lead in under 3 seconds.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "AI Receptionist ROI Calculator",
+            "total_sv": 100,
+            "avg_kd": 0,
+            "primary_intent": "T",
+            "keyword_count": 10,
+            "top_keywords": [
+              "cost of a missed call",
+              "ai call center roi",
+              "missed call cost",
+              "virtual receptionist cost savings business"
+            ],
+            "source_analyses": [],
+            "conversion": "very high",
+            "complexity": "medium",
+            "cta": "See your ROI with Sophiie",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pillar": "Generators",
+        "clusters": [
+          {
+            "cluster": "IVR / Phone Tree Builder",
+            "total_sv": 132190,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 209,
+            "top_keywords": [
+              "ivr",
+              "ivr meaning",
+              "ivr system",
+              "phone tree",
+              "call routing"
+            ],
+            "source_analyses": [],
+            "conversion": "medium",
+            "complexity": "medium-high",
+            "cta": "Phone trees frustrate callers. Sophiie understands natural language.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Voicemail Greeting Generator",
+            "total_sv": 54160,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 676,
+            "top_keywords": [
+              "voicemail messages",
+              "voicemail greeting",
+              "professional voicemail greeting",
+              "funny voicemail greetings",
+              "voicemail message"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "simple",
+            "cta": "Stop sending customers to voicemail. Let Sophiie answer every call.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Phone Script Generator",
+            "total_sv": 30250,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 825,
+            "top_keywords": [
+              "cold calling scripts",
+              "sales call script",
+              "telemarketing scripts",
+              "cold call script",
+              "cold calling script examples"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "medium",
+            "cta": "Let Sophiie handle these calls automatically \u2014 she already knows the script.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Business SMS Template Generator",
+            "total_sv": 11540,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 58,
+            "top_keywords": [
+              "business sms",
+              "automated text message",
+              "business sms platform",
+              "text message answering service",
+              "ai text message responder"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "simple",
+            "cta": "Sophiie sends these texts automatically after every call.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Customer Service Response Template Generator",
+            "total_sv": 4530,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 49,
+            "top_keywords": [
+              "customer service email templates",
+              "customer service response templates",
+              "customer service scripts",
+              "customer complaint response template",
+              "customer inquiry response template"
+            ],
+            "source_analyses": [],
+            "conversion": "medium",
+            "complexity": "simple",
+            "cta": "Sophiie delivers perfect customer service on every call, automatically",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Client Intake Form Generator",
+            "total_sv": 1600,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 12,
+            "top_keywords": [
+              "client intake form",
+              "client intake form template",
+              "new client intake",
+              "intake form generator"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "medium",
+            "cta": "Automate client intake with Sophiie",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Auto Reply / Out of Office Message Generator",
+            "total_sv": 310,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 10,
+            "top_keywords": [
+              "out of office voicemail message examples",
+              "out of office phone message",
+              "out of office voicemail message",
+              "out of office voice message"
+            ],
+            "source_analyses": [],
+            "conversion": "low",
+            "complexity": "simple",
+            "cta": "Stop telling customers you're unavailable",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pillar": "Quizzes & Assessments",
+        "clusters": [
+          {
+            "cluster": "Dental/Medical Needs Assessment",
+            "total_sv": 34490,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 490,
+            "top_keywords": [
+              "medical answering service",
+              "medical office answering service",
+              "virtual medical receptionist",
+              "medical call center",
+              "medical virtual receptionist"
+            ],
+            "source_analyses": [],
+            "conversion": "very high",
+            "complexity": "medium",
+            "cta": "Sophiie is HIPAA-compliant. See your coverage gaps.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Legal Intake Needs Assessment",
+            "total_sv": 29010,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 204,
+            "top_keywords": [
+              "legal answering service",
+              "law firm answering service",
+              "attorney answering service",
+              "legal intake solutions",
+              "legal intake answering service"
+            ],
+            "source_analyses": [],
+            "conversion": "very high",
+            "complexity": "medium",
+            "cta": "How many leads is your firm losing after hours?",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "After-Hours Call Answering Needs Assessment",
+            "total_sv": 22290,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 262,
+            "top_keywords": [
+              "24/7 customer service",
+              "24/7 call center",
+              "after hours answering service",
+              "24/7 phone answering service",
+              "24/7 customer support"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "simple",
+            "cta": "Sophiie answers every call so you never lose another lead",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Do You Need an AI Receptionist? Quiz",
+            "total_sv": 12980,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 42,
+            "top_keywords": [
+              "small business phone system",
+              "virtual receptionist for small business",
+              "small business answering service",
+              "small business phone service",
+              "virtual receptionist service"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "simple",
+            "cta": "Find out if Sophiie is right for your business",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "CRM Needs Assessment Quiz",
+            "total_sv": 8200,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 45,
+            "top_keywords": [
+              "best crm for small business",
+              "crm comparison",
+              "do i need a crm",
+              "crm for service business"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "medium",
+            "cta": "See how Sophiie syncs with your CRM",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Bilingual Answering Needs Assessment",
+            "total_sv": 3950,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 20,
+            "top_keywords": [
+              "bilingual answering service",
+              "spanish speaking answering service",
+              "bilingual virtual receptionist",
+              "spanish answering service",
+              "multilingual call center services"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "medium",
+            "cta": "Sophiie speaks multiple languages natively - no extra cost.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "AI Voice Agent Readiness Assessment",
+            "total_sv": 3800,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 25,
+            "top_keywords": [
+              "ai voice agent",
+              "ai phone answering",
+              "ai receptionist",
+              "is my business ready for ai"
+            ],
+            "source_analyses": [],
+            "conversion": "very high",
+            "complexity": "medium",
+            "cta": "Start your AI receptionist trial",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Phone Etiquette Scorecard",
+            "total_sv": 1100,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 10,
+            "top_keywords": [
+              "phone etiquette",
+              "business phone etiquette",
+              "phone answering tips",
+              "professional phone skills"
+            ],
+            "source_analyses": [],
+            "conversion": "medium",
+            "complexity": "simple",
+            "cta": "Get perfect phone etiquette with Sophiie",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pillar": "Comparison Tools",
+        "clusters": [
+          {
+            "cluster": "Answering Service vs AI Receptionist Comparison",
+            "total_sv": 30450,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 270,
+            "top_keywords": [
+              "answering service",
+              "answering services",
+              "answering service for small business",
+              "phone answering service",
+              "live answering service"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "simple",
+            "cta": "Try Sophiie free for 7 days",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Business Phone System Cost Comparison",
+            "total_sv": 9020,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 3,
+            "top_keywords": [
+              "voip phone service",
+              "business phone system",
+              "virtual phone system"
+            ],
+            "source_analyses": [],
+            "conversion": "low",
+            "complexity": "medium",
+            "cta": "Pair any phone system with Sophiie for AI call handling",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Appointment Scheduling Software Comparison",
+            "total_sv": 5400,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 32,
+            "top_keywords": [
+              "best scheduling software",
+              "appointment scheduling software",
+              "scheduling app for business",
+              "online booking system"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "medium",
+            "cta": "Try Sophiie's AI scheduling free",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Property Management Cost Comparison",
+            "total_sv": 2200,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 15,
+            "top_keywords": [
+              "property management answering service",
+              "property management virtual receptionist",
+              "property management phone service",
+              "property management automation"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "medium",
+            "cta": "Switch to Sophiie for property management",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Meeting Scheduler Comparison",
+            "total_sv": 1400,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 11,
+            "top_keywords": [
+              "best meeting scheduler",
+              "meeting scheduling tool",
+              "calendly alternative",
+              "ai meeting scheduler"
+            ],
+            "source_analyses": [],
+            "conversion": "medium",
+            "complexity": "simple",
+            "cta": "Schedule by voice with Sophiie",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pillar": "Interactive Guides",
+        "clusters": [
+          {
+            "cluster": "Call Forwarding Setup Configurator",
+            "total_sv": 100870,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 161,
+            "top_keywords": [
+              "call forwarding",
+              "how to forward calls",
+              "what is call forwarding",
+              "call forwarding number",
+              "verizon call forwarding"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "simple",
+            "cta": "Now that you know how to forward calls, forward them to Sophiie.",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          },
+          {
+            "cluster": "Virtual Phone Number Setup Guide",
+            "total_sv": 6800,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 38,
+            "top_keywords": [
+              "virtual phone number",
+              "business phone number",
+              "virtual phone number for business",
+              "get a business phone number"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "simple",
+            "cta": "Get a virtual receptionist with your number",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pillar": "Audit Tools",
+        "clusters": [
+          {
+            "cluster": "Google Business Profile Call Optimizer",
+            "total_sv": 2900,
+            "avg_kd": 0,
+            "primary_intent": "I",
+            "keyword_count": 20,
+            "top_keywords": [
+              "google business profile optimization",
+              "google my business calls",
+              "gbp optimization",
+              "google business phone tracking"
+            ],
+            "source_analyses": [],
+            "conversion": "high",
+            "complexity": "medium",
+            "cta": "Never miss a Google call with Sophiie",
+            "internal_links": [
+              {
+                "type": "cross_theme",
+                "cluster": "Virtual Receptionist Industries",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Hub Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "What Is A Virtual Receptionist",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              },
+              {
+                "type": "cross_theme",
+                "cluster": "Best Virtual Receptionist Services",
+                "theme": "Virtual Receptionist Hub",
+                "pillar": "Guide Pages"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Sophiie vs Competitors": {
+    "type": "pillar",
+    "parent_theme": "Competitor Intelligence",
+    "clusters": [
+      {
+        "cluster": "Sophiie vs Smith.ai",
+        "competitor_domain": "https://smith.ai",
+        "target_market": "Professional services firms, law firms, SMBs transitioning from human receptionists",
+        "pricing": "$95/mo (50 calls), $270/mo (150 calls), $800/mo (500 calls) - per call model",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs My AI Front Desk",
+        "competitor_domain": "https://www.myaifrontdesk.com",
+        "target_market": "Appointment-heavy service businesses, multilingual communities",
+        "pricing": "$65-$194/mo",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Goodcall",
+        "competitor_domain": "https://www.goodcall.com",
+        "target_market": "Healthcare, home services, retail, restaurants - solopreneurs to enterprise",
+        "pricing": "$59-$199/mo (unlimited minutes on some plans)",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Upfirst",
+        "competitor_domain": "https://upfirst.ai",
+        "target_market": "Solo business owners, budget-conscious startups",
+        "pricing": "$24.95/mo (30 calls), $59.95/mo (90 calls), $159.95/mo (300 calls)",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Rosie",
+        "competitor_domain": "https://heyrosie.com",
+        "target_market": "Small businesses, salons, real estate, budget-conscious teams",
+        "pricing": "$49-$199/mo",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Dialzara",
+        "competitor_domain": "https://dialzara.com",
+        "target_market": "Small businesses seeking quick setup and affordability",
+        "pricing": "$29-$199/mo",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Marlie.ai",
+        "competitor_domain": "https://www.marlie.ai",
+        "target_market": "Home services, legal, property management SMBs",
+        "pricing": "$49/mo (250 min), $99/mo (500 min), $199/mo (1000 min) - per minute model",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Synthflow",
+        "competitor_domain": "https://synthflow.ai",
+        "target_market": "Healthcare and regulated industries, mid-market to enterprise",
+        "pricing": "$29-$1,400/mo",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Virtual Reception",
+        "competitor_domain": "https://virtualreception.ai",
+        "target_market": "Dentists, salons, law firms, real estate, home services",
+        "pricing": "Starting at $14/mo (50 minutes included)",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Newo.ai",
+        "competitor_domain": "https://newo.ai",
+        "target_market": "Restaurants, cleaning, home services, dental, fitness, hospitality SMBs",
+        "pricing": "$99/mo (60 calls) to $799/mo (800 calls) - per call model",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Phonely",
+        "competitor_domain": "https://phonely.ai",
+        "target_market": "Tech-savvy power users, healthcare, regulated industries",
+        "pricing": "$33-$335/mo",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Breezy",
+        "competitor_domain": "https://getbreezy.app",
+        "target_market": "Service businesses seeking all-in-one operations platform",
+        "pricing": "~$50/mo flat rate (unlimited calls/texts)",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs PolyAI",
+        "competitor_domain": "https://poly.ai",
+        "target_market": "Enterprise contact centers handling 50,000+ calls/month",
+        "pricing": "Custom pricing (~$150,000+/year)",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Echowin",
+        "competitor_domain": "https://echo.win",
+        "target_market": "Agencies, IT consultants, resellers offering AI answering as a service",
+        "pricing": "Not publicly listed",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Simple Phones",
+        "competitor_domain": "https://www.simplephones.ai",
+        "target_market": "Small businesses wanting simple AI phone handling",
+        "pricing": "$97/mo (100 calls)",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Bland AI",
+        "competitor_domain": "https://www.bland.ai",
+        "target_market": "Technical teams and enterprises embedding AI calling into products",
+        "pricing": "Usage-based API pricing",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs RingCentral AI Receptionist",
+        "competitor_domain": "https://www.ringcentral.com/ai-receptionist.html",
+        "target_market": "Existing RingCentral customers, mid-market businesses",
+        "pricing": "Part of RingCentral plans (not standalone priced)",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Nextiva XBert",
+        "competitor_domain": "https://www.nextiva.com/products/ai-receptionist",
+        "target_market": "Existing Nextiva customers, SMBs using Nextiva phone systems",
+        "pricing": "Part of Nextiva plans",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Jotform AI Phone Agent",
+        "competitor_domain": "https://www.jotform.com/ai/agents/channels/phone/",
+        "target_market": "Hospitality, existing Jotform users, SMBs",
+        "pricing": "Free tier available (part of Jotform plans)",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Greetmate",
+        "competitor_domain": "https://greetmate.com",
+        "target_market": "Healthcare practices (dental, medical, veterinary)",
+        "pricing": "Custom pricing",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Loman.ai",
+        "competitor_domain": "https://loman.ai",
+        "target_market": "Restaurants with high phone order volume",
+        "pricing": "$199/mo + $149 setup fee",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Allo",
+        "competitor_domain": "https://www.withallo.com",
+        "target_market": "SMBs replacing phone systems while adding AI capabilities",
+        "pricing": "$216/year",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs IONOS AI Receptionist",
+        "competitor_domain": "https://www.ionos.com/momentum/ai-receptionist",
+        "target_market": "Existing IONOS customers, European SMBs",
+        "pricing": "Part of IONOS business plans",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      },
+      {
+        "cluster": "Sophiie vs Retell AI",
+        "competitor_domain": "https://www.retellai.com",
+        "target_market": "Developers and businesses building custom AI phone solutions",
+        "pricing": "Usage-based API pricing",
+        "total_sv": 0,
+        "avg_kd": 0,
+        "primary_intent": "C",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": [
+          {
+            "type": "cross_theme",
+            "cluster": "AI Phone Answering for HVAC",
+            "theme": "Sophiie Product Pages",
+            "pillar": "AI Phone Answering"
+          },
+          {
+            "type": "cross_theme",
+            "cluster": "Virtual Receptionist Pricing",
+            "theme": "Virtual Receptionist Hub",
+            "pillar": "Landing Pages"
+          }
+        ]
+      }
+    ]
+  },
+  "Guide Pages": {
+    "type": "pillar",
+    "parent_theme": "Virtual Receptionist Hub",
+    "clusters": [
+      {
+        "cluster": "Best Virtual Receptionist Services",
+        "slug": "/best-virtual-receptionist-services",
+        "total_sv": 5610,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      },
+      {
+        "cluster": "Ai Virtual Receptionist",
+        "slug": "/ai-virtual-receptionist",
+        "total_sv": 4880,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      },
+      {
+        "cluster": "What Is A Virtual Receptionist",
+        "slug": "/what-is-a-virtual-receptionist",
+        "total_sv": 1130,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      },
+      {
+        "cluster": "Ivr Testing Tools",
+        "slug": "/ivr-testing-tools",
+        "total_sv": 550,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      },
+      {
+        "cluster": "Ivr Providers",
+        "slug": "/ivr-providers",
+        "total_sv": 200,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      },
+      {
+        "cluster": "Best Ai Call Center",
+        "slug": "/best-ai-call-center",
+        "total_sv": 120,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      },
+      {
+        "cluster": "Ai Call Center Implementation Guide",
+        "slug": "/ai-call-center-implementation-guide",
+        "total_sv": 110,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      },
+      {
+        "cluster": "Compare",
+        "slug": "/compare",
+        "total_sv": 20,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      }
+    ]
+  },
+  "Alternatives & Comparisons": {
+    "type": "pillar",
+    "parent_theme": "Virtual Receptionist Hub",
+    "clusters": [
+      {
+        "cluster": "Virtual Receptionist Alternatives",
+        "slug": "/virtual-receptionist-alternatives",
+        "total_sv": 2640,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      }
+    ]
+  },
+  "Comparison Pages": {
+    "type": "pillar",
+    "parent_theme": "Virtual Receptionist Hub",
+    "clusters": [
+      {
+        "cluster": "Virtual Receptionist Software",
+        "slug": "/virtual-receptionist-software",
+        "total_sv": 1120,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      },
+      {
+        "cluster": "Iva Vs Ivr",
+        "slug": "/iva-vs-ivr",
+        "total_sv": 340,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      },
+      {
+        "cluster": "Voice Ai Call Center",
+        "slug": "/voice-ai-call-center",
+        "total_sv": 320,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      },
+      {
+        "cluster": "Ai Call Center Alternatives",
+        "slug": "/ai-call-center-alternatives",
+        "total_sv": 140,
+        "avg_kd": 0,
+        "primary_intent": "I",
+        "keyword_count": 0,
+        "top_keywords": [],
+        "source_analyses": [],
+        "internal_links": []
+      }
+    ]
+  }
+}

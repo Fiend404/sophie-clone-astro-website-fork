@@ -1,0 +1,89 @@
+{
+  "title": "Phone Script Generator",
+  "icon": "📞",
+  "inputs": [
+    {
+      "id": "businessName",
+      "label": "Business name",
+      "type": "text",
+      "default": "Sophiie Plumbing",
+      "placeholder": "Your business name",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "staffName",
+      "label": "Your name (person answering)",
+      "type": "text",
+      "default": "Alex",
+      "placeholder": "e.g. Alex",
+      "options": null,
+      "hint": "The name the script speaker will use"
+    },
+    {
+      "id": "industry",
+      "label": "Industry / service",
+      "type": "text",
+      "default": "plumbing",
+      "placeholder": "e.g. plumbing, real estate",
+      "options": null,
+      "hint": "Used to tailor the hook and pain point"
+    },
+    {
+      "id": "serviceArea",
+      "label": "Service area or suburb",
+      "type": "text",
+      "default": "Inner West Sydney",
+      "placeholder": "e.g. Inner West Sydney",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "officeHours",
+      "label": "Office hours",
+      "type": "text",
+      "default": "Monday to Friday, 8am to 5pm",
+      "placeholder": "e.g. Mon–Fri 8am–5pm",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "scenario",
+      "label": "Script scenario",
+      "type": "select",
+      "default": "New enquiry",
+      "placeholder": null,
+      "options": [
+        "New enquiry",
+        "Cold call (sales)",
+        "Appointment confirmation",
+        "After-hours voicemail"
+      ],
+      "hint": "Pick the template below that matches your scenario"
+    }
+  ],
+  "templates": [
+    {
+      "id": "newEnquiry",
+      "label": "New Enquiry (inbound)",
+      "text": "GREETING\n\"Good morning, this is {{businessName}}, {{staffName}} speaking. How can I help you today?\"\n\nQUALIFY\n- \"Can I grab your name?\"\n- \"And what suburb are you in? We cover {{serviceArea}} and surrounds.\"\n- \"What can we help you with today?\" [Let them describe the issue]\n- \"How urgent is this — is it something that needs attention today, or can it wait a few days?\"\n\nOFFER A SOLUTION\n\"We can get someone out to you on [next available date/time]. Does that work for you?\"\n\nCAPTURE DETAILS (mandatory fields)\n- Full name\n- Phone number (confirm digits back)\n- Street address / suburb\n- Brief description of the {{industry}} job\n- Preferred date and time\n\nCLOSE\n\"That's all booked in for [date] at [time]. You'll receive an SMS confirmation from {{businessName}} shortly. Is there anything else I can help with?\"\n\nOBJECTION HANDLERS\n- \"How much will it cost?\" → \"It depends on the job, but I can get someone out for a free assessment. Would [date] work?\"\n- \"I'll think about it.\" → \"No worries at all. Can I grab your number so we can follow up if we don't hear from you?\""
+    },
+    {
+      "id": "coldCall",
+      "label": "Cold Call (outbound sales)",
+      "text": "OPENING (5–8 seconds)\n\"Hi [Name], this is {{staffName}} from {{businessName}}. I'm calling because we work with {{industry}} businesses in {{serviceArea}} and help them capture the calls they're missing. Do you have 30 seconds?\"\n\nHOOK (10–15 seconds)\n\"A lot of {{industry}} operators lose jobs because they can't get to the phone when they're on the tools — and the caller just rings the next business on Google.\"\n\nDIAGNOSTIC QUESTION (listen 30–60 seconds)\n\"Quick question — what happens right now when you miss a call during the day?\"\n[Listen. Do not interrupt. Take notes.]\n\nBRIDGE (15–20 seconds)\n\"That's exactly what we fix. {{businessName}} answers every call for {{industry}} businesses 24/7, qualifies the enquiry, and books it straight into your calendar — so nothing slips through while you're working.\"\n\nASK (5–10 seconds)\n\"Would it be worth a quick 10-minute demo this week to see how it'd work for your business?\"\n\nCLOSE (10 seconds)\n\"Great — I'll send a calendar invite to the number you're on now. Talk then.\"\n\nIF NOT INTERESTED\n\"All good — can I send a one-pager to your email so you've got it if things change?\""
+    },
+    {
+      "id": "appointmentConfirmation",
+      "label": "Appointment Confirmation",
+      "text": "\"Hi [Customer Name], this is {{staffName}} from {{businessName}}. I'm calling to confirm your appointment on [date] at [time]. Will that still work for you?\"\n\nIF YES\n\"Great, we'll see you then. You'll get a reminder text the day before from {{businessName}}. Is the address we have on file still correct?\"\n\nIF NO / NEEDS TO RESCHEDULE\n\"No worries at all. When would suit you better?\" [Offer 2 alternative times]\n\"Perfect — I've moved you to [new date/time]. You'll receive an updated SMS confirmation shortly.\"\n\nCLOSE\n\"Thanks, [Customer Name]. If anything changes before then, just give us a call on our office line during {{officeHours}}. Have a good one.\""
+    },
+    {
+      "id": "voicemail",
+      "label": "After-Hours Voicemail",
+      "text": "\"You've reached {{businessName}}. Our office hours are {{officeHours}}.\n\nPlease leave your name, your number, the suburb you're calling from, and a brief message about what you need help with — and we'll call you back first thing on the next business day.\n\nIf this is an emergency and you need a {{industry}} callout in {{serviceArea}} right now, press 1 to be connected to our on-call team.\n\nThanks for calling {{businessName}}.\""
+    }
+  ],
+  "output_label": "Your phone script",
+  "notes": "Templates follow the structures laid out in the article's 'Phone Script Templates for Every Business Scenario' and 'Cold Calling Scripts for Sales That Actually Work' sections — including the 5-step cold call structure (Opening → Hook → Diagnostic → Bridge → Ask → Close) and the mandatory data-capture fields from the 'How to Write a Business Phone Script' process."
+}

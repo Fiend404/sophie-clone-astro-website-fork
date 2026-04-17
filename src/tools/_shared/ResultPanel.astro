@@ -1,0 +1,24 @@
+---
+export interface Props {
+  id: string;          // DOM id of the main result element (big number)
+  label: string;       // e.g. "Estimated monthly saving"
+  initial?: string;    // e.g. "$0"
+  sublabel?: string;   // optional small hint under the number
+  tone?: "primary" | "success" | "warning";
+}
+const { id, label, initial = "–", sublabel, tone = "primary" } = Astro.props;
+const toneClass =
+  tone === "success" ? "text-[#10b981]"
+  : tone === "warning" ? "text-[#f59e0b]"
+  : "text-[#36a5e1]";
+---
+
+<div class="mt-6 p-5 bg-white rounded-xl border border-[#e5e7eb] text-center">
+  <div class="text-sm text-[#4b5563]">{label}</div>
+  <div id={id} class:list={["text-[36px] font-bold mt-1 leading-tight", toneClass]}>
+    {initial}
+  </div>
+  {sublabel && (
+    <div class="text-xs text-[#9ca3af] mt-1" id={`${id}-sub`}>{sublabel}</div>
+  )}
+</div>

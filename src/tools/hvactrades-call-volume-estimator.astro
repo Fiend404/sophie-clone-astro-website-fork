@@ -1,0 +1,98 @@
+---
+// Auto-generated from specs/tools/hvactrades-call-volume-estimator.json
+// Generator notes: Formula derived from 'How to Estimate Your HVAC Call Volume' section: Step 2 uses 1.4x multiplier on known calls to estimate true inbound volume; Step 4 multiplies missed calls × avg job value × conversion rate. Default values drawn from the worked example in the article (100 known calls, 35% miss rate, $350 avg job, 30% conversion = $5,145/month).
+// Formula: (knownCalls * 1.4) * (missedPct/100) * avgJobValue * (conversionPct/100)
+import ToolCard from "./_shared/ToolCard.astro";
+import NumberInput from "./_shared/NumberInput.astro";
+import Slider from "./_shared/Slider.astro";
+import ResultPanel from "./_shared/ResultPanel.astro";
+
+const title = "HVAC Call Volume \u0026 Missed Revenue Estimator";
+const description = "Estimate how many calls your HVAC or trades business receives each month \u2014 and how many you are missing. Use the data to right-size your phone answering setup and stop losing jobs to missed calls.";
+---
+
+<ToolCard title={title} description={description} icon="\ud83d\udcde">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+    <NumberInput
+      id="knownCalls"
+      label="Known calls per month (from phone log)"
+      value={100.0} min={0.0} max={2000.0} step={5.0} suffix="calls" hint="Pull the last 3 months from your phone provider and average"
+    />
+    <Slider
+      id="missedPct"
+      label="Estimated % of calls missed"
+      value={35.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+    <NumberInput
+      id="avgJobValue"
+      label="Average job value"
+      value={350.0} min={0.0} max={10000.0} step={10.0} prefix="$" hint="HVAC service calls typically generate $250-500"
+    />
+    <Slider
+      id="conversionPct"
+      label="Conversion rate on answered calls"
+      value={30.0}
+      min={0.0}
+      max={100.0}
+      step={1.0}
+      suffix="%"
+    />
+  </div>
+
+  <ResultPanel
+    id="tool-result"
+    label="Monthly revenue lost to missed calls"
+    initial="–"
+    tone="warning"
+    sublabel="Based on estimated total inbound = known calls \u00d7 1.4 missed-call multiplier"
+  />
+
+  <script is:inline>
+    (function () {
+      var IDS = ["knownCalls", "missedPct", "avgJobValue", "conversionPct"];
+      var fmt = {
+        money:   function (n) { return '$' + Math.round(Math.max(0, n)).toLocaleString(); },
+        percent: function (n) { return (Math.round(Math.max(0, n) * 10) / 10).toFixed(1) + '%'; },
+        number:  function (n) { return Math.round(Math.max(0, n)).toLocaleString(); },
+        hours:   function (n) { return (Math.round(Math.max(0, n) * 10) / 10) + ' hrs'; },
+        days:    function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' days'; },
+        calls:   function (n) { return Math.round(Math.max(0, n)).toLocaleString() + ' calls'; }
+      };
+      var getNum = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return 0;
+        var v = parseFloat(el.value);
+        return isFinite(v) ? v : 0;
+      };
+      var compute = function () {
+        var knownCalls = getNum("knownCalls");
+        var missedPct = getNum("missedPct");
+        var avgJobValue = getNum("avgJobValue");
+        var conversionPct = getNum("conversionPct");
+        var result;
+        try {
+          result = ((knownCalls * 1.4) * (missedPct/100) * avgJobValue * (conversionPct/100));
+          if (!isFinite(result)) result = 0;
+        } catch (e) {
+          result = 0;
+        }
+        var out = document.getElementById('tool-result');
+        if (out) out.textContent = fmt["money"](result);
+      };
+      IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', compute);
+      });
+      // Defer initial compute so inputs are ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', compute);
+      } else {
+        compute();
+      }
+    })();
+  </script>
+</ToolCard>

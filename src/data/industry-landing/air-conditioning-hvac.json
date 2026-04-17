@@ -1,0 +1,108 @@
+{
+  "slug": "air-conditioning-hvac",
+  "industryLabel": "HVAC",
+  "pageTitle": "AI Office Manager for HVAC Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager built for HVAC companies — answer calls 24/7, dispatch emergency jobs, send quotes and invoices, and keep every customer message in one place.",
+  "heroTitle": "AI Office Manager for HVAC Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and billing for HVAC contractors",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+  "introHeading": "Why HVAC businesses run on Sophiie",
+  "introBody": "HVAC companies lose jobs when emergency calls ring out during heatwaves and cold snaps. Sophiie answers every call 24/7, qualifies no-heat emergencies from routine tune-ups, and books the job into your field software before the customer hangs up. From residential service to commercial installations, she keeps your phones, scheduling and invoicing moving while your technicians are on the tools.",
+  "painPoints": [
+    {
+      "title": "Missed emergency calls",
+      "desc": "AC failures in summer and heating breakdowns in winter do not wait for business hours. Every unanswered after-hours call is a customer dialing the next HVAC contractor on Google.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Emergency vs maintenance mix-ups",
+      "desc": "A family with no heat in winter needs a technician today, not next Tuesday. Junior dispatchers often bury urgent calls behind routine filter changes, eroding trust and losing urgent revenue.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Seasonal volume spikes",
+      "desc": "First heatwave of summer floods the office with fifty calls an hour. Hold times stretch to ten minutes and leads hang up, choosing competitors who answer faster.",
+      "icon": "trending-up"
+    },
+    {
+      "title": "Complex quoting delays",
+      "desc": "System replacements and commercial load calculations require detailed estimates. Proposals take days to build and send, giving customers time to cool off or choose faster competitors.",
+      "icon": "document"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Capture every emergency",
+      "desc": "No-heat and AC failure calls get flagged and dispatched immediately, day or night, before the customer calls a competitor.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Jobs booked while you install",
+      "desc": "Sophiie checks technician availability and calendars maintenance calls directly into your field service software while crews are still on site.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Instant quotes for replacements",
+      "desc": "Load calculations and system estimates generated during the call, with branded proposals sent before the technician drives away.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Handle seasonal surges",
+      "desc": "AI scales to answer unlimited concurrent calls during heatwaves and cold snaps without hold times or temporary hires.",
+      "icon": "scale"
+    }
+  ],
+  "stats": [
+    {
+      "value": "40%",
+      "label": "fewer missed appointments with automated reminders"
+    },
+    {
+      "value": "24/7",
+      "label": "call coverage during after-hours breakdowns"
+    },
+    {
+      "value": "<2 min",
+      "label": "average response to emergency heating and cooling calls"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with ServiceTitan and Housecall Pro?",
+      "a": "Yes. Two-way sync with ServiceTitan, Housecall Pro, FieldPulse, Simpro and Xero keeps jobs, invoices and customer records in step with your existing HVAC stack."
+    },
+    {
+      "q": "Can Sophiie tell an emergency breakdown from a routine maintenance call?",
+      "a": "Sophiie is trained on your intake script and triages calls — no-heat, refrigerant leaks and system failures are escalated immediately; tune-ups and filter changes are booked into the next available maintenance slot."
+    },
+    {
+      "q": "Can Sophiie help with load calculations and system replacements?",
+      "a": "Sophiie captures square footage, insulation details and equipment preferences during the call, then generates preliminary load calculations and replacement quotes that your technicians can refine on site."
+    },
+    {
+      "q": "What happens if a customer demands a human?",
+      "a": "Sophiie transfers to a nominated technician or logs a priority callback request with full call context including unit model and symptoms, so nothing is lost in handover."
+    },
+    {
+      "q": "How fast can we be live?",
+      "a": "Most HVAC businesses go live within 48 hours — we import your service areas, equipment pricing and maintenance plans, connect your field software calendar, and port your number or forward the existing line."
+    },
+    {
+      "q": "Is my data safe?",
+      "a": "Calls, transcripts and customer records are encrypted at rest and in transit. Data residency can be pinned to AU."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing HVAC jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, dispatching your technicians and closing the loop on every customer — book a free demo and see her handle a live HVAC call.",
+  "featuredSubServices": [
+    "hvac-answering-service",
+    "hvac-scheduling-software",
+    "hvac-crm",
+    "hvac-invoice-software",
+    "hvac-estimating-software",
+    "hvac-dispatch-software",
+    "hvac-ai-agent",
+    "hvac-virtual-receptionist",
+    "hvac-booking-software"
+  ]
+}

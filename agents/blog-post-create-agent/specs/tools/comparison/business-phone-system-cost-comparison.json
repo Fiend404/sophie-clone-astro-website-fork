@@ -1,0 +1,249 @@
+{
+  "title": "Business Phone System Cost Comparison",
+  "icon": "📞",
+  "intro": "Tick the features your business actually needs and see which phone system provider fits your team size and budget.",
+  "criteria": [
+    {
+      "id": "unlimitedDomestic",
+      "label": "Unlimited Australian calling",
+      "description": "Unlimited calls to local numbers and mobiles"
+    },
+    {
+      "id": "autoAttendant",
+      "label": "Auto-attendant / IVR menu",
+      "description": "Greets and routes callers automatically"
+    },
+    {
+      "id": "callRecording",
+      "label": "Call recording",
+      "description": "For training, compliance, or disputes"
+    },
+    {
+      "id": "voicemailTranscription",
+      "label": "Voicemail transcription",
+      "description": "Voicemails converted to text and emailed"
+    },
+    {
+      "id": "mobileApp",
+      "label": "Mobile app with business number",
+      "description": "Take your business line on the road"
+    },
+    {
+      "id": "crmIntegration",
+      "label": "CRM integration",
+      "description": "Logs calls into your customer records"
+    },
+    {
+      "id": "aiAnswering",
+      "label": "AI answers calls for you",
+      "description": "Conversational AI picks up so you don't have to"
+    },
+    {
+      "id": "appointmentBooking",
+      "label": "Books appointments automatically",
+      "description": "Captures enquiries and fills your calendar"
+    },
+    {
+      "id": "flatRatePricing",
+      "label": "Flat-rate pricing (not per-user)",
+      "description": "Predictable bill regardless of team size"
+    },
+    {
+      "id": "freeTier",
+      "label": "Free tier available",
+      "description": "Usable free plan for light use"
+    }
+  ],
+  "vendors": [
+    {
+      "name": "RingCentral",
+      "tagline": "Full-featured cloud VoIP for desk-based teams",
+      "price": "From $20/user/mo",
+      "best_for": "2-20 person teams with someone to answer calls",
+      "features": {
+        "unlimitedDomestic": true,
+        "autoAttendant": true,
+        "callRecording": true,
+        "voicemailTranscription": true,
+        "mobileApp": true,
+        "crmIntegration": true,
+        "aiAnswering": false,
+        "appointmentBooking": false,
+        "flatRatePricing": false,
+        "freeTier": false
+      },
+      "pros": [
+        "Strong feature set at Standard tier",
+        "Fast 1-2 day setup",
+        "Extensions, routing and recording included"
+      ],
+      "cons": [
+        "Add-ons push real bill 30-50% above sticker",
+        "Still need staff to answer calls"
+      ]
+    },
+    {
+      "name": "Zoom Phone",
+      "tagline": "Low-cost cloud VoIP from the Zoom ecosystem",
+      "price": "From $13/user/mo (metered)",
+      "best_for": "Small teams wanting best feature-to-price ratio",
+      "features": {
+        "unlimitedDomestic": true,
+        "autoAttendant": true,
+        "callRecording": true,
+        "voicemailTranscription": true,
+        "mobileApp": true,
+        "crmIntegration": true,
+        "aiAnswering": false,
+        "appointmentBooking": false,
+        "flatRatePricing": false,
+        "freeTier": false
+      },
+      "pros": [
+        "Cheapest real VoIP entry point",
+        "Integrates with Zoom meetings",
+        "Good for 5-20 user teams"
+      ],
+      "cons": [
+        "Metered plan causes overages at higher call volumes",
+        "Nobody to answer the phone for you"
+      ]
+    },
+    {
+      "name": "Dialpad",
+      "tagline": "AI-enhanced cloud VoIP platform",
+      "price": "Standard tier ~$20-35/user/mo",
+      "best_for": "Teams wanting VoIP with AI call summaries",
+      "features": {
+        "unlimitedDomestic": true,
+        "autoAttendant": true,
+        "callRecording": true,
+        "voicemailTranscription": true,
+        "mobileApp": true,
+        "crmIntegration": true,
+        "aiAnswering": false,
+        "appointmentBooking": false,
+        "flatRatePricing": false,
+        "freeTier": false
+      },
+      "pros": [
+        "Includes AI-powered call summaries",
+        "Solid mid-market feature set"
+      ],
+      "cons": [
+        "Per-user pricing scales quickly",
+        "Your team still has to pick up"
+      ]
+    },
+    {
+      "name": "Grasshopper",
+      "tagline": "Virtual number that forwards to your mobile",
+      "price": "$14/mo flat (1 number, 3 extensions)",
+      "best_for": "Sole traders needing a professional number cheap",
+      "features": {
+        "unlimitedDomestic": false,
+        "autoAttendant": true,
+        "callRecording": false,
+        "voicemailTranscription": true,
+        "mobileApp": true,
+        "crmIntegration": false,
+        "aiAnswering": false,
+        "appointmentBooking": false,
+        "flatRatePricing": true,
+        "freeTier": false
+      },
+      "pros": [
+        "Cheap flat rate",
+        "Separates personal and business lines",
+        "Professional auto-attendant"
+      ],
+      "cons": [
+        "Not true VoIP — forwards to your mobile",
+        "Still pay mobile airtime",
+        "No call recording or CRM"
+      ]
+    },
+    {
+      "name": "OpenPhone",
+      "tagline": "Simple modern business line for small teams",
+      "price": "$19/user/mo",
+      "best_for": "1-3 user micro-businesses wanting essentials",
+      "features": {
+        "unlimitedDomestic": true,
+        "autoAttendant": true,
+        "callRecording": true,
+        "voicemailTranscription": true,
+        "mobileApp": true,
+        "crmIntegration": true,
+        "aiAnswering": false,
+        "appointmentBooking": false,
+        "flatRatePricing": false,
+        "freeTier": false
+      },
+      "pros": [
+        "Clean modern app",
+        "Good low-cost entry point",
+        "Includes key features at base price"
+      ],
+      "cons": [
+        "Per-user cost adds up as team grows",
+        "You still answer every call"
+      ]
+    },
+    {
+      "name": "Google Voice",
+      "tagline": "Free personal VoIP tier from Google",
+      "price": "Free (personal tier)",
+      "best_for": "Occasional light use — not a real business phone",
+      "features": {
+        "unlimitedDomestic": false,
+        "autoAttendant": false,
+        "callRecording": false,
+        "voicemailTranscription": true,
+        "mobileApp": true,
+        "crmIntegration": false,
+        "aiAnswering": false,
+        "appointmentBooking": false,
+        "flatRatePricing": true,
+        "freeTier": true
+      },
+      "pros": [
+        "Genuinely free",
+        "Voicemail transcription included"
+      ],
+      "cons": [
+        "No Australian numbers",
+        "No team features",
+        "No auto-attendant or business support"
+      ]
+    },
+    {
+      "name": "Sophiie",
+      "tagline": "AI receptionist that answers, books, and follows up",
+      "price": "$300 AUD/mo flat",
+      "best_for": "Tradies and field-based businesses who can't answer calls",
+      "features": {
+        "unlimitedDomestic": true,
+        "autoAttendant": true,
+        "callRecording": true,
+        "voicemailTranscription": true,
+        "mobileApp": true,
+        "crmIntegration": true,
+        "aiAnswering": true,
+        "appointmentBooking": true,
+        "flatRatePricing": true,
+        "freeTier": false
+      },
+      "pros": [
+        "Answers every call 24/7 with conversational AI",
+        "Books appointments and sends SMS confirmations",
+        "Includes CRM, quoting and invoicing — flat price regardless of team size"
+      ],
+      "cons": [
+        "Higher monthly cost than a basic VoIP line",
+        "Overkill if you already have a receptionist"
+      ]
+    }
+  ],
+  "notes": "Vendors sourced from 'Business Phone Service Providers Compared', 'Cheapest VoIP Business Phone Service Options', 'VoIP Business Phone Service Pricing Breakdown', and 'What Is the Best Phone System for a Small Business' sections."
+}

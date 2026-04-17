@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/junk-removal",
+  "pageTitle": "AI Calendar Management for Junk Removal | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps junk removal businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Junk Removal",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Junk Removal",
+  "featuresHeading": "Why Junk Removal Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "AI Load Planning and Truck Capacity Scheduling",
+      "desc": "A single-item pickup takes 20 minutes. A full house cleanout takes half a day and fills the truck. Sophiie estimates load size from the customer description, allocates the right truck and crew, and plans dump runs into the daily schedule. It prevents overbooking your truck capacity so crews are not running half-empty loads to the tip mid-afternoon.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Route Optimisation with Dump Facility Scheduling",
+      "desc": "Junk removal routes need to account for tip runs between pickups. Sophiie plans your daily route including dump facility stops, sequences pickups to fill the truck before each tip run, and avoids scheduling large loads at the end of the day when the tip closes. Your crews finish on time instead of racing to make the last dump run.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Smart Crew Dispatch for Different Job Types",
+      "desc": "A mattress pickup needs one person. A deceased estate clearance needs a four-person crew and two trucks. Sophiie assesses each job's requirements and dispatches the right crew size and vehicle configuration. It tracks which crews are certified for hazardous waste, asbestos removal, and e-waste handling.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Same-Day Booking and Real-Time Availability",
+      "desc": "Junk removal customers often want same-day or next-day pickups. Sophiie shows real-time truck availability, lets customers book into open capacity, and pushes updated routes to your crews instantly. You capture revenue that competitors lose by <a href=\"/trade/junk-removal/ai-call-handling\">not answering fast enough</a>.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Disposal Tracking and Environmental Compliance",
+      "desc": "Different waste streams go to different facilities — green waste, e-waste, construction debris, general waste. Sophiie tracks disposal requirements for each job, plans routes to the correct facilities, and <a href=\"/trade/junk-removal/ai-crm\">logs disposal records</a> for your environmental compliance reporting.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Junk Removal Services and Fleet",
+      "desc": "Add your service types, truck capacities, crew profiles, disposal facility locations, and coverage areas. Set load size estimates and crew requirements for each job category.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Booking System and Calendar",
+      "desc": "Link your phone, website booking form, and existing calendar. Sophiie starts managing bookings with real-time truck capacity awareness.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Plans Routes, Manages Loads, Schedules Dump Runs",
+      "desc": "Sophiie sequences pickups to maximise truck loads, plans dump facility stops, dispatches the right crew and vehicle for each job, and handles same-day bookings.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Fleet Utilisation and Disposal Compliance",
+      "desc": "Monitor truck utilisation, jobs per day, disposal records, and crew productivity from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Junk Removal: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling work for junk removal businesses?",
+      "a": "Sophiie automates load planning by estimating job sizes, allocating the right truck and crew, sequencing pickups for efficient dump runs, and managing real-time capacity for same-day bookings."
+    },
+    {
+      "q": "Can it plan dump facility stops into daily routes?",
+      "a": "Yes. Sophiie sequences pickups to fill your truck before each dump run, plans routes to the correct disposal facility for each waste type, and accounts for facility operating hours."
+    },
+    {
+      "q": "Does it handle same-day junk removal requests?",
+      "a": "Absolutely. Real-time truck capacity is visible to your booking system. Customers can <a href=\"/trade/junk-removal/ai-appointment-booking\">book into available slots</a> and your crews receive updated routes instantly."
+    },
+    {
+      "q": "Can it track different waste streams for compliance?",
+      "a": "Yes. Sophiie assigns disposal facility destinations based on waste type — green waste, e-waste, construction debris — and logs disposal records for environmental compliance."
+    },
+    {
+      "q": "How does it estimate load sizes from customer descriptions?",
+      "a": "Sophiie uses your configured load estimates for common job types and adjusts based on customer-provided details. It errs on the side of allocating sufficient capacity to avoid return trips."
+    },
+    {
+      "q": "Can different crews handle different job types?",
+      "a": "Yes. Crew certifications for hazardous waste, asbestos, and e-waste are tracked. Sophiie only assigns specialised jobs to qualified crews."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/junk-removal",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/junk-removal/hero.png",
+      "alt": "Junk Removal",
+      "title": "AI Appointment Booking for Junk Removal",
+      "description": "Discover how Sophiie's ai appointment booking helps junk removal businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/junk-removal",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/junk-removal/hero.png",
+      "alt": "Junk Removal",
+      "title": "AI CRM for Junk Removal",
+      "description": "Discover how Sophiie's ai crm helps junk removal businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/junk-removal",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/junk-removal/hero.png",
+      "alt": "Junk Removal",
+      "title": "AI Billing for Junk Removal",
+      "description": "Discover how Sophiie's ai billing helps junk removal businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/cleaning-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/cleaning-services/hero.png",
+      "alt": "Cleaning Services",
+      "title": "AI Calendar Management for Cleaning Services",
+      "description": "See how cleaning services businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/carpet-cleaners",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/carpet-cleaners/hero.png",
+      "alt": "Carpet Cleaners",
+      "title": "AI Calendar Management for Carpet Cleaners",
+      "description": "See how carpet cleaners businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/pressure-washing",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pressure-washing/hero.png",
+      "alt": "Pressure Washing",
+      "title": "AI Calendar Management for Pressure Washing",
+      "description": "See how pressure washing businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/water-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/water-damage-restoration/hero.png",
+      "alt": "Water Damage Restoration",
+      "title": "AI Calendar Management for Water Damage Restoration",
+      "description": "See how water damage restoration businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/fire-damage-restoration",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/fire-damage-restoration/hero.png",
+      "alt": "Fire Damage Restoration",
+      "title": "AI Calendar Management for Fire Damage Restoration",
+      "description": "See how fire damage restoration businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/junk-removal/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/junk-removal/phone.png",
+  "seo": {
+    "primary_keyword": "junk removal route scheduling software",
+    "secondary_keywords": [
+      "ai calendar management for junk removal",
+      "ai scheduling for junk removal",
+      "job dispatch for junk removal"
+    ],
+    "total_sv": 20,
+    "keyword_count": 1
+  }
+}

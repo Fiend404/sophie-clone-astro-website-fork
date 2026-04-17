@@ -1,0 +1,94 @@
+{
+  "slug": "builders-job",
+  "industryLabel": "Builders",
+  "pageTitle": "AI Office Manager for Builders & Construction | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager built for builders — answer client calls 24/7, schedule trades, manage job timelines, send quotes and keep every project on track.",
+  "heroTitle": "AI Office Manager for Builders & Construction",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, trade coordination and quoting for builders",
+  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255e14f449e04a623a42c4_image%20-%202025-11-25T131242.057.jpg",
+  "introHeading": "Why builders run their office on Sophiie",
+  "introBody": "Builders run complex projects with dozens of moving parts — subcontractors, material deliveries, council inspections and homeowner calls. Sophiie answers every call, manages your schedule across multiple sites, and keeps clients updated so you can focus on building instead of admin.",
+  "painPoints": [
+    {
+      "title": "Too many calls to handle",
+      "desc": "Homeowners, subbies, suppliers and council all call throughout the day. Missing one call can delay an entire project stage.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Scheduling across multiple sites",
+      "desc": "Coordinating trades across two or three builds means constant rescheduling, clashes and wasted drive time.",
+      "icon": "alert-circle"
+    },
+    {
+      "title": "Quoting backlog",
+      "desc": "New build enquiries pile up while you're on site. By the time you quote, the homeowner has already signed with another builder.",
+      "icon": "document"
+    },
+    {
+      "title": "Client updates fall behind",
+      "desc": "Homeowners want weekly progress updates. Without a system, they call constantly and you lose productive hours on the phone.",
+      "icon": "message"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Every call answered professionally",
+      "desc": "Sophiie picks up client, subbie and supplier calls 24/7 and routes them based on urgency and project.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Multi-site scheduling",
+      "desc": "Sophiie manages calendars across multiple builds, booking trades and inspections without conflicts.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Quotes out faster",
+      "desc": "New enquiry details are captured on the call so you can price the job the same day without a site visit.",
+      "icon": "receipt"
+    },
+    {
+      "title": "Automated client updates",
+      "desc": "Scheduled progress updates go out via SMS and email, reducing inbound calls from anxious homeowners.",
+      "icon": "archive"
+    }
+  ],
+  "stats": [
+    {
+      "value": "45%",
+      "label": "reduction in admin time with automated scheduling"
+    },
+    {
+      "value": "24/7",
+      "label": "call coverage across all project sites"
+    },
+    {
+      "value": "<2 min",
+      "label": "average response to new build enquiries"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie coordinate with my subcontractors?",
+      "a": "Yes. Sophiie can send booking confirmations, schedule reminders and availability checks to your subbies via SMS, keeping everyone aligned without you making calls."
+    },
+    {
+      "q": "Does Sophiie integrate with building software?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, ServiceM8, Simpro, Buildxact and Xero to keep your jobs, timelines and invoices up to date."
+    },
+    {
+      "q": "Can Sophiie handle different project types?",
+      "a": "Sophiie can be trained on your project categories — new builds, renovations, extensions, commercial fit-outs — and asks the right qualifying questions for each."
+    },
+    {
+      "q": "What if a client demands to speak to me?",
+      "a": "Sophiie transfers urgent calls to your mobile or logs a priority callback with full project context so nothing is lost."
+    },
+    {
+      "q": "How quickly can we go live?",
+      "a": "Most builders are live within 48 hours. We set up your project types, trade categories and scheduling preferences, then connect your phone line."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing builds to admin overload?",
+  "ctaBody": "Get Sophiie answering your calls, coordinating your trades and keeping every project on track — book a free demo today.",
+  "featuredSubServices": []
+}

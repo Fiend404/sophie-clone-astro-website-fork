@@ -1,0 +1,158 @@
+{
+  "slug": "ai-calendar-management/solar-installers",
+  "pageTitle": "AI Calendar Management for Solar Installers | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai calendar management helps solar installers businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Calendar Management for Solar Installers",
+  "heroSubtitle": "Smart Job Scheduling, Crew Dispatch, and Route Optimisation for Solar Installers",
+  "featuresHeading": "Why Solar Installers Choose AI Calendar Management",
+  "features": [
+    {
+      "title": "Full Pipeline Management from Consultation to Connection",
+      "desc": "Every solar job moves through site assessment, system design, customer approval, council/network application, installation, and grid connection. Sophiie manages this multi-stage pipeline on one calendar, <a href=\"/trade/solar-installers/ai-appointment-booking\">scheduling each step</a>, tracking approvals, and booking installation crews when all prerequisites are met.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/1.png"
+    },
+    {
+      "title": "Weather-Dependent Installation Scheduling",
+      "desc": "Roof-top solar installation cannot proceed in rain or high winds. Sophiie monitors BOM forecasts, reschedules affected installation days, and moves design consultations and warehouse prep into bad weather windows. Customers are <a href=\"/trade/solar-installers/ai-contact-hub\">notified automatically</a> of any changes.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/2.png"
+    },
+    {
+      "title": "Grid Connection and Approval Tracking",
+      "desc": "Network applications and council approvals create bottlenecks. Sophiie <a href=\"/trade/solar-installers/ai-crm\">tracks application submission dates</a>, follows up on pending approvals, and only schedules installations when all regulatory requirements are cleared. No crew turns up to a job that is not ready.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/3.png"
+    },
+    {
+      "title": "Installer Dispatch by CEC Accreditation and Specialisation",
+      "desc": "CEC-accredited installers are required for every solar job. Battery storage needs additional qualifications. Sophiie checks accreditation status and matches each project to a qualified installer, ensuring compliance with Clean Energy Council requirements.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/4.png"
+    },
+    {
+      "title": "Post-Installation Inspection and Maintenance Scheduling",
+      "desc": "Solar systems need inspection after installation and periodic maintenance visits. Sophiie schedules post-install inspections, manages warranty service windows, and books annual maintenance visits — turning installations into ongoing service revenue.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-calendar-management/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Solar Services and Installer Profiles",
+      "desc": "Add your service types, installer CEC accreditation details, equipment inventory, and coverage areas. Set up pipeline stages and approval tracking rules.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Enquiry Pipeline and Calendar",
+      "desc": "Link your phone, website leads, and existing calendar. Sophiie imports your project pipeline and starts managing the consultation-to-connection workflow.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Manages Pipeline, Schedules Installs, Tracks Approvals",
+      "desc": "Sophiie tracks projects through every stage, schedules installations when approvals and weather align, and dispatches CEC-accredited installers.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Pipeline, Approvals, and Installation Capacity",
+      "desc": "Monitor your project pipeline, pending approvals, installation schedule, and post-install maintenance from the Sophiie dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Calendar Management for Solar Installers: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI scheduling work for solar installation businesses?",
+      "a": "Sophiie manages the full solar pipeline from consultation through design, approvals, installation, and grid connection. It tracks regulatory requirements, schedules weather-dependent installations, and dispatches CEC-accredited installers."
+    },
+    {
+      "q": "Can it track grid connection applications and council approvals?",
+      "a": "Yes. Application dates, approval status, and expiry windows are tracked. Installations are only scheduled when all regulatory prerequisites are met."
+    },
+    {
+      "q": "How does weather affect installation schedules?",
+      "a": "Sophiie monitors BOM forecasts and reschedules roof-top work when rain or high winds are expected. Indoor tasks fill bad weather days automatically."
+    },
+    {
+      "q": "Does it check CEC accreditation for installers?",
+      "a": "Absolutely. Only CEC-accredited installers are assigned to solar jobs. Battery storage projects are matched to installers with additional qualifications."
+    },
+    {
+      "q": "Can it manage post-installation maintenance schedules?",
+      "a": "Yes. Post-install inspections, warranty service, and annual maintenance visits are scheduled automatically. Sophiie turns installations into ongoing service contracts."
+    },
+    {
+      "q": "How does pipeline management help my solar business?",
+      "a": "You see every project's status at a glance — from initial enquiry to grid connection. Bottlenecks like pending approvals are visible, and installation capacity is planned weeks ahead."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-appointment-booking/solar-installers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/solar-installers/hero.png",
+      "alt": "Solar Installers",
+      "title": "AI Appointment Booking for Solar Installers",
+      "description": "Discover how Sophiie's ai appointment booking helps solar installers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-crm/solar-installers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/solar-installers/hero.png",
+      "alt": "Solar Installers",
+      "title": "AI CRM for Solar Installers",
+      "description": "Discover how Sophiie's ai crm helps solar installers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-billing/solar-installers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/solar-installers/hero.png",
+      "alt": "Solar Installers",
+      "title": "AI Billing for Solar Installers",
+      "description": "Discover how Sophiie's ai billing helps solar installers businesses work smarter."
+    },
+    {
+      "href": "/services/ai-calendar-management/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Calendar Management for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/roofers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/roofers/hero.png",
+      "alt": "Roofers",
+      "title": "AI Calendar Management for Roofers",
+      "description": "See how roofers businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/generator-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/generator-repair/hero.png",
+      "alt": "Generator Repair",
+      "title": "AI Calendar Management for Generator Repair",
+      "description": "See how generator repair businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Calendar Management for Outdoor Lighting",
+      "description": "See how outdoor lighting businesses use Sophiie's ai calendar management."
+    },
+    {
+      "href": "/services/ai-calendar-management/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI Calendar Management for Pool Services",
+      "description": "See how pool services businesses use Sophiie's ai calendar management."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/solar-installers/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/solar-installers/phone.png",
+  "seo": {
+    "primary_keyword": "ai calendar management for solar installers",
+    "secondary_keywords": [
+      "ai calendar management for solar installers",
+      "ai scheduling for solar installers",
+      "job dispatch for solar installers"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

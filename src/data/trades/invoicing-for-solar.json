@@ -1,0 +1,172 @@
+{
+    "slug": "invoicing-for-solar",
+    "pageTitle": "Invoicing for Solar | 24/7 AI Office Manager | Sophiie AI",
+    "metaDescription": "Sophiie's AI invoicing automates solar job billing, payment tracking, and Xero integration. Get paid faster with smart follow-ups.",
+    "heroTitle": "Invoicing for Solar Installers That Gets You Paid Faster",
+    "heroSubtitle": "Sophiie's AI-powered invoicing automates billing for solar installations, tracks payments, and sends smart reminders so you spend less time chasing money and more time on the tools.",
+    "featuresHeading": "Why choose Invoicing for Solar?",
+    "heroSideImg": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+    "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/solar/sec-image.jpg",
+    "features": [
+        {
+            "title": "Automated Solar Job Invoicing",
+            "desc": "Sophiie creates professional invoices instantly when your solar installation is complete. Every job—from residential rooftop systems to commercial arrays—is automatically converted into a detailed invoice with line items for panels, inverters, batteries, labour, and scaffolding. Customise templates for different system sizes, add your ABN and payment terms, and send invoices directly from the job record. No manual data entry, no missed charges. Sophiie pulls job details, materials used, and agreed pricing to generate accurate invoices every time, ensuring you bill for every hour worked and every component installed.",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/content-5.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "title": "Smart Payment Tracking and Reminders",
+            "desc": "Sophiie tracks every invoice status in real time—paid, pending, overdue—and automatically sends payment reminders to customers who haven't settled their bills. Set reminder schedules (7 days, 14 days, 30 days) and Sophiie handles the follow-up via email or SMS with a polite, professional tone. See cash flow at a glance: which jobs are paid, which are outstanding, and how much is owed this month. For solar businesses juggling multiple installations and staged payments (deposit, post-install, post-inspection), Sophiie ensures no payment slips through the cracks, reducing your average days to payment by up to 40%.",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/content-3.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "title": "Xero, MYOB, and QuickBooks Integration",
+            "desc": "Sophiie syncs invoices directly with your accounting software—Xero, MYOB, or QuickBooks—so your books stay accurate without double-handling. When an invoice is created or paid, Sophiie pushes the transaction to your accounting platform automatically. Reconcile payments, track GST, and prepare BAS statements with confidence. Solar installers managing multiple revenue streams (installations, maintenance contracts, battery upgrades) can categorise income by service type, track profitability per job, and generate financial reports on demand. Your accountant gets clean data, you save hours every month, and tax time becomes painless. Sophiie keeps your invoicing and accounting in perfect sync.",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/ai-office.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "title": "Milestone and Deposit Invoicing",
+            "desc": "Solar projects often require staged payments—deposit on booking, progress payment after installation, final payment post-inspection. Sophiie handles milestone invoicing seamlessly, splitting the total project cost across multiple invoices tied to job stages. Set up a deposit invoice when the contract is signed, trigger a progress invoice when the system is installed, and finalise the balance once sign-off is complete. Each invoice links back to the job timeline, showing exactly what's been paid and what's outstanding. Customers receive clear, itemised invoices at each stage, reducing confusion and disputes. Sophiie tracks partial payments and flags overdue milestones, so you never wait too long for your money.",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/ai-msg.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        },
+        {
+            "title": "Cash Flow Insights and Reporting",
+            "desc": "Sophiie gives you instant visibility into your solar business's financial health. View outstanding invoices by age, see total revenue by month or quarter, and track average payment times per customer. Identify which clients pay on time and which need closer follow-up. Generate reports for upcoming BAS lodgements, compare this month's income to last year, and forecast cash flow based on scheduled jobs and pending invoices. For solar installers planning equipment purchases or hiring decisions, accurate financial data is critical. Sophiie turns invoicing data into actionable insights, helping you make smarter business decisions and avoid cash flow crunches during slow periods.",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/improve-customer.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        }
+    ],
+    "steps": [
+        {
+            "num": "01",
+            "title": "Job Completion Triggers Invoice",
+            "desc": "When you mark a solar installation as complete in Sophiie's Jobs Manager, the system pulls all job details—customer info, system specs, materials, labour hours, agreed pricing—and generates a professional invoice automatically. Review, adjust if needed, and send it to the customer with one click. Sophiie can also create deposit invoices at contract signing and progress invoices at installation milestones.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "num": "02",
+            "title": "Customer Receives and Reviews Invoice",
+            "desc": "Sophiie sends the invoice via email with a secure payment link, allowing customers to pay by card, bank transfer, or direct debit. The invoice includes itemised charges (panels, inverter, battery, installation, electrical work) and clear payment terms. Customers can view, download, and forward the invoice to their accountant or co-owner. For larger commercial solar projects, Sophiie can CC multiple stakeholders automatically.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "num": "03",
+            "title": "Automated Payment Reminders",
+            "desc": "If payment isn't received by the due date, Sophiie automatically sends a polite reminder email or SMS. Set your reminder schedule (e.g., 7 days after due date, then 14 days, then 30 days) and Sophiie handles the follow-up. Each reminder includes the invoice details, amount owing, and a payment link. You can customise the tone and frequency, and Sophiie tracks every reminder sent so you never double-chase or miss a follow-up.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "num": "04",
+            "title": "Payment Recorded and Synced",
+            "desc": "When the customer pays, Sophiie marks the invoice as paid and records the transaction. If you've integrated Xero, MYOB, or QuickBooks, the payment is pushed to your accounting software automatically. You get a notification that funds have been received, and the job timeline is updated to show 'Invoiced and Paid'. Sophiie tracks your cash flow in real time, so you always know what's been paid, what's pending, and what's overdue.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can Sophiie handle deposit and progress invoices for solar installations?",
+            "a": "Yes. Sophiie supports milestone invoicing, which is perfect for solar projects that require staged payments. You can create a deposit invoice when the contract is signed, a progress invoice after installation, and a final invoice once the system passes inspection. Each invoice links back to the job, and Sophiie tracks which milestones have been paid. This keeps cash flow steady throughout longer projects and reduces the risk of waiting months for final payment."
+        },
+        {
+            "q": "Does Sophiie integrate with Xero or MYOB for invoicing?",
+            "a": "Absolutely. Sophiie syncs invoices and payments directly with Xero, MYOB, and QuickBooks. When you create an invoice in Sophiie, it's automatically pushed to your accounting software with all the correct line items, GST codes, and customer details. When a payment is received, Sophiie records it in your accounting system so your books are always up to date. This eliminates double-entry, reduces errors, and makes BAS lodgement and tax reporting much simpler."
+        },
+        {
+            "q": "How does Sophiie follow up on overdue invoices for solar jobs?",
+            "a": "Sophiie automatically sends payment reminders to customers with overdue invoices. You set the reminder schedule (e.g., 7 days after due date, 14 days, 30 days) and Sophiie handles the rest. Each reminder is polite and professional, includes the invoice details and a payment link, and can be sent via email or SMS. Sophiie tracks every reminder, so you know exactly when follow-ups were sent and can escalate manually if needed. This keeps your average days to payment low without you having to chase customers manually."
+        },
+        {
+            "q": "Can I customise invoice templates for different types of solar work?",
+            "a": "Yes. Sophiie lets you create multiple invoice templates for different service types—residential rooftop installs, commercial solar arrays, battery retrofits, maintenance contracts. Each template can have custom line items, terms, and branding. When you generate an invoice, Sophiie pulls the correct template based on the job type. This ensures your invoices always look professional and include the right details, whether you're billing for a 6.6kW residential system or a 100kW commercial installation."
+        }
+    ],
+    "otherTrades": [
+        {
+            "href": "/industries-why-sophiies/invoicing-for-arborist",
+            "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+            "alt": "AI Invoicing for Arborist & Tree Services That Gets You Paid Faster",
+            "title": "AI Invoicing for Arborist & Tree Services That Gets You Paid Faster",
+            "description": "Sophiie automates your invoicing from quote to payment, so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "AI Chatbot for Solar Installers That Captures Enquiries 24/7",
+            "title": "AI Chatbot for Solar Installers That Captures Enquiries 24/7",
+            "description": "Never miss a solar lead again—Sophiie's AI Chatbot qualifies prospects, books site inspections, and answers customer questions while you're on the roof."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-email-responder-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "AI Email Responder for Solar Installers That Never Sleeps",
+            "title": "AI Email Responder for Solar Installers That Never Sleeps",
+            "description": "Let Sophiie answer customer emails about quotes, panel specs, rebates, and maintenance while you're on the roof or at site."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-locksmith",
+            "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+            "alt": "Get Paid Faster with AI-Powered Invoicing for Locksmiths",
+            "title": "Get Paid Faster with AI-Powered Invoicing for Locksmiths",
+            "description": "Sophiie automates your invoicing from job completion to payment, so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-painting",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+            "alt": "Get Paid Faster with AI-Powered Invoicing for Painters",
+            "title": "Get Paid Faster with AI-Powered Invoicing for Painters",
+            "description": "Sophiie generates professional invoices from completed jobs, automates payment reminders, and syncs with your accounting software—so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-text-messaging-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "AI Text Messaging That Handles Customer Communication for Solar Installers",
+            "title": "AI Text Messaging That Handles Customer Communication for Solar Installers",
+            "description": "Stop losing solar leads to slow SMS responses—Sophiie's AI messaging handles customer texts, appointment reminders, and follow-ups 24/7."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "Get Paid Faster with AI Invoicing Built for Window Cleaners",
+            "title": "Get Paid Faster with AI Invoicing Built for Window Cleaners",
+            "description": "Sophiie automates invoicing, payment reminders, and accounting sync so you spend less time chasing payments and more time on the glass."
+        },
+        {
+            "href": "/industries-why-sophiies/crm-for-solar-installers",
+            "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+            "alt": "CRM for Solar Installers",
+            "title": "CRM for Solar Installers",
+            "description": "24/7 AI Office Manager for Solar Installation Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/ai-quotes-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "AI-Powered Quoting for Solar Installers",
+            "title": "AI-Powered Quoting for Solar Installers",
+            "description": "Generate accurate solar quotes in minutes, follow up automatically, and convert more enquiries into confirmed installations."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "Jobs Manager Built for Solar Installers",
+            "title": "Jobs Manager Built for Solar Installers",
+            "description": "Track every solar job from first enquiry to final invoice with Sophiie's AI-powered job management system."
+        },
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "Smart Scheduling Software Built for Solar Installers",
+            "title": "Smart Scheduling Software Built for Solar Installers",
+            "description": "Stop juggling site visits, inspections, and install dates—Sophiie's AI handles your calendar so you can focus on getting panels on roofs."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-chatbot-for-plumbing",
+            "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+            "alt": "AI Chatbot for Plumbing Businesses That Works While You're on the Tools",
+            "title": "AI Chatbot for Plumbing Businesses That Works While You're on the Tools",
+            "description": "Sophiie's AI chatbot captures website enquiries, answers customer questions, and books plumbing jobs around the clock—so you never lose a lead."
+        }
+    ]
+}

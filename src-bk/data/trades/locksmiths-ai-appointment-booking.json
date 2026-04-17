@@ -1,0 +1,158 @@
+{
+  "slug": "ai-appointment-booking/locksmiths",
+  "pageTitle": "AI Appointment Booking for Locksmiths | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps locksmiths businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Locksmiths",
+  "heroSubtitle": "Online Booking for Lockouts, Rekeying, and Security Upgrades",
+  "featuresHeading": "Why Locksmiths Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Emergency and Scheduled Locksmith Services",
+      "desc": "A locked-out tenant at midnight, a landlord needing a rekey before new tenants move in, a business upgrading to electronic access — they all want to book now. Sophiie lets customers select the service — emergency lockout, rekey, lock replacement, access control install — and book the next available slot or request priority response.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Smart Scheduling by Service Type",
+      "desc": "An emergency lockout takes 30 minutes. A full commercial rekey takes half a day. Sophiie adjusts durations based on the selected service, <a href=\"/trade/locksmiths/ai-calendar-management\">syncs with your calendar</a>, and adds travel time between jobs. Your schedule stays realistic and customers get accurate ETAs.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated Confirmations with ETA Updates",
+      "desc": "Customers receive SMS confirmation with the locksmith's name, estimated arrival time, and any instructions — have photo ID ready, confirm the exact address, meet at the front entrance. For emergency callouts, real-time ETA updates keep anxious customers informed.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Priority Queue for Emergency Lockouts",
+      "desc": "Emergency lockouts need immediate response. Sophiie separates urgent callouts from scheduled work, offers the next available emergency slot, and <a href=\"/trade/locksmiths/ai-call-handling\">manages your queue</a> to serve locked-out customers first without disrupting planned appointments.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Recurring Scheduling for Property Management",
+      "desc": "Property managers need regular lock changes between tenants, annual master key system checks, and compliance inspections. Sophiie schedules recurring visits, sends reminders, and tracks completed work per property. Reliable recurring revenue alongside callouts.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Locksmith Services",
+      "desc": "Add service types — emergency lockout, rekey, lock installation, access control — with durations, pricing, and priority levels.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Embed the Booking Widget",
+      "desc": "Add to your website and Google Business Profile. Customers book anytime — emergency or scheduled — without calling.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Get ETA",
+      "desc": "They select the service, enter their location, and get instant confirmation with the locksmith's ETA. You get a job brief with service details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Your Schedule",
+      "desc": "View emergency queue, scheduled work, recurring contracts, and waitlist from one dashboard. Sophiie handles all notifications.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Locksmiths: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for locksmiths?",
+      "a": "Customers select their service — lockout, rekey, new install — from your <a href=\"/trade/locksmiths/ai-chatbot\">online widget</a>, choose a slot, and confirm. Emergency requests get priority queuing. They get instant SMS; you get a job brief."
+    },
+    {
+      "q": "Can it handle emergency lockouts?",
+      "a": "Yes. Emergency services are separated from scheduled work with priority slots. Locked-out customers get the next available emergency slot and real-time ETA updates."
+    },
+    {
+      "q": "Does it manage recurring property management work?",
+      "a": "Absolutely. Schedule regular lock changes, master key checks, and compliance inspections. Sophiie handles scheduling and reminders per property."
+    },
+    {
+      "q": "How does it handle different job durations?",
+      "a": "You set durations per service type. A lockout might be 30 minutes; a commercial rekey could be half a day. Sophiie blocks the correct time automatically."
+    },
+    {
+      "q": "Does it sync with my calendar?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, and trade management tools via direct integration or Zapier."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Sophiie starts from a fraction of a part-time admin's cost with no lock-in. Try it free."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/locksmiths",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/hero.png",
+      "alt": "Locksmiths",
+      "title": "AI Calendar Management for Locksmiths",
+      "description": "Discover how Sophiie's ai calendar management helps locksmiths businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/locksmiths",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/hero.png",
+      "alt": "Locksmiths",
+      "title": "AI Call Handling for Locksmiths",
+      "description": "Discover how Sophiie's ai call handling helps locksmiths businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/locksmiths",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/hero.png",
+      "alt": "Locksmiths",
+      "title": "AI Receptionist for Locksmiths",
+      "description": "Discover how Sophiie's ai receptionist helps locksmiths businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/garage-door-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/garage-door-services/hero.png",
+      "alt": "Garage Door Services",
+      "title": "AI Appointment Booking for Garage Door Services",
+      "description": "See how garage door services businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/handyman-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/handyman-services/hero.png",
+      "alt": "Handyman Services",
+      "title": "AI Appointment Booking for Handyman Services",
+      "description": "See how handyman services businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Appointment Booking for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Appointment Booking for Outdoor Lighting",
+      "description": "See how outdoor lighting businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/restoration-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/restoration-services/hero.png",
+      "alt": "Restoration Services",
+      "title": "AI Appointment Booking for Restoration Services",
+      "description": "See how restoration services businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/locksmiths/phone.png",
+  "seo": {
+    "primary_keyword": "locksmiths appointment scheduling software",
+    "secondary_keywords": [
+      "ai appointment booking for locksmiths",
+      "online booking for locksmiths",
+      "ai scheduling for locksmiths"
+    ],
+    "total_sv": 5,
+    "keyword_count": 1
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "train-sophiie",
+  "pageTitle": "AI Model Training Solutions | Sophiie AI",
+  "metaDescription": "Teach Sophiie AI your business processes and preferences to enhance automation and efficiency. Customise voice, personality and services.",
+  "heroTitle": "AI Custom Model Training",
+  "heroSubtitle": "Train Custom AI Models Tailored to Your Business Needs",
+  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee4075c9daa8157f8e2487_s-tr.svg",
+  "heroLottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ee3fe37ac57097b25fd348_animh8.json",
+  "meetTitle": "Personalise Sophiie to Reflect Your Business",
+  "meetDesc": "Every business is different — and Sophiie should reflect yours. The Build Your Agent area lets you customise everything from how Sophiie greets callers to the services she quotes, the way she handles enquiries, and the personality she projects on every interaction.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee4075c9daa8157f8e2487_s-tr.svg",
+  "featuresTitle": "What Can You Do in the Build Your Agent Area?",
+  "whyChooseTitle": "Why Train Your AI Receptionist?",
+  "ctaImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee4075c9daa8157f8e2487_s-tr.svg",
+  "faqSubtitle": "Find quick answers about training and customising Sophiie.",
+  "bottomCtaTitle": "Ready to Train Sophiie?",
+  "bottomCtaDesc": "Make Sophiie truly yours. Set up your services, customise the caller experience, and let her represent your business exactly the way you want.",
+  "features": [
+    {
+      "title": "Automated Business Setup",
+      "desc": "Enter your business details and Sophiie automatically configures greetings, call flows and service menus to match.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0a7774dc0c6d4b178f_anim8.json"
+    },
+    {
+      "title": "Customised Caller Experience",
+      "desc": "Choose Sophiie's voice, tone and personality so every caller feels like they're speaking to your business.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29886a402e24e69268_anim21.json"
+    },
+    {
+      "title": "Services & Products Management",
+      "desc": "Add, edit and organise your full service catalogue so Sophiie quotes accurately and answers product questions.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0aa18d0ed5035083bb_anim9.json"
+    },
+    {
+      "title": "Call Handling & Insights",
+      "desc": "Set custom call routing rules, job tags and enquiry categories to keep your data clean and actionable.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    }
+  ],
+  "whyChoose": [
+    {
+      "title": "Save Time",
+      "desc": "Automated setup means you're live in minutes, not days. No technical skills needed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2364e02dd50f14f82e2c_icon7.png"
+    },
+    {
+      "title": "Stay On-Brand",
+      "desc": "Sophiie's voice, greeting and responses all reflect your business personality and values.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee42e720ea2095a72e7358_icon23.png"
+    },
+    {
+      "title": "Streamline Communication",
+      "desc": "Custom call flows and enquiry routing mean every call reaches the right person with the right context.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee2f2144894e8be2f1181b_icon5.png"
+    },
+    {
+      "title": "Improve Efficiency",
+      "desc": "Pre-loaded services and pricing eliminate guesswork — Sophiie quotes and books with confidence.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ee434ce0d4958507eb30e1_icon1.png"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does the 'Train Sophiie' feature do?",
+      "a": "It lets you customise how Sophiie interacts with callers — from her greeting and voice to the services she quotes and the way she handles different types of enquiries."
+    },
+    {
+      "q": "Can I customise Sophiie's voice and personality?",
+      "a": "Yes. Choose from multiple voice options and set the tone to match your brand — professional, friendly, casual or anything in between."
+    },
+    {
+      "q": "Can I update services, products, and pricing?",
+      "a": "Absolutely. Add, edit or remove services at any time. Pricing changes are reflected immediately across quotes and invoices."
+    },
+    {
+      "q": "How does Sophiie handle custom enquiries and job tags?",
+      "a": "You define the categories and tags. Sophiie applies them automatically during calls so your reporting stays clean and meaningful."
+    },
+    {
+      "q": "Can I adjust how Sophiie responds during calls?",
+      "a": "Yes. Set custom scripts, FAQs and call handling rules. Sophiie follows your playbook on every call."
+    },
+    {
+      "q": "Can I test and refine Sophiie's responses?",
+      "a": "Yes. Use the test call feature to hear how Sophiie handles different scenarios, then adjust until she's perfect."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "AI Phone Answering",
+      "desc": "Never miss a call again — Sophiie answers, qualifies leads, and routes inquiries seamlessly.",
+      "href": "/services/ai-phone-answering"
+    },
+    {
+      "title": "AI Email Responder",
+      "desc": "Let Sophiie handle your email inquiries with speed and precision, keeping your inbox organised.",
+      "href": "/services/ai-email-responder"
+    },
+    {
+      "title": "AI Text Messaging",
+      "desc": "Reach your customers on the go with personalised text responses — because quick replies matter.",
+      "href": "/services/ai-text-messaging"
+    }
+  ]
+}

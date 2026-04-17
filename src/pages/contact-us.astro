@@ -1,6 +1,8 @@
 ---
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import SEO from '../components/SEO.astro';
+import Tracking from '../components/Tracking.astro';
 ---
 
 <!DOCTYPE html>
@@ -8,8 +10,11 @@ import Footer from '../components/Footer.astro';
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>Contact Sophiie AI | Get in Touch</title>
-    <meta name="description" content="Get in touch with Sophiie AI. Our friendly team would love to hear from you. Visit us, call us, or send a message."/>
+    <SEO
+        title="Contact Sophiie AI | Get in Touch"
+        description="Get in touch with Sophiie AI. Our friendly team would love to hear from you. Visit us, call us, or send a message."
+    />
+    <Tracking />
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>

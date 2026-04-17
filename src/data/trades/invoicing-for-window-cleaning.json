@@ -1,0 +1,172 @@
+{
+    "slug": "invoicing-for-window-cleaning",
+    "pageTitle": "Invoicing for Window Cleaning | 24/7 AI Office Manager | Sophiie AI",
+    "metaDescription": "Sophiie's AI invoicing automates quotes, payment reminders, and Xero sync for window cleaners. Get paid faster with zero admin.",
+    "heroTitle": "Get Paid Faster with AI Invoicing Built for Window Cleaners",
+    "heroSubtitle": "Sophiie automates invoicing, payment reminders, and accounting sync so you spend less time chasing payments and more time on the glass.",
+    "featuresHeading": "Why choose Invoicing for Window Cleaning?",
+    "heroSideImg": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+    "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/window-cleaning/sec-image.jpg",
+    "features": [
+        {
+            "title": "Job-to-Invoice in One Click",
+            "desc": "Sophiie creates professional invoices directly from completed window cleaning jobs—whether it's a single-storey residential or a multi-level commercial site. All job notes, add-ons like gutter cleans or fly screen washes, and time-on-site details flow automatically into itemised invoices. No manual data entry, no forgotten charges. Send invoices instantly via email or SMS the moment you finish a job, ensuring faster payment turnaround and cleaner cash flow for your window cleaning business.",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/content-5.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "title": "Automated Payment Reminders & Follow-Ups",
+            "desc": "Sophiie tracks every invoice and sends polite, automated reminders to customers before and after the due date. For window cleaners juggling dozens of regular commercial accounts or fortnightly resi rounds, this eliminates the awkward phone calls and forgotten follow-ups. Sophiie escalates overdue invoices with customisable reminder sequences, reducing average payment time by up to 40%. You get paid on time without lifting a finger, and customers appreciate the professional, consistent communication that keeps accounts current.",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/content-3.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "title": "Xero, MYOB & QuickBooks Sync",
+            "desc": "Sophiie integrates seamlessly with Xero, MYOB, and QuickBooks, syncing invoices, payments, and customer records in real time. For window cleaners managing BAS returns and quarterly GST, this means zero double-handling and a single source of truth for your books. Track revenue by job type (commercial, residential, high-rise), view outstanding balances by customer, and generate reports for your accountant at tax time. Sophiie ensures your invoicing flows straight into your accounting software, cutting admin hours and eliminating manual reconciliation errors.",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/ai-office.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "title": "Custom Invoice Templates & Branding",
+            "desc": "Sophiie lets you create branded invoice templates that reflect your window cleaning business. Add your logo, ABN, payment terms, and custom line items for services like track cleaning, solar panel washes, or pressure washing add-ons. Set up different templates for commercial accounts versus residential one-offs. Sophiie remembers customer preferences and pricing structures, so repeat invoices pre-populate with the right rates and service descriptions. Your invoices look professional, consistent, and uniquely yours—building trust and reinforcing your brand with every payment request.",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/ai-msg.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        },
+        {
+            "title": "Cash Flow Tracking & Reporting",
+            "desc": "Sophiie gives you real-time visibility into your window cleaning business's cash flow. See which invoices are paid, pending, or overdue at a glance. Track revenue by week, month, or quarter. Identify which customers pay on time and which need more follow-up. For window cleaners with recurring contracts, Sophiie forecasts incoming revenue based on scheduled jobs and historical payment patterns. Use these insights to plan equipment purchases, hire help during peak seasons, or negotiate better payment terms with large commercial clients. Sophiie turns your invoicing data into actionable business intelligence.",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/improve-customer.jpg",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        }
+    ],
+    "steps": [
+        {
+            "num": "01",
+            "title": "Job Completion Triggers Invoice",
+            "desc": "When you mark a window cleaning job as complete in Sophiie's Jobs Manager, the system automatically generates an invoice using the job details, customer info, and any add-on services recorded. You review and send it with one tap—often before you've even left the site.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+        },
+        {
+            "num": "02",
+            "title": "Customer Receives Professional Invoice",
+            "desc": "Sophiie emails or texts the invoice to your customer instantly. For commercial accounts, invoices include purchase order numbers and itemised breakdowns. For residential clients, simple one-line summaries with payment links. Customers can pay via bank transfer, card, or direct debit—all tracked in Sophiie's system.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+        },
+        {
+            "num": "03",
+            "title": "Automated Reminders Keep Payments On Track",
+            "desc": "Sophiie sends friendly reminders 3 days before the due date, on the due date, and at custom intervals after. For overdue invoices, Sophiie escalates politely—no awkward phone calls from you. You see real-time payment status in the dashboard and get instant notifications when customers pay.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+        },
+        {
+            "num": "04",
+            "title": "Sync to Accounting & Reporting",
+            "desc": "All invoices, payments, and customer records sync automatically to Xero, MYOB, or QuickBooks. Sophiie generates cash flow reports, tracks GST collected, and flags customers with overdue balances. At BAS time or year-end, your books are already reconciled—saving you hours and keeping your accountant happy.",
+            "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can Sophiie handle recurring invoices for my regular window cleaning rounds?",
+            "a": "Yes. Sophiie automates recurring invoices for fortnightly, monthly, or quarterly window cleaning contracts. Set the frequency, service details, and pricing once, and Sophiie generates and sends invoices automatically. For commercial accounts with fixed schedules, this eliminates repetitive admin and ensures consistent billing. You can adjust or pause recurring invoices anytime, and Sophiie tracks payment history for each customer so you can spot late payers at a glance."
+        },
+        {
+            "q": "Does Sophiie integrate with Xero or MYOB for BAS and GST reporting?",
+            "a": "Absolutely. Sophiie syncs invoices, payments, and customer records with Xero, MYOB, and QuickBooks in real time. All GST-inclusive invoicing flows directly into your accounting software, making BAS preparation straightforward. Sophiie tracks GST collected per job and flags overdue invoices, so you have accurate cash flow and tax data without manual reconciliation. Your accountant gets clean books, and you save hours every quarter."
+        },
+        {
+            "q": "Can I customise invoices for different types of window cleaning jobs?",
+            "a": "Yes. Sophiie supports multiple invoice templates—one for residential jobs, another for commercial contracts, and custom templates for specialised services like high-rise or solar panel cleaning. Add your logo, ABN, payment terms, and itemised line items specific to each job type. Sophiie remembers customer preferences and pricing structures, so repeat invoices pre-populate correctly. Your invoices look professional and match the service level your customers expect."
+        },
+        {
+            "q": "How does Sophiie help me get paid faster?",
+            "a": "Sophiie automates payment reminders before and after the due date, reducing average payment time by up to 40%. Invoices go out immediately after job completion, often while you're still on-site, so customers receive them while the service is fresh in their mind. Sophiie includes payment links for instant card or bank transfer, and tracks which customers pay on time versus those who need follow-up. You spend zero time chasing payments, and cash flow improves automatically."
+        }
+    ],
+    "otherTrades": [
+        {
+            "href": "/industries-why-sophiies/invoicing-for-locksmith",
+            "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+            "alt": "Get Paid Faster with AI-Powered Invoicing for Locksmiths",
+            "title": "Get Paid Faster with AI-Powered Invoicing for Locksmiths",
+            "description": "Sophiie automates your invoicing from job completion to payment, so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-painting",
+            "img": "https://sophie-trade-images.b-cdn.net/painting/trade-banner.jpg",
+            "alt": "Get Paid Faster with AI-Powered Invoicing for Painters",
+            "title": "Get Paid Faster with AI-Powered Invoicing for Painters",
+            "description": "Sophiie generates professional invoices from completed jobs, automates payment reminders, and syncs with your accounting software—so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/customer-crm-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "Customer CRM Built for Window Cleaning Businesses",
+            "title": "Customer CRM Built for Window Cleaning Businesses",
+            "description": "Track every client relationship, job history, and follow-up automatically with Sophiie's AI-powered CRM designed for window cleaners."
+        },
+        {
+            "href": "/industries-why-sophiies/window-cleaners-tools",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+            "alt": "Window Cleaners Tools",
+            "title": "Window Cleaners Tools",
+            "description": "24/7 AI Office Manager for Window Cleaning Companies"
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-arborist",
+            "img": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+            "alt": "AI Invoicing for Arborist & Tree Services That Gets You Paid Faster",
+            "title": "AI Invoicing for Arborist & Tree Services That Gets You Paid Faster",
+            "description": "Sophiie automates your invoicing from quote to payment, so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-solar",
+            "img": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
+            "alt": "Invoicing for Solar Installers That Gets You Paid Faster",
+            "title": "Invoicing for Solar Installers That Gets You Paid Faster",
+            "description": "Sophiie's AI-powered invoicing automates billing for solar installations, tracks payments, and sends smart reminders so you spend less time chasing money and more time on the tools."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-phone-answering-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "AI Phone Answering for Window Cleaning Businesses",
+            "title": "AI Phone Answering for Window Cleaning Businesses",
+            "description": "Sophiie answers every call, captures enquiries, and books jobs while you're up ladders or between sites."
+        },
+        {
+            "href": "/industries-why-sophiies/jobs-manager-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "Jobs Manager for Window Cleaning Businesses",
+            "title": "Jobs Manager for Window Cleaning Businesses",
+            "description": "Track every residential and commercial window cleaning job from first enquiry to final invoice—all in one place."
+        },
+        {
+            "href": "/industries-why-sophiies/invoicing-for-mold-water-damage",
+            "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+            "alt": "AI Invoicing Built for Mold & Water Damage Restoration",
+            "title": "AI Invoicing Built for Mold & Water Damage Restoration",
+            "description": "Get paid faster with automated invoicing that tracks every remediation job from emergency callout to final payment."
+        },
+        {
+            "href": "/industries-why-sophiies/smart-scheduling-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "Smart Scheduling for Window Cleaning Businesses — Stop the Calendar Chaos",
+            "title": "Smart Scheduling for Window Cleaning Businesses — Stop the Calendar Chaos",
+            "description": "Sophiie's AI-powered scheduling books jobs, optimises routes, sends automated reminders, and keeps your crew in sync — all without lifting a pen."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-email-responder-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "AI Email Responder That Never Misses a Window Cleaning Enquiry",
+            "title": "AI Email Responder That Never Misses a Window Cleaning Enquiry",
+            "description": "Sophiie's AI responds to customer emails instantly, books jobs, sends quotes, and follows up automatically—so you can focus on delivering spotless results."
+        },
+        {
+            "href": "/industries-why-sophiies/ai-quotes-for-window-cleaning",
+            "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
+            "alt": "AI Quotes for Window Cleaning—Send Professional Quotes in Minutes, Not Hours",
+            "title": "AI Quotes for Window Cleaning—Send Professional Quotes in Minutes, Not Hours",
+            "description": "Sophiie captures every enquiry, generates custom quotes on the spot, and follows up automatically so you never lose a job to slow turnaround."
+        }
+    ]
+}

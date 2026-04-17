@@ -1,0 +1,126 @@
+---
+// Auto-generated from specs/tools/{{ spec.slug }}.json
+// Generator notes: {{ spec.notes | replace('\n', ' ') | replace('"', '\\"') }}
+import ToolCard from "./_shared/ToolCard.astro";
+import TextInput from "./_shared/TextInput.astro";
+import TextareaInput from "./_shared/TextareaInput.astro";
+import SelectInput from "./_shared/SelectInput.astro";
+import OutputPanel from "./_shared/OutputPanel.astro";
+
+const title = {{ spec.title | tojson }};
+const description = {{ spec.description | tojson }};
+---
+
+<ToolCard title={title} description={description} icon={{ spec.icon | tojson }}>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-2">
+{%- for inp in spec.inputs %}
+{%- if inp.type == 'select' %}
+    <SelectInput
+      id={{ inp.id | tojson }}
+      label={{ inp.label | tojson }}
+      value={{ inp.default | tojson }}
+      options={{ "{" ~ (inp.options | tojson) ~ "}" }}
+      {%- if inp.hint %} hint={{ inp.hint | tojson }}{% endif %}
+    />
+{%- elif inp.type == 'textarea' %}
+    <TextareaInput
+      id={{ inp.id | tojson }}
+      label={{ inp.label | tojson }}
+      value={{ inp.default | tojson }}
+      {%- if inp.placeholder %} placeholder={{ inp.placeholder | tojson }}{% endif %}
+      {%- if inp.hint %} hint={{ inp.hint | tojson }}{% endif %}
+    />
+{%- else %}
+    <TextInput
+      id={{ inp.id | tojson }}
+      label={{ inp.label | tojson }}
+      value={{ inp.default | tojson }}
+      {%- if inp.placeholder %} placeholder={{ inp.placeholder | tojson }}{% endif %}
+      {%- if inp.hint %} hint={{ inp.hint | tojson }}{% endif %}
+    />
+{%- endif %}
+{%- endfor %}
+  </div>
+
+{% if spec.templates | length > 1 %}
+  <div class="flex flex-wrap gap-2 mt-2 mb-1" role="tablist" aria-label="Template variants">
+    {% for t in spec.templates %}
+    <button
+      type="button"
+      data-variant={{ t.id | tojson }}
+      class:list={[
+        "tool-variant-tab px-4 py-2 rounded-lg text-sm font-semibold border transition-colors",
+        {{ (loop.index == 1) | tojson }} ? "bg-[#36a5e1] text-white border-[#36a5e1]"
+                                        : "bg-white text-[#4b5563] border-[#e5e7eb] hover:bg-[#f0f7ff]",
+      ]}
+    >{{ t.label }}</button>
+    {% endfor %}
+  </div>
+{% endif %}
+
+  <OutputPanel id="tool-output" label={{ spec.output_label | tojson }} />
+
+  <script is:inline>
+    (function () {
+      var INPUT_IDS = {{ input_ids_json }};
+      var TEMPLATES = {{ templates_json }};
+      var active = TEMPLATES[0].id;
+
+      var substitute = function (text, values) {
+        return text.replace(/\{\{\s*([a-zA-Z_][a-zA-Z0-9_]*)\s*\}\}/g, function (_, k) {
+          return (values[k] !== undefined && values[k] !== null && values[k] !== "")
+            ? String(values[k])
+            : "";
+        });
+      };
+
+      var readValue = function (id) {
+        var el = document.getElementById(id);
+        if (!el) return "";
+        return el.value != null ? String(el.value) : "";
+      };
+
+      var render = function () {
+        var values = {};
+        INPUT_IDS.forEach(function (id) { values[id] = readValue(id); });
+        var tpl = TEMPLATES.find(function (t) { return t.id === active; }) || TEMPLATES[0];
+        var out = document.getElementById("tool-output");
+        if (out) out.textContent = substitute(tpl.text, values);
+      };
+
+      // Wire input listeners
+      INPUT_IDS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        el.addEventListener("input", render);
+        el.addEventListener("change", render);
+      });
+
+      // Wire variant tabs
+      var tabs = document.querySelectorAll(".tool-variant-tab");
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          active = tab.getAttribute("data-variant");
+          tabs.forEach(function (t) {
+            var isActive = t === tab;
+            t.className = t.className
+              .replace(/bg-\[#36a5e1\]|text-white|border-\[#36a5e1\]|bg-white|text-\[#4b5563\]|border-\[#e5e7eb\]|hover:bg-\[#f0f7ff\]/g, "")
+              .trim();
+            if (isActive) {
+              t.className += " bg-[#36a5e1] text-white border-[#36a5e1]";
+            } else {
+              t.className += " bg-white text-[#4b5563] border-[#e5e7eb] hover:bg-[#f0f7ff]";
+            }
+          });
+          render();
+        });
+      });
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", render);
+      } else {
+        render();
+      }
+    })();
+  </script>
+</ToolCard>

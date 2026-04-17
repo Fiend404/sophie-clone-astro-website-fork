@@ -1,0 +1,207 @@
+{
+  "title": "CRM Needs Assessment Quiz",
+  "icon": "📇",
+  "intro": "Answer 8 quick questions to find out whether your business needs a CRM, which features matter most, and which platform tier fits your size and budget.",
+  "questions": [
+    {
+      "id": "customerCount",
+      "text": "How many customers do you actively manage?",
+      "options": [
+        {
+          "label": "Under 50",
+          "score": 0
+        },
+        {
+          "label": "50-200",
+          "score": 2
+        },
+        {
+          "label": "200-500",
+          "score": 4
+        },
+        {
+          "label": "500+",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "lostCustomers",
+      "text": "Have you lost customers because nobody followed up on a quote or enquiry?",
+      "options": [
+        {
+          "label": "Never that I know of",
+          "score": 0
+        },
+        {
+          "label": "Once or twice",
+          "score": 2
+        },
+        {
+          "label": "Every quarter",
+          "score": 4
+        },
+        {
+          "label": "Every month",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "dataScatter",
+      "text": "Where does your customer information live today?",
+      "options": [
+        {
+          "label": "One tool — easy to find full history",
+          "score": 0
+        },
+        {
+          "label": "2 tools (e.g. contacts + accounting)",
+          "score": 2
+        },
+        {
+          "label": "3+ tools (phone, email, paper, spreadsheet)",
+          "score": 4
+        },
+        {
+          "label": "Scattered everywhere — takes minutes to piece together",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "teamSize",
+      "text": "How many people in your business interact with customers?",
+      "options": [
+        {
+          "label": "Just me (sole trader)",
+          "score": 1
+        },
+        {
+          "label": "2-5 team members",
+          "score": 3
+        },
+        {
+          "label": "6-20 staff",
+          "score": 5
+        },
+        {
+          "label": "20+ employees",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "enquiryHandling",
+      "text": "What happens to a new enquiry after the first call?",
+      "options": [
+        {
+          "label": "Enters an automated pipeline with reminders",
+          "score": 0
+        },
+        {
+          "label": "Goes into a basic system but follow-up is manual",
+          "score": 3
+        },
+        {
+          "label": "I add it to a spreadsheet",
+          "score": 4
+        },
+        {
+          "label": "I write it on paper or in my phone",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "text": "Do you send quotes or proposals, and do unanswered quotes get chased?",
+      "options": [
+        {
+          "label": "No quoting — pricing is fixed",
+          "score": 0
+        },
+        {
+          "label": "Yes, manual tracking works fine",
+          "score": 2
+        },
+        {
+          "label": "Yes, and tracking unanswered quotes is a problem",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "repeatBusiness",
+      "text": "How important is repeat and recurring business to your revenue?",
+      "options": [
+        {
+          "label": "Minimal — most jobs are one-off",
+          "score": 1
+        },
+        {
+          "label": "Important but not dominant",
+          "score": 3
+        },
+        {
+          "label": "Critical — most revenue comes from returning customers",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "text": "Which integrations matter most to your business?",
+      "options": [
+        {
+          "label": "None — contact management is enough",
+          "score": 0
+        },
+        {
+          "label": "One or two (e.g. accounting OR calendar)",
+          "score": 2
+        },
+        {
+          "label": "Accounting + calendar + email/SMS",
+          "score": 4
+        },
+        {
+          "label": "All of the above plus phone — I want one platform",
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "thresholds": [
+    {
+      "min": 0,
+      "max": 10,
+      "tier": "CRM not needed yet",
+      "recommendation": "A spreadsheet or simple contact list with a disciplined follow-up process still works for you. Revisit this assessment when you pass 100 active customers or start losing leads to missed follow-ups.",
+      "tone": "success"
+    },
+    {
+      "min": 11,
+      "max": 22,
+      "tier": "Entry-level CRM fit",
+      "recommendation": "You're at the tipping point — a free or mid-tier CRM ($0-80/month) will pay for itself by plugging follow-up leaks. Focus on lead capture, contact management, and reminders; skip advanced automation for now.",
+      "tone": "primary"
+    },
+    {
+      "min": 23,
+      "max": 34,
+      "tier": "Full-featured CRM fit",
+      "recommendation": "You need automation, pipeline tracking, and quote management in the $80-300/month range. Platforms like HubSpot Starter, Pipedrive, or Zoho Professional match your workflow — prioritise integrations with your accounting and calendar tools.",
+      "tone": "primary"
+    },
+    {
+      "min": 35,
+      "max": 47,
+      "tier": "All-in-one platform required",
+      "recommendation": "You're actively losing revenue and need CRM bundled with phone, scheduling, quoting and invoicing in one system. An all-in-one platform like Sophiie at ~$300 AUD/month will cost less than stitching together separate tools.",
+      "tone": "warning"
+    }
+  ],
+  "result_label": "Your CRM readiness score",
+  "notes": "Questions map to the 8-question assessment and the 5 symptom diagnostic in the article. Thresholds mirror the four result bands: no CRM yet, entry-level, full-featured, and all-in-one."
+}

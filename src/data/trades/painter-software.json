@@ -78,5 +78,27 @@
       "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and crew skills are checked so jobs are assigned to the right person."
     }
   ],
-  "otherTrades": []
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/painter-app",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Painter App",
+      "title": "Painter App",
+      "description": "24/7 AI Office Manager for Painting Businesses"
+    },
+    {
+      "href": "/industries-why-sophiies/painter-estimates",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Painter Estimates Software",
+      "title": "Painter Estimates Software",
+      "description": "24/7 AI Office Manager for Painting Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/tools-for-painters",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+      "alt": "Painter Business Software",
+      "title": "Painter Business Software",
+      "description": "24/7 AI Office Manager for Painting Companies"
+    }
+  ]
 }

@@ -1,0 +1,107 @@
+{
+  "slug": "cleaners",
+  "industryLabel": "Cleaning Services",
+  "pageTitle": "AI Office Manager for Cleaning Services Businesses | Sophiie AI",
+  "metaDescription": "Sophiie is the AI office manager for cleaning companies — answer calls 24/7, schedule cleans, send quotes and invoices, and keep every customer message in one place.",
+  "heroTitle": "AI Office Manager for Cleaning Services Businesses",
+  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and billing for cleaning services",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+  "introHeading": "Why cleaning services businesses run on Sophiie",
+  "introBody": "Cleaners lose jobs every time a call rings out while they are on site. Sophiie answers every call 24/7, qualifies residential cleans from commercial jobs, and drops the booking into your calendar before the customer hangs up. From solo operators to multi-crew cleaning companies, she keeps the phones, scheduling and paperwork moving while your teams are on the job.",
+  "painPoints": [
+    {
+      "title": "Missed calls while cleaning",
+      "desc": "Your phone rings while you are scrubbing a bathroom or vacuuming carpets, but you cannot answer with wet hands. Every missed call is a potential regular client booking with the next cleaning company on Google instead of waiting for your callback.",
+      "icon": "phone-missed"
+    },
+    {
+      "title": "Endless quoting admin",
+      "desc": "Driving to sites to price basic cleans wastes fuel and time you could spend billable on another job. Without instant quotes, hot leads cool off and book elsewhere before you find time to send your estimate back to them.",
+      "icon": "document"
+    },
+    {
+      "title": "Scheduling chaos",
+      "desc": "Last-minute cancellations and emergency spill calls wreck carefully planned routes across the suburbs. Juggling residential, commercial and carpet cleaning jobs manually leads to costly gaps in the day or expensive overtime for your staff.",
+      "icon": "calendar"
+    },
+    {
+      "title": "Chasing payments",
+      "desc": "Invoices sit unsent for days after cleans are finished because you are too tired to do admin. Chasing unpaid bills eats into your evenings when you should be resting your body for the next day of physical cleaning work.",
+      "icon": "receipt"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Answer calls while you clean",
+      "desc": "Sophiie handles enquiries day and night so you never interrupt a deep clean to check your phone with dirty gloves or miss a booking while driving between jobs.",
+      "icon": "check-24-7"
+    },
+    {
+      "title": "Instant quotes sent by SMS",
+      "desc": "Price one-off, regular and end-of-lease cleans automatically based on bedrooms, bathrooms and property type, sending instant SMS quotes that convert callers into confirmed bookings faster.",
+      "icon": "message"
+    },
+    {
+      "title": "Routes optimised automatically",
+      "desc": "Jobs are booked into logical geographical runs with travel time calculated between residential and commercial appointments, maximising billable hours and minimising fuel costs across your cleaning territory.",
+      "icon": "map"
+    },
+    {
+      "title": "Invoices sent before you leave site",
+      "desc": "Close the job in your mobile app and Sophiie fires the invoice to Xero or QuickBooks immediately, capturing payment details while the satisfaction of the fresh clean is still fresh in the clients mind.",
+      "icon": "receipt"
+    }
+  ],
+  "stats": [
+    {
+      "value": "38%",
+      "label": "more bookings captured with instant SMS quotes"
+    },
+    {
+      "value": "24/7",
+      "label": "call coverage without hiring reception staff"
+    },
+    {
+      "value": "<2 min",
+      "label": "average response to after-hours enquiries"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with cleaning management software?",
+      "a": "Yes. Two-way sync with ServiceM8, AroFlo, Tradify, Simpro, Xero and QuickBooks keeps jobs, invoices and customer records in step with your existing systems."
+    },
+    {
+      "q": "Can Sophiie tell a one-off clean from a regular commercial contract?",
+      "a": "Sophiie is trained on your intake script and qualifies leads accordingly — one-off spring cleans, regular weekly residential bookings and large commercial contracts are tagged and routed to the right team or pricing tier."
+    },
+    {
+      "q": "How does Sophiie handle access instructions and keys?",
+      "a": "She captures and stores gate codes, alarm disarm sequences and key locations against each property record, so every cleaner arrives prepared without calling the office."
+    },
+    {
+      "q": "What happens if a customer demands a human?",
+      "a": "Sophiie transfers to a nominated manager or logs a priority callback request with full call context and customer history attached."
+    },
+    {
+      "q": "How fast can we be live?",
+      "a": "Most cleaning businesses go live within 48 hours — we import your services, pricing tiers and service regions, connect your calendar, and port your number or forward your existing line."
+    },
+    {
+      "q": "Is my client data safe?",
+      "a": "Calls, transcripts and customer records are encrypted at rest and in transit. Data residency can be pinned to AU and access instructions are only visible to assigned staff."
+    }
+  ],
+  "ctaTitle": "Ready to stop losing cleaning jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, scheduling your crews and closing the loop on every customer — book a free demo and see her handle a live cleaning enquiry.",
+  "featuredSubServices": [
+    "ai-receptionists-for-cleaning-services",
+    "cleaning-services-scheduling-software",
+    "cleaning-services-invoice-software",
+    "cleaning-services-estimates-software",
+    "crm-for-cleaning-services",
+    "cleaning-service-leads",
+    "online-booking-for-cleaning-services",
+    "cleaning-services-software"
+  ]
+}

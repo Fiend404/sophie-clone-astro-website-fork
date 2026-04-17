@@ -1,0 +1,171 @@
+{
+  "title": "Bilingual Answering Needs Assessment",
+  "icon": "🌐",
+  "intro": "Answer 6 quick questions to find out whether you need a bilingual answering service, a multilingual call center, an AI receptionist — or nothing at all.",
+  "questions": [
+    {
+      "id": "customerLanguageMix",
+      "text": "What % of your customer base speaks a language other than English at home?",
+      "options": [
+        {
+          "label": "Under 5%",
+          "score": 0
+        },
+        {
+          "label": "5-15%",
+          "score": 1
+        },
+        {
+          "label": "15-30%",
+          "score": 2
+        },
+        {
+          "label": "Over 30%",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "languageStruggleFrequency",
+      "text": "How often do you or staff struggle to communicate with a caller due to language?",
+      "options": [
+        {
+          "label": "Never or rarely (<1/month)",
+          "score": 0
+        },
+        {
+          "label": "Occasionally (1-4/month)",
+          "score": 1
+        },
+        {
+          "label": "Regularly (1-3/week)",
+          "score": 2
+        },
+        {
+          "label": "Daily",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "localDemographics",
+      "text": "Do you operate in an area with a high concentration of non-English-speaking residents?",
+      "options": [
+        {
+          "label": "No",
+          "score": 0
+        },
+        {
+          "label": "Somewhat (mixed demographics)",
+          "score": 1
+        },
+        {
+          "label": "Yes (significant non-English community)",
+          "score": 2
+        },
+        {
+          "label": "Yes (majority non-English speaking)",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "lostJobsToLanguage",
+      "text": "Have you lost customers or jobs because of a language barrier on the phone?",
+      "options": [
+        {
+          "label": "Not that I know of",
+          "score": 0
+        },
+        {
+          "label": "Possibly, but I cannot confirm",
+          "score": 1
+        },
+        {
+          "label": "Yes, occasionally",
+          "score": 2
+        },
+        {
+          "label": "Yes, regularly",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "competitorBilingual",
+      "text": "Do your competitors already offer service in languages other than English?",
+      "options": [
+        {
+          "label": "No",
+          "score": 0
+        },
+        {
+          "label": "Not sure",
+          "score": 1
+        },
+        {
+          "label": "Yes, one competitor does",
+          "score": 2
+        },
+        {
+          "label": "Yes, multiple advertise bilingual service",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "averageJobValue",
+      "text": "What is the average value of a single job or sale for your business?",
+      "options": [
+        {
+          "label": "Under $100",
+          "score": 0
+        },
+        {
+          "label": "$100-500",
+          "score": 1
+        },
+        {
+          "label": "$500-2,000",
+          "score": 2
+        },
+        {
+          "label": "Over $2,000",
+          "score": 3
+        }
+      ]
+    }
+  ],
+  "thresholds": [
+    {
+      "min": 0,
+      "max": 4,
+      "tier": "Not a priority",
+      "recommendation": "Language barriers are not currently impacting your revenue. Monitor as your customer base evolves, but a bilingual service is not needed right now.",
+      "tone": "success"
+    },
+    {
+      "min": 5,
+      "max": 9,
+      "tier": "AI multilingual fit",
+      "recommendation": "You're likely losing some business to language gaps. Start with an AI receptionist that handles 10+ languages out of the box with no extra cost.",
+      "tone": "primary"
+    },
+    {
+      "min": 10,
+      "max": 14,
+      "tier": "Bilingual service ROI",
+      "recommendation": "Language barriers are costing you measurable revenue. A dedicated bilingual virtual receptionist will deliver positive ROI within the first month — prioritise your top 1-2 caller languages.",
+      "tone": "primary"
+    },
+    {
+      "min": 15,
+      "max": 18,
+      "tier": "Multilingual urgent",
+      "recommendation": "Multilingual support is a competitive necessity, not an option. Deploy a multilingual call center with native speakers or an advanced AI multilingual platform immediately.",
+      "tone": "warning"
+    }
+  ],
+  "result_label": "Your bilingual answering need score",
+  "notes": "Questions mirror the 6-question assessment in the article's 'Do You Need a Bilingual Virtual Receptionist' section. Thresholds match the article's four-tier score interpretation (0-4, 5-9, 10-14, 15-18)."
+}

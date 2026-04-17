@@ -1,0 +1,157 @@
+{
+  "slug": "ai-appointment-booking/hot-tub-repair",
+  "pageTitle": "AI Appointment Booking for Hot Tub Repair | Sophiie",
+  "metaDescription": "Discover how Sophiie's ai appointment booking helps hot tub repair businesses automate workflows, capture more leads, and save time. Try free today.",
+  "heroTitle": "AI Appointment Booking for Hot Tub Repair",
+  "heroSubtitle": "Online Booking for Hot Tub and Spa Repairs, Servicing, and Installations",
+  "featuresHeading": "Why Hot Tub Repair Businesses Choose AI Appointment Booking",
+  "features": [
+    {
+      "title": "Online Booking for Spa Repairs and Servicing",
+      "desc": "A hot tub heater fails on Friday night before a weekend gathering. A pump starts making grinding noises. The water chemistry is off. Sophiie lets customers select the issue — heater fault, pump repair, leak detection, chemical balance — enter their spa make and model, and book the next available slot. No weekend voicemails lost.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/1.png"
+    },
+    {
+      "title": "Smart Scheduling by Repair Type",
+      "desc": "A chemical rebalance takes 30 minutes. A pump replacement takes half a day. Sophiie adjusts slot durations based on the repair type, <a href=\"/trade/hot-tub-repair/ai-calendar-management\">syncs with your calendar</a>, and adds travel time. Your schedule is precise, with enough time at each job to do it right.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/2.png"
+    },
+    {
+      "title": "Automated Reminders with Pre-Visit Instructions",
+      "desc": "Customers receive SMS confirmation with appointment details and instructions — ensure access to the equipment bay, note the spa model and error code, have the owner's manual available. A 24-hour reminder means your technician arrives to a prepared site.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/3.png"
+    },
+    {
+      "title": "Waitlist for Peak Seasons",
+      "desc": "Winter drives hot tub usage up — and repair demand with it. Sophiie's waitlist <a href=\"/trade/hot-tub-repair/ai-call-handling\">captures overflow</a> and fills cancellations automatically. Your schedule stays packed during the months that matter most.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/4.png"
+    },
+    {
+      "title": "Recurring Maintenance Plans",
+      "desc": "Hot tubs need quarterly chemical checks, filter changes, and system inspections. Sophiie schedules recurring service visits, sends reminders, and <a href=\"/trade/hot-tub-repair/ai-crm\">tracks maintenance history</a>. You build steady revenue while keeping customers' spas in peak condition.",
+      "img": "https://sophiie-trade-images.b-cdn.net/features/ai-appointment-booking/5.png"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Spa Service Menu",
+      "desc": "Add service types — repair, installation, chemical balance, maintenance — with durations, parts lists, and service areas.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Embed the Booking Widget",
+      "desc": "Add to your website or share a direct link. Customers select their spa brand, describe the issue, and book anytime.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Book and Describe the Fault",
+      "desc": "They select the issue, enter spa details, pick a slot, and get SMS confirmation with pre-visit instructions. You get a job brief.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Your Service Schedule",
+      "desc": "View bookings, recurring maintenance plans, and waitlist activity from one dashboard. Sophiie handles all customer notifications.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqTitle": "AI Appointment Booking for Hot Tub Repair: Your Questions Answered",
+  "faqs": [
+    {
+      "q": "How does AI appointment booking work for hot tub repair?",
+      "a": "Customers select their issue, enter spa make and model, choose an available slot, and confirm. They get instant SMS confirmation; you get a job brief with all the technical details."
+    },
+    {
+      "q": "Can it handle different spa brands?",
+      "a": "Yes. The booking form captures make, model, and error codes so your technician arrives with the right parts and knowledge for that specific unit."
+    },
+    {
+      "q": "Does it manage recurring maintenance?",
+      "a": "Absolutely. Set quarterly or monthly service intervals. Sophiie schedules each visit, sends reminders, and tracks maintenance history per spa."
+    },
+    {
+      "q": "How does the waitlist help in winter?",
+      "a": "When repair demand spikes, overflow enquiries join the waitlist. Cancellations are filled automatically via SMS, keeping your schedule full."
+    },
+    {
+      "q": "Does it sync with my calendar?",
+      "a": "Sophiie syncs with Google Calendar, Outlook, and other tools via Zapier or direct API."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Sophiie starts from a fraction of a part-time admin's cost with no lock-in. Try it free."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/services/ai-calendar-management/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI Calendar Management for Hot Tub Repair",
+      "description": "Discover how Sophiie's ai calendar management helps hot tub repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-call-handling/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI Call Handling for Hot Tub Repair",
+      "description": "Discover how Sophiie's ai call handling helps hot tub repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-receptionist/hot-tub-repair",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+      "alt": "Hot Tub Repair",
+      "title": "AI Receptionist for Hot Tub Repair",
+      "description": "Discover how Sophiie's ai receptionist helps hot tub repair businesses work smarter."
+    },
+    {
+      "href": "/services/ai-appointment-booking/pool-services",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/pool-services/hero.png",
+      "alt": "Pool Services",
+      "title": "AI Appointment Booking for Pool Services",
+      "description": "See how pool services businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/electricians",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/electricians/hero.png",
+      "alt": "Electricians",
+      "title": "AI Appointment Booking for Electricians",
+      "description": "See how electricians businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/plumbers",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/plumbers/hero.png",
+      "alt": "Plumbers",
+      "title": "AI Appointment Booking for Plumbers",
+      "description": "See how plumbers businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/deck-builders",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/deck-builders/hero.png",
+      "alt": "Deck Builders",
+      "title": "AI Appointment Booking for Deck Builders",
+      "description": "See how deck builders businesses use Sophiie's ai appointment booking."
+    },
+    {
+      "href": "/services/ai-appointment-booking/outdoor-lighting",
+      "img": "https://sophiie-trade-images.b-cdn.net/industries/outdoor-lighting/hero.png",
+      "alt": "Outdoor Lighting",
+      "title": "AI Appointment Booking for Outdoor Lighting",
+      "description": "See how outdoor lighting businesses use Sophiie's ai appointment booking."
+    }
+  ],
+  "heroSideImg": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/hero.png",
+  "phoneSectionImg": "https://sophiie-trade-images.b-cdn.net/industries/hot-tub-repair/phone.png",
+  "seo": {
+    "primary_keyword": "ai appointment booking for hot tub repair",
+    "secondary_keywords": [
+      "online booking for hot tub repair",
+      "ai scheduling for hot tub repair"
+    ],
+    "total_sv": 0,
+    "keyword_count": 0
+  }
+}

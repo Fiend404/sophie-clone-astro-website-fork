@@ -1,0 +1,85 @@
+{
+  "title": "Free Voicemail Greeting Generator",
+  "icon": "📞",
+  "inputs": [
+    {
+      "id": "businessName",
+      "label": "Business name",
+      "type": "text",
+      "default": "Apex Plumbing",
+      "placeholder": "Your business name",
+      "options": null,
+      "hint": null
+    },
+    {
+      "id": "callbackTime",
+      "label": "Callback timeframe",
+      "type": "text",
+      "default": "2 hours",
+      "placeholder": "e.g. 2 hours, 1 business day",
+      "options": null,
+      "hint": "Be specific — vague promises lose callers."
+    },
+    {
+      "id": "urgentContact",
+      "label": "Urgent contact method",
+      "type": "text",
+      "default": "text us at 0400 123 456",
+      "placeholder": "e.g. text 0400 123 456 or email ops@apex.com",
+      "options": null,
+      "hint": "Where urgent callers should go instead."
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "type": "select",
+      "default": "Trades & Home Services",
+      "placeholder": null,
+      "options": [
+        "Trades & Home Services",
+        "Medical & Dental",
+        "Legal & Professional",
+        "Real Estate",
+        "General Small Business"
+      ],
+      "hint": null
+    },
+    {
+      "id": "tone",
+      "label": "Tone",
+      "type": "select",
+      "default": "Professional",
+      "placeholder": null,
+      "options": [
+        "Professional",
+        "Friendly",
+        "Funny"
+      ],
+      "hint": "Funny adds light personality while keeping the structure intact."
+    }
+  ],
+  "templates": [
+    {
+      "id": "trades",
+      "label": "Trades & Home Services",
+      "text": "Hi, you've reached {{businessName}}. We're currently out on a job and can't take your call right now. Please leave your name, number, and a brief description of what you need, and we'll call you back within {{callbackTime}}. For emergencies, {{urgentContact}} and we'll prioritise your call. Thanks for ringing {{businessName}}."
+    },
+    {
+      "id": "medical",
+      "label": "Medical & Dental",
+      "text": "Thank you for calling {{businessName}}. Our reception team is currently assisting other patients. Please leave your name, date of birth, and a brief message, and we'll return your call within {{callbackTime}}. If this is a medical emergency, please hang up and call 000 immediately. For other urgent matters, {{urgentContact}}."
+    },
+    {
+      "id": "professional",
+      "label": "Legal / Professional",
+      "text": "You've reached {{businessName}}. We're unable to take your call at the moment. Please leave your name, contact number, and a brief description of your matter, and a member of our team will return your call within {{callbackTime}}. For urgent matters, {{urgentContact}}. Thank you for contacting {{businessName}}."
+    },
+    {
+      "id": "funny",
+      "label": "Friendly with personality",
+      "text": "Hi, you've reached {{businessName}}. We're probably helping another customer right now — which is actually a good sign, it means people like working with us. Leave your name, number, and a quick message, and we'll prove it by calling you back within {{callbackTime}}. Can't wait? {{urgentContact}} and we'll jump on it. Thanks for calling {{businessName}}."
+    }
+  ],
+  "output_label": "Your voicemail greeting script",
+  "notes": "Templates follow the four-part structure (identification, availability, callback promise, urgency alternative) from the 'What Is a Good Voicemail Greeting' section and the industry-specific scripts in the 'Business Voicemail Greeting Generator Templates' section. The 'Friendly with personality' variant is adapted from the humour examples in the 'Funny Voicemail Greetings' section. All templates aim for the 15-20 second sweet spot."
+}

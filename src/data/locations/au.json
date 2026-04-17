@@ -1,0 +1,30 @@
+{
+  "slug": "au",
+  "countryName": "Australia",
+  "countryCode": "AU",
+  "flag": "/flags/au.svg",
+  "pageTitle": "AI Virtual Receptionist for AU Trade Businesses | 24/7 Call Answering & Booking",
+  "metaDescription": "Sophiie is Australia's leading AI virtual receptionist for trade businesses. Automate 24/7 call answering, job booking, scheduling and customer communication.",
+  "heroTitle": "Australia's Leading AI Virtual Receptionist Built for Electricians, Plumbers & HVAC",
+  "heroSubtitle": "The AI office manager trusted by Australian tradies — answers calls 24/7, books jobs, sends quotes and keeps your customers happy while you're on the tools.",
+  "workflowTitle": "How Sophiie Streamlines Workflow for AU Tradies",
+  "workflowItems": [
+    { "title": "24/7 Call Answering", "desc": "Sophiie picks up every call — day, night, weekends and public holidays — so no job enquiry goes unanswered." },
+    { "title": "Instant Job Booking", "desc": "Callers are booked directly into your calendar based on crew availability and service areas." },
+    { "title": "Automated Quoting", "desc": "Sophiie generates and sends professional quotes the moment a job is scoped on the call." },
+    { "title": "Smart Scheduling", "desc": "Avoids double-bookings, accounts for travel time and keeps your crews running efficiently." }
+  ],
+  "coverageTitle": "Australian Trades Rely on Sophiie for National Coverage",
+  "coverageDesc": "From Sydney electricians to Perth plumbers, Melbourne HVAC techs to Brisbane landscapers — Sophiie works across every state and territory.",
+  "solutionsTitle": "The Smartest AI Office Manager for AU Trade Businesses",
+  "solutions": [
+    { "title": "AI Phone Answering", "desc": "Every call answered professionally, every time.", "href": "/services/ai-phone-answering" },
+    { "title": "Smart Scheduling", "desc": "Jobs booked and crews dispatched automatically.", "href": "/services/smart-scheduling" },
+    { "title": "Customer CRM", "desc": "Every customer interaction tracked in one place.", "href": "/services/customer-crm" },
+    { "title": "Jobs Manager", "desc": "Create, assign and track jobs from start to finish.", "href": "/services/jobs-manager" },
+    { "title": "Invoicing", "desc": "Generate invoices and sync with Xero on autopilot.", "href": "/services/invoicing" },
+    { "title": "Quoting", "desc": "Professional quotes sent in seconds, not days.", "href": "/services/quoting" }
+  ],
+  "ctaTitle": "Stop losing customers.",
+  "ctaDesc": "Australian tradies are booking more jobs, answering more calls and growing faster with Sophiie. Book a free demo and see why."
+}

@@ -1,0 +1,163 @@
+---
+// Auto-generated from specs/tools/comparison/{{ spec.slug }}.json
+// Notes: {{ spec.notes | replace('\n', ' ') | replace('"', '\\"') }}
+import ToolCard from "./_shared/ToolCard.astro";
+
+const title = {{ spec.title | tojson }};
+const description = {{ spec.description | tojson }};
+---
+
+<ToolCard title={title} description={description} icon={{ spec.icon | tojson }}>
+  <p class="text-sm text-[#4b5563] mb-5">{{ spec.intro }}</p>
+
+  <div class="bg-white rounded-xl border border-[#e5e7eb] p-4 mb-6">
+    <div class="flex items-center justify-between mb-3">
+      <div class="text-sm font-semibold text-[#101828]">Must-have features</div>
+      <button
+        id="cmp-reset"
+        type="button"
+        class="text-xs font-semibold text-[#36a5e1] hover:text-[#2b84b4]"
+      >Reset</button>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+    {%- for c in spec.criteria %}
+      <label class="flex items-start gap-2 text-sm text-[#182230] cursor-pointer p-2 rounded-lg hover:bg-[#f0f7ff] transition-colors">
+        <input
+          type="checkbox"
+          data-criterion={{ c.id | tojson }}
+          class="cmp-filter mt-0.5 w-4 h-4 accent-[#36a5e1] flex-shrink-0"
+        />
+        <span>
+          <span class="font-medium">{{ c.label }}</span>
+          {% if c.description %}
+          <span class="block text-xs text-[#9ca3af] mt-0.5">{{ c.description }}</span>
+          {% endif %}
+        </span>
+      </label>
+    {%- endfor %}
+    </div>
+  </div>
+
+  <div class="flex items-baseline justify-between mb-3">
+    <div class="text-sm font-semibold text-[#101828]" id="cmp-result-heading">All vendors</div>
+    <div class="text-xs text-[#9ca3af]">Ranked by match score</div>
+  </div>
+
+  <div id="cmp-list" class="flex flex-col gap-3"></div>
+
+  <script is:inline>
+    (function () {
+      var CRITERIA = {{ criteria_json }};
+      var VENDORS = {{ vendors_json }};
+
+      var listEl = document.getElementById("cmp-list");
+      var headingEl = document.getElementById("cmp-result-heading");
+      var resetBtn = document.getElementById("cmp-reset");
+
+      var selectedIds = function () {
+        var sel = [];
+        document.querySelectorAll(".cmp-filter:checked").forEach(function (el) {
+          sel.push(el.getAttribute("data-criterion"));
+        });
+        return sel;
+      };
+
+      var scoreVendor = function (vendor, sel) {
+        if (sel.length === 0) return { score: 0, total: 0 };
+        var hits = 0;
+        for (var i = 0; i < sel.length; i++) {
+          if (vendor.features[sel[i]] === true) hits++;
+        }
+        return { score: hits, total: sel.length };
+      };
+
+      var esc = function (s) {
+        return (s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+      };
+
+      var render = function () {
+        var sel = selectedIds();
+        var scored = VENDORS.map(function (v) {
+          return { v: v, s: scoreVendor(v, sel) };
+        });
+        if (sel.length > 0) {
+          scored.sort(function (a, b) { return b.s.score - a.s.score; });
+          headingEl.textContent = "Ranked by your " + sel.length + " must-have feature"
+            + (sel.length === 1 ? "" : "s");
+        } else {
+          headingEl.textContent = "All vendors";
+        }
+
+        var html = scored.map(function (entry, i) {
+          var v = entry.v; var s = entry.s;
+          var rank = i + 1;
+          var isTop = sel.length > 0 && s.score === sel.length;
+          var borderClr = isTop ? "#36a5e1" : "#e5e7eb";
+          var bg = isTop ? "#f0f7ff" : "#ffffff";
+          var matchBadge = "";
+          if (sel.length > 0) {
+            var tone = isTop ? "#10b981" : (s.score === 0 ? "#f59e0b" : "#36a5e1");
+            matchBadge = '<span style="color:' + tone + '" class="text-xs font-bold">'
+              + s.score + "/" + s.total + " match" + (s.score === 1 ? "" : "es") + "</span>";
+          }
+          // Feature chips
+          var chips = CRITERIA.map(function (c) {
+            var has = v.features[c.id] === true;
+            var selected = sel.indexOf(c.id) !== -1;
+            var chipBg = selected
+              ? (has ? "#10b981" : "#f3f4f6")
+              : (has ? "#e0f2ff" : "#f3f4f6");
+            var chipFg = selected
+              ? (has ? "#ffffff" : "#9ca3af")
+              : (has ? "#2b84b4" : "#9ca3af");
+            var icon = has ? "✓" : "✕";
+            return '<span class="inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full"'
+              + ' style="background:' + chipBg + ';color:' + chipFg + '">'
+              + '<span style="opacity:.8">' + icon + '</span>' + esc(c.label) + '</span>';
+          }).join("");
+          var pros = (v.pros || []).map(function (p) {
+            return '<li class="text-xs text-[#4b5563] leading-5">' + esc(p) + '</li>';
+          }).join("");
+          var cons = (v.cons || []).map(function (c) {
+            return '<li class="text-xs text-[#9ca3af] leading-5">' + esc(c) + '</li>';
+          }).join("");
+
+          return ''
+            + '<div class="rounded-xl border p-4 transition-colors" style="border-color:' + borderClr + ';background:' + bg + '">'
+            +   '<div class="flex items-start justify-between gap-3 mb-2">'
+            +     '<div>'
+            +       '<div class="flex items-center gap-2">'
+            +         '<span class="text-xs font-bold text-[#9ca3af]">#' + rank + '</span>'
+            +         '<span class="text-base font-bold text-[#101828]">' + esc(v.name) + '</span>'
+            +         (v.price ? '<span class="text-xs text-[#9ca3af]">' + esc(v.price) + '</span>' : '')
+            +       '</div>'
+            +       (v.tagline ? '<div class="text-sm text-[#4b5563] mt-0.5">' + esc(v.tagline) + '</div>' : '')
+            +     '</div>'
+            +     '<div class="flex-shrink-0 text-right">' + matchBadge + '</div>'
+            +   '</div>'
+            +   (v.best_for ? '<div class="text-xs text-[#6b7280] mb-2"><b>Best for:</b> ' + esc(v.best_for) + '</div>' : '')
+            +   '<div class="flex flex-wrap gap-1.5 mb-2">' + chips + '</div>'
+            +   ((pros || cons)
+                ? '<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 mt-2">'
+                  + (pros ? '<ul class="list-disc pl-4">' + pros + '</ul>' : '<div></div>')
+                  + (cons ? '<ul class="list-disc pl-4">' + cons + '</ul>' : '<div></div>')
+                + '</div>'
+                : '')
+            + '</div>';
+        }).join("");
+        listEl.innerHTML = html;
+      };
+
+      document.querySelectorAll(".cmp-filter").forEach(function (el) {
+        el.addEventListener("change", render);
+      });
+      if (resetBtn) {
+        resetBtn.addEventListener("click", function () {
+          document.querySelectorAll(".cmp-filter").forEach(function (el) { el.checked = false; });
+          render();
+        });
+      }
+      render();
+    })();
+  </script>
+</ToolCard>
