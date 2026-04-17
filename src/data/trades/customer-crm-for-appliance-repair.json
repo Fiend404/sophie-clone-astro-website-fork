@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-appliance-repair",
+  "pageTitle": "Customer CRM for Appliance Repair",
+  "metaDescription": "AI-powered customer CRM built for appliance repair businesses. Track every job, service history, and customer interaction in one place. Never lose a repeat customer again.",
+  "heroTitle": "Never Forget a Customer or Miss a Repeat Job Again",
+  "heroSubtitle": "AI-powered CRM built for appliance repair businesses. Track every service call, warranty detail, and customer history in one place—so you can turn one-time fixes into lifetime customers.",
+  "featuresHeading": "Everything You Need to Build Lasting Customer Relationships",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Service History at Your Fingertips",
+      "desc": "Every washing machine repair, fridge service, and dishwasher callout is logged against the customer record. See appliance models, warranty dates, previous issues, and parts replaced—all in one place. When Mrs Thompson calls about her oven again, you'll know you replaced the element six months ago and can spot a pattern immediately.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Follow-Ups for Warranty and Maintenance",
+      "desc": "Set reminders for warranty expiry, annual servicing, or filter replacements. Sophiie automatically sends SMS or email follow-ups when it's time for a customer's appliance check-up. Perfect for building recurring revenue from preventative maintenance on commercial appliances or high-value residential units.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Customer Lifetime Value by Appliance Type",
+      "desc": "See which customers have multiple appliances serviced, who's due for upgrades, and which property managers send you repeat commercial work. Sophiie calculates customer lifetime value and flags high-value accounts for priority treatment. Know who your best customers are—and never let them slip away to a competitor.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Lead Scoring for Enquiries Worth Chasing",
+      "desc": "Not every enquiry is worth your time. Sophiie scores leads based on job type, location, appliance age, and urgency. A commercial kitchen with multiple appliances down gets priority over a 15-year-old fridge repair. Focus your energy on the jobs that pay—and let low-value tyre-kickers self-select out.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "All Communication Threads in One Customer Record",
+      "desc": "Every phone call, SMS, email, and job note is linked to the customer record. No more hunting through text messages or missed call logs to piece together the story. See the full conversation history—from the first enquiry to the warranty claim—in one timeline. Perfect for handing over jobs to team members or recalling details months later.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls About a Broken Dryer",
+      "desc": "Sophiie logs the enquiry against their existing customer record (or creates a new one). You instantly see they had a washing machine repair 18 months ago and are in a property with multiple units—potential for more work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Job Details Auto-Populate from CRM",
+      "desc": "The job card pulls in the customer's address, appliance history, and preferred contact method. You skip the admin and get straight to diagnosing the issue. Notes from previous jobs (e.g. 'difficult access to laundry') help you prep.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Post-Job Follow-Up Happens Automatically",
+      "desc": "After the repair, Sophiie sends an automated thank-you SMS with a review request. Three months later, it sends a reminder about the annual fridge service they mentioned. Six months after that, it nudges them about the dishwasher that's due for a filter clean.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Spot At-Risk Customers Before They Churn",
+      "desc": "Sophiie flags customers who haven't booked in 12+ months or who've had multiple warranty claims. You can reach out proactively, offer a maintenance discount, or just check in. Turn potential lost customers into repeat revenue.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie track which appliances each customer owns?",
+      "a": "Yes. You can log multiple appliances per customer—brand, model, age, warranty expiry, and service history. Perfect for property managers with multiple units or homeowners with several appliances. You'll always know what's been serviced and when."
+    },
+    {
+      "q": "Does it remind me to follow up on warranty jobs or maintenance?",
+      "a": "Absolutely. Set custom reminders for warranty expiry, annual servicing, filter changes, or any recurring task. Sophiie sends automated SMS or email reminders to customers—and alerts you internally—so nothing falls through the cracks."
+    },
+    {
+      "q": "How does lead scoring work for appliance repair enquiries?",
+      "a": "Sophiie scores leads based on factors like appliance type (commercial vs residential), job urgency, location, and customer history. High-value commercial jobs or repeat customers get priority. Low-urgency, low-value enquiries are flagged so you can decide whether to pursue them."
+    },
+    {
+      "q": "Can I see all past communication with a customer in one place?",
+      "a": "Yes. Every phone call, text message, email, and job note is linked to the customer record in a single timeline. You'll see the full conversation history—perfect for recalling details, handing over jobs to team members, or resolving disputes."
+    }
+  ],
+  "otherTrades": []
+}

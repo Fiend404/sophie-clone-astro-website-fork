@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-home-builders",
+  "pageTitle": "Invoicing for Home Builders",
+  "metaDescription": "Streamline your home building invoicing with Sophiie's automated system. Track progress payments, manage retentions, and integrate with Xero or MYOB. Get paid faster.",
+  "heroTitle": "Home Builder Invoicing That Tracks Every Stage from Slab to Settlement",
+  "heroSubtitle": "Automated invoicing for progress claims, variations, and final payments. Sophiie tracks each build phase, sends payment reminders, and syncs with your accounting software so you get paid on time, every time.",
+  "featuresHeading": "Invoicing Features Built for Home Builders",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Stage-Based Progress Invoicing",
+      "desc": "Automatically generate progress claims tied to build stages—base, frame, lock-up, fixing, completion. Each invoice pulls from the job timeline and contract schedule, so you bill accurately as each phase finishes without manual calculations or spreadsheet juggling.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Variation Invoice Tracking",
+      "desc": "Create separate invoices for client variations with full documentation attached—photos, approval emails, scope changes. Each variation links to the parent job so you can see total project value at a glance and track what's been approved versus what's still pending.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Retention Management System",
+      "desc": "Sophiie tracks every retention amount held across all completed builds, sends automatic reminders when defects liability periods end, and generates final release invoices so you never leave money on the table after practical completion.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Accounting Software Integration",
+      "desc": "Every invoice syncs directly to Xero, MYOB, or QuickBooks with project codes and GST automatically calculated. Your accountant sees real-time cash flow by project, and BAS reporting pulls accurate figures without double-entry or reconciliation headaches.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends professional payment reminders at 7, 14, and 30 days overdue with payment links and invoice copies attached. Escalation notices go out automatically for seriously overdue accounts while maintaining client relationships through polite, consistent communication.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Mark Build Stage Complete",
+      "desc": "When you finish a build phase (base pour, frame inspection, lock-up), update the job status in Sophiie. The system automatically generates the corresponding progress claim invoice based on your contract schedule and sends it to the client with photos from that stage attached.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Variations on the Spot",
+      "desc": "When a client approves a scope change, create a variation invoice directly from the job timeline. Sophiie pulls in the variation details, attaches approval documentation, calculates GST, and sends the invoice immediately while the conversation is fresh.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Let Payment Reminders Run",
+      "desc": "Sophiie monitors every invoice due date and sends automatic reminders without you lifting a finger. Clients get friendly nudges with payment links, and you get notified when payments clear or when accounts need personal follow-up after 30 days.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Release Retention Amounts",
+      "desc": "After defects liability periods end, Sophiie alerts you and generates final retention release invoices. One click sends the invoice and closes out the project financially. No more forgotten retention sitting in client accounts for months after handover.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle progress claims based on our custom stage schedule?",
+      "a": "Yes. You configure your build stages and payment percentages once (base, frame, lock-up, fix, completion, or any custom breakdown you use), and Sophiie generates progress invoices automatically based on those stages. Each invoice pulls the correct percentage from your contract value and links to completion photos and documentation for that stage."
+    },
+    {
+      "q": "How does variation invoicing work when we're mid-build?",
+      "a": "When a client approves a variation, you create a new invoice directly from the job record. Sophiie keeps it separate from progress claims so you can track base contract versus variations independently. The variation invoice includes all approval documentation, scope details, and photos. Your total project value updates automatically across all reporting."
+    },
+    {
+      "q": "Does Sophiie track retention amounts and remind us when they're due?",
+      "a": "Absolutely. Sophiie tracks the retention percentage held on each job (typically 5-10%), monitors the defects liability period from practical completion, and alerts you when it's time to invoice for retention release. You can see all outstanding retention across your entire portfolio in one view, so nothing falls through the cracks."
+    },
+    {
+      "q": "What happens with overdue invoices—can Sophiie handle payment follow-up?",
+      "a": "Yes. Sophiie sends professional payment reminders at 7, 14, and 30 days overdue with payment links and invoice copies attached. For seriously overdue accounts (60+ days), you get alerts to follow up personally or engage debt collection. The system tracks payment history per client so you can spot patterns and adjust payment terms for future projects."
+    }
+  ],
+  "otherTrades": []
+}

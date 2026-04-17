@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-garage-door-services",
+  "pageTitle": "AI Text Messaging for Garage Door Services",
+  "metaDescription": "Automated SMS for garage door businesses. Send appointment confirmations, on-the-way alerts, quote follow-ups and review requests. Never miss a message again.",
+  "heroTitle": "Text Every Customer Back Instantly—Even When You're on the Job",
+  "heroSubtitle": "Sophiie's AI text messaging handles appointment confirmations, job updates, quote follow-ups and customer enquiries automatically—so your garage door business never leaves a customer waiting.",
+  "featuresHeading": "Automated Text Messaging Built for Garage Door Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations & Reminders",
+      "desc": "Send instant SMS confirmations when garage door jobs are booked, plus automated reminders 24 hours before arrival. Reduces no-shows by up to 32% and keeps customers informed without manual texting after every call.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Every Job",
+      "desc": "Automatically text customers when your technician is 15-30 minutes away from their garage door installation or repair. Customers appreciate the heads-up, and you eliminate 'where are you?' phone calls during busy installation days.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Unified SMS Inbox Threaded to Customer Records",
+      "desc": "Every text conversation—whether it's about a broken spring, opener replacement, or maintenance quote—threads back to the customer record and job timeline. Your whole team sees message history without digging through phones.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote Follow-Ups & Review Requests",
+      "desc": "Sophiie automatically sends follow-up texts on garage door quotes that haven't been accepted, plus review requests after completed installations. Turn more quotes into jobs and build your online reputation without manual outreach.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI-Suggested Replies & Message Templates",
+      "desc": "Get smart reply suggestions for common garage door enquiries—pricing, spring types, opener brands, emergency availability. Save frequently used messages as templates and respond to customers in seconds, even between jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Enquiry Arrives via Text",
+      "desc": "A homeowner texts asking about garage door spring replacement costs or emergency opener repair. Sophiie logs the message, threads it to their customer record, and suggests a reply based on your pricing and service area.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Job Booked—Automatic Confirmation Sent",
+      "desc": "When you book the garage door job, Sophiie instantly texts the customer with appointment details, your business name, and expected arrival time. They get peace of mind, you avoid 'did you get my booking?' follow-ups.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders & On-the-Way Alerts",
+      "desc": "Sophiie sends a reminder text 24 hours before the job, then alerts the customer when your technician is 15-30 minutes away. Customers are ready when you arrive, reducing wasted time and improving first-time fix rates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Follow-Ups & Review Requests",
+      "desc": "After the garage door installation or repair, Sophiie automatically texts a review request. If a quote goes unanswered, it sends a polite follow-up nudge. You book more jobs and build a 5-star reputation without chasing customers manually.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie send automated texts for garage door emergency call-outs?",
+      "a": "Yes. When an urgent broken spring or stuck door enquiry comes in, Sophiie can send instant confirmation texts with your estimated arrival time. You can also trigger manual 'on-the-way' alerts if you're responding to an emergency outside normal hours."
+    },
+    {
+      "q": "Do customers see texts coming from my business number?",
+      "a": "Yes. Sophiie sends all SMS from your existing business mobile number or a dedicated number you choose. Customers see your business name and reply directly to the same thread—no confusing third-party numbers."
+    },
+    {
+      "q": "Can I customise text templates for different garage door services?",
+      "a": "Absolutely. You can create separate message templates for spring replacements, opener installations, panel repairs, and maintenance quotes. Sophiie suggests the right template based on the job type, and you can edit before sending."
+    },
+    {
+      "q": "How does Sophiie handle quote follow-ups via text?",
+      "a": "If a garage door quote sits unanswered for 48 hours (or your chosen timeframe), Sophiie automatically sends a polite follow-up text. You can set how many follow-ups to send and customise the messaging to match your brand tone."
+    }
+  ],
+  "otherTrades": []
+}

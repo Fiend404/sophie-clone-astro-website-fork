@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-home-builders",
+  "pageTitle": "Jobs Manager for Home Builders",
+  "metaDescription": "Centralised job tracking for home builders. Manage every build from first enquiry to final invoice with timeline tracking, task assignments, and team handovers.",
+  "heroTitle": "Track Every Build from Foundation to Handover",
+  "heroSubtitle": "Sophiie's Jobs Manager gives home builders one centralised system to track every project stage, coordinate trades, manage variations, and keep clients informed—without the spreadsheet chaos.",
+  "featuresHeading": "Everything you need to manage home builds from enquiry to handover",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Build Timeline for Every Project",
+      "desc": "Track each home build from initial enquiry through design, approvals, construction stages, and final handover. Every job has a visual timeline showing pre-construction → foundations → frame → lock-up → fit-out → practical completion. Attach photos at each stage, log variations, and record inspection dates. Never lose track of where a project sits or what's next.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Task Assignment Across Your Build Team",
+      "desc": "Assign tasks to site supervisors, project managers, and subcontractors with clear deadlines and priority flags. Track who's responsible for ordering materials, booking inspections, coordinating trades, and client communication. Get visibility on what's overdue or at risk. Perfect for managing multiple builds simultaneously with different teams on each site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Variation Management and Progress Notes",
+      "desc": "Log every variation request with photos, scope changes, and cost impacts. Track variation approval status and link them directly to the job timeline. Add progress notes from site meetings, client walk-throughs, and trade coordination discussions. Your entire team can see the latest updates without endless phone calls or searching through emails.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Clean Handovers Between Project Stages",
+      "desc": "When a build moves from one stage to the next—or when you need to hand over to a different supervisor—all job information, photos, notes, and outstanding tasks transfer cleanly. No more site managers discovering missing information or chasing down what was agreed. Every handover includes a snapshot of job status and next steps.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Photo Documentation and Build Records",
+      "desc": "Upload and organise photos by build stage, room, or issue category. Document site conditions, progress photos for clients, defect records, and completed work. Photos link automatically to the job timeline and can be shared with clients, trades, or for warranty claims. Build a complete visual record of every project from first dig to final paint.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Create the Job and Set Build Stages",
+      "desc": "When you land a new home build, create the job in Sophiie and set up your build stages (pre-construction, foundations, frame, lock-up, fit-out, completion). Add the client details, site address, contract value, and expected timeline. Assign the project manager and site supervisor.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Log Progress and Assign Tasks Daily",
+      "desc": "As the build progresses, your site supervisor logs what was done each day, adds photos, and notes any issues or delays. They assign tasks to trades (\"electrician to rough-in by Friday\") and flag variations. Everyone sees the same up-to-date job status.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track Variations and Client Changes",
+      "desc": "When the client wants to change fixtures, add a feature, or modify the build, log the variation with photos and scope notes. Track approval status and update the job timeline. Link the variation to invoicing so nothing falls through the cracks.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Move to Completion and Handover",
+      "desc": "As each build stage completes, update the job status and move to the next phase. At practical completion, review the full job timeline, attach final inspection reports, and hand over to the client. The complete build record stays in Sophiie for warranty and reference.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track multiple builds at different stages simultaneously?",
+      "a": "Yes. You can manage dozens of concurrent builds, each with its own timeline, tasks, and team. Filter by build stage, supervisor, or suburb to see what needs attention. Perfect for volume builders managing 10+ projects at once."
+    },
+    {
+      "q": "How do I handle variations and change orders in the Jobs Manager?",
+      "a": "Log each variation with description, photos, cost impact, and approval status. Variations link to the job timeline and can trigger updated schedules or invoicing. You can see all variations for a build in one view and track which are approved, pending, or rejected."
+    },
+    {
+      "q": "Can subcontractors and trades see job information?",
+      "a": "You control access levels. Give trades view-only access to see the timeline, tasks assigned to them, and relevant notes/photos. They can't see your costing or margin information. Keeps everyone coordinated without exposing sensitive business data."
+    },
+    {
+      "q": "What happens to job records after practical completion?",
+      "a": "Completed jobs stay in the system as archived records. You can search past builds by client, address, or date for warranty work, reference on similar projects, or pulling cost data. All photos, notes, and variations remain accessible."
+    }
+  ],
+  "otherTrades": []
+}

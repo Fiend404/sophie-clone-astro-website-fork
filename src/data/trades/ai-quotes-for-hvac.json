@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-hvac",
+  "pageTitle": "AI Quotes for HVAC | Sophiie",
+  "metaDescription": "AI-powered quoting software for HVAC businesses. Generate professional quotes instantly, automate follow-ups, and track conversions.",
+  "heroTitle": "Stop Losing HVAC Jobs to Slow Quotes",
+  "heroSubtitle": "AI-powered quoting software that generates professional quotes while you're still on the job site. Purpose-built for Australian heating and cooling contractors.",
+  "featuresHeading": "AI Quoting Built for HVAC Contractors",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Quote Generation for Every HVAC Service",
+      "desc": "Generate detailed quotes for split system installations, ducted air conditioning, gas heating repairs, evaporative cooling maintenance, and commercial refrigeration work. Sophiie captures job details during customer calls or enquiries and instantly creates professional, itemised quotes with equipment specs, labour costs, and installation timeframes. Templates automatically adjust pricing for single vs multi-head systems, residential vs commercial projects, and seasonal demand periods.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Quote Follow-Ups That Convert",
+      "desc": "Turn more quotes into booked jobs with intelligent follow-up sequences. Sophiie automatically sends reminder messages to customers who haven't responded within 48 hours, highlighting urgency for pre-summer installations or energy efficiency rebates. Track which quotes are viewed, how long customers spend reviewing them, and trigger personalised follow-ups based on quote value and service type. HVAC businesses see 34% higher quote acceptance rates with automated nurturing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Service-Specific Quote Templates",
+      "desc": "Pre-built quote templates for split system installs, ducted AC replacements, gas heater servicing, refrigeration repairs, and preventative maintenance contracts. Each template includes industry-standard line items, Australian equipment brands (Daikin, Mitsubishi, Fujitsu, Actron Air), refrigerant handling charges, electrical compliance costs, and warranty terms. Customise mark-ups per service type and automatically include relevant rebates (VEU, ESS) and financing options.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Real-Time Quote Performance Tracking",
+      "desc": "Monitor quote-to-job conversion rates across different HVAC services, seasonal periods, and customer segments. See which types of jobs convert fastest (emergency repairs vs planned installations), average quote values, and time-to-acceptance metrics. Identify pricing sweet spots for competitive suburbs, track win rates against competitors, and flag quotes that need price adjustments. Dashboards show pending quotes by urgency and follow-up priority.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Mobile Quote Approval and Variations",
+      "desc": "Send quotes directly from your ute while on-site for service calls. Customers receive quotes via SMS or email with one-tap approval links. When scope changes mid-job (additional split systems, unexpected ductwork repairs, upgraded thermostats), generate variation quotes instantly without returning to the office. All quote versions link back to the original enquiry, maintaining a complete paper trail for warranty claims and compliance audits.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Enquiry Triggers Quote Creation",
+      "desc": "When a customer calls about a split system installation or ducted AC replacement, Sophiie captures essential details: property type, number of rooms, existing system age, preferred brands, and urgency. The AI identifies the service type and selects the appropriate HVAC quote template—whether it's a straightforward split system swap or a complex multi-zone ducted installation with zone control.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Generates Professional Quote",
+      "desc": "Sophiie builds a detailed quote including equipment costs (indoor/outdoor units, ducting, controllers), labour for installation and electrical work, refrigerant charges, council permits if required, and applicable energy efficiency rebates. For commercial refrigeration jobs, quotes automatically include ongoing maintenance terms. The quote arrives in the customer's inbox within minutes, branded with your business details and payment terms.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Follow-Up Sequences",
+      "desc": "If the customer doesn't respond within 2 days, Sophiie sends a friendly follow-up highlighting summer heat forecasts or winter cold snaps. For high-value ducted system quotes, the AI schedules a personalised check-in call. Quotes approaching expiry (30 days) trigger urgency messages. Every interaction is logged against the customer record, so you know exactly where each quote stands without manual tracking.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Quote Acceptance to Job Booking",
+      "desc": "When a customer approves the quote (via email link or SMS), Sophiie automatically creates a job in your schedule, sends appointment confirmation with pre-arrival instructions, and moves the customer into your CRM as an active client. The accepted quote locks in pricing, generates a deposit invoice if required, and triggers equipment ordering workflows. Your team sees the full job scope before arriving on-site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie quote different types of HVAC systems accurately?",
+      "a": "Yes. Sophiie handles quotes for split systems (single and multi-head), ducted air conditioning (residential and light commercial), evaporative cooling, gas heating, reverse cycle units, and refrigeration equipment. You configure pricing templates for each service type, including labour rates, equipment mark-ups, and regional variations. The AI selects the correct template based on customer enquiry details and adjusts for factors like property size, installation complexity, and seasonal demand. You maintain full control over pricing rules and can set different margins for installation vs repair work."
+    },
+    {
+      "q": "How does Sophiie handle equipment pricing and supplier updates?",
+      "a": "You upload your supplier price lists (Daikin, Mitsubishi Electric, Actron Air, etc.) and set your preferred mark-up percentages. When supplier pricing changes, you update the base costs once and all future quotes automatically reflect new pricing. Sophiie can maintain multiple pricing tiers for budget/mid-range/premium equipment options, letting customers choose their preferred brand and capacity. The system flags when equipment is on back-order or when rebates/promotions apply, ensuring quotes remain accurate and competitive."
+    },
+    {
+      "q": "What happens if the job scope changes after quoting?",
+      "a": "Sophiie makes variation quoting simple. If you discover additional ductwork repairs, need to upgrade electrical boards, or the customer wants extra zones added, you can generate a variation quote on-site via mobile. The variation links to the original quote, maintains version history, and requires customer approval before work proceeds. All quote versions feed into job costing, so you track actual vs estimated margins. This protects you from scope creep and ensures customers approve all additional charges before you incur costs."
+    },
+    {
+      "q": "Does the AI quoting integrate with HVAC scheduling software and accounting?",
+      "a": "Absolutely. When a customer accepts a quote, Sophiie can automatically book the installation into your scheduling software (including popular hvac scheduling software platforms), assign the right technicians based on skills (refrigeration licensed, electrical endorsement), and allocate travel time between jobs. Accepted quotes push to Xero, MYOB, or QuickBooks as confirmed sales, streamlining your BAS reporting. Equipment orders can trigger purchase orders to suppliers. The entire workflow—from quote to invoice—runs without manual data entry, reducing admin time by 60-70% for typical HVAC contractors."
+    }
+  ],
+  "otherTrades": []
+}

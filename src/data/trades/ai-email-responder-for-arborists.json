@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-arborists",
+  "pageTitle": "AI Email Responder for Arborists | Sophiie.ai",
+  "metaDescription": "Automated email responses for arborist businesses. Handle tree removal enquiries, confirm site visits, and answer customer questions 24/7 with AI-powered email management.",
+  "heroTitle": "Never Miss Another Email Enquiry",
+  "heroSubtitle": "AI-powered email responses that handle tree care enquiries, confirm site assessments, and answer customer questions while you're up in the canopy or running the chipper.",
+  "featuresHeading": "AI Email Management Built for Arborist Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Responses to Tree Care Enquiries",
+      "desc": "AI analyses incoming emails about tree removal, stump grinding, hedge trimming, or emergency storm damage and sends professional replies immediately. Captures job location, tree species, size estimates, and urgency level. Explains your process for site assessments and provides realistic timeframes based on your current workload.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations",
+      "desc": "When a customer books a site visit or tree assessment, Sophiie sends confirmation emails with appointment details, what to expect, access requirements (gate codes, where to park the ute and chipper), and any pre-visit prep needed. Follow-up reminders reduce no-shows and ensure you're not arriving to locked gates or blocked access.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "FAQ Responses Using Your Knowledge Base",
+      "desc": "Automatically answers common questions about council permit requirements for tree removal, protected species regulations, height restrictions for pruning, stump grinding depth options, wood chipper mulch availability, and seasonal timing for different tree work. Uses your business's specific policies, pricing structure, and service area to provide accurate answers without you typing the same response dozens of times.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Smart Document Attachments",
+      "desc": "Sophiie's attachment library stores common documents like insurance certificates, arborist qualifications, council permit applications, tree protection zone guidelines, and post-job care instructions. AI automatically attaches relevant documents based on the enquiry — insurance certs for commercial jobs, permit info for regulated trees, safety guidelines for properties near powerlines.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Complex Query Routing",
+      "desc": "When an email requires human judgement — hazardous tree assessments near structures, heritage tree applications, complex multi-tree projects, or insurance claim documentation — Sophiie flags it and routes to you with a summary of what the customer needs. You only handle emails that genuinely need your expertise, not routine enquiries about availability or pricing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Sends Tree Work Enquiry",
+      "desc": "A property owner emails asking about removing a large eucalypt near their fence line, or a real estate agent needs urgent hedge trimming before an auction. The email lands in your inbox at 7pm while you're cleaning gear after a full day of tree work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Analyses and Responds Immediately",
+      "desc": "Sophiie reads the enquiry, identifies it as a tree removal request, checks if it's in your service area, and sends a professional reply within seconds. Asks follow-up questions about tree height, proximity to structures, powerlines, access for chipper truck, and preferred timing. Explains your site assessment process and typical turnaround times.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Ongoing Email Thread Management",
+      "desc": "Customer replies with photos of the tree and asks about council permits. Sophiie responds with your standard permit information, attaches the relevant council application form, and offers to book a site assessment. All email history is threaded in the customer's CRM record alongside any phone calls or text messages.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Review and Take Over When Needed",
+      "desc": "You check Sophiie's dashboard in the morning and see three new enquiries were handled overnight, two site assessments booked into your calendar, and one complex query flagged for your review (heritage-listed tree requiring arborist report). You respond to the complex one; the rest are already managed and ready to quote after your site visits.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI handle emails about different types of tree work?",
+      "a": "Yes. Sophiie recognises enquiries about tree removal, stump grinding, pruning, hedge trimming, emergency storm damage, land clearing, arborist reports, and tree health assessments. You train it on your specific services, pricing approach, and how you want different job types handled. For example, you might want emergency storm damage enquiries prioritised and routed to you immediately, while routine hedge trimming enquiries get standard responses with booking links."
+    },
+    {
+      "q": "What happens if a customer asks about council permits or protected trees?",
+      "a": "Sophiie uses your knowledge base to provide accurate information about local council requirements, Tree Preservation Orders, significant tree registers, and when arborist reports or permits are needed. You populate the knowledge base with your area's specific regulations (varies by council), and the AI references it when answering. For complex heritage or protected tree cases, it can flag the enquiry for your review while still acknowledging receipt immediately."
+    },
+    {
+      "q": "Does it send emails with my business tone and branding?",
+      "a": "Absolutely. During setup, you provide examples of how you normally write to customers — whether that's formal and professional or friendly and conversational. Sophiie learns your tone, uses your business name and contact details, and can include your email signature, logo, and standard disclaimers. Emails look like they came from you, not a generic AI. You can review and adjust the tone anytime as your business evolves."
+    },
+    {
+      "q": "How does it handle photos customers send of their trees?",
+      "a": "When customers attach photos in their emails, Sophiie stores them in the job record and customer timeline. It can acknowledge receipt (\"Thanks for the photos of the eucalypt near your fence — they'll help with the site assessment\") and reference them in responses. For jobs requiring visual assessment, it explains that you'll need to see the tree in person but the photos help with preliminary scoping. All photos are kept in the customer's file for easy reference when you're preparing quotes or conducting the site visit."
+    }
+  ],
+  "otherTrades": []
+}

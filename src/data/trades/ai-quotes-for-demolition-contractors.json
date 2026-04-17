@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-demolition-contractors",
+  "pageTitle": "AI Quotes for Demolition Contractors",
+  "metaDescription": "AI-powered quoting software for demolition contractors. Generate professional quotes instantly, track conversions, and automate follow-ups for Australian demo businesses.",
+  "heroTitle": "Win More Demolition Jobs with AI-Powered Quotes",
+  "heroSubtitle": "Stop losing jobs to faster competitors. Generate detailed, professional demolition quotes in minutes—not hours. Sophiie's AI quoting captures every detail from site assessments, calculates costs accurately, and follows up automatically until the job is won.",
+  "featuresHeading": "Quoting Features",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Demolition-Specific Quote Templates",
+      "desc": "Pre-built quote templates covering residential demo, commercial buildings, internal strip-outs, asbestos removal, concrete breaking, and site clearing. Each template prompts for job-specific details: structure type, size, materials, access constraints, disposal requirements, council permits, and safety measures. Customise templates by job type so you never miss cost components like crane hire, skip bins, asbestos testing, traffic management, or dust suppression.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "AI-Assisted Quote Generation from Site Notes",
+      "desc": "Sophiie's AI converts your site assessment notes, photos, and voice memos into structured quote line items. Mention 'two-storey brick house with asbestos garage' and the system suggests relevant cost items: demolition labour days, excavator hire, asbestos removal specialist, disposal fees by material type, and safety gear. Reduces quote prep time from hours to minutes while capturing every billable component.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Quote Follow-Up Sequences",
+      "desc": "Set it and forget it: Sophiie automatically sends follow-up messages to customers who haven't responded to demolition quotes. Day 3: 'Just checking if you had questions about the quote.' Day 7: 'Happy to adjust scope or timing if needed.' Day 14: Final follow-up before archiving. Customise timing and messaging per quote type. Increases quote-to-job conversion by staying top-of-mind without manual effort.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote Conversion Tracking and Analytics",
+      "desc": "See which demolition quotes convert to jobs and which don't. Track win rates by job type (residential vs commercial), quote value range, turnaround time, and seasonal trends. Identify where you're losing quotes—price too high? Response time too slow? Scope unclear? Use real data to refine your quoting strategy and win more demolition work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Quote Variation and Scope Change Management",
+      "desc": "Customer wants to add the shed removal or exclude the garage? Generate quote variations instantly without starting from scratch. Track all versions against the original quote, so you have a clear record of what was quoted, when, and what changed. Prevents scope creep disputes and makes it easy to adjust pricing when site conditions differ from initial assessment.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Site Details During Assessment",
+      "desc": "Walk the demolition site and record details via Sophiie's mobile app—voice notes, photos, measurements, material types, access issues, hazards. The AI structures this raw data into a quote-ready format, suggesting cost categories you might have missed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Generates Itemised Demolition Quote",
+      "desc": "Sophiie's AI pulls from your custom pricing database (labour rates, equipment hire costs, disposal fees, subcontractor rates) and generates a professional quote with line items, quantities, unit prices, GST, and total. You review, adjust margins if needed, and approve in minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send Quote and Track Customer Engagement",
+      "desc": "Quote is sent via email or SMS with a branded PDF attachment. Sophiie tracks when the customer opens it, how long they spend reviewing it, and if they forward it to anyone else. You know exactly when to follow up based on real engagement data.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Ups Until Acceptance or Decline",
+      "desc": "Sophiie sends scheduled follow-up messages automatically. If the customer has questions, they can reply directly—Sophiie notifies you and logs the conversation. Once the quote is accepted, Sophiie creates the job record, schedules the demo work, and sends confirmation to the customer.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I set different pricing for residential vs commercial demolition quotes?",
+      "a": "Yes. You can create separate quote templates with different pricing structures, labour rates, and equipment costs for residential demo, commercial buildings, internal strip-outs, and site clearing. Each template can have its own margin settings, payment terms, and scope descriptions tailored to the job type."
+    },
+    {
+      "q": "How does the AI handle asbestos-related quote items?",
+      "a": "When you mention asbestos in your site notes or photos, Sophiie's AI flags it and prompts you to include asbestos testing, licensed removal specialist, disposal to approved facility, air monitoring, and PPE costs. You can customise which asbestos-related line items auto-populate based on structure type and age."
+    },
+    {
+      "q": "What if the customer wants to change the demolition scope after I've sent the quote?",
+      "a": "You can generate quote variations instantly. If the customer adds or removes structures, changes the completion timeline, or requests partial demolition instead of full removal, Sophiie creates a new quote version linked to the original. All versions are tracked so you have a clear audit trail of what was quoted and when."
+    },
+    {
+      "q": "Does the quoting system track quote win rates by job size or type?",
+      "a": "Yes. Sophiie's analytics show quote-to-job conversion rates broken down by demolition type (residential, commercial, strip-out), quote value range, response turnaround time, and customer source. You can see if you're winning more small residential jobs than large commercial demos, or if faster quote turnaround improves your win rate."
+    }
+  ],
+  "otherTrades": []
+}

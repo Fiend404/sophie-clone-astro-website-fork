@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-chimney-services",
+  "pageTitle": "Smart Scheduling for Chimney Services | Sophiie.ai",
+  "metaDescription": "AI-powered scheduling software for chimney sweeps and chimney services. Drag-and-drop calendar, automated SMS reminders, team scheduling, and optimised job routing.",
+  "heroTitle": "Smart Scheduling for Chimney Services",
+  "heroSubtitle": "AI-powered calendar management that eliminates double-bookings, reduces no-shows by 32%, and optimises your sweep routes across Melbourne, Sydney, and beyond.",
+  "featuresHeading": "Smart Scheduling Features for Chimney Services",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Seasonal Scheduling for Peak Chimney Season",
+      "desc": "Chimney services spike before winter and after bushfire season. Sophiie's smart calendar automatically manages your peak-period bookings, spreading sweeps and inspections across available time slots without overbooking. Set buffer times between jobs for travel and cleanup, and the system will only offer customers slots that fit your actual capacity. No more turning away work because you've accidentally stacked three flue inspections at 9am.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Route Optimisation for Multi-Suburb Sweeps",
+      "desc": "Chimney work means driving between suburbs with ladders, brushes, and vacs. Sophiie's scheduling engine clusters jobs by postcode and suggests optimal routes to minimise windscreen time. When a customer in Hawthorn books a sweep, the system checks if you've already got a job nearby that week and offers adjacent time slots. Cut your fuel costs and fit more jobs into each day without the mental Tetris of manual calendar juggling.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated SMS Reminders That Cut No-Shows",
+      "desc": "Chimney sweeps and inspections are easy for homeowners to forget—especially when they booked three months ago before winter. Sophiie sends automated SMS reminders 48 hours and 24 hours before each appointment, plus an 'on-the-way' message when you start travelling. This simple automation reduces no-shows by roughly 32%, which means fewer wasted trips to empty houses and more billable hours on rooftops where you belong.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Drag-and-Drop Rescheduling for Weather and Emergencies",
+      "desc": "Rain, high winds, and emergency callouts (blocked flues, chimney fires) disrupt even the best-planned week. When weather shuts you down or a client needs urgent attention, drag-and-drop rescheduling lets you move entire days of appointments in seconds. Sophiie automatically notifies affected customers via SMS with new time slots, and offers them one-tap confirmation links. No phone tag, no spreadsheet chaos—just a clean calendar that reflects reality.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Team Calendar Management for Multi-Sweep Operations",
+      "desc": "Running multiple crews or apprentices? Sophiie's team scheduling view shows everyone's calendar in one place. Assign jobs based on skill level (chimney repairs vs. routine sweeps), location, and availability. Each technician sees only their own schedule on mobile, while you get the bird's-eye view. When someone calls in sick or a job overruns, reassign work with a single click and customers get instant SMS updates about their new technician.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customers Book Available Slots Automatically",
+      "desc": "When a homeowner calls or fills out your website form, Sophiie checks your real-time calendar availability and offers time slots that match your travel routes and buffer times. For chimney sweeps, you can set minimum job durations (90 minutes for a standard sweep, 2+ hours for repairs) so the system never overboks. Customers pick a slot, receive instant SMS confirmation, and the job appears in your schedule—no double-entry, no phone tennis.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Route-Optimised Jobs Populate Your Calendar",
+      "desc": "As bookings arrive, Sophiie's scheduling engine clusters chimney jobs by suburb and suggests adjacent time slots. You'll see a day that starts in Camberwell, moves to Kew, then finishes in Hawthorn—not a scattered mess across the city. Review the suggested schedule each morning, drag any jobs you want to adjust, and hit the road. Your phone shows the optimised route with addresses, customer notes, and job history for each property.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated SMS Reminders Keep Customers On Track",
+      "desc": "Two days before a scheduled chimney sweep, Sophiie sends an SMS reminder with the appointment time and a link to reschedule if needed. The day before, another reminder. Thirty minutes before you arrive, an 'on-the-way' message with your ETA. These automated touchpoints mean customers are home, ready, and have cleared access to the roof. You pull up, they're expecting you, and you're on the ladder within minutes—not knocking on an empty house.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Reschedule Fast When Weather or Emergencies Hit",
+      "desc": "Rain forecast or emergency callout for a blocked flue? Open Sophiie's calendar, select the affected jobs, and drag them to new slots. The system sends instant SMS notifications to each customer with the updated time and a one-tap confirm button. If a client can't make the new slot, they reply and Sophiie flags it for your attention. What used to take an hour of phone calls now takes 90 seconds, and you're back to solving the actual emergency instead of playing phone tag.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle seasonal spikes in chimney sweep bookings?",
+      "a": "Yes. Chimney services typically surge before winter and after bushfire season. Sophiie's smart calendar spreads bookings across your available capacity, sets buffer times for travel and equipment cleanup, and only offers customers slots that fit your actual availability. You can also block out periods for larger chimney repairs or inspections, and the system won't double-book those slots for routine sweeps."
+    },
+    {
+      "q": "How does route optimisation work for chimney jobs across multiple suburbs?",
+      "a": "When customers book, Sophiie checks your existing schedule and clusters jobs by postcode. If you've already got a sweep in Richmond on Thursday, the system will prioritise offering Thursday slots to customers in nearby Burnley, Cremorne, or Hawthorn. You review the suggested daily route each morning and can drag-and-drop any jobs you want to reorder. This minimises windscreen time and fuel costs while fitting more billable work into each day."
+    },
+    {
+      "q": "What happens if I need to reschedule multiple chimney jobs due to rain or wind?",
+      "a": "Chimney work is weather-dependent. If conditions aren't safe, open your calendar, select the affected jobs, and drag them to new time slots. Sophiie instantly sends SMS notifications to each customer with the updated appointment time and a one-tap confirmation link. Customers can confirm or request a different slot, and you see all responses in one thread—no phone tag, no missed messages, no spreadsheet chaos."
+    },
+    {
+      "q": "Can I use Sophiie's scheduling if I run multiple chimney sweep crews?",
+      "a": "Absolutely. Sophiie's team calendar view shows all technicians' schedules in one place. You can assign jobs based on skill level (e.g. apprentices for routine sweeps, experienced techs for flue repairs), location, and availability. Each crew member sees only their own schedule on mobile, while you get the master view. If someone calls in sick or a job overruns, reassign work with a click and customers automatically receive SMS updates about their new technician."
+    }
+  ],
+  "otherTrades": []
+}

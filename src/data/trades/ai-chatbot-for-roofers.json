@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-roofers",
+  "pageTitle": "AI Chatbot for Roofers",
+  "metaDescription": "AI chatbot for roofing businesses. Answer website enquiries 24/7, capture leads, book roof inspections and qualify jobs while you're on the tools. Australian-built for roofers.",
+  "heroTitle": "Never Miss a Roofing Enquiry Again",
+  "heroSubtitle": "AI chatbot that answers website visitors, captures lead details, and books roof inspections while you're up on the roof or driving between jobs.",
+  "featuresHeading": "AI Chatbot Features Built for Roofing Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Answer Roofing Questions 24/7",
+      "desc": "Your website chatbot answers common roofing questions instantly — metal vs tile roofing costs, re-roof timelines, storm damage assessments, gutter replacement pricing, and warranty details. Visitors get answers immediately instead of waiting for you to finish a job and call them back. Powered by your roofing business's knowledge base, so responses match your services and pricing structure.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Capture Roofing Leads While You Work",
+      "desc": "The chatbot collects property address, roof type, job urgency, photos of damage, and contact details from website visitors. Whether it's a leaking tile roof, storm-damaged Colorbond, or a full re-roof enquiry, every lead is captured with job context. No more lost enquiries because you couldn't get to your laptop or didn't see the web form until days later.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Book Roof Inspections Automatically",
+      "desc": "Website visitors can book inspection appointments directly through the chatbot. It checks your availability, offers time slots that suit both parties, and confirms bookings with automated SMS reminders. Perfect for roof safety inspections, leak assessments, or free quotes. Reduces back-and-forth messaging and fills your calendar even when you're installing ridge capping or replacing gutters.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Qualify Jobs Before You Quote",
+      "desc": "The chatbot asks qualifying questions specific to roofing work — roof pitch, access issues, asbestos presence, height restrictions, heritage overlays. It filters out tyre-kickers and provides you with detailed job context before you spend time climbing a ladder to assess. Homeowners appreciate the structured conversation, and you get better-qualified leads that convert to paid work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Hand Off to You When Needed",
+      "desc": "For complex roofing scenarios — insurance claims, commercial re-roofs, structural concerns, or unusual materials — the chatbot seamlessly hands the conversation to you. Visitors can request a call back, and you receive a summary of everything discussed. You stay in control of the relationship while the AI handles the repetitive questions and lead capture grunt work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add the Chatbot to Your Roofing Website",
+      "desc": "Install the chatbot widget on your roofing website in minutes. It appears in the bottom corner of every page, ready to engage visitors browsing your metal roofing, tile replacement, or gutter services. Works on desktop, mobile, and tablets — so homeowners can enquire whether they're researching re-roofing costs on their laptop or checking your site after noticing a leak.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train It on Your Roofing Services",
+      "desc": "Feed the chatbot your roofing knowledge — service areas, roof types you specialise in (Colorbond, tile, slate, concrete), typical job timelines, warranty details, and pricing ballparks. It learns your tone and how you explain roofing concepts to homeowners. The more context you give it, the better it represents your business to website visitors.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Let It Capture Enquiries While You're on the Roof",
+      "desc": "The chatbot works around the clock. A homeowner visits your site at 9pm after discovering a ceiling leak. The chatbot captures their details, asks about the roof type and damage, and books an inspection slot. You wake up to a qualified lead, complete with photos and job context, already scheduled into your calendar. No missed opportunities, no admin time wasted.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review Leads and Take Over When Needed",
+      "desc": "Check the chatbot conversations from your phone between jobs. See which enquiries are ready to quote, which need a site visit, and which are still in research mode. Jump into any conversation manually if the job requires your expertise — structural assessments, heritage roofing, or commercial projects. The chatbot handles the routine stuff, you handle the specialised work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot answer technical roofing questions accurately?",
+      "a": "Yes — it's trained on your specific roofing knowledge base. You provide information about the roof types you work with (metal, tile, slate, concrete), your service offerings (re-roofs, repairs, gutter replacement, safety inspections), typical costs, and timelines. The chatbot uses this to answer visitor questions in your voice. For complex structural or insurance-related queries, it hands off to you."
+    },
+    {
+      "q": "What happens if someone asks about a job type I don't do?",
+      "a": "The chatbot can be configured to politely decline certain job types — for example, if you don't do asbestos removal or heritage slate work. It will explain what you specialise in and suggest alternative solutions or offer to pass the enquiry to you if it's borderline. This filters out non-ideal leads and saves you time on jobs you'd turn down anyway."
+    },
+    {
+      "q": "Does it work for emergency roof leak enquiries?",
+      "a": "Absolutely. The chatbot can flag urgent enquiries — storm damage, active leaks, missing tiles after high winds. It captures the details and alerts you immediately via SMS or app notification. You can then decide whether to respond straight away or schedule an inspection. Homeowners appreciate the instant acknowledgment, even if you can't attend immediately."
+    },
+    {
+      "q": "How does the chatbot handle roof inspection bookings?",
+      "a": "It syncs with your calendar and offers available time slots for inspections. The homeowner selects a time that suits, provides property access details, and receives an automated SMS confirmation with your business details. You can set buffer times between jobs, block out installation days, and customise appointment durations based on job type (quick leak assessment vs full re-roof quote)."
+    }
+  ],
+  "otherTrades": []
+}

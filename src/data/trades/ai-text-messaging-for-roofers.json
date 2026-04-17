@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-roofers",
+  "pageTitle": "AI Text Messaging for Roofers",
+  "metaDescription": "Automated SMS messaging for roofing businesses. Send appointment confirmations, job updates, quote follow-ups and review requests. Keep customers informed from quote to completion.",
+  "heroTitle": "Stop Playing Phone Tag With Roofing Customers",
+  "heroSubtitle": "Automated SMS messaging that keeps customers informed from quote to completion. Send appointment confirmations, job updates, and review requests while you're on the roof.",
+  "featuresHeading": "AI Text Messaging Built for Roofing Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Job Update Messages",
+      "desc": "Send automated SMS updates at every stage of a roofing job. When you mark a job as 'materials ordered', 'starting tomorrow', 'roof stripped', or 'final inspection complete', your customer gets a professional text message automatically. No more customers calling asking 'when are you coming?' or 'is it finished yet?' — they're already informed. Messages thread back to the job timeline so you can see the full communication history.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Quote Follow-Up Text Sequences",
+      "desc": "Automatically follow up on roofing quotes via SMS. When a quote sits unanswered for 3 days, Sophiie sends a friendly text: 'Hi [Name], just checking if you had any questions about the re-roof quote for [Address]?'. If still no response after 7 days, another message goes out. Customise the timing and message templates for different job types — re-roofs, repairs, gutter work. Track which quotes converted via text vs phone vs email.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Roof Jobs",
+      "desc": "Automatically text customers when your crew is 30 minutes away. Reduces no-shows and missed appointments — customers know exactly when to expect you. Particularly useful for roofing jobs where customers need to move vehicles, clear the driveway, or be home to unlock gates. The message includes your crew's ETA, contact number, and any job-specific notes ('Please ensure ladder access to rear roof'). Customers can reply with questions and it threads back to the job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Appointment Confirmation SMS",
+      "desc": "Send automated confirmation texts as soon as a roofing inspection or job is booked. Includes the date, time, property address, and what to expect ('Roof inspection — allow 30 mins, no access to property required'). Automated reminder 24 hours before the appointment with a 'Reply YES to confirm or CANCEL to reschedule' option. If they cancel via text, it updates your calendar and triggers a rebooking sequence. Reduces no-shows by ~32% for roofing inspections and quotes.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Review Request Text Messages",
+      "desc": "Automatically request Google reviews via SMS after a roofing job is marked complete. Sophiie waits 2–3 days post-completion, then sends a text: 'Hi [Name], thrilled we could help with your roof. If you're happy with the work, would you mind leaving us a quick Google review?' with a direct link. Tracks who's been asked, who's left a review, and which jobs generate the best reviews. Builds your online reputation while you focus on the next roof.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Roof Inspection",
+      "desc": "A homeowner calls about a leaking roof. Sophiie (or your team) books an inspection for Thursday 10am. The customer immediately receives an automated SMS confirming the appointment: 'Your roof inspection is booked for Thursday 14 Nov at 10am. We'll text when we're 30 mins away. Reply CANCEL to reschedule.' The message threads back to their customer record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automated Reminder 24 Hours Before",
+      "desc": "Wednesday 10am, Sophiie sends an automated reminder: 'Hi Sarah, reminder: roof inspection tomorrow at 10am, 45 Smith St. Please ensure driveway access for our ute and ladder. Reply YES to confirm.' Sarah replies YES. If she'd replied CANCEL, Sophiie would update the calendar and send rebooking options. All SMS history is linked to the job timeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "On-the-Way Alert and Job Updates",
+      "desc": "Thursday 9:30am, your roofer taps 'On the way' in Sophiie. Sarah gets a text: 'We're 30 mins away for your roof inspection. See you soon!' After the inspection, you email the quote. 3 days later, no response — Sophiie sends a follow-up SMS: 'Hi Sarah, just checking if you had questions about the re-roof quote? Happy to discuss.' Sarah replies asking about Colorbond vs tile. You respond, quote accepted.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Completion and Review Request",
+      "desc": "The roof job finishes Friday. You mark it 'Complete' in Sophiie, and Sarah gets a text: 'Your new roof is complete! Invoice attached. Thanks for trusting us with your home.' Two days later, Sophiie sends a review request: 'Hi Sarah, thrilled we could help with your roof. If you're happy with the work, would you leave us a Google review? [link]'. Sarah leaves a 5-star review. Job done, reputation built.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I customise the SMS templates for different roofing jobs?",
+      "a": "Yes. You can create different message templates for roof inspections, re-roofs, repairs, gutter jobs, and emergency call-outs. Customise the wording, timing, and which messages are sent automatically vs requiring your approval. For example, you might want automatic confirmation texts for inspections but manual approval for $20k+ re-roof quotes. All templates use Australian English and your business tone."
+    },
+    {
+      "q": "What if a customer replies to an automated SMS while I'm on a roof?",
+      "a": "All customer replies thread back into Sophiie's unified inbox and are linked to the job and customer record. You'll get a notification, and Sophiie's AI can suggest a reply based on the context. If it's a simple question ('What time are you coming?'), Sophiie can auto-respond with the info from the job timeline. Complex queries get flagged for you to respond when you're off the roof. Nothing falls through the cracks."
+    },
+    {
+      "q": "Does AI Text Messaging work for emergency roof repairs?",
+      "a": "Absolutely. When an urgent roof repair call comes in, Sophiie can immediately send an SMS confirming you're on the way, with an ETA and emergency contact number. You can set up automated 'job status' messages for emergency work ('Tarp secured, permanent repair scheduled for tomorrow 8am'). After-hours texts go through the same system — customers get immediate confirmation even if you're asleep, then detailed updates once you're on-site."
+    },
+    {
+      "q": "How does SMS messaging integrate with the rest of Sophiie?",
+      "a": "Every text message is linked to the customer record and job timeline. If a customer texts back with a question, Sophiie shows you the full context — previous calls, emails, quote history, job status. When you send a quote follow-up via SMS, it's tracked in the same system as email and phone follow-ups. When you mark a job 'complete', it can trigger an automated invoice SMS and review request. It's one unified system, not a separate texting tool bolted on."
+    }
+  ],
+  "otherTrades": []
+}

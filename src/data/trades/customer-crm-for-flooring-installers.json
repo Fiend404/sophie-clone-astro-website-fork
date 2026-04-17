@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-flooring-installers",
+  "pageTitle": "Customer CRM for Flooring Installers",
+  "metaDescription": "AI-powered customer CRM built for flooring installers. Track every lead, job, and customer interaction in one place. Automated follow-ups and lifetime value tracking.",
+  "heroTitle": "Never Lose Track of a Flooring Customer Again",
+  "heroSubtitle": "AI-powered CRM that remembers every measure, quote, and warranty call — so you can focus on laying floors, not chasing spreadsheets",
+  "featuresHeading": "Customer CRM Features Built for Flooring Installers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Every Customer Interaction in One Timeline",
+      "desc": "From the first measure enquiry to the final warranty check-in, Sophiie links every call, text, email, photo, and job note to the customer record. See exactly when Mrs Chen called about her timber floor quote, when you sent the product samples, and when the install was completed — all in one chronological view. No more digging through message threads or guessing what was discussed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Lead Scoring for Flooring Jobs",
+      "desc": "Sophiie automatically scores leads based on job type, property type, response speed, and past quote conversion patterns. A homeowner asking for 80m² of engineered oak with a target install date gets flagged differently than a 'just browsing' enquiry. Focus your time on the leads most likely to book, and let the AI nurture the rest with automated check-ins about product availability or seasonal promotions.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Up Reminders",
+      "desc": "Sophiie tracks where each customer is in the journey — quoted, samples sent, waiting on builder timing, ready to book — and reminds you exactly when to follow up. If a vinyl plank quote hasn't been accepted in 5 days, you get a nudge. If a customer's warranty period is ending in 30 days, Sophiie prompts a maintenance check-in. Never let a warm lead go cold or miss a repeat job opportunity because you forgot to circle back.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Customer Lifetime Value Tracking",
+      "desc": "See which customers are your most valuable over time. The property manager who books you for 3 rental turnovers a year is worth more than a one-off bathroom reno. Sophiie calculates total revenue per customer, average job size, and referral count. Flag your VIPs for priority service, personalised check-ins, or early access to new product lines. Turn one-time customers into long-term accounts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "At-Risk Account Alerts",
+      "desc": "Sophiie flags customers who haven't booked in a while, left a negative review sentiment, or had a job issue that was never resolved. A builder who used you for 3 projects last year but hasn't called in 6 months? You get an alert to reach out before they move to a competitor. An installation that had subfloor prep issues but no follow-up? Sophiie reminds you to close the loop and protect your reputation.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Every Enquiry Becomes a Contact Record",
+      "desc": "Phone call, web form, text message — every flooring enquiry is automatically logged as a contact in the CRM. Customer name, phone, property type, flooring preference (timber, vinyl, carpet, hybrid), square metreage, and urgency are captured and tagged. No manual data entry. No lost leads because someone forgot to write it down.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Links Every Touchpoint to the Customer",
+      "desc": "Send a quote? It's attached to the customer record. They text you a photo of the damaged laminate? Linked. You call them back about subfloor prep? Logged. Every interaction threads into a single customer timeline so you can pick up exactly where you left off — even if the install is 6 months away or your apprentice handled the last call.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Nurture Sequences Keep Leads Warm",
+      "desc": "Sophiie sends timed, personalised follow-ups based on where the customer is in the buying journey. Just quoted? They get a 3-day check-in. Waiting on builder access? A weekly 'still ready when you are' message. Installed 12 months ago? A warranty check-in and maintenance offer. All automated, all tailored to flooring customer behaviour.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Performance and Prioritise High-Value Customers",
+      "desc": "View reports on lead conversion by source (Google, referral, repeat), average job value per customer type (residential vs commercial), and lifetime value rankings. Identify which customers are worth the extra mile, which lead sources deliver the best margins, and where your CRM data can drive smarter business decisions — like which products to stock or which suburbs to target.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie track which flooring products each customer has installed?",
+      "a": "Yes. Every job record includes product details — timber species, vinyl brand, underlay type, finish, colour, batch numbers — so you know exactly what was laid. If a customer calls 18 months later asking 'what flooring did you put in my kitchen?', the answer is right there in their record. Critical for warranty claims, re-orders, or matching existing floors in adjacent rooms."
+    },
+    {
+      "q": "Does the CRM integrate with my supplier accounts or product catalogues?",
+      "a": "Sophiie's CRM can store product SKUs, supplier references, and pricing in customer job records. While it doesn't auto-sync with supplier systems, you can attach product spec sheets, quotes from suppliers, and installation guides to each customer record. This keeps all job-related documents centralised and accessible from any device."
+    },
+    {
+      "q": "How does Sophiie score leads for flooring jobs?",
+      "a": "The AI looks at job size (larger installs score higher), response speed (quick replies indicate urgency), property type (new builds vs renovations), flooring type (engineered timber typically converts better than budget laminate), and whether they've asked for specific product brands. High-scoring leads get priority follow-up, while lower-scoring leads enter automated nurture sequences."
+    },
+    {
+      "q": "Can I see which customers are due for maintenance or warranty follow-ups?",
+      "a": "Absolutely. Sophiie tracks install dates and product warranty periods. You can set custom reminders — e.g. 11 months post-install for timber floor re-coating offers, or 6 months for vinyl plank maintenance checks. The CRM flags these opportunities automatically, so you're reaching out at the right time to secure repeat work or prevent warranty issues escalating."
+    }
+  ],
+  "otherTrades": []
+}

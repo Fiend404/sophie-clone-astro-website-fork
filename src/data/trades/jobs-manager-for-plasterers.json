@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-plasterers",
+  "pageTitle": "Jobs Manager for Plasterers",
+  "metaDescription": "Centralised job tracking for plasterers from quote to invoice. Track job stages, photos, notes and handovers in one system. Never lose track of a plastering job again.",
+  "heroTitle": "Never Lose Track of a Plastering Job Again",
+  "heroSubtitle": "Centralised job tracking from first enquiry to final invoice. Every job stage, photo, note and team update in one place — so nothing falls through the cracks.",
+  "featuresHeading": "One System for Every Plastering Job",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Job Timeline for Every Site",
+      "desc": "Each plastering job gets a full timeline — from initial enquiry and site measure through to final inspection. See every call, email, quote variation, site photo, and status change in chronological order. No more digging through messages to find what the client asked for or when the cornice was approved.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Photo & Note Library Per Job",
+      "desc": "Upload and organise site photos — cracked walls, moisture damage, ceiling prep, finished work — all linked to the specific job. Add notes on substrate type, plaster mix used, coat schedules, and site access details. Your whole team sees the same information, so handovers are clean.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Job Stages Automatically",
+      "desc": "Every job moves through clear stages: quoted → accepted → scheduled → prep complete → first coat → final coat → inspected → invoiced. See at a glance which jobs need your attention, which sites are waiting on materials, and which are ready to invoice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Task Assignments & Handovers",
+      "desc": "Assign tasks to team members — \"install cornicing at Smith St\", \"final sand and coat at Jones Rd\", \"fix cracks before painter arrives\". Each plasterer sees their job list with full context. When you're off-site, your apprentice knows exactly what's been done and what's next.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Link Jobs to Quotes & Invoices",
+      "desc": "Each job connects directly to its quote and final invoice. Track variations agreed on-site, additional ceiling repairs, or changed plaster specs. When the job's done, you have a complete record of what was promised and delivered — invoicing takes minutes, not hours.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Created from Enquiry",
+      "desc": "When a client calls or emails about a ceiling repair or full house skim, Sophiie creates a job record automatically. Job type, site address, and client contact details are captured instantly — no manual data entry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Add Site Photos & Notes",
+      "desc": "During the site measure, snap photos of walls, ceilings, existing damage. Add notes on substrate condition, access restrictions, power availability. Everything lives in the job timeline — your team sees it before they arrive on-site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track Progress & Handovers",
+      "desc": "As work progresses, update job stages: prep coat applied, first coat complete, final coat drying. Assign follow-up tasks to apprentices or subcontractors. Everyone sees the current status and job history — no phone tag to figure out what's been done.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete & Invoice",
+      "desc": "Mark the job complete when final inspection is done. Review the timeline for any variations or extra work. Generate and send the invoice with a full record of what was delivered — clients see the professionalism, you get paid faster.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I upload site photos from my phone to job records?",
+      "a": "Yes. Take photos of walls, ceilings, damage, or finished work on-site and upload them directly to the job timeline via the mobile app. All photos stay organised by job — no more lost camera roll chaos."
+    },
+    {
+      "q": "How do job stages work for plastering projects?",
+      "a": "Jobs progress through stages you define — typically quoted → scheduled → prep complete → first coat → final coat → inspected → invoiced. You can customise stages to match your workflow (e.g. cornice install, texture coat, paint-ready)."
+    },
+    {
+      "q": "Can my apprentice or crew see job details?",
+      "a": "Yes. Assign team members to jobs and they'll see the full timeline — site address, access notes, photos, work completed, and tasks assigned to them. Perfect for handovers when you're juggling multiple sites."
+    },
+    {
+      "q": "Does Jobs Manager link to my quotes and invoices?",
+      "a": "Absolutely. Each job connects to its quote and final invoice. Track variations, additional ceiling repairs, or scope changes in the job timeline — then invoice accurately based on what was actually delivered."
+    }
+  ],
+  "otherTrades": []
+}

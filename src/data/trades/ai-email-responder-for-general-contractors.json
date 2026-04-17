@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-general-contractors",
+  "pageTitle": "AI Email Responder for General Contractors",
+  "metaDescription": "AI email management for general contractors. Automatically respond to client enquiries, subcontractor questions, and project updates 24/7. Never miss an email again.",
+  "heroTitle": "Stop drowning in emails. Let AI handle your inbox while you manage the build.",
+  "heroSubtitle": "Sophiie's AI Email Responder automatically handles client enquiries, subcontractor coordination, and supplier questions—so you can focus on delivering projects on time.",
+  "featuresHeading": "AI Email Management Built for General Contractors",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Email Response to Client Enquiries",
+      "desc": "Never lose a potential project because you couldn't respond fast enough. Sophiie's AI reads incoming enquiries about renovations, extensions, or new builds, and sends intelligent responses based on your project types, availability, and pricing framework. Captures all essential details—project scope, timeline, budget expectations, and site location—before flagging for your review.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Subcontractor Coordination",
+      "desc": "Stop playing email tennis with sparkies, plumbers, and concreters. Sophiie handles routine subcontractor communications—confirming availability, sending site access details, sharing updated plans, and answering questions about project timelines. Automatically attaches relevant documents like site plans, material specs, or safety requirements from your library. Routes complex technical queries straight to you.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Intelligent Email Sorting and Prioritisation",
+      "desc": "Not all emails are created equal. Sophiie automatically categorises incoming messages—urgent client issues, subcontractor availability, supplier invoices, council correspondence, or general enquiries. Priority items get flagged immediately. Routine messages get handled automatically. Spam and sales emails never reach you. Everything threads back to the relevant project or client record.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Project Update Automation",
+      "desc": "Keep clients informed without the admin burden. Sophiie sends automated project status updates based on milestones you set—demolition complete, frame up, lock-up stage, practical completion. Handles common client questions about variations, timelines, and next steps using your standard responses. Maintains professional communication even when you're flat out on three different sites.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Document Library and Automatic Attachments",
+      "desc": "Stop searching through folders for insurance certificates, safety inductions, or standard contracts. Sophiie maintains a document library of frequently requested files—building permits, warranties, material specifications, maintenance guides, and terms of trade. Automatically attaches the right documents when responding to supplier enquiries, client requests, or subcontractor onboarding emails.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Email",
+      "desc": "Link your business email to Sophiie in under 2 minutes. Works with Gmail, Outlook, or any standard email provider. Your existing address stays the same—clients and subcontractors won't notice any change.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train Your AI on Your Business",
+      "desc": "Upload your standard responses, project types, service areas, and pricing frameworks. Add common documents to your library—contracts, insurance certificates, safety inductions, material specs. Sophiie learns your communication style and project workflow.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Handles Routine Emails",
+      "desc": "Enquiries get answered immediately with project details and next steps. Subcontractor questions receive site access info and updated plans. Supplier queries get standard terms and payment schedules. Complex issues route to you with full context and suggested responses.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review and Refine",
+      "desc": "Check Sophiie's sent emails in your daily digest. Approve, edit, or override any response. The AI learns from your corrections and improves over time. You stay in control while automation handles the repetitive work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the AI understand complex building projects and variations?",
+      "a": "Sophiie handles routine enquiries and standard project communications automatically—availability questions, site access details, milestone updates, and document requests. For complex technical matters like major variations, structural issues, or council requirements, the AI flags these for your personal response and provides context from the email thread. You stay in control of important decisions while automation handles the admin overhead."
+    },
+    {
+      "q": "How does it handle subcontractor coordination across multiple projects?",
+      "a": "Sophiie links emails to specific projects and client records automatically. When a sparkie emails about availability for the Smith renovation, the response includes that project's timeline, site address, and access requirements—not details from your other 5 active builds. Document attachments pull from the right project folder. Everything stays organised even when you're juggling multiple sites and subcontractors."
+    },
+    {
+      "q": "Can it send project updates and progress photos to clients?",
+      "a": "Yes. You can set milestone triggers (e.g., 'frame erected', 'lock-up complete') and Sophiie sends automated update emails to clients. Upload progress photos to a project and the AI includes them in updates. Handles common client questions about timelines, weather delays, or next stages using your standard responses. Keeps clients informed without you spending hours on update emails every week."
+    },
+    {
+      "q": "What about sensitive information like quotes or contract variations?",
+      "a": "Sophiie never sends pricing, contract terms, or legal documents without your explicit approval. Financial and contractual emails always route to you for review. You can set approval workflows—for example, variations under $2,000 get a suggested response drafted for your one-click approval, while larger variations require your full review and personalised response. Security settings ensure sensitive documents only go to authorised recipients."
+    }
+  ],
+  "otherTrades": []
+}

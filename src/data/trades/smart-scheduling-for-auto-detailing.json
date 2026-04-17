@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-auto-detailing",
+  "pageTitle": "Smart Scheduling for Auto Detailing",
+  "metaDescription": "AI-powered scheduling software for auto detailing businesses. Reduce no-shows by 32%, optimise mobile routes, and manage your team's calendar automatically.",
+  "heroTitle": "Never Double-Book Another Detail Again",
+  "heroSubtitle": "AI-powered scheduling that fits detailing jobs around weather, location, and your team's availability — automatically.",
+  "featuresHeading": "Smart Scheduling Built for Auto Detailing",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Mobile Route Optimisation",
+      "desc": "Schedule detailing jobs by suburb and postcode so your team isn't zigzagging across town. Sophiie's calendar maps out the most efficient route between appointments, saving fuel and maximising jobs per day. Perfect for mobile detailers running back-to-back bookings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Weather-Aware Rescheduling",
+      "desc": "Auto detailing depends on weather. Sophiie monitors forecasts and flags outdoor jobs at risk of rain, suggesting alternative time slots. Drag-and-drop rescheduling makes it easy to move appointments when conditions aren't ideal, keeping customers happy and your schedule full.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Service-Specific Time Blocking",
+      "desc": "Different detailing packages take different amounts of time. Full details need 3–4 hours, express washes 45 minutes. Sophiie's calendar automatically blocks the right amount of time based on the service booked, preventing overbooking and ensuring you have everything prepped.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Team Calendar Management",
+      "desc": "If you've got multiple detailers or specialised team members (ceramic coating, paint correction), assign jobs to the right person based on skill and availability. See everyone's schedule at a glance, avoid double-bookings, and balance workload across your team.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders",
+      "desc": "Reduce no-shows by 32% with automated appointment confirmations and 'on-my-way' messages. Customers get a text the day before their detail, then another when you're 15 minutes out. They can reschedule with one tap if needed, keeping your calendar accurate.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Detail",
+      "desc": "A customer requests a full detail online or over the phone. Sophiie checks your calendar, suggests available slots based on location and service type, and books the appointment instantly — no back-and-forth.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Optimises Your Route",
+      "desc": "As more bookings come in, the calendar automatically clusters jobs by area. You see a suggested run sheet that minimises drive time between details, so you spend more time polishing and less time in traffic.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Reduce No-Shows",
+      "desc": "Sophiie sends SMS reminders 24 hours before each appointment and an 'on-the-way' alert 15 minutes out. Customers can confirm, reschedule, or cancel with one tap. Your calendar updates in real-time so you're never caught off guard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Adjust on the Fly",
+      "desc": "Running late? Rain forecast? Drag-and-drop rescheduling makes it easy to adjust. Sophiie notifies affected customers automatically and suggests new time slots that keep your day flowing smoothly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle mobile and fixed-location detailing schedules?",
+      "a": "Yes. Whether you're running a mobile operation or booking customers into a fixed bay, Sophiie's calendar adapts. For mobile detailing, it optimises routes by suburb. For fixed locations, it manages bay availability and prevents double-bookings."
+    },
+    {
+      "q": "How does Sophiie reduce no-shows for detailing appointments?",
+      "a": "Automated SMS reminders. Customers receive a confirmation text when they book, a reminder 24 hours before, and an 'on-the-way' message 15 minutes out. They can reschedule with one tap if needed. This reduces no-shows by an average of 32%."
+    },
+    {
+      "q": "Can I set different durations for express washes vs. full details?",
+      "a": "Absolutely. You configure how long each service takes (e.g. express wash: 45 mins, full detail: 3 hours, ceramic coating: 6 hours). Sophiie automatically blocks the right amount of time when customers book, preventing scheduling conflicts."
+    },
+    {
+      "q": "Does Sophiie integrate with my existing calendar or booking system?",
+      "a": "Sophiie can sync with Google Calendar, Outlook, and common scheduling tools. If you're already using another system, bookings flow both ways so you maintain a single source of truth. Most detailing businesses switch entirely to Sophiie's calendar because it's purpose-built for the workflow."
+    }
+  ],
+  "otherTrades": []
+}

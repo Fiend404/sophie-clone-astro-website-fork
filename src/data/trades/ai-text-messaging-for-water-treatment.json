@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-water-treatment",
+  "pageTitle": "AI Text Messaging for Water Treatment | Sophiie",
+  "metaDescription": "Automated SMS for water treatment businesses. Appointment reminders, service updates, and quote follow-ups in one unified inbox.",
+  "heroTitle": "AI Text Messaging Built for Water Treatment Businesses",
+  "heroSubtitle": "Keep customers informed and reduce no-shows with automated SMS for service appointments, system checks, and emergency callouts—all threaded to your job records.",
+  "featuresHeading": "Everything You Need to Manage Customer SMS",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Service Appointment Reminders",
+      "desc": "Send SMS confirmations for scheduled water testing, filter changes, softener maintenance, and system inspections automatically. Reduce no-shows by up to 32% with 24-hour and same-day reminders that include job details and arrival windows.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Emergency Callouts",
+      "desc": "When you're heading to a contamination emergency, system failure, or urgent water quality issue, Sophiie automatically texts the customer with your ETA, technician name, and contact details so they know help is coming.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Unified SMS Inbox Threaded to Jobs",
+      "desc": "All text conversations about reverse osmosis quotes, filter replacement schedules, water test results, and service follow-ups automatically link to the customer record and job timeline. See the full communication history in one place.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote Follow-Up Sequences",
+      "desc": "After sending a quote for a whole-home filtration system, bore water treatment, or commercial UV installation, Sophiie automatically follows up via SMS at 3 days, 7 days, and 14 days until you get a response or mark the quote as closed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI-Suggested Replies & Templates",
+      "desc": "Respond faster to customer questions about filter replacement schedules, water quality reports, or service pricing with AI-generated reply suggestions. Save common messages as templates for efficiency across your team.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Messaging Templates",
+      "desc": "Create SMS templates for common scenarios: appointment confirmations for water testing, on-the-way alerts for emergency callouts, filter replacement reminders, and follow-ups on reverse osmosis or softener quotes. Sophiie learns your business tone and customises messages automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automatic Reminders Go Out",
+      "desc": "When you book a water quality test, filter service, or system maintenance visit, Sophiie automatically sends the customer an SMS confirmation with date, time, and what to expect. Follow-up reminders go out 24 hours and 2 hours before the appointment.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Reply—AI Routes or Suggests Responses",
+      "desc": "When a customer texts back asking about bore water treatment costs, filter types, or rescheduling a service, Sophiie flags the message, suggests a reply based on your knowledge base, or routes urgent queries to the right team member. All messages thread to the customer record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Follow-Ups and Review Requests Run Automatically",
+      "desc": "After completing a filtration system install or water softener service, Sophiie sends a follow-up SMS thanking the customer and requesting a Google review. Unanswered quotes get polite nudges at preset intervals, keeping your pipeline warm without manual effort.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie send SMS reminders for recurring water testing schedules?",
+      "a": "Yes. If you service commercial clients on monthly or quarterly water testing schedules, Sophiie automatically sends appointment reminders based on the recurring job pattern. Customers get consistent communication without you lifting a finger."
+    },
+    {
+      "q": "How does the unified inbox work for multiple technicians?",
+      "a": "All SMS conversations with customers are visible to your team in one shared inbox, threaded by customer and job. If a technician is on-site at a reverse osmosis installation and the customer texts with a question, the office admin or another tech can respond immediately with full context."
+    },
+    {
+      "q": "Can I customise messages for different service types?",
+      "a": "Absolutely. You can create unique SMS templates for bore water treatments, whole-home filtration installs, emergency contamination callouts, routine filter replacements, and water softener maintenance. Sophiie pulls the relevant template based on the job type."
+    },
+    {
+      "q": "Does Sophiie handle after-hours SMS enquiries?",
+      "a": "Yes. If a customer texts your business number at 9pm asking about emergency water quality issues or booking a filter replacement, Sophiie can auto-reply with your availability, collect job details, and create a lead for you to follow up the next morning."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-pressure-washing",
+  "pageTitle": "Invoicing for Pressure Washing",
+  "metaDescription": "Automate invoicing for your pressure washing business. Send professional invoices, track payments, integrate with Xero/MYOB, and get paid faster with Sophiie AI.",
+  "heroTitle": "Get Paid Faster with Automated Invoicing for Pressure Washing",
+  "heroSubtitle": "Stop chasing payments and manually creating invoices. Sophiie generates professional invoices from completed jobs, sends automated reminders, and tracks every dollar—so you can focus on washing, not paperwork.",
+  "featuresHeading": "Everything You Need to Invoice Pressure Washing Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Invoices from Completed Jobs",
+      "desc": "As soon as you mark a pressure washing job complete, Sophiie generates a professional invoice with all job details—surface type, square metres, chemicals used, hours on site. No data entry, no templates to fill out. The invoice is sent to the customer within minutes of you packing up the rig.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders and Follow-Ups",
+      "desc": "Sophiie sends polite payment reminders at 7, 14, and 30 days if an invoice goes unpaid. Each reminder is personalised with the customer's name, job address, and invoice amount. No awkward phone calls, no manual tracking—just consistent, professional follow-up that gets you paid.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Seamless Xero, MYOB, and QuickBooks Integration",
+      "desc": "Every invoice syncs automatically to your accounting software. Job costs, GST calculations, customer records—all updated in real time. At BAS time, your books are already sorted. No double handling, no reconciliation headaches.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job, Customer, and Time Period",
+      "desc": "See which job types pay fastest (commercial car parks vs. residential driveways), which customers are reliable, and where your revenue is trending. Filter by month, quarter, or year. Identify slow payers before they become bad debts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates for Every Service",
+      "desc": "Set up templates for different pressure washing services—house wash, driveway clean, commercial building, roof treatment. Each template includes your ABN, payment terms, and service-specific line items. Sophiie picks the right template based on the job type captured when the customer first called.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Job and Mark It Done",
+      "desc": "Finish the pressure washing job—whether it's a driveway, house exterior, or commercial shopfront. In the Sophiie app, tap 'Complete Job'. Add any final notes (extra chemical used, difficult stain removed, customer requested touch-up next month).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Auto-Generates the Invoice",
+      "desc": "Within seconds, Sophiie pulls the job details—customer name, service address, square metres cleaned, chemicals used, hourly rate or fixed price—and creates a professional invoice. GST is calculated automatically. The invoice matches your branding and includes payment options (bank transfer, card).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Invoice Sent and Synced to Accounting Software",
+      "desc": "The invoice is emailed to the customer with a friendly message and payment link. At the same time, it's synced to your Xero, MYOB, or QuickBooks account. The customer record is updated, the job is marked as invoiced, and the expected payment date is logged.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Reminders Until Payment Received",
+      "desc": "If the customer doesn't pay by the due date, Sophiie sends a polite reminder at 7 days, then 14 days, then 30 days. Each reminder includes the invoice PDF and payment link. Once payment is received (manually logged or auto-detected via accounting integration), reminders stop and the job is marked as paid.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle invoicing for both residential and commercial pressure washing jobs?",
+      "a": "Yes. You can set up different invoice templates for residential driveways, house washes, commercial car parks, industrial equipment cleaning, and more. Each template includes the right line items, hourly rates or fixed pricing, and payment terms. Sophiie picks the correct template based on the job type captured when the customer first booked."
+    },
+    {
+      "q": "What happens if a customer disputes an invoice amount?",
+      "a": "If a customer queries the invoice, the conversation is logged in their record and linked to the job timeline. You can adjust the invoice amount, add a credit note, or send a revised invoice—all within Sophiie. Changes sync automatically to your accounting software. The customer gets the updated invoice by email with a note explaining the change."
+    },
+    {
+      "q": "Can I invoice for additional services discovered on-site, like moss treatment or gutter cleaning?",
+      "a": "Absolutely. When you mark a job complete, you can add line items for extra services performed (e.g. 'Roof moss treatment — 2 hours', 'Gutter clean — $150'). Sophiie includes these in the final invoice with itemised pricing. The customer sees a clear breakdown of what they're paying for."
+    },
+    {
+      "q": "How does Sophiie track overdue invoices across multiple customers?",
+      "a": "The invoicing dashboard shows all outstanding invoices sorted by age (0–7 days, 7–14 days, 14–30 days, 30+ days overdue). Each customer's payment history is visible—so you can see if someone is a repeat late payer. Sophiie sends automated reminders, but you can also manually flag high-priority overdue invoices for follow-up calls."
+    }
+  ],
+  "otherTrades": []
+}

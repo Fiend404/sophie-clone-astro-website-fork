@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-excavation-contractors",
+  "pageTitle": "AI Quotes for Excavation Contractors",
+  "metaDescription": "AI-powered quoting software for excavation contractors. Generate professional quotes instantly, automate follow-ups, and track conversions for earthmoving jobs.",
+  "heroTitle": "Win More Excavation Jobs with AI-Powered Quoting",
+  "heroSubtitle": "Generate accurate quotes for site cuts, trenching, and bulk earthworks in minutes. Sophiie's AI captures job details and sends professional quotes while you're still on the tools.",
+  "featuresHeading": "AI Quoting Built for Excavation Contractors",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Specific Quote Templates for Every Dig",
+      "desc": "Customisable quote templates for site cuts, trenching, footings, driveways, dam work, and bulk earthworks. Include equipment rates (20T excavator, 5T bobcat, tipper hire), cubic metre calculations, rock breaking surcharges, and site access fees. Each template auto-populates with job-specific measurements and conditions captured during the initial enquiry.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automatic Quote Generation from Site Details",
+      "desc": "When a customer calls about excavation work, Sophiie's AI captures the dig depth, soil type, access constraints, site location, and spoil removal requirements. The system generates a detailed quote with cubic metre estimates, machine hours, tip fees, and travel charges — all while you're still on site with your current job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Smart Follow-Up on Unanswered Quotes",
+      "desc": "Excavation quotes often sit unanswered while builders wait for council approvals or compare prices. Sophiie automatically sends polite follow-ups at 3 days, 7 days, and 14 days. Track which quotes are under review, which need price adjustments, and which jobs have gone to competitors — so you know when to chase and when to move on.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "See your win rate by job type: are you converting 60% of residential site cuts but only 20% of commercial bulk earthworks? Track average quote value, time to acceptance, and reasons for lost quotes. Identify which services are most profitable and which quotes need pricing adjustments to stay competitive in your region.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Multi-Phase Quote Breakdowns",
+      "desc": "Split complex excavation projects into clear phases: initial cut, rock breaking, footing excavation, backfill, and compaction. Each phase has its own cost breakdown, equipment requirements, and timeline. Customers see exactly what they're paying for, and you can invoice progressively as each stage completes — improving cash flow on large earthmoving jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Enquiry Captured",
+      "desc": "A builder calls about excavation for a new house slab. Sophiie's AI asks about dig depth, soil type, site access, and spoil disposal needs. All details are logged instantly, even if you're operating machinery or stuck in traffic on the M1.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Generates Detailed Quote",
+      "desc": "Sophiie pulls your excavation rates, calculates cubic metres, adds rock breaking surcharges if needed, includes tipper hire and tip fees, and generates a professional PDF quote. The system uses your standard margins for residential vs commercial work and adjusts for travel distance from your depot.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Quote Sent & Follow-Ups Automated",
+      "desc": "The quote is emailed to the builder with your ABN, insurance details, and payment terms. Sophiie schedules automatic follow-ups if there's no response. You get notified when the builder opens the quote or requests changes — so you can prioritise hot leads over tyre-kickers.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Conversions & Refine Pricing",
+      "desc": "See which quotes convert fastest and which sit unanswered. Spot patterns: maybe your trenching quotes close in 2 days but bulk earthworks take 3 weeks. Adjust pricing for different job types, regions, or soil conditions based on real conversion data — not guesswork.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie's quoting system handle varying soil conditions and rock allowances?",
+      "a": "Yes. You can set up conditional pricing for different soil types (clay, sand, rock) and include optional rock breaking surcharges. When Sophiie captures the enquiry, it asks about ground conditions and automatically includes the relevant rates. You can also flag quotes for manual review if the site sounds complex or if the customer mentions ledge rock or contaminated fill."
+    },
+    {
+      "q": "How does Sophiie calculate cubic metres and spoil removal costs?",
+      "a": "Sophiie uses your pre-set formulas based on dig dimensions (length × width × depth). You configure your rates per cubic metre for different job types, plus tipper hire and tip fees. For complex shapes or batters, the system flags the quote for you to verify manually. All calculations are transparent in the PDF so customers understand the breakdown."
+    },
+    {
+      "q": "What happens if a customer wants to change the scope after receiving a quote?",
+      "a": "Sophiie tracks all quote versions and changes. If a builder calls back to add retaining wall footings or extra depth, the AI logs the request and generates a revised quote with the updated scope and pricing. You can compare the original and revised quotes side-by-side, and all versions are stored in the job timeline."
+    },
+    {
+      "q": "Can I use different quote templates for residential vs commercial excavation?",
+      "a": "Absolutely. Set up separate templates for residential site cuts, commercial bulk earthworks, dam work, trenching, and demolition prep. Each template has its own pricing structure, payment terms, and standard inclusions. Sophiie selects the right template based on the job type captured during the enquiry, ensuring your quotes always match the work scope."
+    }
+  ],
+  "otherTrades": []
+}

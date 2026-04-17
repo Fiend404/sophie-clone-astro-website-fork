@@ -1,0 +1,92 @@
+{
+  "slug": "appliance-repair",
+  "pageTitle": "AI for Appliance Repair Businesses | Sophiie AI",
+  "metaDescription": "AI-powered office manager for appliance repair businesses. Answer every call, schedule jobs, manage quotes and invoices. Save 15+ hours/week on admin.",
+  "heroTitle": "Stop Losing Jobs to Missed Calls and Admin Chaos",
+  "heroSubtitle": "Sophiie is your AI office manager — answering calls 24/7, booking jobs, managing quotes, and handling customer follow-ups so you can focus on fixing appliances, not chasing paperwork",
+  "features": [
+    {
+      "title": "Never Miss Another Repair Call",
+      "desc": "Sophiie answers every call while you're under a washing machine or elbow-deep in a refrigerator. She captures the appliance type, fault description, customer details, and urgency level — then books them straight into your calendar or flags for a call-back. After-hours fridge breakdowns and weekend dishwasher emergencies get handled instantly, no answering service needed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Scheduling Built for Service Routes",
+      "desc": "Drag-and-drop calendar that optimises your day by postcode and job type. Book same-day emergencies without double-booking, send automated SMS reminders (cuts no-shows by 32%), and share real-time ETAs when you're running late. Perfect for managing warranty call-outs, commercial contracts, and one-off residential repairs in a single view.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Job Tracking from Call-Out to Cash",
+      "desc": "Every repair job gets a timeline: initial call notes, appliance make/model, fault photos, parts ordered, work completed, invoice sent. Track warranty claims separately, flag repeat customers with recurring issues, and hand over commercial contracts to your team without missed details. No more digging through texts to find what was wrong with Mrs Chen's oven.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified Messaging for Every Customer",
+      "desc": "One inbox for all SMS, email, and call transcripts. Send automated 'on my way' alerts, parts arrival notifications, and invoice reminders. Template replies for common questions ('Do you service Miele?', 'How much for a dryer belt?'). Every message threads back to the customer record and job history, so you never lose context mid-conversation.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Website Chat That Books Jobs While You Sleep",
+      "desc": "AI chatbot on your website answers FAQs about brands you service, call-out fees, and warranty work. Captures appliance details (brand, model, age, fault) and books available slots automatically. Perfect for after-hours enquiries from property managers needing commercial oven repairs or homeowners with broken fridges who'd otherwise call your competitor.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    },
+    {
+      "title": "Train Sophiie on Your Business",
+      "desc": "Upload your call-out fee structure, service area postcodes, brands you specialise in (Fisher & Paykel, Bosch, LG), and parts supplier details. Sophiie learns your pricing for common repairs, when to quote vs. book immediately, and how you want warranty jobs handled differently. She sounds like your business, not a generic call centre.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Phone and Calendar",
+      "desc": "Forward your business line to Sophiie's number (takes 5 minutes). Sync your Google or Outlook calendar so she can book jobs into available slots. Import your existing customer list from spreadsheets, ServiceM8, or your old CRM.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Teach Sophiie Your Services and Pricing",
+      "desc": "Tell her which appliances you service (whitegoods, commercial kitchen, laundry, HVAC), your service areas, call-out fees, and common repair pricing. Upload FAQs about warranty work, parts availability, and booking policies. She'll use this to answer customers accurately and route urgent jobs correctly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Go Live and Watch Jobs Roll In",
+      "desc": "Sophiie starts answering calls immediately. She books straightforward repairs, flags complex jobs for your review, and sends you real-time summaries after every call. Check her work in the dashboard, tweak responses if needed, and let her learn your preferences over the first week.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Scale Without Hiring Admin Staff",
+      "desc": "As call volume grows, Sophiie handles overflow seamlessly. Add team members to the calendar for multi-technician scheduling. Use job timelines to onboard new techs faster. Track which appliance brands and fault types drive the most revenue, and adjust your marketing accordingly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with ServiceM8 or Xero?",
+      "a": "Yes. Sophiie syncs with ServiceM8, Xero, MYOB, and QuickBooks. Jobs created in Sophiie can push to ServiceM8 for dispatch and invoicing, or sync directly to your accounting software. You can also use Sophiie standalone if you don't have existing systems."
+    },
+    {
+      "q": "How much does it cost for an appliance repair business?",
+      "a": "Around $300 AUD per month for unlimited calls, scheduling, job management, and messaging. No lock-in contracts, no per-call fees, no hidden costs. That's less than hiring a part-time receptionist for 8 hours a week, and Sophiie works 24/7 including weekends and public holidays."
+    },
+    {
+      "q": "Can Sophiie handle after-hours emergency call-outs?",
+      "a": "Absolutely. She answers 24/7 and knows how to triage urgency. A broken fridge in summer or a commercial kitchen oven down before lunch service gets flagged as urgent and you receive an instant SMS/email. Non-urgent jobs (like a dishwasher rattling slightly) get booked into your next available slot without waking you at 2am."
+    },
+    {
+      "q": "What if a customer asks about a specific appliance brand we don't service?",
+      "a": "Sophiie will politely let them know you don't service that brand and offer to take their details in case your service offering changes. You can also train her to recommend a competitor for brands you don't handle (builds goodwill) or focus only on the brands you specialise in (Fisher & Paykel, Miele, Bosch, etc.)."
+    },
+    {
+      "q": "How does calendar booking work for same-day emergencies?",
+      "a": "You set your availability windows and buffer times. Sophiie books jobs into open slots automatically. For same-day emergencies, she can flag you via SMS for approval before confirming, or auto-book if you've marked emergency slots. You stay in control but don't need to answer every call yourself."
+    },
+    {
+      "q": "Can Sophiie track warranty jobs separately from paid repairs?",
+      "a": "Yes. Tag jobs as warranty, insurance claim, commercial contract, or standard call-out. Each job type can have different workflows (e.g. warranty jobs need photos and parts receipts), and you can report on revenue by category. Helps massively at tax time and for tracking manufacturer warranty claim volumes."
+    }
+  ],
+  "otherTrades": []
+}

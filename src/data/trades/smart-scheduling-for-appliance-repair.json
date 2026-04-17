@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-appliance-repair",
+  "pageTitle": "Smart Scheduling for Appliance Repair",
+  "metaDescription": "AI-powered scheduling software for appliance repair businesses. Automated booking, SMS reminders, optimised route planning, and calendar management to reduce no-shows by 32%.",
+  "heroTitle": "Smart Scheduling Software Built for Appliance Repair Technicians",
+  "heroSubtitle": "Stop juggling service calls on scraps of paper. Sophiie's AI-powered scheduling keeps your appliance repair jobs organised, technicians on time, and customers informed with automated reminders.",
+  "featuresHeading": "Smart Scheduling Features for Appliance Repair Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Availability-Based Booking for Appliance Jobs",
+      "desc": "Sophiie's calendar knows when you're free and when you're elbow-deep in a faulty compressor. When customers request service appointments, the system only offers available time slots that match the job type—a quick stove element replacement gets a 1-hour window, while a full washing machine diagnostic and repair gets the 2-3 hours it actually needs. No more double-bookings or promising a Tuesday morning slot when you're already scheduled for a commercial oven service across town.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders That Reduce No-Shows",
+      "desc": "Customers forget appointments. It's the nature of domestic appliance repairs—they book you in for next week's fridge repair, then lose track of the date. Sophiie sends automated SMS reminders 24 hours before each job with the service time, technician name, and expected arrival window. No-show rates drop by roughly 32%, which means fewer wasted trips and more billable hours actually repairing dishwashers and ovens instead of chasing down MIA customers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Drag-and-Drop Rescheduling for Last-Minute Changes",
+      "desc": "Parts delayed? Customer needs to move their dryer repair forward a day? An emergency refrigeration job just came through? Sophiie's drag-and-drop calendar lets you reshuffle your schedule in seconds. Move jobs between time slots, reassign bookings to different technicians if you have a team, and watch the system automatically update SMS notifications to customers. No spreadsheet gymnastics, no frantic phone tag—just visual, instant schedule control.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Route Optimisation Between Repair Jobs",
+      "desc": "Appliance repair means multiple service calls per day across different suburbs. Sophiie's scheduling engine maps your jobs geographically and suggests the most efficient running order to minimise drive time. If you've got a freezer repair in Kellyville, a washing machine service in Castle Hill, and an oven diagnostic in Rouse Hill, the system sequences them logically instead of having you backtrack. More jobs per day, less fuel, less windscreen time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Team Calendar Management for Multi-Technician Businesses",
+      "desc": "Running a crew of appliance techs? Sophiie's shared calendar shows everyone's availability, skill sets, and current job load in real time. Assign the dishwasher expert to commercial kitchen jobs and the refrigeration specialist to cold room repairs. Technicians see their daily schedule on mobile, customers get automated 'on the way' alerts with the right tech's name, and you avoid the nightmare of two people showing up to the same cooktop repair or nobody showing up at all.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Calendar",
+      "desc": "Link Sophiie to your existing Google Calendar or use Sophiie's built-in scheduling system. Set your working hours, standard job durations for different appliance types (30 mins for element replacements, 90 mins for full diagnostics), and any recurring commitments like parts pickup days or warranty training.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Bookings Flow Into Your Schedule Automatically",
+      "desc": "When customers call Sophiie's AI phone answering or submit enquiries through your website chatbot, the system captures their appliance issue and preferred time. Sophiie checks your availability, books the appointment into the first suitable slot, and sends the customer an instant SMS confirmation with date, time, and what to expect.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Customers Locked In",
+      "desc": "24 hours before each repair job, Sophiie sends an automated SMS reminder with arrival time and tech details. On the morning of the job, customers get an 'on the way' alert when you're heading to their address. If you need to reschedule, drag the booking to a new slot and Sophiie notifies the customer immediately—no manual texting required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review and Optimise Your Weekly Schedule",
+      "desc": "Every Monday morning, check Sophiie's calendar overview to see your job density across the week. Spot gaps where you can squeeze in express repairs, identify suburbs where you have multiple bookings (opportunity to batch travel), and adjust tech assignments if someone's overloaded with complex jobs. The system learns your patterns and suggests schedule improvements over time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle emergency appliance repair bookings?",
+      "a": "Yes. Sophiie's scheduling system flags urgent jobs (e.g. fridge not cooling, commercial oven down) and either slots them into the nearest available gap or notifies you immediately if the calendar is full. You can set 'emergency buffer' slots that stay open for same-day breakdowns, or override the schedule manually for genuine emergencies. Customers get real-time confirmation of when you'll arrive."
+    },
+    {
+      "q": "Does the scheduling system work for both residential and commercial appliance repair?",
+      "a": "Absolutely. You can tag jobs as 'residential' or 'commercial' and assign different default durations—a home dishwasher repair might be 60 minutes, while a commercial kitchen equipment service could be 2-3 hours. The calendar reflects these differences when suggesting available slots, and you can prioritise commercial clients if that's your business model."
+    },
+    {
+      "q": "What happens if a customer doesn't respond to the SMS reminder?",
+      "a": "If a customer doesn't confirm their appointment after the 24-hour reminder, Sophiie can send a follow-up SMS or flag the booking as 'unconfirmed' in your calendar. You decide the policy—some appliance repair businesses call unconfirmed customers an hour before the job, others just show up. The system adapts to your workflow, not the other way around."
+    },
+    {
+      "q": "Can I block out time for parts collection or warranty work?",
+      "a": "Yes. Create 'unavailable' blocks in your calendar for parts runs, manufacturer training, or warranty callbacks. Sophiie won't offer those slots to new bookings. You can also set recurring blocks—like every Thursday morning for parts pickup—and the system remembers them week to week. Your actual availability stays accurate without constant manual updates."
+    }
+  ],
+  "otherTrades": []
+}

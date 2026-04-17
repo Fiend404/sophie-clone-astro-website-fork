@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-auto-detailing",
+  "pageTitle": "Jobs Manager for Auto Detailing",
+  "metaDescription": "Streamline your auto detailing business with centralised job tracking. From enquiry to invoice, manage every detail, polish, and ceramic coating job in one place.",
+  "heroTitle": "Track Every Detail Job From Booking to Buffer",
+  "heroSubtitle": "Stop losing track of ceramic coating stages, polish schedules, and customer preferences. Sophiie's Jobs Manager gives auto detailers one centralised system to manage every job from first enquiry to final invoice.",
+  "featuresHeading": "Everything You Need to Manage Auto Detailing Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Visual Job Timeline for Every Detail Project",
+      "desc": "Each auto detailing job gets its own timeline tracking every stage: paint correction quoted, ceramic coating scheduled, interior detail in progress, final inspection complete. Add photos of swirl marks, coating applications, and before/after shots directly to the job record. Perfect for multi-stage jobs like full paint corrections or ceramic coating packages that span several days.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Service-Specific Job Templates",
+      "desc": "Create custom job templates for your most common services: basic wash and wax, interior detail, paint correction packages, ceramic coating applications, headlight restoration. Each template includes your standard task checklist, estimated duration, product requirements, and typical pricing. Works like an auto detailing work order template but smarter—it auto-populates based on service type and tracks completion automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Product and Chemical Tracking Per Job",
+      "desc": "Record which products, compounds, and coatings were used on each vehicle. Track ceramic coating batch numbers for warranty purposes, note specific polishing compounds for paint types, and document sealants applied. When a customer returns six months later asking what coating they got, you'll know instantly. Essential for maintaining consistency across multi-step correction jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Team Handover for Multi-Day Jobs",
+      "desc": "When a paint correction job carries over to the next day or another detailer takes over a ceramic coating cure, the job record shows exactly what's been completed. Notes on paint thickness readings, correction stages finished, areas needing extra attention, and next steps are all visible. No more verbal handovers or lost sticky notes. Critical for shops with multiple detailers or jobs that span several days.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Vehicle History and Maintenance Records",
+      "desc": "Every job is linked to the vehicle record, creating a complete service history. See when the last ceramic coating was applied, what paint correction stages have been done, interior products used, and upcoming maintenance recommendations. When a regular customer books their annual coating top-up, you'll know exactly what was done last time and what products were used on their specific paint type.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Ceramic Coating Package",
+      "desc": "A customer enquires about a full paint correction and ceramic coating. Sophiie creates a new job record automatically, pre-filling your ceramic coating template with standard tasks: wash and decontamination, paint thickness reading, multi-stage correction, panel wipe, coating application, cure time, final inspection. You adjust based on the vehicle's paint condition and book it into your schedule.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Track Each Correction Stage",
+      "desc": "As you work through the job, update the status for each stage: decontamination complete, first cut finished, second polish done, coating prep complete. Add photos of paint thickness readings, before/after swirl mark shots, and coating application angles. Each update timestamps automatically and appears in the job timeline, creating a complete record of the multi-day correction process.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Document Products and Techniques Used",
+      "desc": "In the job notes, record the specific compounds used for each correction stage, the ceramic coating product and batch number, cure time conditions, and any special techniques for problem areas. This becomes your reference for warranty claims and when the customer returns for maintenance. The job record links to the vehicle history, so next year's top-up references this exact setup.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete Job and Reference for Future Services",
+      "desc": "Mark the job complete once the final inspection is done and the customer collects their vehicle. The job moves to 'complete' status but remains searchable and linked to the vehicle record. When the same customer books their 12-month coating top-up or refers a friend with the same car model, you pull up this job to see exactly what correction stages were needed, products used, and time invested—making your next quote and service more accurate.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track multi-day paint correction jobs across different stages?",
+      "a": "Yes, absolutely. Each job has a timeline showing every stage from wash and decontamination through each correction step to final coating application. You can update the status as you complete each stage, add photos of paint readings and progress shots, and include notes on specific problem areas or techniques used. If a job carries over multiple days or another detailer helps finish, they can see exactly what's been done and what's left. Perfect for complex jobs like full paint corrections or ceramic coating packages that require cure time between stages."
+    },
+    {
+      "q": "How does the Jobs Manager handle ceramic coating warranty tracking?",
+      "a": "Every job record can include the ceramic coating product name, batch number, application date, and cure conditions. This information links to the vehicle record, creating a complete service history. When a customer returns for a warranty claim or maintenance top-up, you can instantly pull up what coating was applied, when, and under what conditions. You can also set reminders for recommended maintenance intervals (e.g. 12-month top-up inspections) so you can proactively reach out to customers when their coating is due for care."
+    },
+    {
+      "q": "Can I create templates for my most common detailing packages?",
+      "a": "Yes, you can create custom job templates for each of your service packages: basic wash and wax, interior detail, paint correction levels (1-stage, 2-stage, 3-stage), ceramic coating applications, headlight restoration, engine bay details. Each template includes your standard checklist of tasks, estimated time, typical products used, and pricing guidelines. When a new job comes in, you select the relevant template and it auto-populates the job with your standard workflow. You can then customise based on the specific vehicle's needs."
+    },
+    {
+      "q": "Does the Jobs Manager integrate with my existing detailing software or booking system?",
+      "a": "Sophiie's Jobs Manager is a standalone system designed to centralise all your job tracking in one place. It works alongside your existing tools—you can continue using your preferred booking calendar or accounting software, and manually sync key information. The Jobs Manager focuses on tracking job progress, storing photos and notes, and maintaining vehicle service histories. For businesses wanting a single unified system, Sophiie also includes scheduling, invoicing, and customer management features that work seamlessly with the Jobs Manager."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-pest-control",
+  "pageTitle": "Jobs Manager for Pest Control",
+  "metaDescription": "Centralised job tracking for pest control businesses. Manage termite inspections, rodent treatments, and commercial contracts from enquiry to invoice in one timeline.",
+  "heroTitle": "Track Every Pest Job From Inspection to Invoice",
+  "heroSubtitle": "Stop losing track of follow-up treatments, chemical applications, and warranty work. Sophiie's Jobs Manager gives pest controllers one timeline for every residential, commercial, and termite job.",
+  "featuresHeading": "How Sophiie's Jobs Manager Works for Pest Control",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Timeline for Multi-Visit Treatments",
+      "desc": "Termite baiting programs, rodent monitoring, and commercial contracts often need 3–6 visits over weeks or months. Each job timeline logs every inspection, treatment, and follow-up visit with dates, technician notes, and chemical usage. You always know what's been done and what's still due.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Photo and Document Library Per Job",
+      "desc": "Upload pre-treatment photos, chemical safety data sheets, termite inspection reports, and baiting station maps directly to the job record. When you return for a 3-month follow-up, every document is in one place. No more hunting through emails or van folders.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Handover Notes Between Technicians",
+      "desc": "When Tech A installs termite monitors and Tech B checks them 6 weeks later, all installation details, bait station locations, and access notes are in the job timeline. Clean handovers mean no missed treatments and no callbacks from confused customers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Automatic Warranty and Follow-Up Tracking",
+      "desc": "Set warranty periods and callback windows per job type. Sophiie flags when a termite warranty is due for annual inspection, or when a spider treatment is inside its 30-day callback period. You never miss a warranty obligation or scheduled revisit.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Job Profitability and Material Tracking",
+      "desc": "Log chemical usage, labour hours, and equipment costs per job. See at a glance whether that commercial cockroach contract is profitable or whether your termite treatments are eating margin. Track which jobs need re-quoting or price adjustments.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Created from Enquiry",
+      "desc": "A homeowner calls about termites in the garage. Sophiie captures the details and creates a job record with the customer's address, issue description, and preferred contact times. The job sits in 'Enquiry' stage until you inspect and quote.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Inspection and Quote Added to Timeline",
+      "desc": "You inspect the property, take photos of termite damage, and add notes about subfloor access and garden beds. Upload the inspection report and move the job to 'Quoted'. When the customer accepts, it moves to 'Scheduled' and appears in your calendar.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Treatment Logged with Photos and Chemical Details",
+      "desc": "Tech arrives on site, installs bait stations around the perimeter, and logs station locations and chemical batch numbers in the job timeline. Before/after photos are uploaded. Job moves to 'In Progress' with a 6-week follow-up scheduled automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Follow-Up and Warranty Tracking",
+      "desc": "Six weeks later, Sophiie flags the job for monitoring check. Tech B opens the job timeline, sees exactly where stations were placed, checks activity, and logs results. Job moves to 'Complete' when treatment is successful. Warranty period auto-tracks for annual inspections.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track warranty periods for termite treatments?",
+      "a": "Yes. Set warranty durations per job type (e.g. 7 years for termite barrier treatments). Sophiie automatically flags jobs coming up for annual inspections or warranty renewals. You'll never miss a warranty obligation or lose a repeat customer."
+    },
+    {
+      "q": "How do I track chemical usage and batch numbers per job?",
+      "a": "Add chemical type, batch number, application rate, and quantity used directly to the job timeline. Upload SDS sheets and treatment certificates. When you need to prove which chemical was used 18 months ago, it's all in the job record."
+    },
+    {
+      "q": "Can multiple techs work on the same termite job?",
+      "a": "Absolutely. One tech does the inspection and quote, another installs monitors, a third checks them 8 weeks later. Every tech sees the full job history, notes, and photos. Handovers are clean and nothing gets missed between visits."
+    },
+    {
+      "q": "Does it track follow-up visits for rodent baiting programs?",
+      "a": "Yes. Set recurring follow-up intervals per job (e.g. monthly bait checks for commercial sites). Sophiie schedules each visit automatically and logs what was done at each check. Perfect for ongoing commercial contracts and quarterly service agreements."
+    }
+  ],
+  "otherTrades": []
+}

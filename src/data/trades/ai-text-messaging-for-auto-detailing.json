@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-auto-detailing",
+  "pageTitle": "AI Text Messaging for Auto Detailing",
+  "metaDescription": "Automated SMS for auto detailing businesses. Send appointment confirmations, on-the-way alerts, and review requests. Unified messaging inbox with AI-suggested replies.",
+  "heroTitle": "Never Miss a Customer Message Again",
+  "heroSubtitle": "Sophiie's AI text messaging handles appointment confirmations, on-the-way alerts, and customer follow-ups automatically — so you can focus on delivering show-quality details.",
+  "featuresHeading": "Everything You Need to Manage Customer Messaging",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations",
+      "desc": "Send SMS confirmations the moment a detail is booked. Include date, time, service type (paint correction, ceramic coating, interior detail), and vehicle details. Reduce no-shows by 32% with automated reminder texts 24 hours before arrival.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way and Job Update Alerts",
+      "desc": "Automatically text customers when you're 15 minutes away for a mobile detail. Send progress updates when a multi-stage job moves from wash to polish to ceramic coating. Keep customers informed without stopping work to type messages.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Unified Messaging Inbox",
+      "desc": "All customer SMS threads in one place, linked to their service history and vehicle records. See past messages about paint protection inquiries, ceramic coating quotes, or interior restoration jobs — no scrolling through your personal phone.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote Follow-Ups and Review Requests",
+      "desc": "Automatically follow up on paint correction quotes after 3 days. Send review request texts 24 hours after job completion with direct links to Google or Facebook. AI suggests personalised messages based on the service provided (full detail, headlight restoration, ceramic coating).",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI-Suggested Replies and Templates",
+      "desc": "Get AI-generated reply suggestions for common customer questions about detailing packages, paint protection duration, ceramic coating pricing, or booking availability. Save templates for frequent messages like 'Your interior detail is complete' or 'Ceramic coating curing instructions'.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Detail",
+      "desc": "Sophiie instantly sends an SMS confirmation with the service type (e.g. 'Full exterior detail + ceramic coating'), appointment time, and vehicle details. Customer gets all the info without you lifting a finger.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automated Reminders and Updates",
+      "desc": "24 hours before the appointment, Sophiie texts a reminder. On job day, it sends an 'on-the-way' alert when you're 15 minutes out. For multi-hour jobs, it can send progress updates (e.g. 'Paint correction complete, starting ceramic coating now').",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customer Replies or Asks Questions",
+      "desc": "Messages come into Sophiie's unified inbox, threaded with the customer's service history. AI suggests replies based on context (e.g. 'How long until the ceramic coating cures?' gets an instant template with your standard 7-day care instructions).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Post-Job Follow-Up and Reviews",
+      "desc": "After the detail is marked complete, Sophiie texts a thank-you message and review request with a direct link. If a quote wasn't accepted, it follows up after 3 days. You build 5-star reviews and rebook customers without manual chasing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie send different messages for different detailing services?",
+      "a": "Yes. Sophiie tailors messages based on service type — a ceramic coating job gets curing instructions, a paint correction includes care tips, and a basic wash gets a simple thank-you. You can customise templates for every service you offer."
+    },
+    {
+      "q": "What if a customer asks a technical question about paint protection?",
+      "a": "Sophiie's AI suggests replies based on your knowledge base and past conversations. For complex technical questions (e.g. 'Will ceramic coating protect against rock chips?'), it flags the message for you to respond personally or suggests your pre-written answer from templates."
+    },
+    {
+      "q": "Does Sophiie integrate with my existing mobile number?",
+      "a": "Sophiie can use a dedicated business number or integrate with your current number via supported platforms. All messages sync to the unified inbox, so you're not juggling multiple apps or devices. Customers see replies coming from your business."
+    },
+    {
+      "q": "How does the review request feature work for auto detailing?",
+      "a": "After a job is marked complete, Sophiie waits 24 hours (so the customer has driven the car and appreciated the work), then sends a friendly text with a direct link to your Google Business or Facebook page. You can customise the timing and message for different service types — e.g. ceramic coatings might wait 7 days so the customer sees the full water-beading effect."
+    }
+  ],
+  "otherTrades": []
+}

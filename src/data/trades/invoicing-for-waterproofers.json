@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-waterproofers",
+  "pageTitle": "Invoicing for Waterproofers",
+  "metaDescription": "Automated invoicing software for waterproofing businesses. Create invoices, track payments, automate reminders. Integrates with Xero and MYOB.",
+  "heroTitle": "Professional Invoicing That Gets You Paid Faster",
+  "heroSubtitle": "Sophiie creates, sends, and tracks invoices for your waterproofing jobs—automatically. From bathroom membranes to balcony remediation, get paid on time without the admin headache.",
+  "featuresHeading": "Invoicing Features Built for Waterproofing Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Linked Invoice Generation",
+      "desc": "Every waterproofing job in Sophiie automatically generates a professional invoice when marked complete. All materials used (membranes, primers, sealants), labour hours, and scope variations are pulled straight from the job record. Whether it's a bathroom renovation, basement tanking, or external wall waterproofing, your invoice is accurate and ready to send in seconds—no data re-entry, no forgotten items.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie automatically sends payment reminders to customers with overdue invoices. You set the schedule—7 days, 14 days, 30 days—and the system handles it. No more awkward phone calls or manually tracking who owes what. For waterproofing contractors juggling multiple renovation projects or commercial remediation work, automated follow-ups mean you get paid faster without the admin burden.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Integration",
+      "desc": "Sophiie syncs directly with Xero, MYOB, and QuickBooks. Every invoice created, payment received, or reminder sent flows straight into your accounting software. Your BAS is always up to date, and your accountant has real-time visibility. Spend less time reconciling spreadsheets and more time on the tools—whether you're installing laundry membranes or sealing retaining walls.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job and Customer",
+      "desc": "See exactly where your money is at any moment. Sophiie tracks outstanding invoices by job type (residential, commercial, remediation), customer, and time period. Know which clients pay on time and which need chasing. Identify your most profitable job types—internal wet areas, external facade sealing, basement tanking—and make smarter business decisions based on real cash flow data, not guesswork.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates",
+      "desc": "Create professional, branded invoices that reflect the quality of your waterproofing work. Add your ABN, logo, payment terms, and job-specific line items. Separate templates for different job types—shower recesses, balcony membranes, external tanking, commercial remediation—ensure every invoice looks professional and includes the right detail. Customers trust what they see, and a polished invoice speeds up payment.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Job, Auto-Generate Invoice",
+      "desc": "When you mark a waterproofing job as complete—whether it's a bathroom membrane, balcony remediation, or basement tanking—Sophiie instantly creates an invoice. All materials (primers, membranes, sealants), labour hours, and any approved variations are pulled from the job record. No manual data entry. Just review, customise if needed, and send.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Send Professional Invoices Instantly",
+      "desc": "Hit send and your customer receives a branded, professional invoice via email. Payment links, ABN, terms, and job details are all included. Whether it's a homeowner who's just had their shower recess waterproofed or a builder waiting for balcony membrane certification, they get a polished invoice immediately—while you're still packing up the ute.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Payment Reminders",
+      "desc": "If payment isn't received by the due date, Sophiie automatically sends a friendly reminder. You set the schedule—7, 14, or 30 days overdue. The system handles follow-ups so you don't have to track who owes what or make awkward phone calls. Just check your dashboard to see outstanding amounts and expected payment dates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Cash Flow and Sync to Xero",
+      "desc": "Every invoice, payment, and reminder syncs to Xero, MYOB, or QuickBooks in real time. See which jobs are paid, which are overdue, and where your cash flow stands. Filter by customer, job type (residential vs commercial), or time period. Your accountant has everything they need for BAS, and you know exactly how much is in the pipeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle invoices for different types of waterproofing jobs?",
+      "a": "Yes. You can create separate invoice templates for different services—bathroom membranes, balcony waterproofing, basement tanking, external facade sealing, or commercial remediation. Each template can include specific line items, terms, and pricing structures. When a job is completed, Sophiie uses the correct template automatically based on the job type."
+    },
+    {
+      "q": "How does Sophiie integrate with Xero and MYOB?",
+      "a": "Sophiie syncs directly with Xero, MYOB, and QuickBooks. Every invoice you create, payment you receive, and reminder you send flows into your accounting software in real time. There's no manual export/import or double-entry. Your books stay up to date automatically, making BAS and end-of-year reporting much simpler."
+    },
+    {
+      "q": "What happens if a customer doesn't pay on time?",
+      "a": "Sophiie automatically sends payment reminders based on the schedule you set. If an invoice is 7, 14, or 30 days overdue, the system sends a polite follow-up email. You can customise the reminder tone and frequency. You'll also see all overdue invoices on your dashboard, so you know exactly who to chase and when."
+    },
+    {
+      "q": "Can I include materials and labour separately on waterproofing invoices?",
+      "a": "Absolutely. Sophiie lets you itemise materials (membranes, primers, sealants, reinforcement mesh) and labour separately. You can also include scope variations, additional coats, or site-specific charges. Everything from the job record flows into the invoice, so it's accurate and transparent. Customers see exactly what they're paying for."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-lawn-care",
+  "pageTitle": "AI Email Responder for Lawn Care",
+  "metaDescription": "Automated email management for lawn care businesses. Sophiie's AI email responder handles enquiries, confirms bookings, and answers customer questions 24/7.",
+  "heroTitle": "Never Miss Another Email Enquiry",
+  "heroSubtitle": "AI-powered email management that responds to lawn care enquiries, confirms bookings, and answers customer questions instantly—even when you're on the mower.",
+  "featuresHeading": "Email Management Built for Lawn Care Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Email Response",
+      "desc": "Sophiie monitors your inbox around the clock and automatically replies to lawn care enquiries. Whether it's a request for hedge trimming, lawn mowing quotes, or questions about seasonal fertilisation programs, customers get instant professional responses—no more waiting until you're off the job site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Booking Confirmations & Updates",
+      "desc": "Automatically confirms scheduled mowing appointments, sends service reminders, and handles rescheduling requests via email. When customers need to change their fortnightly mowing slot or ask about next week's service, Sophiie replies with your availability and updates the calendar—all without you touching a keyboard.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "FAQ Handling & Knowledge Base",
+      "desc": "Answers common lawn care questions using your business's service information. 'Do you offer garden bed maintenance?' 'What's included in the spring clean-up?' 'Can you handle ride-on areas?' Sophiie pulls answers from your knowledge base and responds in your business's tone—consistent, professional replies every time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Attachment Library & Documents",
+      "desc": "Automatically sends service lists, pricing guides, seasonal care tips, and maintenance schedules when customers ask. Keep PDFs of your lawn care packages, fertilisation programs, and payment terms ready to go. Sophiie attaches the right document based on the enquiry—no more hunting through folders to email a brochure.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Smart Routing for Complex Queries",
+      "desc": "When an email requires your expertise—diseased turf diagnosis, irrigation system issues, commercial property quotes—Sophiie flags it and routes it to you with context. Handles the routine so you can focus on the questions that need your professional judgement. All emails thread back to the customer record.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Email Arrives",
+      "desc": "A property owner emails asking about weekly mowing services and garden bed maintenance. Sophiie receives the enquiry instantly, analyses the content, and identifies it as a service request.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Drafts Professional Reply",
+      "desc": "Sophiie pulls information from your knowledge base—service areas, pricing structure, availability—and crafts a personalised response explaining your lawn care packages, confirming you service their suburb, and offering available days for a quote visit.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Follow-Up Sequence",
+      "desc": "If the customer doesn't respond within 48 hours, Sophiie sends a friendly follow-up asking if they have questions or would like to proceed. When they reply expressing interest, Sophiie offers calendar slots for your quote visit—no back-and-forth needed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Customer Record Updated",
+      "desc": "All email correspondence automatically links to the customer's record. You can see the full conversation history, attached documents, and booking status in one place. When you arrive for the quote, you already know exactly what they're after.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle specific lawn care questions about my services?",
+      "a": "Yes. You teach Sophiie about your services—mowing, edging, fertilisation, aeration, pest control, seasonal programs—and it uses that information to answer customer emails accurately. If someone asks 'Do you offer buffalo lawn renovation?' or 'What's in your autumn treatment package?', Sophiie replies based on what you actually offer."
+    },
+    {
+      "q": "What happens if a customer emails about a lawn disease or technical issue?",
+      "a": "Sophiie recognises complex or technical queries that need your expertise and flags them for your review. It'll send an initial response acknowledging the email and letting the customer know you'll follow up personally with recommendations. You stay in control of specialised advice while routine enquiries are handled automatically."
+    },
+    {
+      "q": "Does it work with my existing email address?",
+      "a": "Absolutely. Sophiie connects to your current business email (Gmail, Outlook, etc.). Customers email your normal address, Sophiie monitors the inbox and replies on your behalf. You can still access your email as usual and jump in anytime. All sent emails show your business name and signature."
+    },
+    {
+      "q": "Can Sophiie send quotes or pricing via email?",
+      "a": "Sophiie can send general pricing guides and service package information from your document library. For custom quotes based on property size, lawn condition, or specific requirements, it will capture the details and notify you to provide a tailored quote. This ensures pricing accuracy while keeping customers engaged immediately."
+    }
+  ],
+  "otherTrades": []
+}

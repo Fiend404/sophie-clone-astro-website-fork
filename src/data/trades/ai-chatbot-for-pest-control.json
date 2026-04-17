@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-pest-control",
+  "pageTitle": "AI Chatbot for Pest Control",
+  "metaDescription": "AI chatbot for pest control businesses. Answer enquiries 24/7, book termite inspections, capture leads, and qualify pest jobs automatically from your website.",
+  "heroTitle": "Never Miss a Pest Control Enquiry with AI Chatbot",
+  "heroSubtitle": "Your website works around the clock. Answer questions about termite treatments, rodent control, and pest inspections instantly—even when you're on a job site.",
+  "featuresHeading": "AI Chatbot Features for Pest Control Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Answer Pest Control Questions 24/7",
+      "desc": "Your AI chatbot answers common questions about termite barriers, bed bug treatments, cockroach control, and inspection pricing. Visitors get instant answers about your services, treatment methods, and typical timeframes—day or night—without waiting for a callback.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Capture Lead Details Automatically",
+      "desc": "The chatbot collects essential information from website visitors: property type, pest issue (termites, ants, spiders, rodents), location, urgency, and contact details. Every enquiry is logged with context, so you know exactly what the customer needs before you call back.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Book Inspections from Your Website",
+      "desc": "Customers can book termite inspections, pre-purchase inspections, or treatment appointments directly through the chatbot. It checks your availability, offers time slots, and confirms bookings—reducing the back-and-forth and filling your calendar automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Qualify Jobs Before You Call Back",
+      "desc": "The chatbot asks qualifying questions to determine job type, property size, and severity. You'll know if it's a simple spider treatment or a full termite remediation before you invest time in a call. Spend your energy on high-value jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Powered by Your Pest Control Knowledge",
+      "desc": "Train the chatbot with your service areas, treatment types, pricing guides, and common pest FAQs. It answers questions in your tone of voice, references your specific services (e.g. chemical vs. baiting systems), and hands off to you when the enquiry needs expert advice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add Chatbot to Your Website",
+      "desc": "Install the Sophiie chatbot widget on your pest control website with one line of code. It appears in the corner of every page, ready to engage visitors instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Visitors Ask About Pest Problems",
+      "desc": "A homeowner visits your site looking for termite treatment. They ask about inspection costs, treatment methods, and availability. The chatbot answers immediately, referencing your services and pricing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Chatbot Captures Details and Books Job",
+      "desc": "The chatbot collects their name, address, pest type, and urgency. It offers available inspection slots and books the appointment directly into your calendar. The customer gets an instant confirmation SMS.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get Job-Ready Lead Notification",
+      "desc": "Sophiie sends you a summary: 'Termite inspection booked for 14 Maple St, Wed 2pm. Customer saw mud tubes in garage. Urgent.' You show up prepared, close the treatment quote on-site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot answer specific pest control questions?",
+      "a": "Yes. You can train the chatbot with your knowledge base: treatment methods (chemical barriers, baiting systems, fumigation), pest types (termites, bed bugs, rodents, cockroaches), inspection processes, and typical pricing. It answers questions using your information and tone. If a question is too complex or requires a site inspection, it hands off to you."
+    },
+    {
+      "q": "Will customers book the wrong service or time?",
+      "a": "No. The chatbot checks your availability in real-time and only offers open slots. It asks qualifying questions to match the service type (e.g. termite inspection vs. general pest treatment) and confirms details before booking. You can review and adjust bookings before the appointment."
+    },
+    {
+      "q": "What if someone asks about a pest I don't treat?",
+      "a": "The chatbot will politely explain what you do and don't service. For example, if you don't handle wildlife removal or possum relocation, it can suggest they contact a licensed wildlife handler and still capture their details for other pest services you do offer."
+    },
+    {
+      "q": "Does the chatbot work on mobile?",
+      "a": "Yes. Most pest control enquiries come from mobile devices—homeowners searching 'termite inspection near me' or 'emergency pest control.' The chatbot is fully mobile-responsive and works seamlessly on phones, tablets, and desktops."
+    }
+  ],
+  "otherTrades": []
+}

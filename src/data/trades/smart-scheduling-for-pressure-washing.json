@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-pressure-washing",
+  "pageTitle": "Smart Scheduling for Pressure Washing",
+  "metaDescription": "AI-powered scheduling software for pressure washing businesses. Automated calendar management, SMS reminders, route optimisation, and team coordination. Reduce no-shows by 32%.",
+  "heroTitle": "Smart Scheduling Software Built for Pressure Washing Businesses",
+  "heroSubtitle": "Stop juggling phone calls, text messages, and paper diaries. Sophiie's AI-powered scheduling optimises your calendar, reminds customers automatically, and keeps your team coordinated—so you can fit more jobs into every day.",
+  "featuresHeading": "Everything You Need to Schedule Smarter",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Drag-and-Drop Calendar That Knows Your Routes",
+      "desc": "Reschedule jobs in seconds with visual drag-and-drop. Sophiie's calendar shows travel time between jobs, so you can pack more washes into a day without burning fuel zigzagging across town. Colour-coded by job type (residential driveway, commercial building wash, roof treatment) and crew member.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders Cut No-Shows by 32%",
+      "desc": "Customers get automatic SMS reminders 24 hours before their pressure washing appointment, plus an 'on-the-way' alert when you're en route. No more wasted trips to empty properties or locked gates. Set custom reminder timing for commercial vs residential clients.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Weather-Smart Rescheduling",
+      "desc": "When rain's forecast for your slate of exterior jobs, Sophiie flags affected appointments and suggests alternative time slots based on weather windows and crew availability. Customers can confirm new times via SMS, no phone tag required.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Team Calendar Sync for Multi-Crew Operations",
+      "desc": "Running two or three pressure washing rigs? Every crew member sees their own schedule on mobile, with job addresses, customer notes, and equipment requirements. Assign jobs based on who's closest, who's got the surface cleaner attachment, or who last serviced that commercial account.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Availability-Based Online Booking",
+      "desc": "Let customers book their own driveway clean, deck wash, or building exterior job via your website. Sophiie only shows available slots that match job duration estimates (2 hours for a standard driveway, 4 hours for a two-storey house wash) and your crew's real-time calendar.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books or You Schedule the Job",
+      "desc": "A customer requests a concrete driveway clean via your website booking widget, or you manually add a commercial building wash after quoting it. Sophiie checks crew availability and suggests the optimal time slot based on nearby jobs that day.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Route Optimisation Groups Nearby Jobs",
+      "desc": "Sophiie analyses your week's schedule and flags opportunities to group jobs in the same suburb or postcode. Move a Thursday appointment to Wednesday morning and you'll save 45 minutes of drive time between a deck clean and a roof treatment two streets apart.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Customers on Track",
+      "desc": "The day before the job, your customer gets an SMS: 'Hi from [Your Business], confirming your driveway pressure wash tomorrow at 9am. Reply CONFIRM or call to reschedule.' You get an 82% confirmation rate and virtually zero wasted trips.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Crew Sees Today's Jobs on Mobile",
+      "desc": "Your offsider opens Sophiie on his phone at 7am and sees four jobs: addresses, customer notes ('side gate code 1234', 'avoid the roses near the patio'), and estimated time per job. Tick them off as you go, and Sophiie updates the office calendar in real time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can customers reschedule their own pressure washing appointments?",
+      "a": "Yes. When a customer receives their SMS reminder, they can reply with a request to reschedule. Sophiie suggests alternative time slots based on your availability and sends a confirmation link. You approve or adjust the new time with one tap."
+    },
+    {
+      "q": "How does route optimisation work for pressure washing jobs?",
+      "a": "Sophiie calculates drive time between job addresses and highlights when you've got two or more jobs in the same area on different days. It suggests moving them to the same day to reduce fuel costs and windscreen time. You can accept the suggestion or manually drag jobs to your preferred slots."
+    },
+    {
+      "q": "Does the calendar handle different job durations for different surfaces?",
+      "a": "Absolutely. You set standard durations (e.g. 1.5 hours for a driveway, 3 hours for a house wash, 2 hours for a deck clean). When scheduling or when customers book online, Sophiie blocks out the correct amount of time and won't double-book your crew."
+    },
+    {
+      "q": "What happens if it rains on the day of an exterior pressure washing job?",
+      "a": "Sophiie integrates with weather data for your service area. If rain's forecast, it flags affected outdoor jobs and you can bulk-reschedule them with a few clicks. Customers get an SMS explaining the delay and offering new time slots—keeps everyone happy and your schedule intact."
+    }
+  ],
+  "otherTrades": []
+}

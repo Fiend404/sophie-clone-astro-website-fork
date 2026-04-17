@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-restoration-services",
+  "pageTitle": "AI Chatbot for Restoration Services",
+  "metaDescription": "24/7 AI chatbot for restoration businesses. Capture emergency enquiries, qualify leads, and book jobs instantly while your team manages disasters.",
+  "heroTitle": "Never Miss an Emergency Restoration Enquiry Again",
+  "heroSubtitle": "AI chatbot that captures urgent restoration leads 24/7, qualifies job details, and books emergency callouts while your team handles active disasters",
+  "featuresHeading": "AI Chatbot Features Built for Restoration Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Emergency Enquiry Capture",
+      "desc": "Your AI chatbot never sleeps—capturing critical details from property owners dealing with water damage, fire damage, mould, or storm damage at 2am. Instantly collects property type, damage details, urgency level, and contact information while your team focuses on active restoration jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Insurance Job Qualification",
+      "desc": "Automatically asks visitors whether they're claiming through insurance, collects policy details, and pre-qualifies restoration scope. Understands the difference between category 1, 2, and 3 water damage, structural drying requirements, and asbestos considerations—routing complex jobs appropriately.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Restoration-Specific Knowledge Base",
+      "desc": "Trained on your restoration services—from water extraction and structural drying to smoke remediation and trauma cleaning. Answers visitor questions about your IICRC certifications, response times, equipment capabilities, and whether you handle asbestos or biohazard work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Smart Handoff for Complex Claims",
+      "desc": "Recognises when a restoration enquiry needs human expertise—large commercial water damage, potential asbestos contamination, or multi-stage fire restoration projects. Captures all preliminary details then notifies your team via SMS with complete context so they can respond knowledgeably.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Lead Scoring for Restoration Jobs",
+      "desc": "Automatically prioritises emergency restoration leads by urgency, property size, damage category, and insurance status. Ensures your team responds to active flooding or fire damage before non-urgent mould assessments, maximising revenue from time-sensitive emergency work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add Chatbot to Your Website",
+      "desc": "Install the AI chatbot widget on your restoration website in minutes. Train it on your services—water damage restoration, fire and smoke remediation, mould removal, trauma cleaning, and emergency response capabilities. No coding required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Chatbot Captures Emergency Details",
+      "desc": "When a property owner visits your site during a water damage emergency, the chatbot immediately engages—asking about damage type, affected areas, property details, and insurance coverage. Collects photos if the visitor can upload them, then creates a complete lead record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Instant Job Booking or Notification",
+      "desc": "For straightforward restoration jobs, the chatbot books an emergency assessment directly into your calendar. For complex scenarios—commercial properties, asbestos concerns, or large-scale fire damage—it notifies your team via SMS with full context so they can call back within minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Follow-Up and Job Tracking",
+      "desc": "Every chatbot conversation flows into your customer record and job timeline. Track which enquiries convert to restoration projects, monitor response times, and identify common questions to improve your website content. All conversations available for review and training.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot handle emergency restoration enquiries outside business hours?",
+      "a": "Yes—the chatbot operates 24/7, capturing critical details from property owners dealing with flooding, fire damage, or other emergencies at any hour. It collects damage type, location, urgency, and insurance details, then either books an emergency assessment or notifies your on-call team immediately via SMS."
+    },
+    {
+      "q": "Does the chatbot understand different restoration categories and insurance requirements?",
+      "a": "Absolutely. The chatbot is trained on restoration-specific terminology—category 1/2/3 water damage, structural drying classes, smoke remediation, and insurance claim processes. It asks the right questions to pre-qualify jobs and capture the information your team needs before arriving on-site."
+    },
+    {
+      "q": "What happens if someone asks about asbestos or biohazard work?",
+      "a": "The chatbot recognises complex or high-risk scenarios and hands them off to your team with full context. It captures initial details about the concern (property age, suspected materials, damage type), then alerts your qualified staff to call back and assess whether you can handle the job or need to refer it."
+    },
+    {
+      "q": "Can the chatbot show our IICRC certifications and explain our emergency response process?",
+      "a": "Yes—you can upload your certifications, response time guarantees, equipment capabilities, and restoration processes into the chatbot's knowledge base. It answers visitor questions about your qualifications, whether you're available for emergency callouts, and what to expect during water extraction or fire remediation."
+    }
+  ],
+  "otherTrades": []
+}

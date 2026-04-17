@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-plasterers",
+  "pageTitle": "AI Email Responder for Plasterers",
+  "metaDescription": "Sophiie's AI email responder for plasterers handles quotes, bookings, and customer enquiries 24/7. Responds professionally while you're on the tools. Try free.",
+  "heroTitle": "Never Miss Another Email Enquiry",
+  "heroSubtitle": "Sophiie's AI email responder handles plastering quotes, bookings, and customer questions while you're on the tools. Professional replies, 24/7.",
+  "featuresHeading": "Email Automation Built for Plastering Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Replies to Plastering Enquiries",
+      "desc": "When a customer emails asking about cornice work, patch repairs, or full room skims, Sophiie replies within minutes. Confirms availability, asks qualifying questions (ceiling or walls, size of area, existing damage), and books a site inspection if needed. Works 24/7, even when you're working late or on weekends.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Quote Follow-Up Automation",
+      "desc": "After you send a plastering quote, Sophiie tracks the customer's response. If they don't reply within 3 days, it sends a polite follow-up email. If they ask to adjust the scope (e.g. add another room, skip the cornice), Sophiie flags it for your attention and suggests next steps. Keeps quoted jobs from falling through the cracks.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "FAQ Library for Common Plastering Questions",
+      "desc": "Sophiie answers recurring questions using your knowledge base: 'How long does plaster take to dry?' 'Do you supply materials or just labour?' 'Can you repair water-damaged ceilings?' You set the answers once, and Sophiie handles it from there. Saves hours of repetitive typing every week.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Attachment Library for Specs and Certifications",
+      "desc": "Store common documents (insurance certificates, past project photos, product spec sheets) in Sophiie's library. When a builder asks for proof of insurance or a homeowner wants to see your cornice options, Sophiie attaches the right file automatically. No more searching through folders or forgetting to send documents.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Routes Complex Enquiries to You",
+      "desc": "If a customer asks something technical (heritage cornice restoration, commercial fit-outs, unusual plaster finishes), Sophiie flags it for your personal attention. You get a notification with the full email thread and can jump in. Simple enquiries are handled automatically; complex ones come to you with context already captured.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Emails About a Plastering Job",
+      "desc": "A homeowner sends an enquiry: 'Need quotes for plastering and painting 3 bedrooms.' Sophiie reads the email and identifies it as a plastering enquiry requiring a quote.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Replies and Qualifies the Job",
+      "desc": "Within 2 minutes, Sophiie sends a professional reply: 'Thanks for reaching out. To provide an accurate quote, can you confirm: ceiling height, current wall condition, and whether you need cornice?' Captures the details you need to price the job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Books a Site Inspection",
+      "desc": "Customer replies with details. Sophiie checks your calendar availability and offers 3 time slots for a site visit. Customer picks one. Sophiie confirms the booking, sends a calendar invite, and logs the job in your system.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Review and Finalise the Quote",
+      "desc": "After the site visit, you create the quote in Sophiie. It emails the quote to the customer. If they don't respond in 3 days, Sophiie follows up automatically. You get notified when they accept, and the job moves to your schedule.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle technical plastering questions?",
+      "a": "Sophiie answers common questions using your knowledge base (e.g. 'What's the difference between base coat and finishing plaster?'). For complex or unusual enquiries (heritage restoration, Venetian plaster, commercial specifications), Sophiie flags the email for your personal attention and provides the full context."
+    },
+    {
+      "q": "What if a customer emails while I'm on a job?",
+      "a": "Sophiie replies immediately, even if you're on the tools. It captures the enquiry details, asks qualifying questions, and books site inspections based on your calendar availability. You don't need to check emails during the workday — Sophiie keeps the conversation moving."
+    },
+    {
+      "q": "Does Sophiie integrate with my existing email?",
+      "a": "Yes. Sophiie works with your current email address (Gmail, Outlook, custom domain). All emails are threaded back to the customer record and job timeline. You can jump in and reply manually anytime — Sophiie steps aside when you take over."
+    },
+    {
+      "q": "How does Sophiie know what to attach to emails?",
+      "a": "You upload common documents (insurance certificates, product spec sheets, past project photos) to Sophiie's attachment library. When a customer or builder asks for them, Sophiie attaches the right file automatically. You can also set rules (e.g. always attach insurance cert when replying to builders)."
+    }
+  ],
+  "otherTrades": []
+}

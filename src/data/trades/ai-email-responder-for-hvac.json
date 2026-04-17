@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-hvac",
+  "pageTitle": "AI Email Responder for HVAC",
+  "metaDescription": "Sophiie's AI Email Responder handles HVAC enquiries, service requests, and maintenance bookings automatically. Professional email replies 24/7 for Australian heating businesses.",
+  "heroTitle": "Never miss an HVAC enquiry again",
+  "heroSubtitle": "Sophiie's AI Email Responder handles customer emails around the clock — from emergency aircon repairs to routine maintenance enquiries — so you can stay focused on the tools, not your inbox.",
+  "featuresHeading": "How Sophiie's AI Email Responder works for HVAC businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant replies to HVAC service enquiries",
+      "desc": "Sophiie recognises different types of HVAC emails — emergency aircon breakdowns, installation quotes, maintenance bookings, warranty questions — and responds appropriately using your service knowledge base. Customers get acknowledgment within seconds, reducing the chance they'll email your competitors.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart routing for complex heating and cooling queries",
+      "desc": "When an email requires technical expertise — like commercial refrigeration troubleshooting or custom ducted system design — Sophiie flags it for immediate attention and routes it to the right technician. Simple requests like availability checks or filter replacement pricing are handled automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Attachment library for common HVAC documents",
+      "desc": "Sophiie can automatically attach service agreements, maintenance checklists, energy efficiency guides, or warranty documents when responding to enquiries. Customers asking about your aircon servicing packages receive a detailed PDF without you lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Answers HVAC FAQs from your knowledge base",
+      "desc": "Sophiie handles repetitive questions using your business's information — \"How often should I service my ducted system?\", \"What size aircon do I need for a 4-bedroom home?\", \"Do you service commercial chillers?\" — with accurate, on-brand responses every time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Confirms maintenance bookings and service requests",
+      "desc": "When customers email to book their annual aircon service or request a filter replacement, Sophiie confirms the appointment, provides arrival time windows, and sends pre-service reminders — all via email, with everything logged to the customer record.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer emails your HVAC business",
+      "desc": "A homeowner sends an email: \"My ducted aircon isn't cooling upstairs. Can you come out this week?\" Sophiie reads the message and identifies it as an urgent service request.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI drafts a professional response",
+      "desc": "Within seconds, Sophiie sends a reply acknowledging the cooling issue, asks clarifying questions about the system age and symptoms, and offers available time slots for a diagnostic visit — all using your business's tone and service policies.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Complex queries escalate to your team",
+      "desc": "If the customer replies with details suggesting a major compressor fault or custom ductwork issue, Sophiie flags the email thread for your senior technician to review and provides a summary of the conversation so far.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Everything syncs to customer records",
+      "desc": "The entire email conversation is logged to the customer's record in Sophiie. When you arrive on site, you've got the full context — email history, system details, and urgency level — right in your pocket.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle technical HVAC questions via email?",
+      "a": "Sophiie answers common technical questions using your business's knowledge base — things like optimal aircon sizing, maintenance intervals, filter types, and energy efficiency tips. For complex diagnostics or custom commercial installations that require expert judgment, Sophiie flags the email for your technicians and provides context from the conversation."
+    },
+    {
+      "q": "How does Sophiie know when to send HVAC service documents?",
+      "a": "You configure your attachment library with common documents — service agreements, maintenance checklists, energy ratings guides, warranty terms. When Sophiie detects keywords in an email (like \"maintenance plan\" or \"warranty info\"), it automatically attaches the relevant PDF. You can also set rules for specific enquiry types, like always sending your pricing guide when someone asks about ducted aircon installations."
+    },
+    {
+      "q": "What if a customer emails about an urgent aircon breakdown?",
+      "a": "Sophiie recognises urgency indicators in emails (\"not working\", \"no cooling\", \"broken down\") and prioritises the response. It immediately acknowledges the issue, offers the earliest available appointment slot, and sends you a high-priority notification. For after-hours emergencies, Sophiie can include your emergency service number or escalation process in the automated reply."
+    },
+    {
+      "q": "Does Sophiie work with my existing HVAC business email address?",
+      "a": "Yes. Sophiie integrates with your current email setup (Gmail, Outlook, or custom domain) so customers continue emailing your familiar address. All AI responses come from your business email, maintaining brand consistency. You retain full visibility — every email Sophiie sends is logged and available for review, and you can jump in to any conversation manually whenever needed."
+    }
+  ],
+  "otherTrades": []
+}

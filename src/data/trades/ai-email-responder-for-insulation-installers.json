@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-insulation-installers",
+  "pageTitle": "AI Email Responder for Insulation Installers",
+  "metaDescription": "AI-powered email automation for insulation installers. Respond to R-value enquiries, send product specs, and manage booking confirmations 24/7. Australian-built software.",
+  "heroTitle": "Stop Drowning in Email Enquiries While You're on Site",
+  "heroSubtitle": "AI Email Responder for insulation installers handles product spec requests, R-value questions, and booking confirmations automatically—so you can focus on installation, not inbox management.",
+  "featuresHeading": "Email Automation Built for Insulation Installation Workflows",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "R-Value and Product Spec Responses",
+      "desc": "AI answers technical questions about thermal performance, batt thickness, material types, and NCC compliance. Pulls from your product knowledge base to explain the difference between glasswool, polyester, and rockwool. Sends detailed R-value charts and installation requirements automatically based on the enquiry.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Compliance Document Delivery",
+      "desc": "Automatically attaches product spec sheets, installation warranties, NCC compliance certificates, and thermal performance data when requested. No more hunting through folders or emailing the wrong version. Every document linked to the correct product type and application.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Booking and Site Access Confirmations",
+      "desc": "Confirms installation appointments, sends pre-job checklists (roof access, ceiling hatches, power availability), and manages rescheduling requests. Reminds builders about site preparation requirements before your team arrives. Reduces back-and-forth on logistics.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Custom Tone for Builders vs Homeowners",
+      "desc": "Adjusts communication style based on recipient type. Technical and concise for builders and architects requesting specifications. Friendly and educational for homeowners asking about insulation upgrades. Same AI, different approach depending on who's asking.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Smart Escalation to Your Team",
+      "desc": "Routes complex enquiries to the right person automatically. New build project requiring full-house insulation? Goes to your estimator. Warranty claim about settled batts? Flagged for follow-up. Spam from overseas suppliers? Filtered out before it hits your inbox.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Email Arrives from Builder or Homeowner",
+      "desc": "A builder emails asking for R6.0 ceiling batt specs for a new residential project. Or a homeowner wants to know if you install underfloor insulation in existing homes. The enquiry lands in your connected inbox.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Analyses the Question",
+      "desc": "Sophiie reads the email, identifies the insulation type, job scope, and urgency. Understands whether it's a spec request, booking enquiry, or technical question. Checks your knowledge base for the right product information and documents.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customised Response Generated and Sent",
+      "desc": "AI drafts a professional reply with R-value data, batt thickness, installation requirements, and NCC compliance info. Attaches product spec sheets and certificates. Confirms your availability for site measure or installation. Sent within minutes in your business's tone.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Review and Follow Up When Needed",
+      "desc": "Every email exchange is logged and summarised. If the enquiry needs a custom quote or site visit, Sophiie flags it for your attention. Otherwise, the AI keeps the conversation moving until the job's booked or the question's answered.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI answer technical questions about R-values and insulation types?",
+      "a": "Yes. You train Sophiie with your product range, R-value charts, and installation specifications. The AI can explain the difference between glasswool and polyester batts, recommend R-values for different climate zones, describe ceiling vs wall vs underfloor applications, and reference NCC thermal performance requirements. If a question requires site-specific assessment, it escalates to your team."
+    },
+    {
+      "q": "How does Sophiie handle compliance certificates and spec sheet requests?",
+      "a": "You upload your compliance certificates, product spec sheets, installation warranties, and NCC documentation to Sophiie's attachment library. When a builder or architect requests thermal performance data or compliance proof, the AI automatically attaches the correct documents based on the product and application mentioned in the email. No manual searching or wrong versions sent."
+    },
+    {
+      "q": "What if a homeowner asks about something outside standard insulation installation?",
+      "a": "Sophiie recognises when an enquiry is outside your service scope (e.g. asbestos removal, roof repairs, ventilation systems) and politely explains what you do and don't offer. It can suggest related services if you provide them (like insulation upgrades during renovations) or escalate the email to you if it's borderline and worth discussing."
+    },
+    {
+      "q": "Does it work with builders who email multiple questions in one message?",
+      "a": "Yes. The AI breaks down multi-part enquiries—like a builder asking about R-values for three different zones, delivery lead times, and whether you install during occupied renovations—and addresses each question systematically. It structures the response so nothing gets missed, and can attach multiple spec sheets if needed."
+    }
+  ],
+  "otherTrades": []
+}

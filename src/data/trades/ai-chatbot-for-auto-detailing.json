@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-auto-detailing",
+  "pageTitle": "AI Chatbot for Auto Detailing",
+  "metaDescription": "AI chatbot that answers auto detailing enquiries 24/7, books services, captures leads, and qualifies customers on your website — even when you're elbow-deep in a paint correction.",
+  "heroTitle": "Never Miss Another Auto Detailing Enquiry",
+  "heroSubtitle": "AI chatbot that captures leads, answers pricing questions, and books detailing services 24/7 on your website — so you can focus on making cars look showroom-perfect.",
+  "featuresHeading": "AI Chatbot Built for Auto Detailing Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Lead Capture on Your Website",
+      "desc": "Your AI chatbot greets every website visitor and captures enquiries around the clock. Whether someone's researching ceramic coating at 11pm or comparing paint correction packages on Sunday morning, the chatbot collects their vehicle details, service interests, and contact info — then creates a qualified lead record instantly. No more lost enquiries from after-hours browsers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Answers Service and Pricing Questions Instantly",
+      "desc": "The chatbot uses your detailing service menu and knowledge base to answer common questions: \"What's the difference between stage 1 and stage 2 paint correction?\", \"How long does ceramic coating last?\", \"Do you offer mobile detailing?\". Visitors get instant answers about your packages, pricing ranges, add-ons, and service areas — while you're busy working on a customer's car.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Books Detailing Appointments Directly",
+      "desc": "Customers can book their detail, wash, coating application, or headlight restoration straight through the chatbot. The widget checks your real-time availability, captures vehicle type and service requirements, and confirms the booking — all without you lifting a finger. Reduces back-and-forth messaging and fills your calendar faster.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Qualifies Customers Before Handoff",
+      "desc": "The chatbot asks smart qualifying questions to understand each enquiry: vehicle make/model/year, paint condition, previous detailing work, service timeline, and budget range. Complex requests (like insurance claim corrections or fleet detailing) get flagged for personal follow-up, while straightforward bookings flow straight through. Your time goes to high-value conversations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customised for Your Auto Detailing Business",
+      "desc": "Train the chatbot on your specific services, packages, pricing, products (ceramic coatings, PPF, window tint), and service area. Upload FAQs about curing times, maintenance, warranty terms, and prep requirements. The chatbot speaks in your brand voice and reflects your detailing expertise — like a knowledgeable receptionist who knows your business inside-out.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add the Chatbot Widget to Your Website",
+      "desc": "Install Sophiie's AI chatbot on your auto detailing website with a simple code snippet. The widget appears in the corner of every page, ready to engage visitors browsing your gallery, service pages, or pricing info. Takes less than 5 minutes to set up — no developer needed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Load Your Detailing Knowledge Base",
+      "desc": "Upload your service menu, package descriptions, pricing guides, and common FAQs. Tell the chatbot about your ceramic coating brands, paint correction process, turnaround times, and booking requirements. The AI learns your offerings and can answer detailed questions about swirl mark removal, hydrophobic coatings, or interior detailing add-ons.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Chatbot Captures Enquiries and Books Jobs",
+      "desc": "When a visitor lands on your site, the chatbot greets them and asks how it can help. It answers questions about paint correction stages, ceramic coating curing, or mobile detailing availability. If they're ready to book, it collects vehicle details, preferred service date, and contact info — then either books the appointment directly or creates a qualified lead for you to follow up.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review Leads and Confirmed Bookings Daily",
+      "desc": "Each morning, check your dashboard for new chatbot-generated leads and confirmed bookings. You'll see the full conversation transcript, vehicle details, requested services, and customer budget. Follow up on complex enquiries (like fleet contracts or show car prep) while straightforward bookings are already locked in your calendar. Every website visitor becomes a tracked opportunity.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot answer technical detailing questions?",
+      "a": "Yes — train it on your knowledge base and it'll answer questions about paint correction stages, ceramic coating durability, curing times, prep work, maintenance requirements, and service differences. For highly technical or custom requests (like insurance claim work or concours prep), the chatbot flags the enquiry for you to handle personally."
+    },
+    {
+      "q": "Will the chatbot understand different vehicle types and services?",
+      "a": "Absolutely. It asks qualifying questions about vehicle type (sedan, SUV, ute, prestige), paint condition, and desired services. Whether someone wants a basic wash, stage 2 paint correction, ceramic coating, or full interior detail, the chatbot captures the right details and suggests appropriate packages based on your service menu."
+    },
+    {
+      "q": "What happens if a customer asks something the chatbot can't answer?",
+      "a": "The chatbot will offer to collect their contact details and flag the enquiry for your personal follow-up. You'll get a notification with the full conversation transcript and the unanswered question. This ensures complex or unusual requests (like custom colour correction or fleet agreements) get the attention they deserve."
+    },
+    {
+      "q": "Can the chatbot handle bookings for mobile detailing?",
+      "a": "Yes — configure it to ask for the customer's location and check if they're within your mobile service area. The chatbot can explain your mobile detailing setup requirements (power/water access), pricing differences, and availability. It captures all location details so you can confirm logistics before the appointment."
+    }
+  ],
+  "otherTrades": []
+}

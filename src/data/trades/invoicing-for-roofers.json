@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-roofers",
+  "pageTitle": "Invoicing for Roofers",
+  "metaDescription": "Automated invoicing software for roofing businesses. Create professional invoices, track payments, send reminders, and integrate with Xero/MYOB. Get paid faster.",
+  "heroTitle": "Get Paid Faster with Automated Invoicing for Roofing Businesses",
+  "heroSubtitle": "Stop chasing payments and losing track of who owes what. Sophiie creates professional invoices from completed jobs, sends automated reminders, and integrates with your accounting software—so you can focus on roofs, not paperwork.",
+  "featuresHeading": "Everything You Need to Invoice Roofing Jobs and Get Paid On Time",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Invoices from Completed Roofing Jobs",
+      "desc": "Turn finished roof repairs, re-roofs, gutter installs, and storm damage work into professional invoices in seconds. Sophiie pulls job details, materials used, labour hours, and customer information directly from your job timeline—no re-entering data. Send via email or SMS the moment you pack up the ute.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders That Actually Work",
+      "desc": "Set it and forget it. Sophiie sends polite, professional payment reminders at intervals you choose—7 days, 14 days, 30 days overdue. Roofing customers often juggle insurance claims and multiple contractors; gentle automated nudges mean you get paid without awkward phone calls or lost invoices buried in email.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Seamless Integration with Xero, MYOB, and QuickBooks",
+      "desc": "Your invoices sync automatically with your accounting software. No double-handling, no manual data entry for BAS time. Track GST on materials and labour separately, reconcile payments in real-time, and keep your books clean without hiring a bookkeeper. Works with the tools Australian roofers already use.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job, Customer, and Time Period",
+      "desc": "See exactly where your money is at a glance. Filter unpaid invoices by job type (re-roofs vs. repairs), customer, suburb, or date range. Identify slow payers, track seasonal cash flow patterns (storm season spikes, winter slowdowns), and forecast your next month's revenue based on jobs completed but not yet paid.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Custom Invoice Templates for Roofing Services",
+      "desc": "Create branded invoices that match your business. Include line items for materials (tiles, sheets, flashing, ridge caps), labour (per pitch, per square metre), safety equipment hire, and waste disposal. Add photos of completed work, ABN, payment terms, and bank details. Save templates for common jobs—tile re-roof, Colorbond install, gutter replacement—and reuse them instantly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Roofing Job",
+      "desc": "Finish the re-roof, repair, or gutter install. Mark the job as 'Complete' in Sophiie's Jobs Manager. All your notes, photos, materials used, and time on site are already logged in the job timeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Generate the Invoice in One Click",
+      "desc": "Sophiie pulls job details into a professional invoice automatically. Select your saved roofing estimate template or customise line items—labour, materials, equipment hire, disposal fees. Add photos of the finished roof. Preview, adjust, and approve.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send to the Customer Instantly",
+      "desc": "Email or SMS the invoice to your customer before you leave the site. They receive a professional PDF with payment options, bank details, and a link to pay online. No need to go back to the office or wait until admin time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Payments and Automate Follow-Ups",
+      "desc": "Sophiie monitors payment status and sends automated reminders to overdue accounts. You see real-time updates when invoices are paid. Cash flow tracking shows you which jobs are outstanding, which customers pay on time, and where your money is sitting.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I create invoices from my roofing estimate template?",
+      "a": "Yes. Sophiie supports custom roofing estimate templates that convert directly into invoices. Include line items for common roofing jobs—tile replacement, Colorbond sheeting, ridge cap install, gutter replacement—and reuse them for similar jobs. You can also create unique invoices for complex re-roofs or storm damage repairs with custom materials lists and labour charges."
+    },
+    {
+      "q": "Does Sophiie integrate with Xero or MYOB for BAS reporting?",
+      "a": "Absolutely. Sophiie syncs invoices, payments, and GST tracking with Xero, MYOB, and QuickBooks. Your roofing income, materials costs, and tax obligations flow automatically into your accounting software—no manual data entry at BAS time. Perfect for sole traders and small roofing crews who need clean books without a bookkeeper."
+    },
+    {
+      "q": "How do automated payment reminders work for roofing customers?",
+      "a": "You set the reminder schedule—typically 7, 14, and 30 days after the invoice due date. Sophiie sends polite, professional emails or SMS messages to customers with outstanding invoices. This is especially useful for roofing jobs where customers are waiting on insurance payouts or coordinating with other contractors. Automated reminders mean you get paid without awkward phone calls."
+    },
+    {
+      "q": "Can I track which roofing jobs are paid and which are overdue?",
+      "a": "Yes. Sophiie's cash flow dashboard shows all invoices by status—paid, pending, overdue. Filter by job type (re-roofs, repairs, gutters), customer, suburb, or date range. See which customers pay on time, which jobs are still outstanding, and forecast your income based on completed work. Essential for managing cash flow during slow winter months or after big storm seasons."
+    }
+  ],
+  "otherTrades": []
+}

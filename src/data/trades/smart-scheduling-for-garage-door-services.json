@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-garage-door-services",
+  "pageTitle": "Smart Scheduling for Garage Door Services",
+  "metaDescription": "AI-powered scheduling software for garage door businesses. Manage installations and repairs with drag-and-drop calendars, automated reminders, and route planning.",
+  "heroTitle": "Stop Playing Calendar Tetris with Garage Door Jobs",
+  "heroSubtitle": "AI-powered scheduling that manages installations, emergency repairs, and maintenance calls—so you can focus on fixing doors, not juggling bookings",
+  "featuresHeading": "Smart Scheduling Built for Garage Door Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Dynamic Scheduling for Mixed Job Types",
+      "desc": "Separate calendar views for installations (3-4 hour blocks), emergency repairs (immediate slots), and routine maintenance. Drag-and-drop rescheduling when an urgent spring replacement pushes back a scheduled motor service. AI suggests optimal booking slots based on job type, travel time, and team availability.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders Cut No-Shows by 32%",
+      "desc": "Customers get automatic text confirmations when they book a garage door repair or installation. Follow-up reminders 24 hours and 2 hours before the appointment. 'On my way' alerts when your tech leaves the previous job. Customers can confirm, reschedule, or cancel via text—updating your calendar instantly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team Calendar Management",
+      "desc": "See which tech is doing the panel door installation, who's on emergency call-outs, and who's free for the sectional door quote. Assign jobs based on skills (commercial vs residential, automatic openers, custom builds). Track hours per job type and identify scheduling bottlenecks. Mobile calendar access for techs in the field.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Route Optimisation Between Jobs",
+      "desc": "AI sequences your garage door service calls to minimise drive time and fuel costs. Groups jobs by suburb when possible. Factors in job duration—a quick spring adjustment vs a full door installation. Alerts you when a new emergency repair is near your tech's current location. Saves hours of windscreen time every week.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Availability-Based Booking Windows",
+      "desc": "Set buffer times between installations and repairs. Block out time for parts pickup, paperwork, or lunch. Define service areas and maximum jobs per day per tech. AI prevents overbooking—won't schedule a fourth installation when you only have three techs. Customers see real available slots when they book online.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books Garage Door Service",
+      "desc": "A homeowner with a broken tilt door calls or books online. Sophiie captures the job type (repair, installation, maintenance), urgency, and door details. AI checks your calendar and offers available time slots matching the job duration and technician availability.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Smart Calendar Auto-Assigns",
+      "desc": "Sophiie slots the job into your schedule, considering travel time from the previous appointment, tech skills (who's certified for automatic openers), and parts availability. Routes are optimised—if you're already in that suburb, nearby jobs get prioritised. Your team sees the update on their mobile calendars instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Sent",
+      "desc": "Customer gets a text confirmation immediately. A reminder goes out the day before, then two hours before the tech arrives. 'On my way' alert when your tech finishes the previous job. All automatic—no one's manually sending SMSs while balancing on a ladder adjusting tracks.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Reschedule in Seconds",
+      "desc": "Emergency panel door off its tracks comes in? Drag-and-drop to reschedule the afternoon maintenance call. Sophiie sends updated SMS alerts to affected customers, suggests alternative time slots, and reoptimises your route. What used to take 20 minutes of phone calls now takes 30 seconds.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle urgent garage door repairs vs scheduled installations?",
+      "a": "Yes. Sophiie manages multiple job types with different scheduling rules. Emergency repairs (broken springs, doors off track) get priority slots and immediate notifications. Installations and routine maintenance book into longer, planned time blocks. You can set buffer times between job types—so a quick roller door adjustment doesn't push back a four-hour sectional door install. The AI suggests rescheduling options when urgent work comes in, and sends automated updates to affected customers."
+    },
+    {
+      "q": "How does route optimisation work for garage door service calls?",
+      "a": "Sophiie sequences jobs to minimise travel between appointments. If you're installing a door in Bondi and have a repair booked in Maroubra, it'll suggest grouping those together rather than sending you back to the north shore in between. Factors in job duration, traffic patterns, and parts availability. When an emergency call comes in near your tech's current location, you'll get an alert. Most garage door businesses save 4-6 hours of drive time per week, which means one extra job per tech."
+    },
+    {
+      "q": "What happens if a customer isn't home when we arrive?",
+      "a": "Automated SMS reminders reduce no-shows by about 32%. Customers get a confirmation text when they book, a reminder the day before, and a two-hour heads-up on the day. An 'on my way' alert when you leave the previous job. If they're running late, they can text back to reschedule—which updates your calendar automatically. For the rare times someone still isn't home, you can log it in the job timeline, and Sophiie sends a follow-up text to rebook."
+    },
+    {
+      "q": "Can we manage multiple techs with different skills on one calendar?",
+      "a": "Absolutely. Tag techs by specialty—residential vs commercial, automatic openers, custom builds, emergency repairs. When a job comes in for a B&D panel door with a smart opener, Sophiie shows availability only for techs with that skill set. You can see each tech's daily schedule, hours booked vs available, and job types assigned. Prevents double-booking and makes sure your most experienced installer isn't doing basic spring replacements when a complex commercial job needs attention."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-arborists",
+  "pageTitle": "AI Quotes for Arborists | Sophiie",
+  "metaDescription": "Professional tree service quote templates generated instantly. Sophiie's AI creates accurate arborist quotes from job details, automates follow-ups, and tracks conversions.",
+  "heroTitle": "Stop Losing Tree Jobs to Slow Quotes",
+  "heroSubtitle": "Sophiie's AI generates professional arborist quotes in minutes, not days. From initial enquiry to accepted job—automated.",
+  "featuresHeading": "AI Quoting Features Built for Arborist Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Quote Generation from Job Details",
+      "desc": "Sophiie captures job specifics during customer calls or online enquiries—tree type, height, access restrictions, equipment needed, urgency. AI instantly generates a professional quote using your customised tree service quote template with accurate pricing for pruning, removal, stump grinding, or risk assessment.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Customisable Templates Per Service Type",
+      "desc": "Different jobs need different quotes. Create separate templates for tree removal, canopy reduction, hedge trimming, stump grinding, emergency storm work, and land clearing. Each template includes relevant terms, safety notes, insurance details, and tiered pricing based on tree size, species, and access difficulty.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Quote Follow-Ups",
+      "desc": "Sophiie automatically follows up on unanswered quotes after 3 days, 7 days, and 14 days with polite SMS or email reminders. Customers can accept quotes with one click. No more chasing leads manually or wondering which quotes went cold.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "See exactly which quotes convert to booked jobs and which ones don't. Track conversion rates by job type (pruning vs removal), tree species, quote value, and time-to-send. Identify pricing sweet spots and improve your quoting strategy based on real data.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Integrated Pricing Logic for Arborist Work",
+      "desc": "Build pricing rules into your templates based on tree height, diameter, species difficulty (eucalyptus vs pine), access restrictions, equipment requirements (EWP, crane, chipper), and disposal needs. AI applies the right pricing every time, reducing underquoting and protecting margins.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Enquiry Captured",
+      "desc": "A property owner calls about a dead gum tree near their roof. Sophiie's AI answers, asks about tree height, location, access, urgency, and whether they need stump grinding. All details are logged automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Generates Professional Quote",
+      "desc": "Based on the captured details, Sophiie pulls your 'Tree Removal with Stump Grinding' template, applies pricing rules (15m tree, tight access, EWP required), and generates a quote in under 60 seconds. Includes safety notes, insurance details, and timeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Quote Sent to Customer Instantly",
+      "desc": "The quote is emailed or texted to the customer while you're still on the job site. They can review pricing, terms, and scope, then accept with one click. No waiting, no back-and-forth.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Ups & Conversion Tracking",
+      "desc": "If the customer doesn't respond, Sophiie sends a polite follow-up after 3 days. If they accept, the job moves into your schedule automatically. You see conversion rates by job type and adjust pricing as needed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle complex tree jobs with multiple pricing variables?",
+      "a": "Yes. You can build pricing logic based on tree height, diameter, species, access difficulty, equipment needs (EWP, crane, chipper), disposal, stump grinding, and urgency. Sophiie applies the right pricing rules automatically based on job details captured during the enquiry."
+    },
+    {
+      "q": "What if I need to do a site visit before quoting accurately?",
+      "a": "Sophiie can generate a preliminary quote or 'estimate range' based on the initial details, then flag the job for a site inspection. Once you've assessed the job in person, you can update the quote manually or let Sophiie regenerate it with the new details."
+    },
+    {
+      "q": "How does Sophiie handle different quote templates for pruning, removal, and emergency work?",
+      "a": "You create separate templates for each service type. When a customer enquires, Sophiie identifies the job type (pruning vs removal vs storm damage) and uses the relevant template with the correct pricing structure, terms, and safety notes."
+    },
+    {
+      "q": "Can I include photos or diagrams in the quotes?",
+      "a": "Yes. You can attach standard images (equipment photos, safety diagrams, before/after examples) to your quote templates. For job-specific photos taken on-site, you can add them manually before sending or after a site inspection."
+    }
+  ],
+  "otherTrades": []
+}

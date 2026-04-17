@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-junk-removal",
+  "pageTitle": "AI Chatbot for Junk Removal",
+  "metaDescription": "AI-powered website chatbot for junk removal businesses. Capture enquiries, book jobs, and answer customer questions 24/7. Never miss a lead again.",
+  "heroTitle": "Never Miss Another Junk Removal Enquiry",
+  "heroSubtitle": "AI chatbot that captures leads, answers pricing questions, and books jobs on your website 24/7 — while you're on the road or handling removals",
+  "featuresHeading": "Smart Chatbot Features for Junk Removal",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Website Lead Capture",
+      "desc": "Your AI chatbot greets website visitors instantly, day or night. Captures enquiry details while customers browse — full address, junk type (furniture, appliances, green waste, renovation debris), volume estimates, and preferred removal dates. No more lost leads from after-hours browsing or weekends when you're out on jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Pricing & Service Questions",
+      "desc": "Answers the most common junk removal questions automatically: pricing by volume, what items you take, same-day availability, suburb coverage, bin sizes, and disposal methods. Built from your knowledge base and pricing structure. Saves you from answering the same questions dozens of times daily.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Photo Upload & Job Sizing",
+      "desc": "Chatbot prompts customers to upload photos of the junk pile or items. AI analyses images to help estimate volume and job complexity. Customers get faster indicative quotes, you get visual context before arriving on site. Reduces back-and-forth and sets accurate expectations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Smart Handoff to Your Team",
+      "desc": "When a customer asks something complex (commercial clearances, hazardous materials, estate cleanouts), the chatbot seamlessly hands over to a human operator. All conversation history transfers, so your team has full context. No frustrating repetition for the customer.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customised Junk Removal Knowledge Base",
+      "desc": "Train the chatbot on your specific services: single-item pickup, full house clearances, green waste, e-waste, construction debris, probate cleanouts. Reflects your pricing model (by volume, by load, hourly), service areas, and disposal practices. Speaks in your brand voice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Lands on Your Website",
+      "desc": "AI chatbot appears in the corner, greeting visitors with a friendly message: \"Need junk removed? I can help you get a quote in under 2 minutes.\" Instantly available whether it's 8am or 11pm on a Sunday.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Chatbot Captures Job Details",
+      "desc": "Asks guided questions: What needs removing? Where's the job? How much junk (rough volume or room count)? Any access issues (stairs, narrow driveways)? Customer uploads photos. All details saved to their enquiry record automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Instant Indicative Quote or Booking",
+      "desc": "For standard jobs (couch removal, mattress pickup, half-load garage clearance), chatbot provides an instant price range based on your volume-based pricing. Customer can request a firm quote or book a time slot on the spot. Complex jobs get flagged for manual follow-up.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get the Lead, Close the Job",
+      "desc": "Enquiry lands in your Sophiie dashboard with all details, photos, and chat transcript. High-intent leads (\"need it gone today\") are flagged. You call back, confirm pricing, and lock in the booking — or the chatbot has already done it for you.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot handle pricing for junk removal jobs?",
+      "a": "Yes. You set up volume-based pricing tiers (quarter-load, half-load, full truck, etc.) and service add-ons (stairs, same-day, heavy items). The chatbot gives indicative quotes for standard jobs. Complex or unusual jobs are flagged for manual quoting. It's designed to give customers fast answers while protecting your margins."
+    },
+    {
+      "q": "What if a customer asks about hazardous waste or items we don't take?",
+      "a": "The chatbot is trained on your accepted and excluded items list. If someone asks about asbestos, chemicals, or other hazardous materials, it politely explains you can't handle those and suggests they contact the local council or specialist disposal service. It can also hand over to your team for edge cases."
+    },
+    {
+      "q": "Does the chatbot work on mobile devices?",
+      "a": "Absolutely. Most junk removal enquiries come from mobile — people searching while standing in front of the junk pile. The chatbot interface is fully responsive, photo uploads work seamlessly on phones, and the conversation flows naturally on any screen size."
+    },
+    {
+      "q": "Can I see what questions customers are asking the chatbot?",
+      "a": "Yes. Every chatbot conversation is logged in Sophiie. You can review transcripts, see which questions come up most often, and refine the knowledge base accordingly. It's valuable insight into what customers care about — pricing transparency, same-day service, environmental disposal practices, etc."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-handyman-services",
+  "pageTitle": "AI Text Messaging for Handyman Services",
+  "metaDescription": "AI text messaging for handyman businesses. Automated appointment confirmations, job updates, quote follow-ups and review requests.",
+  "heroTitle": "Never Lose Another Handyman Job to Slow Replies",
+  "heroSubtitle": "AI-powered text messaging that keeps customers updated from first enquiry to final invoice. Automated confirmations, on-the-way alerts, and follow-ups that turn one-off jobs into repeat customers.",
+  "featuresHeading": "AI Text Messaging Built for Handyman Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations",
+      "desc": "Every time you book a handyman job — fixing a door, installing shelves, repairing a fence — Sophiie sends an instant SMS confirmation to the customer with date, time, and job details. Customers can reply to confirm or request changes, reducing no-shows by 32% and cutting the back-and-forth texts you'd normally send manually.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Every Job",
+      "desc": "Sophiie automatically texts customers when you're 15–30 minutes out from their handyman job. No more customers ringing to ask where you are, or waiting around uncertain. The message includes your ETA and a direct line to contact you. Works for everything from tap repairs to deck maintenance to furniture assembly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Up Messages",
+      "desc": "Sophiie tracks every handyman quote you send — gutter repairs, painting, carpentry, odd jobs — and automatically sends a friendly follow-up SMS after 2–3 days if the customer hasn't responded. Includes a direct link to review or accept the quote. Turns cold quotes into booked jobs without you lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Review Requests After Job Completion",
+      "desc": "Once a handyman job is marked complete — whether it's a small repair or a full-day renovation — Sophiie sends a polite SMS asking the customer to leave a Google review. Includes a direct link. Builds your reputation automatically and turns happy customers into referral sources.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Unified SMS Inbox with Customer History",
+      "desc": "All text messages — inbound and outbound — thread back to the customer record and job timeline. See the full conversation history for every handyman customer in one place. Sophiie suggests AI-powered replies based on context, and you can create templates for common messages like 'running late' or 'materials delayed'.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Enquiry Captured",
+      "desc": "A customer calls or messages about a handyman job — fixing a leaky tap, replacing floorboards, or building custom shelves. Sophiie logs their details and sends an instant SMS confirming receipt of the enquiry and when they'll hear back.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Booking Confirmed by Text",
+      "desc": "You book the job into your calendar. Sophiie automatically texts the customer with the appointment date, time, and job description. They reply to confirm, and the conversation threads into their customer record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "On-the-Way Alert Sent",
+      "desc": "30 minutes before arrival, Sophiie sends an automated 'on my way' SMS with your ETA. The customer knows exactly when to expect you, reducing time wasted waiting around or answering 'where are you?' calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Follow-Up and Review Request",
+      "desc": "Job done. Sophiie sends a thank-you text with a link to leave a review. If it was a quoted job, Sophiie follows up after 3 days if they haven't responded. Every message ties back to the customer timeline for future reference.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie send texts for different types of handyman jobs?",
+      "a": "Yes. Whether it's a 20-minute tap repair or a full-day carpentry job, Sophiie tailors the messages based on job type and duration. You can create custom templates for common scenarios like 'materials delayed', 'running late', or 'weather postponement'."
+    },
+    {
+      "q": "What happens if a customer replies to an automated text?",
+      "a": "The reply comes straight into your unified SMS inbox. Sophiie flags it for your attention and suggests AI-powered responses based on context. You can reply manually or use one-click templates. Every message threads back to the customer record."
+    },
+    {
+      "q": "Does Sophiie send review requests for every handyman job?",
+      "a": "You control when review requests are sent. You can set rules — e.g. only for jobs over $200, or only for repeat customers — or trigger them manually. Sophiie sends the text with a direct Google review link once the job is marked complete."
+    },
+    {
+      "q": "Can I customise the on-the-way alerts for handyman jobs?",
+      "a": "Absolutely. You set the timing (e.g. 15, 30, or 60 minutes before arrival) and customise the message. Include your ute details, parking instructions, or a reminder to have pets inside. Sophiie handles the rest automatically."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-tilers",
+  "pageTitle": "Invoicing for Tilers",
+  "metaDescription": "Sophiie's invoicing software for tilers automates invoice creation, payment tracking, and reminders. Integrate with Xero and MYOB. Get paid faster.",
+  "heroTitle": "Get Paid Faster with Automated Invoicing for Tilers",
+  "heroSubtitle": "Stop chasing payments manually. Sophiie creates professional invoices, sends automated reminders, and tracks every dollar from job completion to payment.",
+  "featuresHeading": "Everything You Need to Invoice Tiling Jobs and Get Paid",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Linked Invoice Generation",
+      "desc": "Every tiling job automatically generates an invoice when marked complete. All materials used, labour hours, grout, tiles, waterproofing, and extras are pulled directly from the job record. No re-entering measurements or square meterage. Your invoice matches the work done, every time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends polite payment reminders automatically—first at 7 days, then 14, then 30 days overdue. Customise the message and timing for different customers. No more awkward phone calls or chasing homeowners who forgot. You focus on laying tiles, Sophiie handles collections.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Integration",
+      "desc": "Invoices sync directly to your accounting software. No double-entry, no spreadsheets, no manual reconciliation. Your BAS and tax reporting stay accurate without lifting a finger. Works seamlessly with Xero, MYOB, and QuickBooks—the tools Australian tiling businesses already use.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job",
+      "desc": "See which bathroom reno is paid, which kitchen backsplash is overdue, and which commercial project is still waiting on final payment. Filter by customer, time period, or job type. Track deposits, progress payments, and final invoices all in one dashboard. Know your cash position instantly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates",
+      "desc": "Professional invoices with your logo, ABN, and payment terms. Itemise materials (tiles, adhesive, grout, sealant) separately from labour. Add photos of the finished floor or shower. Include payment options—bank transfer, card, or cash. Every invoice looks polished and matches your brand.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Tiling Job",
+      "desc": "Mark the bathroom floor, kitchen splashback, or laundry renovation as complete in Sophiie. All job details—square metres tiled, materials used, labour hours, grout type—are already logged from the job timeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Created Automatically",
+      "desc": "Sophiie generates a professional invoice instantly, pulling all line items from the job record. You review, adjust if needed (extra trim work, unexpected substrate repair), and send it to the customer via email or SMS with one click.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Sent",
+      "desc": "If the invoice isn't paid within the agreed terms, Sophiie sends polite reminders automatically. You're not chasing—your system is. Customers get a friendly nudge at 7, 14, and 30 days. Most pay before the second reminder even goes out.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Payment Tracked & Synced",
+      "desc": "When the customer pays, you mark it in Sophiie or it auto-updates via accounting integration. The job is closed, cash flow is updated, and you're onto the next install. No spreadsheets, no lost invoices, no unpaid jobs slipping through the cracks.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle deposit invoices and progress payments for larger tiling projects?",
+      "a": "Yes. You can create a deposit invoice (e.g. 30% upfront), then progress invoices as you complete stages (e.g. 50% after substrate prep, 20% on final grout). Each invoice links to the same job, so you track every dollar from start to finish. Perfect for commercial tiling, multi-room renos, or big outdoor paving jobs."
+    },
+    {
+      "q": "Does Sophiie integrate with Xero or MYOB for BAS reporting?",
+      "a": "Absolutely. Every invoice syncs to Xero, MYOB, or QuickBooks in real time. Your accountant or BAS agent gets accurate records without you doing double-entry. GST is calculated automatically, and all payments reconcile cleanly. Sophiie keeps your books tidy while you're on the tools."
+    },
+    {
+      "q": "What happens if a customer disputes an invoice for extra tile cutting or substrate work?",
+      "a": "Because every invoice is tied to the job timeline, you can pull up photos, notes, and material logs instantly. Show them the cracked substrate you repaired, the extra mitred cuts, or the waterproofing membrane you added. The evidence is right there in the job record. Most disputes resolve in minutes, not days."
+    },
+    {
+      "q": "Can I customise invoices to show tile supplier details or brand names for warranty purposes?",
+      "a": "Yes. You can add custom line items, notes, or attachments to any invoice. Include tile brand, batch number, adhesive type, or supplier details. Add photos of the finished work. It's all stored with the invoice and job record, so if a customer needs warranty info in 12 months, you can pull it up instantly."
+    }
+  ],
+  "otherTrades": []
+}

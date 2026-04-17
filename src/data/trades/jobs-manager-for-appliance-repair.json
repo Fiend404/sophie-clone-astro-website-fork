@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-appliance-repair",
+  "pageTitle": "Jobs Manager for Appliance Repair",
+  "metaDescription": "Centralised job tracking for appliance repair businesses. Track every job from enquiry to invoice with automated timelines, part tracking, and warranty management.",
+  "heroTitle": "Stop Losing Track of Appliance Repair Jobs",
+  "heroSubtitle": "Centralised job tracking from first call to final invoice. Know exactly which jobs need parts, which are waiting on customer approval, and which are ready to invoice — all in one place.",
+  "featuresHeading": "Everything You Need to Track Appliance Repair Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job Stage Tracking for Every Repair",
+      "desc": "Track each appliance repair through clear stages: enquiry received → diagnostic booked → parts ordered → repair scheduled → completed → invoiced. Know exactly which washing machines are waiting on door seals, which fridges are booked for compressor replacement next Tuesday, and which ovens are ready to invoice. Filter jobs by stage, technician, or urgency.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Parts and Warranty Management",
+      "desc": "Log which parts are needed for each job (compressor, heating element, door seal), track supplier orders, and record when parts arrive. Link warranty details to jobs so you can quickly identify which repairs are under manufacturer warranty and which are customer-paid. Attach supplier invoices and warranty certificates directly to job timelines.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Job Notes and Photo Library",
+      "desc": "Capture diagnostic notes, error codes, model numbers, and photos of faulty appliances in each job timeline. When you're ordering a replacement part, all the appliance details are right there. When a customer queries the repair, you can reference the exact photos and notes from the original diagnostic. Everything stays with the job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Team Job Handover",
+      "desc": "When one technician does the diagnostic and another completes the repair, they need clean handover. Each job timeline shows who did what and when. Assign tasks within jobs — 'order part', 'confirm with customer', 'complete repair' — so everyone knows their next action. No more double-handling or missed steps.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Real-Time Job Status Updates",
+      "desc": "Update job status from your phone while you're on-site. Mark a fridge repair as 'parts ordered', update a washing machine job to 'completed', or flag an oven as 'waiting customer approval' — all from the job timeline. Your office admin and other techs see the update instantly. No more texting updates or waiting until you're back at the desk.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls About Broken Washing Machine",
+      "desc": "Sophiie captures the enquiry details — customer name, appliance type, fault description. A new job is created automatically in your Jobs Manager with status 'enquiry received'. You can see it in your dashboard immediately.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Diagnostic Visit and Parts Order",
+      "desc": "Your technician visits, diagnoses a faulty pump, and updates the job with model number, error code, and photos. Job status changes to 'parts ordered'. Part details and supplier order reference are logged in the timeline. Customer sees an automated update.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Parts Arrive, Repair Scheduled",
+      "desc": "When parts arrive, you update the job to 'repair scheduled' and book the customer in. The job timeline shows: enquiry → diagnostic → parts ordered → repair booked. All notes, photos, and part details are in one place for the tech doing the install.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete and Invoice",
+      "desc": "Repair completed, washing machine tested on-site. Tech marks job as 'complete' with completion photos. Job automatically moves to 'ready to invoice'. Your admin generates the invoice from the job record with all parts and labour already logged.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track which jobs are waiting on parts?",
+      "a": "Yes. Filter your job dashboard by status 'parts ordered' to see every appliance repair waiting on supplier deliveries. Each job shows which parts are on order, from which supplier, and expected arrival dates. You can also filter by part type if you're tracking multiple orders for the same component."
+    },
+    {
+      "q": "How does job handover work between technicians?",
+      "a": "Each job timeline shows the full history — who did the diagnostic, what they found, parts ordered, and next steps. When you assign a job to a different tech for the repair, they open the timeline and see all diagnostic notes, photos, model numbers, and customer details. No need to call the first tech or search through messages."
+    },
+    {
+      "q": "Can I attach warranty documents to jobs?",
+      "a": "Yes. Upload manufacturer warranty certificates, supplier invoices, or proof-of-purchase documents directly to the job timeline. When a customer calls about a warranty claim six months later, you can pull up the job and see all warranty details and original repair notes instantly."
+    },
+    {
+      "q": "What happens when a customer calls asking about their fridge repair?",
+      "a": "Sophiie's Jobs Manager links every job to the customer record. When they call, you search their name and see all their jobs — past and current. Open the fridge repair job to see the full timeline: when they called, what the fault was, diagnostic notes, parts ordered, current status, and next scheduled action. Answer their question in seconds."
+    }
+  ],
+  "otherTrades": []
+}

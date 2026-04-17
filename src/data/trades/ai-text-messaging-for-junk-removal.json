@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-junk-removal",
+  "pageTitle": "AI Text Messaging for Junk Removal",
+  "metaDescription": "Automate customer messaging for your junk removal business. Sophiie's AI text messaging sends job confirmations, on-the-way alerts, and follow-ups automatically.",
+  "heroTitle": "Stop Playing Phone Tag with Junk Removal Customers",
+  "heroSubtitle": "Sophiie's AI text messaging handles confirmations, updates, and follow-ups automatically — so you can focus on clearing loads, not chasing replies.",
+  "featuresHeading": "Everything Your Junk Removal Business Needs to Communicate Better",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Job Confirmations & Reminders",
+      "desc": "Send instant booking confirmations with job details, truck arrival window, and what to prepare. Automated reminders 24 hours and 2 hours before arrival reduce no-shows and last-minute cancellations. Customers reply directly to confirm access, gate codes, or parking instructions.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts That Keep Customers Ready",
+      "desc": "Automatically notify customers when your truck leaves the previous job and when you're 15 minutes away. Includes driver name, truck number, and estimated arrival time. Customers can clear pathways, unlock gates, and be ready — no more waiting around or missed time slots.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Ups That Convert",
+      "desc": "Automatically text customers after site visits or photo quotes with a link to review and accept. Follow-up sequences for unanswered quotes at 3 days, 7 days, and 14 days. Track which messages get replies and adjust your timing. Converts fence-sitters into booked jobs without manual chasing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Post-Job Review Requests",
+      "desc": "Send review requests automatically after job completion with direct links to Google, Facebook, or your preferred platform. Timing optimised for junk removal — sent within hours while the cleared space is still fresh in their mind. Builds your online reputation without awkward in-person asks.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Unified Inbox with AI-Suggested Replies",
+      "desc": "All customer texts, replies, and threads in one place linked to job records. AI suggests context-aware responses based on job stage and message content. Pre-built templates for common scenarios: access issues, pricing questions, rescheduling, disposal queries. Your team stays consistent even during busy periods.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Messaging Templates",
+      "desc": "Customise templates for confirmations, on-the-way alerts, quote follow-ups, and review requests. Add your business tone, include load size details, pricing structure, and disposal policies. Sophiie learns your communication style and suggests improvements based on customer response rates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Messages Send Automatically at Each Job Stage",
+      "desc": "When a job is booked, confirmation texts go out immediately with date, time window, and what to expect. As your truck moves through the schedule, on-the-way alerts trigger automatically. Post-job review requests send within 2 hours of marking the job complete. Zero manual effort required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Reply Directly — AI Flags Important Messages",
+      "desc": "Customers text back with access codes, parking spots, additional items to remove, or scheduling changes. Sophiie's AI flags urgent requests (gate locked, need to reschedule) and suggests replies for routine questions (disposal methods, pricing clarifications). You only handle what needs a human touch.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Performance and Refine",
+      "desc": "See which messages get the highest response rates, how many quotes convert after follow-ups, and review request success by timing. Adjust templates, follow-up sequences, and messaging frequency based on real data. Sophiie learns what works for your customer base and optimises over time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can customers text me back on the same number?",
+      "a": "Yes. All automated messages come from your business number, and customers can reply directly. Responses thread back to the job record and customer history in your unified inbox. You see the full conversation context before replying."
+    },
+    {
+      "q": "What happens if a customer texts about a problem on job day?",
+      "a": "Sophiie's AI flags urgent keywords (locked gate, wrong address, extra items, need to cancel) and sends you an instant alert. You can reply from the unified inbox or call them directly. The message history is saved to the job timeline so your crew has context when they arrive."
+    },
+    {
+      "q": "Will automated texts feel robotic or impersonal?",
+      "a": "No. You customise every template to match your business tone — friendly, professional, casual, whatever suits your brand. Include specific job details (load size, truck number, driver name) so messages feel personalised. Customers appreciate clear communication more than worrying whether it's automated."
+    },
+    {
+      "q": "How do quote follow-ups work for junk removal jobs?",
+      "a": "After you send a quote (from a site visit or photo estimate), Sophiie automatically texts a link to review and accept. If they don't respond, follow-up messages go out at 3, 7, and 14 days with gentle prompts. You can adjust timing or turn off follow-ups for price-sensitive customers. Most junk removal quotes convert within the first week or not at all — automated follow-ups catch the fence-sitters."
+    }
+  ],
+  "otherTrades": []
+}

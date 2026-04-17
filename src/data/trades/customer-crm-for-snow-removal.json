@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-snow-removal",
+  "pageTitle": "Customer CRM for Snow Removal",
+  "metaDescription": "AI-powered customer CRM for snow removal businesses. Track client interactions, manage seasonal contracts, automate follow-ups, and maximise lifetime value.",
+  "heroTitle": "Never Lose Track of a Snow Removal Client Again",
+  "heroSubtitle": "AI-powered CRM that remembers every customer, every season, every job. Turn one-time plows into multi-year contracts.",
+  "featuresHeading": "Everything You Need to Manage Snow Removal Customers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Customer History Across Winter Seasons",
+      "desc": "Every snow removal job, call, text, and seasonal contract linked to the customer record. See at a glance which properties you've serviced for three winters running, which clients only call during heavy snowfalls, and who upgraded from driveway-only to full property clearing. Track service notes like gate codes, hidden drains, and preferred salt vs sand.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Seasonal Contract Management & Renewal Tracking",
+      "desc": "Flag customers on seasonal contracts vs per-service billing. Sophiie automatically reminds you when contracts are up for renewal (typically August–September in Australia) and tracks which clients haven't re-signed. Sort customers by contract type: residential driveways, commercial car parks, strata properties, council footpaths. Know your guaranteed revenue before the first snowfall.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Ups for Inactive Clients",
+      "desc": "Sophiie flags customers who booked last winter but haven't contacted you this season. Automatically send personalised follow-up messages: 'Hi Sarah, we noticed you haven't booked your driveway service yet this year. Would you like us to add you to our priority list?' Win back lapsed clients before they switch to a competitor or try DIY.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Lead Scoring for High-Value Commercial Accounts",
+      "desc": "Sophiie scores leads based on property size, service frequency, and seasonal contract potential. A shopping centre car park enquiry gets higher priority than a single driveway. Track which enquiries converted to multi-year contracts and which ghosted after a quote. Focus your sales effort on the commercial properties and strata complexes that actually close.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Lifetime Value Tracking & At-Risk Client Alerts",
+      "desc": "See which customers have generated $5,000+ over multiple winters and which are one-off small jobs. Sophiie flags at-risk accounts: clients who reduced service frequency, complained about pricing, or haven't responded to renewal reminders. Reach out proactively before you lose a long-term residential estate or commercial contract to another operator.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Records Auto-Created from Every Enquiry",
+      "desc": "When someone calls, texts, or emails about snow removal, Sophiie creates a customer record instantly. Captures property address, service type (driveway, car park, footpath), and whether they want a seasonal contract or per-service billing. No manual data entry while you're out on the plow at 4am.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Every Job and Interaction Logged Automatically",
+      "desc": "All snow removal jobs, follow-up calls, quote responses, and seasonal contract renewals attach to the customer record. See the full timeline: initial enquiry in July, quote sent August, contract signed September, six plows completed November–January, renewal reminder sent August next year. Everything in one place.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Flags Renewals and At-Risk Accounts",
+      "desc": "In late summer, Sophiie surfaces a list of customers whose seasonal contracts are expiring. Automatically send renewal reminders with updated pricing. If a long-term client hasn't responded or reduced their service area, Sophiie flags them as at-risk so you can call personally and lock them in before winter.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Target High-Value Clients for Upsells",
+      "desc": "Filter customers by lifetime value or contract size. See which residential clients might upgrade to full-property snow removal (driveway + walkways + deck). Which commercial accounts could add de-icing or extended coverage hours. Use CRM data to grow revenue from existing clients instead of chasing new leads every season.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie track both seasonal contract customers and one-off snow removal jobs?",
+      "a": "Yes. Sophiie tags each customer record as 'Seasonal Contract' or 'Per-Service' so you can filter and manage them separately. You'll know exactly which customers are locked in for the full winter and which only call during heavy snowfalls. This helps you plan crew schedules and equipment allocation."
+    },
+    {
+      "q": "How does Sophiie flag at-risk customers before I lose their contract?",
+      "a": "Sophiie monitors customer engagement: if a long-term client hasn't responded to renewal reminders, reduced their service area, or made a pricing complaint, the CRM flags them as at-risk. You get a notification so you can reach out personally, offer a retention discount, or address concerns before they switch to a competitor."
+    },
+    {
+      "q": "Does the CRM handle commercial snow removal accounts differently from residential driveways?",
+      "a": "Absolutely. You can tag customers by property type: residential driveway, commercial car park, strata complex, council footpath, etc. Sophiie's lead scoring prioritises high-value commercial enquiries, and you can set different follow-up sequences for a $15,000 shopping centre contract vs a $150 driveway job."
+    },
+    {
+      "q": "Can I see which customers from last winter haven't booked this season?",
+      "a": "Yes. Sophiie generates a list of customers who used your service last winter but haven't made contact this year. You can trigger automated follow-ups ('We'd love to clear your driveway again this season — book now before the snow hits') or call them directly. This re-engages lapsed customers and fills your schedule before winter starts."
+    }
+  ],
+  "otherTrades": []
+}

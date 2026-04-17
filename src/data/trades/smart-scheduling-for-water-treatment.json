@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-water-treatment",
+  "pageTitle": "Smart Scheduling for Water Treatment | Sophiie.ai",
+  "metaDescription": "AI-powered scheduling software for water treatment businesses. Optimise technician routes, reduce no-shows by 32%, and manage service calendars efficiently.",
+  "heroTitle": "Smart Scheduling Software Built for Water Treatment Businesses",
+  "heroSubtitle": "Stop juggling service calls, testing schedules, and maintenance windows across multiple sites. Sophiie's AI-powered calendar optimises technician routes, sends automated reminders, and keeps your water treatment operations running smoothly.",
+  "featuresHeading": "Everything You Need to Schedule Water Treatment Services",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Multi-Site Service Calendar Management",
+      "desc": "Manage recurring water testing schedules, filter replacement windows, and maintenance cycles across all your commercial accounts. Track service frequencies for pools, cooling towers, drinking water systems, and industrial treatment plants. Set up automated scheduling for monthly testing, quarterly servicing, and annual compliance checks without manual calendar updates.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Route-Optimised Job Scheduling",
+      "desc": "AI analyses your service locations and schedules jobs to minimise travel time between sites. Cluster water testing appointments by geographic area, schedule filter changes along efficient routes, and reduce fuel costs. Automatically adjusts routes when emergency calls come in, rebooking routine work to maintain efficiency across your territory.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated SMS Appointment Reminders",
+      "desc": "Send automatic text reminders to facility managers, pool operators, and property owners 24 hours before scheduled testing or servicing. Reduces no-shows by 32% for routine maintenance appointments. Customers can confirm, reschedule, or request call-backs directly via SMS, keeping your calendar accurate without phone tag.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Team Calendar and Technician Availability",
+      "desc": "View all technician schedules at a glance. Assign water testing to one team member while another handles chemical dosing installations. Track certifications and qualifications to ensure only licensed technicians are scheduled for compliance testing. Manage leave, training days, and equipment availability to prevent scheduling conflicts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Drag-and-Drop Rescheduling for Urgent Jobs",
+      "desc": "When emergency water quality issues arise or equipment failures occur, instantly reschedule routine maintenance with drag-and-drop simplicity. Customers automatically receive updated appointment times via SMS. Move testing appointments to accommodate urgent chlorination failures or contamination responses without manual calls or admin work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Service Frequencies",
+      "desc": "Configure recurring schedules for each client site based on their water treatment needs. Monthly testing for commercial pools, quarterly filter changes for drinking water systems, weekly monitoring for cooling towers. Sophiie automatically generates appointments according to compliance requirements and maintenance cycles.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Optimises Your Daily Routes",
+      "desc": "Each morning, Sophiie arranges your testing and servicing appointments in the most efficient geographic sequence. Stack pool tests in one area before moving to industrial sites across town. The calendar adjusts automatically when new urgent jobs arrive, slotting them into your route with minimal backtracking.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customers Receive Automatic Reminders",
+      "desc": "Facility managers and property owners get SMS reminders 24 hours before scheduled water testing or maintenance. They confirm appointments with a quick reply, reducing wasted trips. If they need to reschedule, the calendar updates automatically and you're notified instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Reschedule On-the-Go When Needed",
+      "desc": "When a contamination emergency comes in or equipment fails at a major site, drag the appointment to a new time slot and Sophiie handles the rest. Routine testing moves to available slots, customers get updated SMS notifications, and your team sees the changes immediately on their mobile calendars.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the system handle different service frequencies for different types of water treatment?",
+      "a": "Yes. Set weekly monitoring for cooling towers, monthly testing for commercial pools, quarterly servicing for drinking water systems, and annual compliance checks for industrial treatment plants. Each customer site can have multiple recurring service types with different frequencies, and Sophiie manages them all automatically."
+    },
+    {
+      "q": "How does route optimisation work for water testing across multiple sites?",
+      "a": "The AI analyses your scheduled appointments each day and arranges them geographically to minimise travel time. If you have five pool tests and three cooling tower checks, it clusters them by location rather than scheduling order. When urgent jobs arrive, it recalculates the optimal route and reschedules routine work accordingly."
+    },
+    {
+      "q": "What happens if a customer needs to reschedule their water testing appointment?",
+      "a": "They can reply to the SMS reminder to request a new time, or they can call. If they call, Sophiie captures the request and suggests available slots based on your technician availability and other jobs in that area. Once rescheduled, both you and the customer receive confirmation, and the calendar updates automatically."
+    },
+    {
+      "q": "Can I assign specific technicians to certain types of water treatment work?",
+      "a": "Absolutely. Tag technicians with qualifications like pool chemistry certification, legionella testing licenses, or industrial treatment experience. When scheduling jobs, Sophiie only suggests technicians with the appropriate credentials for compliance testing or specialised servicing. This ensures regulatory requirements are met and work quality stays high."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "glaziers",
+  "pageTitle": "AI for Glaziers | Sophiie AI Office Manager",
+  "metaDescription": "AI-powered office manager for glaziers. Answer calls 24/7, manage jobs, book appointments, send quotes and invoices. Built for Australian glass businesses.",
+  "heroTitle": "Your AI Office Manager for Glass & Glazing Businesses",
+  "heroSubtitle": "Sophiie answers calls, books jobs, manages quotes and keeps your glazing business running smoothly — so you can focus on installations, not admin",
+  "features": [
+    {
+      "title": "Never Miss a Glass Job Enquiry Again",
+      "desc": "Sophiie answers every call 24/7 with a natural Australian voice, capturing emergency glass repairs, shopfront enquiries, and residential window jobs even when you're on-site. Every caller gets job details captured, urgency assessed, and a callback promise — no more lost revenue from missed calls during installations or after-hours emergencies.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Scheduling for Glass Installations",
+      "desc": "Coordinate your team across shopfront installations, emergency board-ups, and residential window replacements with AI-powered scheduling. Sophiie books appointments based on job type and travel time, sends automated SMS reminders (reducing no-shows by 32%), and handles last-minute reschedules when emergency glass repairs bump planned work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Every Glass Job From Quote to Clean-Up",
+      "desc": "Each glazing job gets a centralised timeline with site photos, measurements, glass specs, and installation notes. Track jobs from initial measure-up through templating, ordering, installation, and final invoice. Your team can see exactly what glass was ordered, which supplier, and any special handling requirements — perfect for complex shopfronts or heritage window restorations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified Messaging for Glass Customers",
+      "desc": "All your SMS, email, and web enquiries in one inbox, automatically linked to each customer and job. Send automated 'on-the-way' alerts for emergency call-outs, glass delivery confirmations, and post-installation care instructions. Sophiie suggests replies based on your business knowledge, so your apprentice can respond professionally while you're measuring up on-site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "24/7 Website Enquiries & Bookings",
+      "desc": "Your website works around the clock with Sophiie's AI chatbot answering questions about glass types, lead times, and emergency services. Captures enquiries with photos of broken windows, collects site addresses for quotes, and books measure-up appointments directly into your calendar — even at 2am when a shopfront's been smashed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    },
+    {
+      "title": "Train Sophiie on Your Glass Expertise",
+      "desc": "Customise Sophiie with your glass supplier catalogues, standard pricing for common window sizes, and installation workflows. She learns your preferred laminated glass specs, splashback options, and shower screen configurations. Upload your safety glass compliance documents and installation guides so Sophiie can answer technical questions accurately while you're hands-on with the glazing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Glazing Business",
+      "desc": "Link your existing calendar, phone number, and email. Sophiie integrates with Xero, MYOB, ServiceM8, and your glass supplier systems. Upload your service area, standard glass types, and pricing templates. Most glaziers are fully set up in under 20 minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Teach Sophiie Your Glass Services",
+      "desc": "Add your common jobs: emergency board-ups, residential window replacements, shopfront installations, shower screens, splashbacks, mirrors. Set pricing for standard sizes, lead times for custom glass, and emergency call-out fees. Sophiie learns how you quote toughened glass versus laminated, and when to flag heritage window restorations for your personal attention.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Let Sophiie Answer Your Calls",
+      "desc": "Forward your glazing business number to Sophiie or run her alongside your existing line. She greets callers professionally, assesses urgency (smashed shopfront = immediate, bathroom mirror = standard booking), captures glass specs and site photos via SMS, and books measure-ups directly into your calendar. You get a real-time summary of every enquiry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Jobs & Get Paid Faster",
+      "desc": "Track each glazing job from quote through to final clean-up. Your team logs glass deliveries, installation photos, and any on-site variations. Sophiie sends automated payment reminders on completed jobs and follows up overdue invoices. Integrates with Xero and MYOB so your BAS is always reconciled with zero double-entry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with my existing glazing software and suppliers?",
+      "a": "Yes. Sophiie connects with ServiceM8, Xero, MYOB, QuickBooks, Google Calendar, and Outlook. You can also upload glass supplier catalogues and pricing lists so Sophiie quotes accurately using your preferred Viridian, CSR, or local supplier specs. Most glaziers keep their existing systems and use Sophiie as the front-office layer."
+    },
+    {
+      "q": "How much does Sophiie cost for a glazing business?",
+      "a": "Sophiie costs around $300 AUD per month with no lock-in contracts. That's less than one emergency call-out, and replaces the need for a receptionist, call answering service, or separate scheduling software. You get unlimited calls, jobs, and team members. Most glaziers recover the cost from their first answered after-hours emergency job."
+    },
+    {
+      "q": "How quickly can I get Sophiie running for my glass business?",
+      "a": "Most glaziers are live within 20 minutes. Connect your phone number and calendar, upload your service list (shower screens, shopfronts, mirrors, splashbacks, windows), set your pricing for standard sizes, and define your service area. Sophiie can start answering calls immediately. Fine-tuning glass specifications and custom workflows happens over the first week as she learns your business."
+    },
+    {
+      "q": "Can Sophiie handle emergency glass repairs after hours?",
+      "a": "Absolutely. Sophiie answers 24/7, so when a shopfront gets smashed at midnight or a home window breaks on Sunday, she captures the caller's details, assesses urgency, requests photos via SMS, and either books an emergency call-out or schedules a next-day repair based on your availability settings. You get an instant notification with all job details and can head straight to site."
+    },
+    {
+      "q": "How does Sophiie book measure-up appointments into my calendar?",
+      "a": "Sophiie sees your real-time availability and books measure-ups, installations, or emergency jobs directly into Google Calendar or Outlook. She accounts for travel time between jobs, blocks out time for glass deliveries, and won't double-book your team. Customers get an automated SMS confirmation with your arrival window, and Sophiie sends reminders 24 hours and 2 hours before the appointment."
+    },
+    {
+      "q": "Can Sophiie quote different glass types like toughened, laminated, and Low-E?",
+      "a": "Yes. You teach Sophiie your pricing for common glass specs — 6mm toughened, 6.38mm laminated, Low-E double glazing, mirrors, coloured splashbacks. She quotes standard window sizes instantly and flags custom or complex jobs (curved glass, heritage restoration, structural glazing) for your personal review. You control which glass types she can quote autonomously and which need your sign-off."
+    }
+  ],
+  "otherTrades": []
+}

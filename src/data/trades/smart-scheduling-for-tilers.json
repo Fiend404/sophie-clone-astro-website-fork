@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-tilers",
+  "pageTitle": "Smart Scheduling for Tilers",
+  "metaDescription": "AI-powered scheduling software for tilers. Drag-and-drop job planning, automated SMS reminders, team calendar management, and optimised travel routes between tiling jobs.",
+  "heroTitle": "Stop Juggling Tiling Jobs on Scraps of Paper",
+  "heroSubtitle": "AI-powered scheduling that organises your bathroom renos, kitchen splashbacks, and floor tiling jobs. Automated reminders cut no-shows by 32%. Your team always knows where to be.",
+  "featuresHeading": "Everything You Need to Schedule Tiling Jobs Like a Pro",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Drag-and-Drop Tiling Job Calendar",
+      "desc": "Move bathroom renos, kitchen splashbacks, and outdoor paving jobs around with a click. See your entire week at a glance. Colour-coded by job type (prep, tiling, grouting, sealing). When a homeowner reschedules their ensuite, just drag it to the new slot — all materials lists and customer details move with it. No more double-bookings or forgotten site addresses.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders for Homeowners",
+      "desc": "Sophiie sends confirmation texts when a tiling job is booked, a reminder two days before, and an 'on-the-way' alert when you're heading to site. Reduces no-shows by 32% — especially critical for bathroom renos where delays cost you thousands. Customers can confirm or reschedule with a single tap. All messages thread back to the job record.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Team Calendar for Multi-Job Coordination",
+      "desc": "See where every tiler, apprentice, and labourer is scheduled across the week. Assign bathroom jobs to your waterproofing specialist, outdoor tiling to the team with the right gear. Each crew member gets their own calendar view on their phone. When someone calls in sick, reassign their jobs in seconds. No more WhatsApp confusion or missed handovers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Travel Time Optimisation Between Sites",
+      "desc": "Sophiie analyses job addresses and suggests the smartest sequence to minimise drive time. If you've got three jobs in the eastern suburbs and two out west, it'll flag when your schedule has you criss-crossing town. Saves fuel, reduces windscreen time, and lets you fit in an extra job per week. Especially valuable when you're bouncing between small repair jobs and full renos.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Availability-Based Booking for Enquiries",
+      "desc": "When a homeowner calls about a kitchen splashback, Sophiie checks your calendar in real-time and offers available slots that suit the job duration. No more 'I'll check and get back to you' — book it on the spot. Integrates with site access notes (keys under mat, dog in backyard) and material delivery schedules. Customers get instant confirmation, you get a locked-in job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Book a Tiling Job in Seconds",
+      "desc": "Homeowner calls about a shower reno. Sophiie checks your calendar, sees you're free Thursday–Friday next week. You confirm the 2-day booking. Customer gets an instant SMS with job details, site address, and your contact. Job appears in your team calendar with colour-coded 'bathroom tiling' tag.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Optimise Your Week's Route",
+      "desc": "Monday morning, you open the calendar. Three jobs in Bondi, one in Parramatta, two back in the Eastern Suburbs. Sophiie suggests reordering: cluster the Bondi jobs Tuesday–Wednesday, Parramatta Thursday, finish east Friday. One tap to accept. You've just saved 3 hours of drive time and $80 in fuel.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Jobs on Track",
+      "desc": "Wednesday, a customer gets a reminder about Friday's kitchen splashback install. They reply 'Can we move it to Monday?'. Sophiie checks your calendar, sees a gap, offers 9am or 1pm. Customer picks 9am. Calendar updates, materials note adjusts, you get a notification. Zero back-and-forth calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Coordinate Your Crew Without the Chaos",
+      "desc": "Friday arvo, your waterproofing specialist finishes early. You drag Monday's bathroom prep job forward to Saturday. He gets a notification, confirms. Meanwhile, your apprentice sees his Tuesday floor tiling job has shifted to Wednesday because tiles are delayed. Everyone knows where to be, with what gear, no Sunday night phone tag.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I block out time for tile prep and material pickups?",
+      "a": "Yes. Create 'non-job' blocks in your calendar for prep work, supplier runs, or quotes. Sophiie won't double-book those slots when offering appointment times to customers. Colour-code them differently so your crew knows it's not a customer site visit."
+    },
+    {
+      "q": "What happens if a tiling job runs over and pushes the next one back?",
+      "a": "Drag the delayed job to a new time slot. Sophiie instantly sends updated SMS alerts to affected customers ('Your kitchen splashback is now tomorrow at 10am instead of 3pm today'). If the delay creates a scheduling conflict, you'll get a visual flag to manually resolve it."
+    },
+    {
+      "q": "Can customers book tiling jobs directly into my calendar?",
+      "a": "Yes, via Sophiie's AI chatbot or phone answering system. You set availability windows (e.g. Monday–Friday, 7am–4pm) and buffer times between jobs. Sophiie only offers slots that fit the job type's typical duration. Emergency repair requests can override normal hours if you enable that."
+    },
+    {
+      "q": "How does the system handle multi-day bathroom or commercial tiling projects?",
+      "a": "When you book a 4-day bathroom reno, it blocks out consecutive days in your calendar. Each day can have stage notes (Day 1: waterproofing, Day 2–3: wall tiling, Day 4: floor and grouting). Your team sees the full timeline. If Day 2 gets rained out or tiles are delayed, drag the remaining days forward — all linked tasks move together."
+    }
+  ],
+  "otherTrades": []
+}

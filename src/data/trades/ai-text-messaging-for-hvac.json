@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-hvac",
+  "pageTitle": "AI Text Messaging for HVAC",
+  "metaDescription": "Automate SMS for your HVAC business. Send appointment confirmations, on-the-way alerts, quote follow-ups, and review requests with AI messaging.",
+  "heroTitle": "Never Miss a Message with AI Text Messaging for HVAC",
+  "heroSubtitle": "Automate appointment confirmations, service reminders, and customer follow-ups. Keep every text conversation organised in one inbox — no more juggling personal phones.",
+  "featuresHeading": "AI Text Messaging Built for HVAC Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations for Every Service Call",
+      "desc": "When you book a maintenance visit, installation, or emergency repair, Sophiie automatically sends an SMS confirmation to the customer with the date, time, and technician name. Customers can confirm or request changes via text. Reduces no-shows by 32% and stops 'when are you coming?' calls during peak cooling season.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts That Keep Customers Informed",
+      "desc": "Send automatic 'your technician is 20 minutes away' texts before arriving at ducted aircon installs or gas heater repairs. Customers appreciate the heads-up, and you look professional. Sophiie triggers these based on your calendar and location — no manual texting from the van between jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "AI-Powered Quote Follow-Ups via SMS",
+      "desc": "After sending a quote for split system replacement or commercial refrigeration work, Sophiie automatically follows up via text at strategic intervals. 'Still interested in that quote for the office aircon?' Messages feel natural, not pushy. Converts 23% more quotes without you lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified Inbox for All Customer Text Conversations",
+      "desc": "Every SMS — whether it's about a warranty claim on a ducted system, a filter replacement reminder, or a thermostat question — threads back to the customer record and job timeline. Your team sees the full conversation history, even if the original tech has left. No more 'who said what' confusion when handling callbacks.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Automated Review Requests After Every Completed Job",
+      "desc": "When you mark an aircon service or heat pump install as complete, Sophiie sends a friendly SMS asking for a Google review. Timing is automatic — sent when the customer is most satisfied. Grows your online reputation without awkward in-person asks or forgotten follow-ups.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Business Mobile Number",
+      "desc": "Port your existing HVAC business number to Sophiie or get a new one. All customer texts flow into the unified inbox. Your personal mobile stays private — no more customers texting you at 10pm about filter changes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Set Up Message Templates for Common Scenarios",
+      "desc": "Create text templates for appointment confirmations, on-the-way alerts, filter replacement reminders, winter furnace prep, and post-install follow-ups. Sophiie learns your tone and suggests relevant templates as messages come in.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automate Confirmations, Alerts, and Follow-Ups",
+      "desc": "When you book an aircon service or emergency heater repair, Sophiie automatically sends the confirmation SMS. 20 minutes before arrival, the on-the-way alert goes out. After job completion, the review request follows. All without you touching your phone on the tools.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review Conversations Linked to Jobs and Customers",
+      "desc": "Every text about a gas leak callout, warranty claim, or maintenance contract threads to the customer record and job timeline. When a customer texts 'the aircon is making that noise again', you instantly see the full service history and what was discussed last time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can customers still text my mobile number after I connect it to Sophiie?",
+      "a": "Yes. When you port your existing HVAC business number to Sophiie, customers text the same number they always have. The difference is messages now arrive in Sophiie's unified inbox where your team can see the full conversation history and job context. You can still reply from your mobile via the app, or let Sophiie handle routine confirmations and follow-ups automatically."
+    },
+    {
+      "q": "Will Sophiie send texts during after-hours or on weekends for emergency calls?",
+      "a": "You control the automation rules. Most HVAC businesses set Sophiie to send appointment confirmations immediately (even for after-hours emergency bookings), but delay review requests or maintenance reminders to business hours. For urgent winter heating breakdowns booked at 11pm, the confirmation SMS goes out straight away so the customer knows you're coming first thing in the morning."
+    },
+    {
+      "q": "How does Sophiie know when to send 'on-the-way' alerts for ducted aircon installs vs quick filter changes?",
+      "a": "Sophiie triggers on-the-way alerts based on your calendar and job type. For longer jobs like ducted system installs or commercial refrigeration work, you can set a custom lead time (e.g. 30 minutes before arrival). For quick residential service calls, a 15-minute alert works well. The system learns your preferences and adjusts timing based on typical travel patterns in your service area."
+    },
+    {
+      "q": "Can I customise the review request message to mention specific services like heat pump installs or gas fitting?",
+      "a": "Absolutely. You can create job-type-specific templates. A review request after a heat pump installation might say 'How's your new heat pump performing? We'd love a Google review.' After a routine aircon service, it might say 'Thanks for trusting us with your aircon maintenance — mind leaving a quick review?' Sophiie pulls the job type from the completed work order and sends the relevant template."
+    }
+  ],
+  "otherTrades": []
+}

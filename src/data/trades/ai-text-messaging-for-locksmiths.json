@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-locksmiths",
+  "pageTitle": "AI Text Messaging for Locksmiths | Sophiie.ai",
+  "metaDescription": "AI-powered text messaging for locksmiths. Automated SMS confirmations, on-the-way alerts, quote follow-ups, and review requests. Never miss a lockout customer again.",
+  "heroTitle": "AI Text Messaging That Keeps Lockout Customers Updated",
+  "heroSubtitle": "Automated SMS confirmations, arrival alerts, and follow-ups. Every message threads back to the job, so you never lose track of urgent lockout requests.",
+  "featuresHeading": "AI Text Messaging Features Built for Locksmiths",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Lockout Confirmations",
+      "desc": "When a customer books an emergency lockout via text, Sophiie instantly sends an SMS confirmation with the job number, ETA, and your contact details. No manual texting while you're en route—customers know help is on the way.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Locksmith Callouts",
+      "desc": "Sophiie automatically texts customers 'I'm 15 minutes away' or 'Running 5 minutes late due to traffic' based on your location and schedule. Reduces anxious follow-up calls during urgent lockouts and keeps customers calm.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Ups for Lock Upgrades and Rekeying",
+      "desc": "After sending a quote for a full rekey or security upgrade, Sophiie automatically texts a follow-up 48 hours later: 'Still interested in upgrading your locks? Let me know if you have questions.' Converts more quotes without manual reminders.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Review Requests After Job Completion",
+      "desc": "Once you mark a lock installation or rekey as complete, Sophiie texts the customer asking for a Google review. Timing is perfect—right when they're happy with the new locks. More 5-star reviews mean more lockout calls from new customers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI-Suggested Replies for Complex Locksmith Queries",
+      "desc": "When a customer texts 'Can you install a smart lock on a heritage door?' or 'Do you service restricted key systems?', Sophiie suggests contextual replies based on your knowledge base. Tap to send—no typing long technical answers on your phone.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Texts for Lockout or Lock Change",
+      "desc": "A customer texts 'Locked out of my house, can you come today?' Sophiie captures the details (address, lock type, urgency), books the job, and replies instantly with ETA and pricing. The conversation is logged in the customer record and job timeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automated Arrival Alerts Keep Customers Calm",
+      "desc": "As you drive to the lockout, Sophiie texts the customer with real-time updates: 'Your locksmith is 10 minutes away' or 'Traffic delay—now 20 minutes out.' No more panicked calls while you're navigating. The customer feels informed and reassured.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Quote Follow-Ups Convert More Rekeying Jobs",
+      "desc": "You send a quote for a full property rekey. Sophiie follows up via SMS 48 hours later: 'Hi Sarah, just checking if you'd like to proceed with the rekey. I can schedule for next week.' The quote-to-job conversion rate climbs without manual reminders.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Post-Job Review Requests Build Your Reputation",
+      "desc": "After completing a lock installation, Sophiie texts a review request: 'Thanks for choosing us! If you're happy with your new locks, we'd love a Google review.' More reviews = more emergency callouts from people searching 'locksmith near me.'",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle urgent lockout texts when I'm already on a job?",
+      "a": "Yes. Sophiie responds instantly to lockout texts, captures the customer's address and urgency, and books the job into your calendar. It replies with an ETA based on your availability. You see the notification but don't need to stop mid-job to type a reply. The customer knows you're coming, and the job is logged in your queue."
+    },
+    {
+      "q": "How do on-the-way SMS alerts work for locksmith callouts?",
+      "a": "Sophiie monitors your calendar and location (if you enable it). When you mark a job 'en route,' it automatically texts the customer: 'Your locksmith is 15 minutes away.' If there's a delay, you can update the ETA and Sophiie sends a revised message. This reduces anxious follow-up calls and keeps customers calm during emergencies."
+    },
+    {
+      "q": "Can I customise SMS templates for different locksmith services?",
+      "a": "Absolutely. You can create templates for emergency lockouts, lock changes, rekeying, master key systems, safe installations, and key cutting. Sophiie uses the right template based on the job type. You can also edit templates to match your tone or include specific details like 'We stock Lockwood and Gainsborough cylinders.'"
+    },
+    {
+      "q": "Does Sophiie send review requests after completing a lock job?",
+      "a": "Yes. When you mark a job complete (e.g. a new deadbolt installed or property rekeyed), Sophiie waits a few hours then texts the customer: 'Thanks for choosing us! If you're happy with your new locks, we'd love a Google review—here's the link.' Timing is perfect, and it runs automatically without you remembering to ask."
+    }
+  ],
+  "otherTrades": []
+}

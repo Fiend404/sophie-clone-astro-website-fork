@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-junk-removal",
+  "pageTitle": "AI Phone Answering for Junk Removal",
+  "metaDescription": "Never miss a junk removal enquiry. Sophiie's AI answers calls 24/7, captures job details, quotes prices, and books appointments while you're on the job.",
+  "heroTitle": "Never Miss Another Junk Removal Job",
+  "heroSubtitle": "Sophiie's AI receptionist answers every call instantly, captures job details, quotes prices, and books appointments — even when you're loading the truck or at the tip.",
+  "featuresHeading": "How Sophiie's AI Phone Answering Works for Junk Removal",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Answers Every Call, Day or Night",
+      "desc": "Sophiie picks up on the first ring, 24/7. Whether it's 6am before a unit cleanout or 9pm after an estate clearance, every caller gets a professional greeting and immediate help. After-hours calls convert to booked jobs, not missed opportunities.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Captures Job Details and Photos",
+      "desc": "Sophiie asks callers about the volume of junk, type of items (furniture, green waste, construction debris, e-waste), property access, stairs, and urgency. She can request photos via SMS so you see exactly what you're quoting on before you commit.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quotes Prices Based on Your Rates",
+      "desc": "Feed Sophiie your pricing structure (per cubic metre, per truck load, per item type) and she'll quote accurately on the call. For complex jobs, she books a free on-site assessment. No more 'I'll call you back with a price' — customers get an answer immediately.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Books Appointments into Your Calendar",
+      "desc": "Sophiie checks your availability and locks in the job time on the spot. She sends SMS confirmations to customers and syncs with your calendar. No double-bookings, no back-and-forth texts, no jobs falling through the cracks.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Screens Spam and Low-Value Calls",
+      "desc": "Sophiie filters out robocalls, telemarketers, and tyre-kickers. She politely handles FAQs ('Do you take mattresses?', 'What's your minimum charge?') without interrupting you. Only qualified, serious leads get escalated or summarised for callback.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls Your Number",
+      "desc": "Sophiie answers instantly with your business name: 'G'day, you've reached [Your Business]. How can I help you today?' No hold music, no 'leave a message', no missed calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Qualifies the Job",
+      "desc": "Sophiie asks about the job: 'What type of items are you looking to remove?', 'How many truck loads do you think it is?', 'Are there stairs or access issues?', 'When do you need it done?' She captures name, number, address, and photos.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Quotes and Books on the Spot",
+      "desc": "Based on your rates, Sophiie provides a price estimate or books a free assessment. She checks your calendar for availability, books the job, and sends an SMS confirmation to the customer with all the details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get a Job Summary",
+      "desc": "Sophiie sends you a real-time notification with the customer's details, job specifics, photos, booked time, and any notes. You show up prepared with the right truck, gear, and crew size. No surprises, no wasted trips.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle pricing for different types of junk?",
+      "a": "Yes. You set your rates by category (furniture, green waste, construction debris, appliances, hazardous items) and Sophiie quotes accordingly. For unusual jobs (e.g. asbestos, hoarding cleanouts), she books a free assessment instead of quoting blind."
+    },
+    {
+      "q": "What if a customer wants to negotiate the price?",
+      "a": "Sophiie can offer pre-approved discounts (e.g. pensioner rates, multi-load deals) or escalate to you for negotiation. She'll say 'Let me have the owner call you back to discuss pricing' and flag the lead for follow-up."
+    },
+    {
+      "q": "Does Sophiie ask about access and stairs?",
+      "a": "Absolutely. She asks about property access (driveway, gates, unit level), stairs, lift availability, parking restrictions, and anything that affects the job. You'll know if you need extra crew or equipment before you arrive."
+    },
+    {
+      "q": "Can she handle urgent same-day jobs?",
+      "a": "Yes. If a caller needs same-day service (e.g. end-of-lease cleanout, emergency hoarding clear), Sophiie checks your calendar for gaps and can book urgent jobs or escalate to you immediately via SMS or call transfer if you're available."
+    }
+  ],
+  "otherTrades": []
+}

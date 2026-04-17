@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-pool-services",
+  "pageTitle": "Invoicing for Pool Services",
+  "metaDescription": "Automated invoicing software for pool service businesses. Send professional invoices, track payments, automate reminders, and integrate with Xero. Get paid faster.",
+  "heroTitle": "Get Paid Faster with Automated Invoicing for Pool Services",
+  "heroSubtitle": "Stop chasing payments and manual invoice creation. Sophiie automatically generates professional invoices for every pool maintenance, repair, or installation job — then follows up until you're paid.",
+  "featuresHeading": "Everything You Need to Get Paid on Time",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Linked Invoice Creation",
+      "desc": "Every completed pool service — whether it's routine chlorine checks, filter cleaning, or equipment repairs — automatically generates an itemised invoice. Line items include chemicals used, labour hours, parts replaced, and service fees. No more handwritten invoices or spreadsheet templates.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends professional payment reminders at intervals you set — 3 days, 7 days, 14 days overdue. Customers receive friendly SMS and email nudges with direct payment links. Reduces overdue invoices by an average of 43% for pool service operators.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Integration",
+      "desc": "Every invoice syncs automatically to your accounting software. No double-entry. Track GST on chemical sales, categorise service income vs product sales, and reconcile payments without manual data entry. Works seamlessly with Australian accounting platforms pool businesses already use.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Service Type",
+      "desc": "See exactly which pool services are most profitable — maintenance contracts, one-off repairs, equipment sales, seasonal pool openings. Track revenue by customer, suburb, or time period. Identify late-paying clients and high-value accounts at a glance.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates",
+      "desc": "Create invoice templates for recurring services (weekly maintenance, fortnightly cleans), one-off jobs (pump repairs, leak fixes), and seasonal work (winter closures, summer openings). Add your logo, ABN, payment terms, and itemised pricing. Professional invoices that match your brand.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Pool Service",
+      "desc": "Finish the job — test water chemistry, clean filters, backwash, add chemicals, replace faulty equipment. Mark the job complete in Sophiie's Jobs Manager.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Generated Automatically",
+      "desc": "Sophiie creates an itemised invoice with labour, chemicals used, parts replaced, and service fees. The invoice pulls from your pricing templates for that service type (e.g. weekly maintenance, pump replacement). Sent instantly to the customer via email with payment link.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Payment Follow-Ups",
+      "desc": "If payment isn't received, Sophiie sends reminder SMS and emails at your chosen intervals. Polite, professional, and persistent. You never have to chase a late-paying customer yourself.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Cash Flow in Real-Time",
+      "desc": "See which invoices are paid, pending, or overdue. Monitor revenue by customer, service type, or time period. Everything syncs to Xero or MYOB for BAS reporting and year-end accounting.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice for both pool maintenance contracts and one-off repairs?",
+      "a": "Yes. Sophiie supports recurring invoices for weekly or fortnightly maintenance contracts, plus one-off invoices for repairs, equipment sales, and seasonal services. You can set up invoice templates for each service type with pre-filled line items and pricing."
+    },
+    {
+      "q": "Does Sophiie integrate with Xero and MYOB for pool service businesses?",
+      "a": "Absolutely. Every invoice syncs automatically to Xero, MYOB, or QuickBooks. Track GST on chemical sales, categorise service income, and reconcile payments without manual data entry. Designed for Australian pool service operators who need clean books for BAS and tax time."
+    },
+    {
+      "q": "Can I itemise chemicals, parts, and labour separately on invoices?",
+      "a": "Yes. Each invoice can show itemised line items: chlorine added, filter cartridges replaced, labour hours, call-out fees, equipment parts. You control the level of detail. Customers see exactly what they're paying for, which reduces payment disputes."
+    },
+    {
+      "q": "How do automated payment reminders work for overdue pool service invoices?",
+      "a": "Sophiie sends polite SMS and email reminders at intervals you set (e.g. 3, 7, 14 days overdue). Each reminder includes a direct payment link. You can customise the tone and frequency. On average, pool service businesses see 43% fewer overdue invoices after switching to automated reminders."
+    }
+  ],
+  "otherTrades": []
+}

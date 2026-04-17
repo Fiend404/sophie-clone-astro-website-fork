@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-plumbers",
+  "pageTitle": "AI Text Messaging for Plumbers",
+  "metaDescription": "AI-powered text messaging for plumbers. Automated appointment confirmations, on-the-way alerts, quote follow-ups, and review requests. Unified SMS inbox with customer history.",
+  "heroTitle": "Text Every Customer Without Lifting a Finger",
+  "heroSubtitle": "Sophiie's AI text messaging keeps your plumbing customers informed with automated appointment confirmations, job updates, and follow-ups — all threaded to their customer record.",
+  "featuresHeading": "Everything You Need to Text Customers Like a Pro",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations & Reminders",
+      "desc": "Send appointment confirmations and reminders automatically when jobs are booked. Customers get an SMS with the date, time window, and plumber's name. Follow-up reminders 24 hours before reduce no-shows and last-minute cancellations, keeping your schedule full and your ute on the road.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Every Job",
+      "desc": "Sophiie sends 'on-the-way' texts automatically when your plumber is 15–30 minutes out. Customers know exactly when to expect you, reducing missed appointments and angry calls about arrival times. ETA updates improve customer satisfaction and make you look professional without extra effort.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Ups That Convert",
+      "desc": "Automatically text customers who haven't responded to quotes. Sophiie sends polite follow-up messages at smart intervals (3 days, 7 days) to keep your business top-of-mind. Converts more quotes to booked jobs without manual chasing, and tracks which customers are still interested.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified SMS Inbox with Full Customer History",
+      "desc": "Every text message threads back to the customer's record and job timeline. See the entire conversation history, past jobs, quotes, and notes in one place. No more hunting through your phone for old messages. Your team can pick up any conversation mid-thread without confusion.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI-Suggested Replies & Custom Templates",
+      "desc": "Sophiie suggests replies to customer texts based on context and your business's tone. One-tap responses for common questions like 'When will you arrive?' or 'Can you come earlier?'. Save custom templates for frequent messages (job completion, payment reminders, maintenance tips) and send them in seconds.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Booked, Text Sent Instantly",
+      "desc": "When a plumbing job is booked (via phone, web, or email), Sophiie automatically sends the customer an SMS confirmation with job details, date, and time window. No manual texting required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "On-the-Way Alert Goes Out Automatically",
+      "desc": "When your plumber marks the job as 'on the way' in Sophiie (or based on GPS/time), the customer receives an automatic 'We're 20 minutes away' text. Customers stay informed without you lifting a finger.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Follow-Ups on Quotes and Completed Jobs",
+      "desc": "Sophiie sends automated follow-up texts to customers who received quotes but haven't responded. After job completion, it texts a thank-you message and requests a Google review. All messages are logged to the customer record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Reply from Unified Inbox or Let AI Suggest",
+      "desc": "Customer replies come into Sophiie's unified SMS inbox. You see the full conversation history and job context. Use AI-suggested replies for quick responses, or type custom messages. All texts stay threaded to the customer record for future reference.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I customise the text messages Sophiie sends to my plumbing customers?",
+      "a": "Yes. You can edit all automated message templates (appointment confirmations, on-the-way alerts, quote follow-ups, review requests) to match your business's tone and branding. Add your company name, logo, or custom instructions. Sophiie also supports dynamic fields like customer name, job type, and appointment time."
+    },
+    {
+      "q": "Do customers see texts coming from my business number or a generic number?",
+      "a": "Sophiie can send messages from your existing business mobile number or a dedicated SMS number we provide. Customers see your business name in the message thread, so it's always clear who's texting. You control the 'from' number and message signature."
+    },
+    {
+      "q": "How does Sophiie know when to send 'on-the-way' texts for plumbing jobs?",
+      "a": "Your plumber can trigger the on-the-way text manually by tapping a button in the Sophiie app, or you can set Sophiie to send it automatically based on the scheduled appointment time (e.g. 30 minutes before). Some plumbers integrate GPS tracking, but manual triggering is most common and reliable."
+    },
+    {
+      "q": "Can I see all text conversations with a customer in one place?",
+      "a": "Yes. Every SMS conversation threads back to the customer's record in Sophiie's CRM. You'll see the full message history, along with job notes, quotes, invoices, and call logs. If a customer texts about an old job or quote, you have instant context without searching your phone."
+    }
+  ],
+  "otherTrades": []
+}

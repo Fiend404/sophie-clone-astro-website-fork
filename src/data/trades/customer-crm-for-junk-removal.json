@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-junk-removal",
+  "pageTitle": "Customer CRM for Junk Removal",
+  "metaDescription": "AI-powered customer CRM for junk removal businesses. Track every enquiry, job, and follow-up in one place. Automate lead nurturing and never lose a customer again.",
+  "heroTitle": "Never Lose Track of a Customer Again",
+  "heroSubtitle": "AI-powered CRM that remembers every call, text, and job — so you can focus on clearing rubbish, not chasing spreadsheets",
+  "featuresHeading": "Customer CRM Built for Junk Removal Operators",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Every Customer Interaction in One Timeline",
+      "desc": "All calls, texts, emails, and jobs linked to each customer record. See the full history of a property manager's monthly cleanout requests, or a homeowner's estate clearance enquiry from six months ago — no hunting through your phone or inbox.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Lead Scoring and Follow-Ups",
+      "desc": "Sophiie scores leads based on job size, urgency, and response rate, then reminds you when it's time to follow up. Estate cleanouts and commercial contracts get flagged as high-value. One-off garage clears get logged but don't clog your to-do list.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Customer Lifetime Value by Job Type",
+      "desc": "See which customers are repeat bookers — real estate agents doing tenant cleanouts, strata managers, office relocations — and who's worth nurturing. Sophiie flags customers who haven't booked in a while so you can send a check-in message.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Automated Nurture Sequences for Different Customer Segments",
+      "desc": "Send targeted follow-ups to residential customers after a house cleanout, or quarterly check-ins to property managers and builders. Sophiie handles the timing and personalisation based on job type and customer history.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "At-Risk Customer Alerts and Win-Back Campaigns",
+      "desc": "Get notified when a regular customer hasn't booked in months, or when a quote sat unanswered for too long. Sophiie suggests win-back messages or discount offers to re-engage customers before they go to a competitor.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Sophiie Captures Every Enquiry Automatically",
+      "desc": "A property manager calls about a tenant cleanout. Sophiie logs the enquiry, creates a customer record, and tags it 'commercial repeat potential'. You see the full conversation history before you even call back.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Lead Scoring Prioritises Your Follow-Ups",
+      "desc": "Sophiie scores the property manager as high-value (recurring work) and bumps them to the top of your follow-up list. A one-off garage clear from a homeowner gets logged but doesn't get urgent reminders.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Deals Moving",
+      "desc": "Three days after sending a quote to a builder for a site cleanout, Sophiie nudges you: 'Follow up with XYZ Builders — quote opened but no reply'. You send a quick text and close the job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Nurture Sequences Build Long-Term Relationships",
+      "desc": "After completing an estate cleanout, Sophiie sends the customer a thank-you message and adds them to a quarterly check-in sequence. Six months later, they call you back for another job — because you stayed top of mind.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does Sophiie track repeat customers like property managers and real estate agents?",
+      "a": "Every time a customer contacts you — call, text, email — Sophiie links it to their record and tracks job frequency. You can segment customers by type (residential, commercial, real estate) and see who's a repeat booker. Sophiie also flags high-value customers and reminds you to check in if they haven't booked in a while."
+    },
+    {
+      "q": "Can Sophiie help me follow up on old leads that didn't convert?",
+      "a": "Yes. Sophiie tracks unanswered quotes and cold leads, then suggests when to follow up based on how long it's been. You can set automated win-back messages for leads that went quiet, or get a reminder to call them after a few weeks."
+    },
+    {
+      "q": "Does the CRM integrate with the rest of Sophiie's features?",
+      "a": "Absolutely. Customer records automatically pull in data from calls, texts, jobs, quotes, and invoices. If a customer calls about a job, Sophiie shows you their full history in real time — past jobs, outstanding quotes, payment status — so you're never caught off guard."
+    },
+    {
+      "q": "How does lead scoring work for junk removal businesses?",
+      "a": "Sophiie scores leads based on job size, urgency, response speed, and customer type. A builder requesting a site cleanout gets a higher score than a one-off garage clear. Estate cleanouts and commercial contracts get flagged as high-value. You can customise the scoring rules to match your business priorities."
+    }
+  ],
+  "otherTrades": []
+}

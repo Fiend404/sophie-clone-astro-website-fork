@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-carpenters",
+  "pageTitle": "AI Chatbot for Carpenters",
+  "metaDescription": "AI chatbot for carpenters that answers visitor questions, captures enquiries, and books jobs 24/7. Never miss a lead while you're on the tools.",
+  "heroTitle": "Never Miss an Enquiry While You're on the Tools",
+  "heroSubtitle": "AI chatbot that answers visitor questions, captures job enquiries, and books carpentry projects 24/7—even when you're covered in sawdust.",
+  "featuresHeading": "AI Chatbot Features Built for Carpentry Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Enquiry Capture for Carpentry Jobs",
+      "desc": "Your AI chatbot answers visitor questions about decking, kitchen renovations, pergolas, staircases, and custom joinery around the clock. Captures full project details—measurements, timber preferences, timeframes—and sends you qualified leads instantly. Never lose a deck build or kitchen refit because you were on the tools when someone visited your site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Answers to Common Carpentry Questions",
+      "desc": "Your chatbot handles FAQs automatically—What timber species do you use? Do you do structural work? Can you match existing skirting boards? How long does a deck build take? Powered by your business's knowledge base, it gives accurate answers in your tone of voice, freeing you from repetitive enquiries and keeping visitors engaged.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Project Details Collection Without the Back-and-Forth",
+      "desc": "The chatbot asks the right questions upfront—site access, existing structure details, design preferences, budget expectations. For deck builds, it captures size, height, railing style. For kitchen renovations, it gathers layout, appliance specs, benchtop materials. You get everything needed to quote accurately, not vague 'how much for a deck?' messages.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Smart Handoff When You're Needed",
+      "desc": "Complex enquiries—structural engineering questions, heritage home renovations, unusual joinery requests—get flagged and handed to you with full conversation context. The chatbot knows when it's reached its limit and smoothly transitions to human contact, so you handle only the conversations that need your expertise.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Carpentry Knowledge Base That Learns Your Work",
+      "desc": "Train the chatbot on your specific services—hardwood vs. treated pine decking, custom vs. flat-pack kitchens, heritage restoration techniques, commercial fit-outs. Upload photos of past projects, timber samples, typical turnaround times. The AI uses your actual carpentry knowledge to answer enquiries, maintaining your brand voice and expertise.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Install the Chatbot Widget on Your Website",
+      "desc": "Add Sophiie's AI chatbot to your carpentry website in minutes. No coding required—just paste a snippet and the widget appears on every page. Customise the welcome message ('Building your dream deck? Ask me anything'), colours to match your branding, and position (corner bubble or embedded on contact pages).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train the AI on Your Carpentry Services",
+      "desc": "Upload your service menu, common project types (decks, pergolas, kitchens, wardrobes), pricing guides, typical timelines, and FAQs. Add photos of completed work, timber species you stock, and any specialisations (heritage work, commercial fit-outs, eco-friendly materials). The AI learns to answer enquiries like you would.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Chatbot Engages Visitors and Captures Leads",
+      "desc": "When someone visits your site, the chatbot offers help: 'Looking for a custom deck or kitchen renovation?' It answers questions about materials, turnarounds, permits, and pricing ranges. For serious enquiries, it collects name, phone, email, project type, and site location—then sends you a notification with everything you need to quote.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Follow Up on Qualified Carpentry Leads",
+      "desc": "Each captured enquiry appears in your Sophiie dashboard with full conversation history. You see exactly what the customer asked, what the chatbot answered, and what they're looking for. Follow up with a call or detailed quote—no need to re-ask the basics. Complex or high-value enquiries get escalated to you in real-time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot handle technical carpentry questions?",
+      "a": "Yes, as long as you've trained it on your knowledge base. It can answer questions about load-bearing requirements, timber species durability, deck joist spacing, kitchen benchtop materials, staircase regulations, and permit needs. For highly technical structural engineering questions or unusual heritage work, it hands off to you with full context so you can respond personally."
+    },
+    {
+      "q": "What if a visitor asks about a service I don't offer?",
+      "a": "The chatbot will politely let them know you specialise in specific carpentry services (e.g. 'We focus on decks, pergolas, and outdoor structures—we don't do roofing or bricklaying'). You control what it says, so it won't promise work you don't do. It can suggest alternative services you do offer or collect their details if it's something you might consider."
+    },
+    {
+      "q": "Does it work on mobile devices?",
+      "a": "Absolutely. Most carpentry enquiries come from mobile—homeowners browsing deck ideas or kitchen designs on their phone. The chatbot is fully responsive, loads fast, and works smoothly on all screen sizes. Visitors can ask questions and submit enquiries whether they're on a phone, tablet, or desktop."
+    },
+    {
+      "q": "Can I see what the chatbot is saying to visitors?",
+      "a": "Yes. Every chatbot conversation is logged in your Sophiie dashboard. You can review past conversations, see what questions people ask most often, and refine the AI's answers. If the chatbot gives an answer you want to improve, you can update the knowledge base so it's more accurate next time. Full visibility, full control."
+    }
+  ],
+  "otherTrades": []
+}

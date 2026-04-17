@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-security-system-installers",
+  "pageTitle": "Invoicing for Security System Installers",
+  "metaDescription": "Streamline invoicing for your security installation business. Automated invoices, payment tracking, and Xero/MYOB integration. Get paid faster with Sophiie AI.",
+  "heroTitle": "Get Paid Faster with Smart Invoicing for Security Installers",
+  "heroSubtitle": "Stop chasing payments and waiting weeks to get paid. Sophiie creates professional invoices the moment you finish a job, sends automated payment reminders, and tracks every dollar from installation to bank account.",
+  "featuresHeading": "Complete Invoicing Control for Security System Installers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Invoice Creation from Completed Jobs",
+      "desc": "The moment you mark an access control installation or CCTV upgrade as complete, Sophiie generates a professional invoice with all job details, materials used, labour hours, and site-specific notes. Every camera, sensor, keypad, and cable is itemised automatically from your job record. No more recreating invoices from memory or forgotten site photos three days later.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders and Follow-Ups",
+      "desc": "Sophiie automatically sends payment reminders at 7 days, 14 days, and 30 days overdue—tailored to your terms. For commercial clients with 30-day terms, reminders adjust automatically. For residential alarm installs, you can set shorter cycles. Stop manually tracking who owes what and when. Every reminder references the specific job (\"CCTV system installed at 42 Collins St\") so clients know exactly what they're paying for.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Xero, MYOB, and QuickBooks Integration",
+      "desc": "Every invoice syncs directly to your accounting software the moment it's created. Materials costs, labour charges, GST calculations, and payment status flow through automatically. Your BAS becomes a one-click export instead of a weekend project. Job costing is accurate because every security panel, DVR, or intercom system purchase is tracked against the right invoice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job, Customer, and Period",
+      "desc": "See which commercial property managers pay on time and which blow past 60 days. Track profitability per job type—do your access control upgrades make more margin than standard alarm installs? Filter by outstanding invoices, paid this month, or revenue by suburb. Know exactly how much is tied up in unpaid invoices for surveillance system projects versus intercom work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates per Service Type",
+      "desc": "Residential alarm customers need simple, easy-to-read invoices. Commercial CCTV clients want detailed breakdowns with camera model numbers, installation zones, and compliance certifications. Sophiie lets you set templates for each service category. Your logo, ABN, payment terms, and bank details are pre-loaded. Attach certificates of compliance or system diagrams with one click.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Completion Triggers Invoice",
+      "desc": "Finish installing a 16-camera CCTV system at a retail store, mark the job complete in Sophiie, and the invoice is generated instantly with all materials (cameras, DVR, cabling, mounts), labour hours, and travel charges. Add any last-minute extras like an additional motion sensor or extended warranty right before sending.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Review and Customise Before Sending",
+      "desc": "Check the auto-generated invoice, adjust payment terms if it's a trusted client or new commercial account, attach the system commissioning report or warranty documentation, and add a personal note (\"Thanks for choosing us for your warehouse security upgrade\"). Hit send and the invoice goes straight to the client's inbox.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Payments On Track",
+      "desc": "If the client hasn't paid within your terms, Sophiie sends a friendly reminder at day 7, a firmer one at day 14, and flags overdue invoices in your dashboard. For commercial jobs with 30-day terms, reminders adjust automatically. You're notified when payment comes through and the invoice syncs to Xero as \"paid.\"",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Cash Flow and Profitability",
+      "desc": "View a real-time dashboard showing total outstanding invoices, this month's revenue, and profit margins by job type. See that your access control installs average 42% margin while your residential alarm monitoring setups are closer to 28%. Identify which clients are consistently slow payers and adjust your terms or deposit requirements accordingly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice for materials and labour separately on security system jobs?",
+      "a": "Yes. Sophiie lets you itemise every component—cameras, panels, sensors, keypads, cabling, conduit—alongside labour hours, travel time, and any callout fees. You can group items by category (hardware, installation, programming, testing) or list them individually. This is especially helpful for commercial clients who need detailed breakdowns for their accounting or property management systems."
+    },
+    {
+      "q": "Does Sophiie handle progress invoicing for large commercial security projects?",
+      "a": "Absolutely. For multi-stage jobs like installing CCTV across a 10-building industrial estate, you can create milestone invoices tied to specific job stages (deposit, rough-in complete, system commissioned, final handover). Each invoice references the overall project and tracks payments against the total contract value. Automated reminders work on a per-invoice basis so you're never chasing multiple overdue payments manually."
+    },
+    {
+      "q": "How does Sophiie integrate with Xero or MYOB for security installation businesses?",
+      "a": "Every invoice created in Sophiie syncs automatically to your Xero or MYOB account with all line items, GST calculations, payment status, and customer details. When a client pays, you mark it in Sophiie and the accounting software updates instantly. Job costing reports in Xero will show accurate profitability per installation type because materials and labour are tracked against the right invoice from day one."
+    },
+    {
+      "q": "Can I attach compliance certificates or system diagrams to invoices?",
+      "a": "Yes. Many commercial clients require proof of compliance, AS/NZS certifications, or system schematics with their invoice. Sophiie lets you attach PDFs, photos, or documents directly to each invoice before sending. You can create templates with pre-loaded attachments for specific job types (e.g. all fire alarm installs include the compliance cert automatically)."
+    }
+  ],
+  "otherTrades": []
+}

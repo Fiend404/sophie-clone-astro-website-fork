@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-carpenters",
+  "pageTitle": "AI Email Responder for Carpenters",
+  "metaDescription": "AI-powered email management for carpenter businesses. Automatically respond to enquiries, confirm bookings, and handle customer emails 24/7 while you're on the tools.",
+  "heroTitle": "Never Miss Another Email Enquiry",
+  "heroSubtitle": "AI-powered email management that responds to customer enquiries, confirms bookings, and handles questions while you're on site — so every lead gets an instant, professional reply.",
+  "featuresHeading": "AI Email Responder Features Built for Carpenters",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Replies to Carpentry Enquiries",
+      "desc": "AI responds to emails about deck builds, kitchen renovations, pergola installs, and repair work within minutes. Captures project details (timber preferences, dimensions, timeline), confirms your service areas, and books initial site assessments — all while you're measuring cuts or installing door frames.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Custom Knowledge Base for Your Carpentry Business",
+      "desc": "Train the AI on your specific services, timber suppliers, build timelines, and pricing structure. Answers questions about hardwood vs treated pine, deck joist spacing, kitchen cabinet options, or whether you handle structural work — all in your authentic voice and style.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Attachment Library for Common Documents",
+      "desc": "Automatically send maintenance guides for timber decks, care instructions for cabinetry, timber species comparison charts, or portfolio photos of past pergola builds. The AI knows which documents to attach based on the enquiry type — no more digging through folders on your phone.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Smart Routing for Complex Carpentry Questions",
+      "desc": "The AI handles straightforward enquiries about availability, service areas, and standard builds. Custom joinery requests, structural engineering questions, or heritage restoration work get flagged and forwarded to you with context — so you only see emails that need your expertise.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations and Job Updates",
+      "desc": "Once a carpentry job is confirmed, the AI sends professional booking confirmations, pre-start reminders about site access or material delivery, and completion follow-ups requesting reviews. Every email is logged against the customer record for a complete communication history.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Email",
+      "desc": "Link your existing business email to Sophiie in under 5 minutes. No new email address needed — the AI monitors your current inbox and responds using your domain and business name.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train the AI on Your Services",
+      "desc": "Input your carpentry specialties (decks, kitchens, pergolas, renovations), timber preferences, typical timelines, service areas, and pricing structure. Upload portfolio photos, maintenance guides, and common documents. The AI learns how you communicate and what information customers need.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Handles Incoming Enquiries",
+      "desc": "When a homeowner emails about a deck build or kitchen reno, Sophiie replies within minutes. It confirms your service area, asks qualifying questions (timber type, dimensions, timeline), offers to book a site assessment, and sends relevant portfolio photos — all automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Review and Refine",
+      "desc": "Check the AI-generated replies in your dashboard. Complex custom joinery questions are flagged for your input. Approve, edit, or let the AI send autonomously. Over time, the AI learns your preferences and handles more enquiries independently.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will customers know they're emailing an AI?",
+      "a": "The AI responds in your business's authentic voice and tone. Most customers can't tell the difference — they just notice they get helpful, professional replies within minutes instead of hours. You can choose to disclose AI assistance or not; many carpenter businesses find customers simply appreciate the fast response."
+    },
+    {
+      "q": "What if someone asks about a complex custom joinery project?",
+      "a": "The AI is trained to recognise when an enquiry needs your specific expertise. Custom timber work, structural questions, heritage restoration, or unusual design requests are flagged and forwarded to you with full context. You handle the specialised stuff; the AI handles 'Do you build decks in my suburb?' and 'How long does a pergola take?'"
+    },
+    {
+      "q": "Can the AI send photos of my past carpentry work?",
+      "a": "Yes. Upload portfolio photos to the attachment library — deck builds, kitchen cabinets, pergola installs, timber feature walls. The AI knows which images to send based on the enquiry type. Someone asking about hardwood decking gets your deck gallery; someone asking about kitchen renos sees your cabinetry work."
+    },
+    {
+      "q": "Does this replace my existing email address?",
+      "a": "No. Sophiie connects to your current business email (Gmail, Outlook, etc.) and monitors it in the background. Customers email the same address they always have. You can still access your inbox normally — the AI just handles replies automatically so you don't have to type the same answers on site."
+    }
+  ],
+  "otherTrades": []
+}

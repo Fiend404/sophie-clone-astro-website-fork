@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-painters",
+  "pageTitle": "AI Chatbot for Painters",
+  "metaDescription": "Convert more website visitors into painting jobs with Sophiie's AI chatbot. Answers enquiries, books quotes, and captures leads 24/7 while you're on the tools.",
+  "heroTitle": "Turn Your Website Into a 24/7 Lead Generation Machine",
+  "heroSubtitle": "Sophiie's AI chatbot answers visitor questions about your painting services, books quote appointments, and captures enquiry details while you're painting—no missed opportunities, ever.",
+  "featuresHeading": "Why Painting Businesses Choose Sophiie's AI Chatbot",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Always-On Enquiry Capture",
+      "desc": "Your chatbot greets every website visitor and qualifies painting enquiries 24/7. Asks about property type, rooms needing work, surface condition, colour preferences, and timeline. Captures full contact details and preferred quote times, even when you're finishing a job or sleeping. No more blank contact forms—every lead is qualified and actionable.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Service-Specific Knowledge",
+      "desc": "Trained on your painting services—interior residential, exterior weatherboard, deck staining, commercial repaints, specialty finishes, roof coatings. Answers visitor questions about prep work, paint types, finish options, typical timelines, and whether you handle repairs. Explains the difference between your premium and standard packages without you having to jump off the scaffolding.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Smart Quote Booking",
+      "desc": "When a visitor's ready for a quote, the chatbot checks your calendar and books the appointment on the spot. Asks for property address, preferred time, job scope (number of rooms, exterior surfaces, special requirements), and collects photos of areas needing work. Sends instant confirmation with what to have ready for the quote visit.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "FAQ Automation for Painters",
+      "desc": "Handles the repetitive questions that flood your inbox: Do you paint exteriors? What's your service area? How long does a standard room take? Do you move furniture? What about lead paint testing? Your chatbot answers instantly using your business knowledge base, freeing you from typing the same responses while you're covered in paint.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Seamless Human Handoff",
+      "desc": "When the chatbot encounters a complex question—like heritage property requirements, insurance claims, or commercial tender specs—it smoothly hands the conversation to you with full context. You see the entire chat history, what the customer needs, and all details they've already provided. Jump in when it matters, let AI handle the rest.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Install the Widget",
+      "desc": "Add one line of code to your website (or we'll do it for you). The chatbot appears in the corner of every page, ready to engage visitors browsing your gallery, reading about services, or checking testimonials.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train It on Your Services",
+      "desc": "Feed Sophiie information about your painting specialties, service areas, typical project timelines, paint brands you use, and pricing approach. The AI learns your business so it can answer visitor questions accurately—from colour consultation to surface preparation methods.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Visitors Chat and Book",
+      "desc": "Someone lands on your site wondering about exterior weatherboard painting. The chatbot asks what surfaces, property size, condition, and timeline. Explains your process, books a quote appointment, and captures photos of the areas they want painted. All while you're finishing another job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get Qualified Leads",
+      "desc": "Every chatbot conversation feeds into your Jobs Manager with full context: what they need painted, property details, budget expectations, and preferred timeline. You show up to quote appointments with all the information already gathered—more time measuring and quoting, less time asking basic questions.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot explain different paint finishes and colour options?",
+      "a": "Yes. You train it on your finish options (matte, satin, semi-gloss, gloss) and typical colour consultation process. It can explain when each finish works best, link to your colour gallery, and book colour consultation appointments. For complex colour matching or heritage property requirements, it hands off to you with the context already captured."
+    },
+    {
+      "q": "What if someone asks about a specialty job like roof painting or staining?",
+      "a": "The chatbot knows your service list. If you do roof coatings and deck staining, it asks the right questions (roof material, deck timber type, previous coatings). If you don't offer a service, it politely lets them know and can suggest who to contact instead. Saves you from fielding enquiries for work you don't do."
+    },
+    {
+      "q": "Will it understand painting-specific questions about prep work and primers?",
+      "a": "Absolutely. You teach it your process—surface preparation steps, when you use primers and sealers, how you handle cracks and repairs, weatherboard vs brick vs render requirements. It answers based on your actual workflow. For technical questions about substrate compatibility or specialty coatings, it collects details and flags for your review."
+    },
+    {
+      "q": "Can visitors upload photos of areas they want painted?",
+      "a": "Yes. The chatbot can request photos of walls, exteriors, decks, or problem areas during the conversation. Images attach directly to the enquiry record in your Jobs Manager, so you can assess the scope before the quote visit. Helps you spot potential prep issues or know to bring specific equipment."
+    }
+  ],
+  "otherTrades": []
+}

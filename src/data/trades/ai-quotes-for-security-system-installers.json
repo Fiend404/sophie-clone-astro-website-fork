@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-security-system-installers",
+  "pageTitle": "AI Quotes for Security System Installers",
+  "metaDescription": "AI-powered quoting software for security installers. Generate accurate quotes instantly, automate follow-ups, and track conversions. Built for Australian businesses.",
+  "heroTitle": "Win More Security Jobs with AI-Powered Quoting",
+  "heroSubtitle": "Stop losing quotes to competitors while you're on-site. Sophiie generates professional security system quotes instantly, follows up automatically, and tracks every opportunity from enquiry to installation.",
+  "featuresHeading": "Everything You Need to Quote Security Jobs Faster",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Quotes for Every Security System Type",
+      "desc": "Generate detailed quotes for CCTV installations, alarm systems, access control, intercom setups, and monitoring packages. Sophiie's AI captures all job specifics—property size, camera count, recorder specs, sensor types, monitoring requirements—and builds accurate quotes with itemised pricing for equipment, labour, and ongoing monitoring fees. Customisable templates for residential, commercial, and industrial projects.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Equipment and Monitoring Pricing Built In",
+      "desc": "Pre-configure pricing for your most-quoted products: Hikvision cameras, Dahua NVRs, Bosch alarm panels, intercoms, access readers, and monitoring service tiers. Sophiie automatically calculates equipment costs, installation hours, cabling runs, and monthly monitoring fees. Update pricing once and every quote reflects your current margins. Include optional upgrades like smart home integration or remote viewing packages.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Ups That Convert",
+      "desc": "Security quotes go cold fast—especially when customers are comparing multiple installers. Sophiie sends personalised follow-up emails and SMS at strategic intervals (24 hours, 3 days, 7 days) with gentle reminders and answers to common objections. Track which quotes are viewed, how long customers spend reading them, and which sections get the most attention. No more chasing quotes manually while you're up a ladder running cables.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "Know exactly which types of security jobs convert best and where quotes are falling through. Sophiie tracks conversion rates by job type (CCTV vs alarm vs access control), property type (residential vs commercial), quote value, and response time. Identify your most profitable security segments and adjust your quoting strategy. See which follow-up messages work and which installers close the most quotes.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Professional Quotes That Build Trust",
+      "desc": "Security customers need confidence you know your stuff. Sophiie generates branded quotes with detailed system diagrams, equipment specifications, warranty information, compliance notes (AS/NZS standards), and clear payment terms. Include photos of similar installations, security certificates, and monitoring service level agreements. Quotes are mobile-friendly, easy to approve with one tap, and automatically logged against the customer record.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls About Security Concerns",
+      "desc": "A homeowner calls worried about recent break-ins in their suburb, or a business owner needs access control for their warehouse. They describe their property, security concerns, and what they're looking to protect. Sophiie's AI captures property details, number of cameras or sensors needed, monitoring requirements, and budget range—then immediately begins building a quote while the conversation is still fresh.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Generates Detailed Security Quote",
+      "desc": "Based on the conversation, Sophiie selects the right security system template (CCTV package, alarm system, access control, or combined solution) and populates it with equipment specifications, camera placements, recorder capacity, monitoring options, and installation complexity. The quote includes itemised pricing for cameras, DVR/NVR, sensors, cabling, labour hours, and optional monitoring packages. You review and approve with one tap, or let Sophiie send it automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Follow-Ups Keep Quote Warm",
+      "desc": "Security customers often compare multiple installers before deciding. Sophiie sends a follow-up email 24 hours later: 'Just checking if you had any questions about the CCTV quote.' Three days later, it might include a link to a case study of a similar installation. Seven days later, a gentle reminder with an FAQ about monitoring service reliability. Each message is personalised to the job type and customer concerns.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Conversions and Improve Win Rate",
+      "desc": "You see that residential CCTV quotes convert at 42% but commercial alarm quotes only at 28%. Sophiie flags that commercial customers view the quote multiple times but don't accept—perhaps pricing is the issue, or they need more detail on ongoing monitoring costs. You adjust your commercial quoting template to break down monitoring fees more clearly, and next month's conversion rate climbs to 35%. Every quote becomes a learning opportunity.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie quote complex multi-site security installations?",
+      "a": "Yes. You can create quote templates for multi-site commercial jobs with different equipment specs per location, centralised monitoring, and tiered pricing. Sophiie handles itemised quotes for shopping centres, office buildings, industrial sites, or franchises with multiple locations. You can include site-specific camera counts, access control zones, and monitoring service levels, all in one professional quote document."
+    },
+    {
+      "q": "How does Sophiie handle equipment pricing updates?",
+      "a": "You update equipment pricing in your Sophiie dashboard once—cameras, recorders, sensors, controllers, monitoring service tiers—and every future quote reflects the new pricing automatically. No more manually editing quote templates or sending outdated prices. You can also set margin rules (e.g. 30% markup on equipment, $120/hr labour) and Sophiie calculates final pricing based on your current costs."
+    },
+    {
+      "q": "Does it integrate with my security equipment suppliers?",
+      "a": "Sophiie integrates with major accounting software (Xero, MYOB, QuickBooks) to sync pricing and inventory levels. While we don't have direct integrations with Hikvision or Dahua catalogues yet, you can bulk-import your product list and pricing from a spreadsheet. Once set up, Sophiie auto-populates quotes with your current equipment specs and prices, so you're always quoting with accurate numbers."
+    },
+    {
+      "q": "What if a customer wants changes to the security system after I've quoted?",
+      "a": "Sophiie makes it easy to revise quotes. If a customer calls back and says they want two extra cameras or want to add glass break sensors, you update the quote in seconds—Sophiie recalculates pricing, generates a new PDF, and sends it with a note about what changed. The entire quote history is tracked against the customer record, so you can see every revision and why it was made."
+    }
+  ],
+  "otherTrades": []
+}

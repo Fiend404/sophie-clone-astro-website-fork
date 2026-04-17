@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-demolition-contractors",
+  "pageTitle": "Invoicing for Demolition Contractors",
+  "metaDescription": "Automated invoicing software for demolition contractors. Create professional invoices, track payments, send automated reminders, and integrate with Xero/MYOB. Get paid faster.",
+  "heroTitle": "Get Paid Faster with Automated Invoicing for Demolition Contractors",
+  "heroSubtitle": "Stop chasing payments and losing track of invoices. Sophiie creates professional invoices tied to every demolition job, sends automated reminders, and tracks your cash flow — so you can focus on the work, not the paperwork.",
+  "featuresHeading": "Invoicing Features Built for Demolition Contractors",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Invoices Created from Completed Demolition Jobs",
+      "desc": "Every demolition job in Sophiie automatically generates an invoice when marked complete. Whether it's residential teardowns, commercial demolition, asbestos removal, or site clearance, the invoice pulls job details, materials used, labour hours, and equipment hire charges. No manual data entry, no missing line items.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders and Follow-Ups",
+      "desc": "Sophiie sends professional payment reminders automatically. A friendly reminder goes out when an invoice is due, escalating reminders for overdue accounts, and thank-you messages when payment is received. You never have to chase a payment manually again — the system handles it while you're on site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Real-Time Cash Flow Tracking by Job and Customer",
+      "desc": "See exactly what's outstanding, what's paid, and what's overdue — broken down by job, customer, or time period. Track which demolition projects are profitable, which clients pay on time, and where your cash flow bottlenecks are. Make better decisions about which jobs to prioritise and which clients to chase.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Seamless Integration with Xero, MYOB, and QuickBooks",
+      "desc": "Sophiie syncs invoices, payments, and job costs directly into your accounting software. No double-entry, no manual reconciliation. Your accountant has clean, up-to-date records for BAS and tax time, and you have accurate financials without lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Professional, Customisable Invoice Templates",
+      "desc": "Send branded invoices that look the part — your logo, ABN, payment terms, and bank details. Customise templates for different job types: residential demolition, commercial teardowns, asbestos removal, or partial demolition. Add photos, site notes, or equipment breakdowns to justify your pricing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Mark the Demolition Job Complete",
+      "desc": "When you finish a job — whether it's a house teardown, commercial demolition, or asbestos removal — you mark it complete in Sophiie. The system pulls all job details: labour hours, equipment used, waste removal costs, and materials. The invoice is created automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Sent Instantly to the Client",
+      "desc": "Sophiie emails a professional, branded invoice to the client immediately. They can view it on their phone, download a PDF, or pay online. You're not waiting days or weeks to send the invoice — it goes out the same day the job is done.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Keep Payments on Track",
+      "desc": "If payment isn't received by the due date, Sophiie sends polite reminders automatically. Escalating follow-ups go out for overdue accounts, and you get real-time alerts when payments hit your bank. No more manual chasing or awkward phone calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Payments Synced to Your Accounting Software",
+      "desc": "When a client pays, Sophiie logs the payment and syncs it to Xero, MYOB, or QuickBooks. Your books are always up-to-date, your accountant has clean records, and you can see your cash flow in real time. No spreadsheets, no data entry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice for partial demolition work or progress payments?",
+      "a": "Yes. Sophiie supports progress invoicing for larger demolition projects. You can set milestones (e.g. site preparation complete, structural demolition 50% done, waste removal finished) and invoice at each stage. The system tracks what's been billed and what's outstanding, so you're never chasing partial payments manually."
+    },
+    {
+      "q": "How does Sophiie handle invoicing for asbestos removal or hazmat jobs?",
+      "a": "You can create custom invoice templates for specialised demolition work like asbestos removal, hazmat handling, or contaminated site clearance. Add line items for safety compliance, testing, protective equipment, and disposal fees. Attach safety certificates or clearance documents directly to the invoice for full transparency."
+    },
+    {
+      "q": "Does Sophiie track equipment hire charges and waste disposal costs?",
+      "a": "Absolutely. When you log a demolition job, you can record equipment used (excavators, loaders, crushers), hire duration, and waste disposal costs. Sophiie pulls this into the invoice automatically, so clients see a detailed breakdown of charges. You're not manually calculating hire fees or disposal receipts."
+    },
+    {
+      "q": "What happens if a client disputes an invoice?",
+      "a": "Sophiie flags disputed invoices and pauses automated reminders until you resolve it. You can add notes to the invoice, attach photos or site reports, and communicate directly with the client through the system. Once resolved, you can adjust the invoice or restart payment reminders with one click."
+    }
+  ],
+  "otherTrades": []
+}

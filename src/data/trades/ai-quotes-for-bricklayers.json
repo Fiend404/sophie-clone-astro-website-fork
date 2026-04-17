@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-bricklayers",
+  "pageTitle": "AI Quotes for Bricklayers",
+  "metaDescription": "Professional quoting software for bricklayers. Generate detailed quotes instantly, automate follow-ups, and convert more enquiries into booked jobs.",
+  "heroTitle": "Send Professional Quotes in Minutes, Not Hours",
+  "heroSubtitle": "Purpose-built AI quoting for bricklayers. Generate detailed quotes from job enquiries, automate follow-ups, and track your conversion rates—all without the paperwork shuffle.",
+  "featuresHeading": "Everything You Need to Quote Faster and Win More Work",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Quote Generation from Job Details",
+      "desc": "When an enquiry comes in—whether it's a boundary wall, garden retainer, house extension, or restoration job—Sophiie's AI captures the scope, measurements, brick type preferences, and site conditions. It then generates a professional, itemised quote based on your pricing templates for labour, materials, scaffolding, and any extras like cleaning or sealing. No more spending evenings writing up quotes longhand.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Customisable Quote Templates for Every Job Type",
+      "desc": "Brick veneer pricing is different from structural brickwork. A heritage restoration quote looks different from a new-build quote. Sophiie lets you set up quote templates for each service you offer—residential walls, commercial facades, feature brickwork, letterboxes, outdoor kitchens, and more. Each template includes your standard rates, terms, and disclaimers. The AI populates the right template based on the job type captured during the enquiry.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Ups on Outstanding Quotes",
+      "desc": "Sophiie tracks every quote you send and automatically follows up with customers who haven't responded. A polite SMS or email three days after sending, another a week later if still no reply. You can customise the timing and tone. The system flags quotes that are about to expire and reminds you which ones need a price update or site visit. You'll never lose a job because you forgot to chase it up.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "See which quotes convert, which ones go cold, and which customers are still deciding. Sophiie shows you your win rate by job type (e.g. you might convert 70% of retaining wall quotes but only 40% of commercial tenders). Track average quote value, time-to-acceptance, and which pricing strategies work best. Identify patterns so you can refine your quotes and close more work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Professional Branding and Detailed Breakdowns",
+      "desc": "Every quote goes out with your logo, ABN, licence details, and professional formatting. Include itemised costs (labour per square metre, brick supply, mortar, reinforcement, clean-up), optional extras (capping, painting, landscaping integration), payment terms, and warranty information. Customers can accept quotes digitally with a signature, turning the quote into a confirmed job instantly. No more paper quotes lost in the shuffle.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Enquiry Captured, Job Details Extracted",
+      "desc": "A customer calls about a new garden wall. Sophiie asks about wall length, height, brick preference (face brick, engineering brick, recycled), access constraints, and timeframe. All details are logged automatically. If the enquiry comes via email or SMS, Sophiie extracts the relevant information and creates a quote request.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Quote Generated and Sent Instantly",
+      "desc": "Sophiie pulls your pricing template for residential garden walls, calculates labour based on wall dimensions, adds your standard material markup, and generates a professional PDF quote. The quote is emailed to the customer within minutes of the enquiry. You can review and adjust before sending, or let Sophiie send it automatically for standard jobs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Follow-Ups Keep It Warm",
+      "desc": "Three days later, Sophiie sends a friendly follow-up SMS: 'Hi [name], just checking if you had any questions about the quote for your garden wall. Happy to discuss—reply here or call anytime.' If no response after a week, another nudge goes out. You're notified if the customer replies or if the quote expires.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Customer Accepts, Job Auto-Created",
+      "desc": "The customer clicks 'Accept Quote' in the PDF or replies 'yes' via SMS. Sophiie converts the quote into a confirmed job, adds it to your Jobs Manager, schedules it into your calendar, and sends the customer a booking confirmation with next steps. You get a notification: 'Garden wall quote accepted—job booked for next Tuesday.'",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle complex quotes with multiple brick types and stages?",
+      "a": "Yes. You can build multi-stage quote templates (e.g. footings, brickwork, capping, cleaning) and specify different brick types per section (face brick for feature walls, commons for core work). Sophiie itemises everything clearly so customers see exactly what they're paying for. You can also add optional extras like mortar colour matching, waterproofing, or decorative coursing."
+    },
+    {
+      "q": "What if I need to do a site visit before quoting?",
+      "a": "Sophiie can send an initial 'ballpark estimate' based on the customer's description, then flag the enquiry for a site visit. After your visit, you update the job details and Sophiie generates the final detailed quote. This keeps the customer warm while you gather accurate measurements and site conditions."
+    },
+    {
+      "q": "How does Sophiie know my pricing for different brickwork jobs?",
+      "a": "During setup, you create pricing templates for each service type (residential walls, commercial facades, retaining walls, letterboxes, etc.). You set your labour rate per square metre or per thousand bricks, material markup percentages, and any fixed costs (scaffolding hire, waste removal). Sophiie uses these templates to calculate quotes automatically. You can override or adjust any quote before sending."
+    },
+    {
+      "q": "Can I track which types of bricklaying jobs convert best?",
+      "a": "Absolutely. Sophiie's quote analytics show your conversion rate by job type, average quote value, time from quote to acceptance, and seasonal trends. You might discover that retaining wall quotes convert faster than house extension quotes, or that quotes under $5,000 have a 75% acceptance rate while larger jobs need more follow-up. Use these insights to refine your pricing and follow-up strategy."
+    }
+  ],
+  "otherTrades": []
+}

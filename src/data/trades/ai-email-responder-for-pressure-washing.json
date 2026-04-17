@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-pressure-washing",
+  "pageTitle": "AI Email Responder for Pressure Washing",
+  "metaDescription": "Sophiie's AI Email Responder automatically handles customer emails for pressure washing businesses. Answer enquiries, confirm bookings, and respond to quote requests 24/7.",
+  "heroTitle": "Never Miss Another Email Enquiry",
+  "heroSubtitle": "AI-powered email responder that handles customer enquiries, confirms bookings, and answers common questions while you're out on the job",
+  "featuresHeading": "Intelligent Email Management for Every Pressure Washing Enquiry",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Responses to Quote Requests",
+      "desc": "When customers email asking for quotes on driveway cleaning, deck restoration, or commercial building washing, Sophiie automatically sends professional replies with your pricing structure, service area coverage, and available time slots. Common enquiries about concrete sealing, gutter cleaning, or tennis court cleaning get detailed responses pulled from your knowledge base — no more copy-pasting the same answers every evening.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automatic Booking Confirmations and Reminders",
+      "desc": "After a customer confirms a pressure washing job via email, Sophiie sends immediate booking confirmations with job details, your arrival window, and preparation instructions (like moving vehicles off driveways or clearing deck furniture). Follow-up reminder emails go out 48 hours before the job, and 'on-the-way' notifications when you're en route — all handled automatically while you focus on the actual work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Service-Specific FAQ Library",
+      "desc": "Sophiie maintains an intelligent library of your most common pressure washing questions and answers. 'Do you clean render?', 'Can you remove oil stains from concrete?', 'What's the difference between soft washing and pressure washing?' — these get instant, accurate responses based on your actual service offerings. Timber deck enquiries automatically include your soft washing approach, while commercial job requests get directed to your commercial pricing and scheduling process.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Smart Attachment Management",
+      "desc": "Your before-and-after photos, pricing guides for different surface types, safety documentation for commercial clients, and eco-friendly product certifications are all stored in Sophiie's attachment library. When a customer asks about your work quality or chemical treatments, relevant documents are automatically attached to the response. Commercial enquiries get your insurance certificates and safety compliance documents without you lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Intelligent Escalation for Complex Jobs",
+      "desc": "Sophiie knows when an email needs your expertise. Unusual requests like heritage building cleaning, multi-storey commercial work, or complex stain removal get flagged and routed to you with all the customer details summarised. Standard enquiries about driveway pressure washing, patio cleaning, or fence washing are handled automatically. You only see emails that genuinely need your input — typically 15-20% of your inbox.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on Your Services",
+      "desc": "Upload your pricing for different surface types (driveways, decks, commercial buildings), service area boundaries, common job requirements, and any specialised services like soft washing or concrete sealing. Add your before-and-after photos, product documentation, and insurance certificates to the attachment library. Takes about 30 minutes to set up your complete pressure washing knowledge base.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Email",
+      "desc": "Link your business email to Sophiie — whether it's Gmail, Outlook, or a custom domain. Sophiie monitors incoming messages and categorises them: quote requests, booking enquiries, service questions, or complex jobs needing your review. Your email stays yours; Sophiie just handles the routine replies that normally take hours each week.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Responds Automatically",
+      "desc": "When a customer emails asking about driveway cleaning or commercial pressure washing, Sophiie sends an immediate, professional response with relevant details from your knowledge base. Booking confirmations include job preparation instructions. Quote requests get your pricing structure and availability. Follow-ups on previous enquiries reference the original conversation. All replies match your tone and include appropriate attachments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review Only What Needs You",
+      "desc": "Complex requests — heritage restoration, unusual surface types, large commercial tenders — get flagged for your review with a summary of customer requirements. Everything else is handled automatically. Check your Sophiie dashboard during lunch or at day's end to see what's been managed and what genuinely needs your expertise. Most pressure washing businesses find 80% of email enquiries are fully handled without their involvement.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle different pricing for residential vs commercial pressure washing?",
+      "a": "Yes. You set up separate pricing structures and service descriptions for residential work (driveways, patios, decks) and commercial jobs (car parks, building exteriors, industrial yards). Sophiie recognises keywords in customer emails — like 'shopping centre car park' or 'office building' — and responds with commercial-specific information, pricing brackets, and requirements like insurance certificates or safety documentation."
+    },
+    {
+      "q": "What if a customer asks about a surface type I don't usually clean?",
+      "a": "Sophiie flags unusual requests for your review. If someone asks about cleaning a heritage sandstone wall or multi-storey glass facade — services outside your normal driveway and deck work — the email gets escalated to you with customer contact details and job description summarised. You can then respond personally with a custom quote or refer them elsewhere. Standard pressure washing enquiries are handled automatically."
+    },
+    {
+      "q": "How does Sophiie know my service area and availability?",
+      "a": "During setup, you define your service boundaries (suburbs, postcodes, or radius from your base) and typical lead times for different job types. When customers email from outside your area, Sophiie politely declines and can suggest when you might expand coverage. For availability questions, Sophiie references your calendar and gives realistic booking windows: 'We typically have availability within 5-7 days for residential driveways' or 'Commercial jobs require 2-3 weeks notice for scheduling'."
+    },
+    {
+      "q": "Can Sophiie send before-and-after photos with email responses?",
+      "a": "Absolutely. Upload your best pressure washing transformation photos to Sophiie's attachment library, tagged by surface type (concrete driveways, timber decks, brick pavers, building render). When a customer asks 'Do you have examples of driveway cleaning?', Sophiie automatically attaches relevant before-and-after images with the response. You can also include promotional photos, eco-friendly product certifications, or safety documentation for commercial enquiries."
+    }
+  ],
+  "otherTrades": []
+}

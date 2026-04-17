@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-pest-control",
+  "pageTitle": "AI Email Responder for Pest Control",
+  "metaDescription": "AI-powered email management for pest control businesses. Automatically respond to enquiries, confirm bookings, and answer customer questions 24/7 with intelligent email automation.",
+  "heroTitle": "Never Miss Another Pest Control Enquiry",
+  "heroSubtitle": "AI-powered email responder that handles customer enquiries, confirms treatments, and answers questions about termites, rodents, and general pest control — automatically.",
+  "featuresHeading": "How Sophiie's AI Email Responder Works for Pest Control",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Enquiry Responses for All Pest Types",
+      "desc": "Automatically replies to emails about termite inspections, rodent control, bed bug treatments, cockroach spraying, and spider management. Provides pricing estimates, treatment timelines, and preparation instructions based on the pest type and property details mentioned in the enquiry.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Treatment Confirmation and Pre-Service Instructions",
+      "desc": "Sends automated confirmations when customers book termite barriers, annual inspections, or emergency callouts. Includes customised preparation checklists — clear pet areas for indoor spraying, remove food for cockroach treatments, provide roof access for possum removal — reducing on-site delays.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "FAQ Library for Common Pest Questions",
+      "desc": "Answers recurring questions about pet-safe treatments, re-entry times after spraying, termite warranty coverage, and preventative maintenance recommendations. Draws from your knowledge base to provide consistent, accurate information about chemical safety, treatment effectiveness, and follow-up schedules.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Document Attachment Library",
+      "desc": "Automatically attaches relevant documents to email replies — termite inspection reports, chemical safety data sheets, pre-treatment checklists, warranty certificates, and post-service care instructions. Organised by service type so customers receive the right paperwork without you lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Smart Routing for Complex Enquiries",
+      "desc": "Identifies emails requiring human attention — warranty claims, unusual infestations, commercial tender requests, or complaints about treatment effectiveness — and flags them for priority review. Sends you a summary with customer history and previous treatment records so you can respond with full context.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on Your Pest Services",
+      "desc": "Load your treatment descriptions, pricing structure, service areas, and preparation requirements into Sophiie's knowledge base. Include details about termite inspection processes, rodent baiting programs, bed bug heat treatments, and commercial pest management packages. Add your preferred tone — professional and reassuring works well for worried homeowners dealing with infestations.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Email Inbox",
+      "desc": "Link your business email to Sophiie (works with Gmail, Outlook, and domain emails). Set response parameters — instant replies for enquiries, 2-hour window for follow-ups, immediate escalation for urgent re-treatment requests. Upload common attachments like termite inspection checklists, chemical safety sheets, and warranty documentation.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Handles Incoming Emails",
+      "desc": "When a property manager emails about a commercial cockroach treatment, Sophiie replies with your commercial pest management process, pricing structure, and available booking slots. For a homeowner asking about pet-safe spider sprays, it explains your treatment methods and re-entry times. For a warranty claim about termite activity, it flags the email and sends you the full customer history.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review and Refine",
+      "desc": "Check Sophiie's daily email summary to see what enquiries came in and how they were handled. Review flagged emails requiring your expertise — unusual pest identification, complex commercial quotes, or treatment disputes. Update the knowledge base with new services, seasonal pricing, or improved responses based on customer feedback.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle emails about different pest types and treatments?",
+      "a": "Yes. Sophiie differentiates between enquiries about termite inspections, cockroach treatments, rodent control, bed bug heat treatments, spider spraying, and other services. It provides service-specific information, pricing estimates, and preparation requirements based on the pest type and property details mentioned in the email."
+    },
+    {
+      "q": "What happens if a customer emails about a failed treatment or warranty claim?",
+      "a": "Sophiie identifies warranty-related emails and flags them for your immediate attention. It sends you the customer's full treatment history, original service date, and warranty terms so you can respond personally. For straightforward re-treatment bookings, it can confirm appointment availability and send the booking confirmation."
+    },
+    {
+      "q": "How does Sophiie attach the right documents to email replies?",
+      "a": "You upload your common documents — termite inspection checklists, chemical safety data sheets, pre-treatment preparation guides, warranty certificates — to Sophiie's attachment library. It automatically attaches the relevant documents based on the service type mentioned in the email. For example, termite inspection enquiries get the pre-inspection checklist, while cockroach treatment confirmations include chemical safety information."
+    },
+    {
+      "q": "Can Sophiie answer questions from property managers and commercial clients?",
+      "a": "Absolutely. Sophiie handles commercial pest management enquiries by providing information about ongoing treatment programs, site visit schedules, and compliance documentation. For tender requests or complex commercial quotes, it acknowledges the enquiry professionally and flags it for you to provide detailed pricing and service proposals."
+    }
+  ],
+  "otherTrades": []
+}

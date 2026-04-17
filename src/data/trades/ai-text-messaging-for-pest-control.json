@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-pest-control",
+  "pageTitle": "AI Text Messaging for Pest Control",
+  "metaDescription": "Automate pest control SMS communications with Sophiie's AI text messaging. Send treatment confirmations, follow-up reminders, and customer updates automatically.",
+  "heroTitle": "AI Text Messaging That Keeps Your Pest Control Customers Informed",
+  "heroSubtitle": "Automated SMS for treatment confirmations, follow-up reminders, and re-booking requests. Never miss a customer communication while you're out treating properties.",
+  "featuresHeading": "AI Text Messaging Features for Pest Control",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Treatment Confirmations",
+      "desc": "Sophiie sends instant SMS confirmations when pest control jobs are booked, including treatment type, arrival window, and preparation instructions. Customers get automatic reminders about moving pets, covering fish tanks, or clearing pantries before you arrive. Follow-up messages explain safe re-entry times and what to expect post-treatment.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Inspection and Re-Treatment Reminders",
+      "desc": "AI schedules and sends SMS reminders for termite inspections, quarterly pest treatments, or rodent bait station checks based on your service intervals. Messages automatically adjust timing for different pest types—annual termite barriers, quarterly general pest, or bi-monthly commercial contracts. Customers can confirm or reschedule via text.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Customer Enquiry Auto-Responses",
+      "desc": "When customers text questions about treatment methods, chemical safety, pet-friendly options, or pricing, Sophiie's AI responds instantly using your knowledge base. Handles common queries about bed bugs, termites, cockroaches, or rodents while you're on-site. Routes complex questions to you with full conversation context.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Job-Specific Message Threading",
+      "desc": "Every SMS about a termite treatment, ant problem, or wasp nest removal threads directly to that job in your system. When a customer texts about their flea treatment three weeks later, you see the full history—initial inspection notes, treatment products used, follow-up schedule. All messages sync to the customer record automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Template Library for Pest Scenarios",
+      "desc": "Pre-built SMS templates for every pest control situation: termite inspection results, bed bug preparation instructions, rodent baiting schedules, pre-treatment checklists, and post-spray safety windows. Customise templates for residential vs commercial jobs. AI suggests the right template based on job type and timing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Treatment",
+      "desc": "Whether it's a termite inspection, general pest spray, or bed bug treatment, Sophiie instantly sends a confirmation SMS with arrival time, preparation checklist, and your contact details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Sends Job-Day Updates",
+      "desc": "On treatment day, customers get an automated 'on the way' text with your ETA. Post-treatment, they receive safety instructions, re-entry times, and what to expect over the coming days—all specific to the pest type and chemicals used.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Follow-Up and Rebooking Reminders",
+      "desc": "Based on the treatment type, Sophiie schedules follow-up texts: two-week check-ins for rodent programs, quarterly reminders for general pest, annual alerts for termite inspections. Customers can confirm or reschedule by replying.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "AI Handles Customer Questions",
+      "desc": "When customers text asking about pet safety, chemical types, or whether they need a second treatment, Sophiie's AI responds using your knowledge base. Complex queries get flagged for you with full conversation history.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI handle questions about specific pest treatments?",
+      "a": "Yes. You build a knowledge base with your treatment methods, chemical safety info, and common pest scenarios. When customers ask about termite barrier longevity, bed bug heat treatment, or rat bait toxicity, Sophiie answers accurately. Complex or unusual questions get routed to you with context."
+    },
+    {
+      "q": "Does it track different treatment schedules for different pests?",
+      "a": "Absolutely. Sophiie knows that termite inspections are annual, general pest is quarterly, and rodent programs need monthly bait checks. It sends follow-up and rebooking reminders based on the treatment type and your preferred intervals. All messages thread to the specific job record."
+    },
+    {
+      "q": "What if a customer needs to reschedule their quarterly spray?",
+      "a": "Customers can reply to any reminder text to reschedule. Sophiie updates your calendar and sends a new confirmation. You see the change in real-time and the conversation history stays with the customer record, so you know why the timing shifted."
+    },
+    {
+      "q": "Can I customise messages for residential vs commercial pest control?",
+      "a": "Yes. Create separate templates for home treatments vs commercial contracts. Commercial messages can reference compliance reporting, monthly service visits, or pest logbook updates. Residential messages focus on family safety, pet precautions, and warranty information."
+    }
+  ],
+  "otherTrades": []
+}

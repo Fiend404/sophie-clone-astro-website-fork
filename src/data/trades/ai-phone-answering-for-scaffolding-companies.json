@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-scaffolding-companies",
+  "pageTitle": "AI Phone Answering for Scaffolding Companies",
+  "metaDescription": "Never miss another scaffolding enquiry. Sophiie's AI phone answering captures every call 24/7, books site visits, and screens time-wasters while you're on the tools.",
+  "heroTitle": "Never Miss a Scaffolding Job Again",
+  "heroSubtitle": "Sophiie's AI answers every call while you're up on site, captures project details, books inspections, and sends you instant summaries. No receptionist needed.",
+  "featuresHeading": "How AI Phone Answering Works for Scaffolding Companies",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Call Answering for Scaffolding Enquiries",
+      "desc": "Sophiie answers every inbound call with a professional Australian voice, day or night. Whether it's a builder needing scaffold for a Monday morning start or a homeowner calling about a weekend renovation, your business never misses an opportunity. The AI introduces your company, asks about the project type, site location, and urgency, then captures all details while you stay focused on the job at hand.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Intelligent Lead Qualification for Scaffold Projects",
+      "desc": "Sophiie asks the right questions to understand each caller's needs: residential or commercial, height requirements, access constraints, duration of hire, and timeline. It captures project addresses, contact details, and any special safety or council requirements. This pre-qualification means you only spend time on genuine enquiries that match your capabilities, not DIY requests or jobs outside your service area.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Instant Site Visit Booking",
+      "desc": "The AI checks your calendar availability and books site inspections directly during the call. Callers get immediate confirmation via SMS, and you receive a calendar invite with the project address, access notes, and contact details. No more phone tag or missed opportunities because you couldn't answer to lock in a time slot.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Overflow and Peak Period Management",
+      "desc": "When you're already on a call with a site manager or coordinating a crew, Sophiie handles the second, third, and fourth calls simultaneously. During storm season or busy construction periods when enquiries spike, every caller gets immediate attention instead of going to voicemail or giving up. This means more jobs captured without hiring extra admin staff.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Spam and Low-Quality Call Filtering",
+      "desc": "Sophiie screens out telemarketing calls, irrelevant enquiries, and time-wasters before they reach you. The AI identifies callers looking for services you don't provide or projects outside your operational area, politely redirecting them. You only get notified about genuine scaffolding enquiries that match your business criteria, saving hours each week.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "A Builder Calls After Hours",
+      "desc": "At 6:30pm, a commercial builder rings about scaffolding for a three-storey office fit-out starting Monday. Sophiie answers immediately, captures the site address in Parramatta, confirms the project scope (full perimeter access for six weeks), and asks about loading bays and council permits. The caller gets a professional experience instead of voicemail.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Lead Details Captured Automatically",
+      "desc": "Sophiie records the builder's name, mobile, company, project timeline, and special requirements (pedestrian protection needed, lift shaft access required). All information is logged against the caller's record with timestamps. You're not frantically scribbling notes between jobs or trying to remember who called about what.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Site Inspection Booked in Real-Time",
+      "desc": "The AI checks your calendar and offers Tuesday 9am or Wednesday 2pm for a site measure. The builder chooses Tuesday, receives an instant SMS confirmation with your company details, and the appointment appears in your calendar with full project notes. No back-and-forth texts or missed booking opportunities.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get an Instant Summary",
+      "desc": "Within seconds, you receive a message with the full enquiry details: '$24k commercial scaffold job, Parramatta office site, 6-week hire, site visit booked Tuesday 9am'. You arrive at the job the next morning prepared, having reviewed the project scope and access constraints. The builder is impressed by your responsiveness and professionalism.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI understand different types of scaffolding projects?",
+      "a": "Yes. Sophiie is trained to distinguish between residential jobs (home extensions, roof repairs), commercial projects (multi-storey builds, office fit-outs), industrial work (warehouse maintenance, factory access), and specialised requirements like stair towers, bridge scaffolding, or edge protection. It captures height, duration, access constraints, and safety requirements specific to each project type, so you receive properly qualified leads."
+    },
+    {
+      "q": "What happens if a caller has complex engineering questions?",
+      "a": "Sophiie handles initial qualification and captures all project details, but recognises when technical expertise is needed. If a caller asks about load ratings, engineering certificates, or specific compliance requirements, the AI explains that you'll call them back to discuss technical specifications. It captures their questions in the notes so you can prepare a detailed response. You're not paying for a receptionist who can't answer technical queries anyway."
+    },
+    {
+      "q": "How does the AI handle urgent or emergency scaffold requests?",
+      "a": "When a caller indicates urgency (storm damage, site shutdown, safety issue), Sophiie flags the enquiry as high-priority and sends you an immediate notification. It asks about the nature of the emergency, site location, and required response time. For critical safety matters, you can configure Sophiie to transfer directly to your mobile. After-hours emergencies are captured with full context so you can assess whether to respond immediately."
+    },
+    {
+      "q": "Will callers know they're speaking to an AI?",
+      "a": "Sophiie introduces itself as your AI office assistant, maintaining transparency while delivering professional service. Most callers appreciate the immediate response and efficient information capture, especially after-hours when they'd otherwise reach voicemail. The AI uses natural Australian speech patterns and scaffolding industry terminology, creating a seamless experience. For callers who prefer human contact, Sophiie offers to book a callback at a time that suits you both."
+    }
+  ],
+  "otherTrades": []
+}

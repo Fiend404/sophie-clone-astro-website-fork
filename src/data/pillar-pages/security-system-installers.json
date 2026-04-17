@@ -1,0 +1,92 @@
+{
+  "slug": "security-system-installers",
+  "pageTitle": "AI for Security System Installers | Sophiie AI",
+  "metaDescription": "AI office manager for security installers. Answer calls 24/7, manage CCTV and alarm jobs, schedule technicians, automate quotes. Built for Australian security businesses.",
+  "heroTitle": "Your AI Office Manager for Security System Installation",
+  "heroSubtitle": "Sophiie answers calls, books install appointments, manages CCTV and alarm jobs, and keeps your technicians scheduled — so you can focus on securing properties, not chasing paperwork.",
+  "features": [
+    {
+      "title": "24/7 AI Call Answering for Installation Enquiries",
+      "desc": "Never miss a security system enquiry again. Sophiie answers calls around the clock, captures job details (CCTV, access control, alarms, intercom systems), assesses urgency, and books site assessments into your calendar. Handles after-hours emergency calls and filters out equipment sales spam while you're on-site installing cameras or programming control panels.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Scheduling for Installation Teams",
+      "desc": "Coordinate multi-day installations, site assessments, and commissioning visits without the calendar chaos. Sophiie optimises technician routes between properties, sends automated SMS reminders to reduce no-shows on install days, and manages availability across your team. Drag-and-drop rescheduling when a cable run takes longer than expected or equipment delivery delays push a job back.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Installation Job Timeline Management",
+      "desc": "Track every security install from initial quote through to final system handover. Each job shows site assessment notes, camera placement photos, wiring diagrams, programming checklists, and commissioning sign-offs in one timeline. Your team can see exactly what's been done, what's left (cabling, panel config, mobile app setup), and hand over jobs cleanly when techs are split across multiple sites.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified Messaging for Customers and Suppliers",
+      "desc": "All your SMS and email threads in one inbox, linked to jobs and customer records. Send automated 'technician on the way' alerts, installation completion confirmations, and system handover instructions. Follow up with suppliers on equipment delivery delays or back-ordered cameras without switching between apps. AI suggests replies based on job context and your business tone.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Website Chat for Installation Enquiries",
+      "desc": "Sophiie's AI chatbot answers visitor questions about CCTV systems, access control, alarm monitoring, and install timelines 24/7. Captures lead details, qualifies job scope (residential, commercial, number of cameras, DVR/NVR preference), and books site assessment appointments while you're up a ladder running cables or configuring network settings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    },
+    {
+      "title": "Train Sophiie on Your Security Systems",
+      "desc": "Customise Sophiie with your equipment brands, installation packages, service areas, and technical FAQs. She learns your pricing for 4-camera vs 16-camera installs, difference between analogue and IP systems, and typical turnaround times. Upload product spec sheets, installation guides, and compliance checklists so Sophiie gives accurate answers to customer and technician questions.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246ac37a68cce5869f9431_customize-shophie.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Installation Business",
+      "desc": "Link your existing calendar, phone number, and CRM (ServiceM8, Xero, Fergus, or spreadsheets). Import customer records, past installation jobs, and equipment supplier contacts. Takes 15 minutes — no ripping out systems you already use.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Teach Sophiie Your Security Systems",
+      "desc": "Upload your installation packages, equipment catalogues (Hikvision, Dahua, Bosch, etc.), service areas, and typical job workflows. Tell Sophiie how you handle site assessments, what questions to ask about camera placement and recording needs, and when to escalate to you for custom commercial installs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Starts Answering Installation Calls",
+      "desc": "Your phone number forwards to Sophiie. She greets callers, captures job details (property type, system type, number of cameras, urgency), books site assessments, and sends you a summary. You review and approve bookings from your phone while running cables or commissioning a new DVR.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage Jobs from Quote to Commissioning",
+      "desc": "Track every installation in Sophiie's job timeline. Site assessment notes, camera layout diagrams, cable run photos, panel programming checklists, and customer sign-offs all in one place. Your team stays coordinated across multi-day installs, and you never lose track of what's left to configure or test.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Sophiie integrate with our existing job management software?",
+      "a": "Yes. Sophiie syncs with ServiceM8, Xero, MYOB, QuickBooks, Fergus, Tradify, and most calendar systems (Google, Outlook, iCal). Installation jobs, customer records, and invoices flow between systems automatically. If you use a different platform, we can set up custom integrations or export/import workflows."
+    },
+    {
+      "q": "How much does Sophiie cost for a security installation business?",
+      "a": "Sophiie starts at around $300 AUD per month for unlimited call answering, job management, scheduling, and messaging. No per-call fees, no surprise charges when you're busy with commercial installs. It's less than hiring a part-time receptionist, and Sophiie works 24/7 including weekends and public holidays."
+    },
+    {
+      "q": "Can Sophiie handle technical questions about CCTV systems and access control?",
+      "a": "Sophiie answers common questions based on your knowledge base — camera resolution differences, recording storage needs, mobile app access, difference between wired and wireless systems. For complex technical queries (custom commercial installs, integration with building management systems), she captures details and escalates to your technicians with full context."
+    },
+    {
+      "q": "What happens when a customer calls after hours about a system fault?",
+      "a": "Sophiie answers 24/7 and assesses urgency. For genuine emergencies (alarm panel offline, cameras not recording, access control failure), she can page your on-call technician or book an emergency callout. For non-urgent queries (forgot mobile app password, want to add cameras), she captures details and schedules a follow-up during business hours."
+    },
+    {
+      "q": "How does Sophiie handle site assessment bookings?",
+      "a": "Sophiie checks your calendar availability, asks qualifying questions (property type, current security setup, what they want to achieve), and books site assessments at times that suit both you and the customer. She sends automated SMS confirmations with property address and assessment time, reducing no-shows by about 32%."
+    },
+    {
+      "q": "Can Sophiie track warranty periods and service schedules for installed systems?",
+      "a": "Yes. Each completed installation job in Sophiie includes warranty expiry dates, annual service schedules, and equipment serial numbers. You can set automated reminders for upcoming service visits, warranty expirations, or software update notifications. Keeps your recurring service revenue organised and ensures customers don't drift to competitors for maintenance."
+    }
+  ],
+  "otherTrades": []
+}

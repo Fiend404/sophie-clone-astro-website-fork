@@ -1,0 +1,82 @@
+{
+  "slug": "customer-crm-for-waterproofers",
+  "pageTitle": "Customer CRM for Waterproofers",
+  "metaDescription": "AI-powered customer CRM built for waterproofing businesses. Track every client interaction, follow up on leads automatically, and manage relationships that drive repeat work.",
+  "heroTitle": "Never Lose Track of a Waterproofing Client Again",
+  "heroSubtitle": "AI-powered CRM that remembers every balcony repair, every basement quote, and every shower recess you've waterproofed—so you can focus on the membrane, not the paperwork.",
+  "featuresHeading": "Customer CRM Features for Waterproofing Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automatic Contact Capture from Every Enquiry",
+      "desc": "Every waterproofing enquiry—whether it's a homeowner calling about a wet bathroom, a builder texting about a new development, or a property manager emailing about balcony remediation—is automatically added to your CRM with full context. Job type, property details, urgency level, and conversation history all logged without you lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Complete Client History in One Place",
+      "desc": "See every waterproofing job you've done for a client at a glance. When a strata manager calls about a new balcony project, you can instantly see the 4 buildings you've already waterproofed for them, which membranes you used, warranty expiry dates, and your last conversation. Makes you look organised and builds trust.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Smart Lead Scoring for Waterproofing Jobs",
+      "desc": "Not all enquiries are equal. Sophiie scores leads based on job size, urgency, client type, and past behaviour. A builder calling about waterproofing 20 bathrooms in a new apartment block gets flagged differently than a DIY homeowner asking vague questions. Helps you prioritise where to focus your time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Automated Follow-Up Reminders",
+      "desc": "Never let a waterproofing quote go cold again. Sophiie automatically reminds you to follow up on outstanding quotes, flags clients who haven't responded, and suggests when to check in with past customers about maintenance work. You can even set custom reminders based on warranty periods or seasonal work patterns.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Track Customer Lifetime Value and At-Risk Accounts",
+      "desc": "See which builders, property managers, and body corporates are your most valuable relationships. Sophiie calculates total revenue per client, identifies repeat customers, and flags accounts that have gone quiet. Perfect for spotting opportunities to win back clients or upsell maintenance contracts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Enquiries Flow Into Your CRM Automatically",
+      "desc": "A property manager calls about a leaking balcony while you're on site applying membrane. Sophiie answers, captures their details and the building address, and creates a new contact record with full conversation notes. When you finish up, the lead's waiting in your CRM with everything you need to quote.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Every Interaction Gets Logged Against the Client",
+      "desc": "You text a builder about membrane availability for next week's shower recess job. Sophiie logs the message against their contact record. Later that day they call to confirm the booking—that gets logged too. Three months later when they ring about another project, you can see the full history in seconds.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Reminds You to Follow Up",
+      "desc": "You quoted a bathroom waterproofing job for a homeowner on Monday. By Thursday you haven't heard back. Sophiie sends you a reminder to follow up, drafts a suggested text message, and shows you their engagement history. You send the follow-up in 30 seconds and win the job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Build Long-Term Client Relationships",
+      "desc": "A strata manager you waterproofed 3 balconies for last year appears in your 'check-in suggested' list. Sophiie knows it's been 12 months and their other buildings might need work. You send a quick message asking if they need any inspections. They book you for 5 more balconies.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does Sophiie capture client details from phone calls?",
+      "a": "When someone calls about waterproofing work, Sophiie's AI answers and asks qualifying questions—job type (balcony, bathroom, basement, roof), property details, timeframe, and contact info. Everything gets logged to their customer record automatically. If they're a returning client, Sophiie recognises them and pulls up their history."
+    },
+    {
+      "q": "Can I see which builders or property managers give me the most work?",
+      "a": "Yes. Sophiie tracks customer lifetime value and shows you which clients have brought in the most revenue over time. You can sort by total jobs completed, total revenue, or job frequency. Perfect for identifying your best referral sources and prioritising relationship building with high-value repeat clients."
+    },
+    {
+      "q": "What if I've already got client contacts in my phone or spreadsheets?",
+      "a": "You can import existing contacts via CSV upload during setup. Sophiie will match phone numbers and emails to avoid duplicates. From that point forward, all new interactions get logged automatically—calls, texts, emails, jobs. Your historical data gets preserved and new data flows in seamlessly."
+    },
+    {
+      "q": "How do follow-up reminders work for waterproofing quotes?",
+      "a": "When you send a quote for a balcony waterproofing job or shower membrane replacement, Sophiie automatically sets a follow-up reminder (default is 3 days, but you can customise it). If the client hasn't responded by then, you'll get a notification with suggested follow-up text. You can also set custom reminder rules based on job type or client relationship."
+    }
+  ],
+  "otherTrades": []
+}

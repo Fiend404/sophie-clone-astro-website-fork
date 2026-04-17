@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-renovation-contractors",
+  "pageTitle": "Smart Scheduling for Renovation Contractors",
+  "metaDescription": "AI-powered scheduling software for renovation contractors. Coordinate trades, manage multi-stage projects, reduce no-shows by 32%, and optimise team calendars.",
+  "heroTitle": "Coordinate Every Trade, Every Stage, Every Site",
+  "heroSubtitle": "AI-powered scheduling built for renovation contractors managing multiple trades across overlapping projects. Stop juggling spreadsheets and missed texts—let Sophiie coordinate your entire workflow.",
+  "featuresHeading": "Complete Scheduling Control for Renovation Projects",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Multi-Stage Project Scheduling",
+      "desc": "Map out entire renovation timelines—demo, rough-in, finishes—with dependencies and buffer days. Drag-and-drop to reschedule and automatically notify all affected trades downstream.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Trade Coordination Calendar",
+      "desc": "See all your subcontractors—electricians, plumbers, carpenters—on one unified calendar. Book sequential stages so tilers don't arrive before waterproofing is done. Colour-coded by trade and job site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated SMS Reminders and Updates",
+      "desc": "Sophiie sends SMS reminders to homeowners and trades 24 hours before each stage. Reduces no-shows by ~32%. Clients get 'we're on the way' alerts so they're home when you arrive.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Site-Based Job Sequencing",
+      "desc": "Optimise travel between job sites. Sophiie groups nearby appointments on the same day and suggests the most efficient route order. Reduce windscreen time, fit more quotes and inspections.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Client Availability Booking",
+      "desc": "Share a booking link with homeowners so they can select available times for site inspections, final walk-throughs, or colour selection meetings. Syncs instantly with your calendar—no back-and-forth texts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Map Out the Project Timeline",
+      "desc": "When you win a renovation job, create the project in Sophiie and map out all stages: demo day, rough-in trades, inspections, finishes, handover. Set dependencies so painters aren't scheduled until plastering is complete.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Book Trades and Send Auto-Reminders",
+      "desc": "Assign each stage to the right trade—electrician for rough-in, tiler for bathrooms. Sophiie sends automated SMS reminders to each contractor and the homeowner 24 hours before they're due onsite.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Reschedule in Seconds When Things Change",
+      "desc": "Plumber runs late? Drag the appointment to a new slot and Sophiie auto-notifies the tiler, painter, and client that their stages have shifted. No manual texts or phone tag.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Completion and Plan Handover",
+      "desc": "As each stage is marked complete, Sophiie updates the project timeline and prompts you to schedule the next phase. Book final inspection, snag list walk-through, and handover—all coordinated automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle complex multi-trade renovation schedules?",
+      "a": "Yes. Sophiie is built for projects with sequential stages and multiple trades. You can set dependencies (e.g. tiling can't start until waterproofing is done), assign different contractors to each phase, and drag-and-drop to reschedule entire sequences when delays happen."
+    },
+    {
+      "q": "How does Sophiie reduce no-shows on renovation projects?",
+      "a": "Sophiie sends automated SMS reminders to clients and subcontractors 24 hours before each scheduled stage. Clients also get an 'on the way' alert when your team is en route. This dual reminder system reduces no-shows by approximately 32%."
+    },
+    {
+      "q": "Can I share availability with clients for site inspections and colour selections?",
+      "a": "Absolutely. Sophiie generates a booking link you can text or email to homeowners. They pick a time that suits them from your available slots, and it syncs instantly to your calendar—no back-and-forth texting."
+    },
+    {
+      "q": "What happens if I need to reschedule a trade and it affects other stages?",
+      "a": "Just drag the appointment to a new slot. Sophiie automatically identifies which downstream stages are affected (e.g. if plumbing shifts, so does the inspection and tiling) and sends update notifications to everyone involved. You approve the changes and Sophiie handles the rest."
+    }
+  ],
+  "otherTrades": []
+}

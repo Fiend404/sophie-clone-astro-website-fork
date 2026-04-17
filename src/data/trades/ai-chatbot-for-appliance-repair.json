@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-appliance-repair",
+  "pageTitle": "AI Chatbot for Appliance Repair",
+  "metaDescription": "AI chatbot that answers appliance repair questions, books jobs, and captures leads 24/7. Handles fridge, washing machine, and oven enquiries instantly on your website.",
+  "heroTitle": "Never Miss Another Appliance Repair Enquiry",
+  "heroSubtitle": "AI chatbot that answers customer questions about fridges, washing machines, ovens and dryers 24/7 — even when you're out on jobs",
+  "featuresHeading": "How Sophiie's AI Chatbot Works for Appliance Repair Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Appliance Repair Enquiry Capture",
+      "desc": "Your chatbot answers website visitors any time of day, capturing details about their broken appliance — brand, model, fault symptoms, and urgency. Perfect for after-hours enquiries when fridges fail or washing machines flood overnight.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Answers From Your Knowledge Base",
+      "desc": "The chatbot uses your service information to answer common questions: \"Do you repair Samsung fridges?\", \"How much for a washing machine service?\", \"Do you cover my suburb?\". Reduces repetitive questions and qualifies leads before they reach you.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Smart Lead Qualification for Repair Jobs",
+      "desc": "The chatbot asks the right questions to determine job urgency, appliance type, and whether it's worth repairing vs replacing. Filters out tyre-kickers and identifies high-value commercial appliance repairs automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Direct Booking Into Your Repair Schedule",
+      "desc": "Customers can book appliance repair appointments through the chatbot based on your availability. It checks your calendar, offers time slots, and confirms bookings — no back-and-forth texts or missed calls required.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Handoff to Human When Needed",
+      "desc": "For complex diagnostic questions or unusual appliance issues, the chatbot seamlessly transfers the conversation to you with full context. The customer doesn't repeat themselves, and you can respond when you're free.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add the Chatbot to Your Website",
+      "desc": "Install Sophiie's chatbot widget on your appliance repair website in minutes. Customise the greeting, colour scheme, and initial questions to match your brand and service offerings.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train It With Your Service Information",
+      "desc": "Feed the chatbot your service area, appliance brands you repair (Samsung, LG, Bosch, etc.), pricing guides, and common FAQs. It learns your business and answers questions like you would.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Chatbot Engages Website Visitors",
+      "desc": "When someone lands on your site, the chatbot proactively offers help: \"Need appliance repair? Tell me what's broken and I'll check if we can help.\" It captures lead details, assesses urgency, and qualifies the job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Get Qualified Repair Leads in Real-Time",
+      "desc": "Receive instant notifications when the chatbot captures a repair enquiry. Review the appliance details, customer urgency, and conversation history, then follow up or let the chatbot book the job automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot identify which appliance brands I service?",
+      "a": "Yes. You tell Sophiie which brands and appliance types you repair (fridges, washing machines, dryers, ovens, dishwashers, etc.), and the chatbot uses that to answer customer questions. If someone asks about a brand you don't service, it politely lets them know."
+    },
+    {
+      "q": "Does the chatbot work after hours when fridges break down?",
+      "a": "Absolutely. Most fridge and freezer breakdowns happen overnight or on weekends. The chatbot captures those urgent enquiries 24/7, so you wake up to qualified leads instead of missed opportunities. Customers get immediate acknowledgment instead of radio silence."
+    },
+    {
+      "q": "Can it book appliance repair appointments automatically?",
+      "a": "Yes. The chatbot connects to your calendar and offers available time slots based on job type and location. Customers can book directly, and you receive a confirmation with all the appliance details. You can enable auto-booking or have it send enquiries for manual approval."
+    },
+    {
+      "q": "What if a customer has a technical question the chatbot can't answer?",
+      "a": "The chatbot hands off to you with the full conversation history. You see what the customer asked, what appliance is broken, and any fault symptoms they described. You can respond via the same chat thread when you're free, or call them directly."
+    }
+  ],
+  "otherTrades": []
+}

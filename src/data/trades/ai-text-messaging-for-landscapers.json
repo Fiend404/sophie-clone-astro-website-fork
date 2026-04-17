@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-landscapers",
+  "pageTitle": "AI Text Messaging for Landscapers",
+  "metaDescription": "Automate SMS for your landscaping business. Send appointment confirmations, job updates, quote follow-ups and review requests. All messages linked to customer records.",
+  "heroTitle": "Keep Every Client Updated Without Lifting Your Phone",
+  "heroSubtitle": "AI-powered text messaging that sends appointment confirmations, on-the-way alerts, quote follow-ups and review requests automatically—so you can focus on the mowing, not the messaging.",
+  "featuresHeading": "Everything You Need to Stay Connected Without the Texting Marathon",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment & Job Confirmations",
+      "desc": "Sophiie sends instant SMS confirmations when you book lawn mowing, hedge trimming, garden maintenance, or landscaping projects. Clients get date, time, and service details without you typing a single message. Automated reminders 24 hours before the job reduce no-shows by up to 32%.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Every Job",
+      "desc": "When you're heading to a mowing job, mulching project, or site visit, Sophiie automatically texts the customer: 'Your landscaper is 15 minutes away.' No more clients wondering if you're coming or texting 'are you still coming?' while you're driving. Every message threads back to the job timeline.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Ups That Convert",
+      "desc": "Sent a quote for garden renovation, retaining walls, or turf installation? Sophiie follows up automatically: 'Hi Sarah, just checking if you had any questions about the landscaping quote we sent.' Customise follow-up timing per service type. Track which quotes convert and which need a nudge.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Review Requests After Job Completion",
+      "desc": "Finished a beautiful garden bed install or lawn transformation? Sophiie texts a review request 24 hours later: 'Thanks for trusting us with your landscaping! Mind leaving a quick review?' Links to Google, Facebook, or your preferred platform. More 5-star reviews = more bookings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Unified Inbox with AI-Suggested Replies",
+      "desc": "All customer texts in one place—linked to their job history, quote status, and service type. Sophiie suggests replies based on context: 'Can you come earlier?' → 'I can move you to 9am Thursday—does that work?' You tap send or customise. No more scrolling through phone threads trying to remember which client wanted what.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Business Number",
+      "desc": "Link your existing mobile or landline to Sophiie. All texts route through the unified inbox. Clients text the number they already know—nothing changes for them, everything gets easier for you.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Set Up Message Templates",
+      "desc": "Create templates for common scenarios: appointment confirmations, on-the-way alerts, quote follow-ups, weather rescheduling, review requests. Sophiie learns your tone and customises each message with job-specific details (client name, service type, date/time).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Let Sophiie Handle the Texting",
+      "desc": "When you book a lawn mowing job, Sophiie sends the confirmation. Heading to a garden install? She sends the on-the-way alert. Quote sitting for 3 days? She follows up. Job complete? She requests a review. Every message threads back to the customer record and job timeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Reply From Anywhere (or Let AI Handle It)",
+      "desc": "Customer texts back with a question or reschedule request? Sophiie suggests a reply based on your calendar and the job context. You tap send from the app or let AI handle simple queries (like 'what time are you coming?'). You're always in control—AI just speeds things up.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use my existing business mobile number?",
+      "a": "Yes. Sophiie connects to your current mobile or landline. Clients text the number they already have—they won't know anything's changed on your end. All messages route through Sophiie's unified inbox where you (or AI) can manage them."
+    },
+    {
+      "q": "Will it text customers when it's raining and I need to reschedule?",
+      "a": "Absolutely. You can trigger a 'rain delay' message to today's scheduled clients with one tap. Sophiie sends: 'Hi [Name], due to wet weather we've rescheduled your [service] to [new date/time]. Let us know if that doesn't work.' Saves hours of individual texting on rainy mornings."
+    },
+    {
+      "q": "How does Sophiie know when to send on-the-way alerts?",
+      "a": "Sophiie tracks your calendar and sends the alert based on travel time to the job address (you set the buffer—usually 15-30 mins). You can also trigger it manually if you prefer. The message includes your ETA and the service type: 'Your landscaper is 20 minutes away for lawn mowing.'"
+    },
+    {
+      "q": "Can I customise the review request message?",
+      "a": "Yes. You control the wording, timing (e.g. 24 hours after job completion), and which platform to link (Google, Facebook, Oneflare, hipages). Sophiie only sends review requests for completed jobs marked in the system—no awkward texts to clients whose job isn't finished."
+    }
+  ],
+  "otherTrades": []
+}

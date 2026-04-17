@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-hvac",
+  "pageTitle": "Invoicing for HVAC",
+  "metaDescription": "Professional HVAC invoice software that creates, sends, and tracks invoices automatically. Integrates with Xero and MYOB. Get paid 32% faster.",
+  "heroTitle": "Stop Chasing Payments. Get Paid Faster.",
+  "heroSubtitle": "Sophiie's invoicing system creates professional HVAC invoices in seconds, sends automated payment reminders, and integrates with your accounting software. Australian HVAC businesses using Sophiie get paid 32% faster on average.",
+  "featuresHeading": "Everything You Need to Get Paid Faster",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Auto-Generated HVAC Service Invoices",
+      "desc": "Every completed job automatically generates a professional invoice with itemised services, parts used, labour hours, and GST calculations. No more handwritten invoices or spreadsheet templates. Each invoice pulls data directly from the job record — including emergency callout fees, refrigerant top-ups, system diagnostics, and installation work. Customise your HVAC invoice template once, then Sophiie applies your branding, ABN, and payment terms to every invoice automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders & Follow-Ups",
+      "desc": "Stop manually chasing late payments. Sophiie sends polite, automated reminders when invoices are overdue — first at 7 days, then 14, then 30. For commercial HVAC clients with Net 30 terms, reminders go out 3 days before due date and escalate appropriately. Tracks which customers consistently pay late so you can adjust terms or require deposits. Reduces time spent on payment follow-up by an average of 12 hours per week for busy HVAC contractors.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Integration",
+      "desc": "Every invoice syncs automatically to your accounting software. No double-entry, no reconciliation headaches. When a customer pays, Sophiie updates the invoice status in real-time and pushes the transaction to Xero or MYOB. Perfect for BAS time — all your HVAC invoices, payments, and GST are already recorded. Works seamlessly with how Australian tradies actually manage their books, whether you're on Xero, MYOB, or QuickBooks Online.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job, Customer & Period",
+      "desc": "See exactly where your money is. Track outstanding invoices by customer, job type (residential vs commercial), or time period. Know instantly which commercial clients owe you for quarterly maintenance contracts versus one-off emergency repairs. Identifies your most profitable service types — ducted air con installs, split system repairs, refrigeration work — so you can focus on what makes money. Dashboard shows total outstanding, average payment time, and projected cash flow for the month ahead.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Mobile Invoicing from the Job Site",
+      "desc": "Complete a ducted heating repair, generate the invoice on your phone, and email it to the customer before you've packed up your tools. No need to go back to the office or wait until evening to send invoices. Customers can pay by card via the invoice link — dramatically speeds up payment on residential jobs. Take photos of the completed work, attach them to the invoice, and send it all in under 60 seconds. Perfect for HVAC techs who spend all day on the road between job sites.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Completion Triggers Invoice",
+      "desc": "When you mark an HVAC job as complete in Sophiie, the system pulls all job details — service type, parts used, labour hours, travel time — and auto-generates a professional invoice. No typing, no templates. Just mark the job done and the invoice is ready to send.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Customer Receives Invoice Instantly",
+      "desc": "Sophiie emails or SMS the invoice to your customer with a payment link. They can pay by card immediately or save it for later. Every invoice includes your ABN, payment terms, and itemised breakdown of services — meets Australian tax requirements automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders for Overdue Payments",
+      "desc": "If payment isn't received by the due date, Sophiie sends polite reminder emails automatically. First reminder at 7 days overdue, second at 14 days, escalation at 30 days. You can customise reminder timing and tone. No more awkward phone calls or forgotten follow-ups.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Payment Syncs to Accounting Software",
+      "desc": "When the customer pays, Sophiie updates the invoice status and syncs the transaction to Xero, MYOB, or QuickBooks. Your books stay current without manual data entry. Track cash flow, outstanding invoices, and payment trends from one dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie create HVAC invoice templates with my branding?",
+      "a": "Yes. You customise your invoice template once — add your logo, business name, ABN, payment terms, and bank details. Sophiie then applies this template to every invoice automatically. You can create different templates for residential vs commercial HVAC work, or for different service types (installation, maintenance, emergency repairs). All invoices meet Australian tax requirements and include itemised breakdowns of labour, parts, and GST."
+    },
+    {
+      "q": "Does Sophiie integrate with Xero and MYOB for HVAC businesses?",
+      "a": "Yes. Every invoice, payment, and adjustment syncs automatically to Xero, MYOB, or QuickBooks Online. When you mark a job complete and Sophiie generates the invoice, it pushes the data to your accounting software immediately. When a customer pays, the payment is recorded in both systems. At BAS time, all your HVAC invoices and GST calculations are already in Xero or MYOB — no manual reconciliation needed."
+    },
+    {
+      "q": "How do automated payment reminders work for overdue HVAC invoices?",
+      "a": "When an invoice goes unpaid past the due date, Sophiie sends polite automated reminders via email. Default schedule is 7 days overdue (first reminder), 14 days (second reminder), and 30 days (escalation notice). You can customise the timing, tone, and escalation process. For commercial HVAC clients with Net 30 terms, you can set courtesy reminders 3 days before due date. Sophiie tracks which customers consistently pay late so you can adjust terms or require upfront deposits on future jobs."
+    },
+    {
+      "q": "Can I send HVAC invoices from my phone while on the job site?",
+      "a": "Yes. The moment you mark a job complete in the Sophiie mobile app, the invoice is auto-generated with all job details — parts used, labour hours, service type, callout fees. You can review it, add photos of the completed work, and email or SMS it to the customer before you leave the site. Customers receive a payment link and can pay by card immediately. This dramatically speeds up payment on residential jobs — many customers pay within hours instead of weeks."
+    }
+  ],
+  "otherTrades": []
+}

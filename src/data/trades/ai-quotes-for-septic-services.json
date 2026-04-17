@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-septic-services",
+  "pageTitle": "AI Quotes for Septic Services",
+  "metaDescription": "Professional AI-powered quoting software for septic tank and wastewater businesses. Generate accurate quotes instantly, automate follow-ups, and track conversion rates.",
+  "heroTitle": "Professional Quotes in Minutes, Not Hours",
+  "heroSubtitle": "Sophiie's AI quoting system generates accurate septic service quotes while you're on-site. No more rushed estimates or lost opportunities—just professional quotes that win more work.",
+  "featuresHeading": "AI-Powered Quoting Built for Septic Services",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Quotes for Every Septic Job Type",
+      "desc": "Create professional quotes for routine pump-outs, emergency repairs, new system installations, compliance inspections, and grease trap servicing. Sophiie's AI uses your historical pricing, tank size, location, and access requirements to generate accurate quotes in under 60 seconds. Customise pricing structures for residential, commercial, and industrial clients.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Service-Specific Quote Templates",
+      "desc": "Pre-built templates tailored to septic services: pump-out frequency packages, septic tank installation (concrete vs plastic), aerobic treatment units, drain field repairs, and council-compliant inspection reports. Include line items for disposal fees, travel charges, after-hours surcharges, and environmental levies. Each template adapts to tank capacity, soil type, and site complexity.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Quote Follow-Ups",
+      "desc": "Sophiie tracks every quote you send and automatically follows up with customers who haven't responded. Smart timing based on job urgency—emergency repairs get same-day follow-ups, while new installations receive gentle reminders after 3, 7, and 14 days. Includes personalised messages referencing the specific service quoted (e.g., \"Just following up on the 5,000L concrete tank installation quote\").",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "See exactly which quotes turn into booked work and which ones go cold. Track conversion rates by service type (pump-outs convert at 78%, new installs at 45%), price point, customer segment, and time of year. Identify your most profitable quote types and refine pricing for services with low acceptance rates. Historical data helps you spot seasonal trends in septic work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Mobile Quote Generation in the Field",
+      "desc": "Generate quotes directly from your phone or tablet while inspecting the septic system. Take photos of tank lids, access points, and problem areas—Sophiie attaches them to the quote automatically. Voice-to-text job notes capture tank depth, last pump-out date, and root intrusion observations. Send the quote before you've even left the property, while urgency is high.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Job Details On-Site",
+      "desc": "When you arrive at a property, log the tank type (concrete, fibreglass, plastic), capacity (1,000L to 10,000L+), last service date, and access complexity. Sophiie's mobile interface guides you through the essential details needed for accurate quoting—number of risers, distance from driveway, soil conditions, and any visible damage or non-compliance issues.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Generates Accurate Quote",
+      "desc": "Sophiie pulls your pricing rules for the specific service, applies regional disposal fees, calculates travel time from your depot, and factors in difficulty adjustments (e.g., tight access = 15% surcharge). The quote includes itemised costs for labour, disposal, equipment hire if needed, and any parts (baffles, risers, lids). Generated in under 60 seconds, formatted professionally with your ABN and payment terms.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send Quote Instantly via SMS or Email",
+      "desc": "Customer receives a PDF quote with photos attached before you leave the site. Includes a one-click accept button that books the job straight into your calendar. No more \"I'll get back to you\"—you're capturing decisions while the need is fresh. Quotes sent within 2 hours of site visit convert 34% better than those sent the next day.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automatic Follow-Ups and Conversion Tracking",
+      "desc": "If the customer doesn't respond within 48 hours, Sophiie sends a gentle reminder. Emergency jobs get same-day follow-ups; routine pump-out quotes get spaced reminders over two weeks. You see which quotes are viewed, which are ignored, and which convert to bookings. Use this data to refine pricing and identify high-value service types worth promoting.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie quote different prices for residential vs commercial septic work?",
+      "a": "Yes. You set separate pricing rules for residential, commercial, and industrial jobs. For example, a standard residential 3,000L pump-out might be $350, while a commercial 10,000L grease trap service is $1,200+. Sophiie applies the correct pricing based on customer type and tank capacity. You can also set volume discounts for customers on regular pump-out schedules (e.g., quarterly service contracts)."
+    },
+    {
+      "q": "How does Sophiie handle complex septic quotes like new system installations?",
+      "a": "For installations, Sophiie uses a detailed template that prompts you for soil type, wastewater volume, council requirements, and whether it's gravity-fed or pump-assisted. You choose between concrete, fibreglass, or aerobic treatment systems. The quote auto-calculates costs for excavation, tank supply, drain field construction, council permits, and compliance inspections. You can attach soil test reports and site plans directly to the quote PDF."
+    },
+    {
+      "q": "Can I include disposal fees and environmental levies in my quotes?",
+      "a": "Absolutely. Sophiie lets you add line items for liquid waste disposal fees (per kilolitre), environmental levies, after-hours surcharges, and travel costs outside your service radius. You set the rates once, and they auto-populate based on job details. For example, a 5,000L pump-out in a rural area automatically includes the higher disposal fee and extra travel charge. All fees are itemised transparently in the customer's quote."
+    },
+    {
+      "q": "What happens if a customer accepts a quote after business hours?",
+      "a": "When a customer clicks 'Accept Quote' via the link in their SMS or email, Sophiie instantly books the job into your calendar and sends them a confirmation with the scheduled date and time. You get a notification first thing in the morning. If it's an emergency job accepted after hours, Sophiie can trigger an SMS alert to you immediately, so you can decide whether to fit it in the next day or call the customer to discuss timing."
+    }
+  ],
+  "otherTrades": []
+}

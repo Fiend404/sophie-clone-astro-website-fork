@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-general-contractors",
+  "pageTitle": "Invoicing for General Contractors",
+  "metaDescription": "Automate invoicing for your general contracting business. Send professional invoices tied to jobs, track payments, automate reminders, and integrate with Xero or MYOB.",
+  "heroTitle": "Professional Invoicing That Gets You Paid Faster",
+  "heroSubtitle": "Sophiie creates job-linked invoices, sends automated payment reminders, and tracks every dollar—so you can focus on delivering projects instead of chasing payments.",
+  "featuresHeading": "Everything You Need to Invoice Like a Pro",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Linked Invoice Generation",
+      "desc": "Every invoice is automatically tied to its project file. When you mark a stage or job complete, Sophiie generates a professional invoice with all labour, materials, and variation costs already itemised from your job records. No more hunting through notes or spreadsheets to remember what you quoted versus what was actually done.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Set it once and never chase a payment manually again. Sophiie sends polite reminder emails and SMS messages at intervals you choose—7 days before due, on the due date, 7 days overdue, 14 days overdue. For general contractors juggling multiple clients and subcontractor payments, this alone saves hours every week and improves cash flow by 20–35%.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Accounting Software Integration",
+      "desc": "Sophiie syncs directly with Xero, MYOB, and QuickBooks. Every invoice, payment, and credit note flows into your accounting system automatically. Your bookkeeper or accountant gets real-time data, BAS prep is faster, and you eliminate double-handling. Perfect for contractors managing progress claims, retention payments, and complex cost structures.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job",
+      "desc": "See exactly which projects are profitable and which are bleeding cash. Sophiie tracks invoiced amounts, payments received, outstanding balances, and overdue invoices—all filterable by job, client, or time period. For builders managing staged payments and retention schedules, this visibility is critical to avoiding cash flow crunches.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates",
+      "desc": "Your invoices should look as professional as your work. Sophiie lets you customise templates with your logo, ABN, payment terms, bank details, and job-specific line items. Create separate templates for progress claims, final invoices, variation orders, and subcontractor payments. Everything stays on-brand and compliant.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Mark Job Stage Complete",
+      "desc": "When you finish a project stage—slab poured, frame up, lock-up complete—just mark it done in the Jobs Manager. Sophiie pulls all the line items, labour hours, materials used, and any approved variations into a draft invoice instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Review and Send Invoice",
+      "desc": "Check the invoice details, adjust line items if needed, add any final notes (like retention terms or payment milestones), then hit send. The client receives a professional PDF via email, with payment instructions and a link to pay online if you've enabled it.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automated Reminders Fire",
+      "desc": "Sophiie tracks the payment due date and sends reminders automatically. No need to remember who you invoiced last week or chase overdue accounts manually. You'll get notified when payments come in, and overdue invoices are flagged on your dashboard.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Sync to Accounting Software",
+      "desc": "Every invoice, payment, and adjustment syncs to Xero, MYOB, or QuickBooks in real time. Your books are always current, your accountant has the data they need for BAS or year-end, and you can see cash flow by job, client, or month without exporting spreadsheets.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle progress claims and retention payments?",
+      "a": "Yes. You can create invoice templates for progress claims (e.g. 10% deposit, 40% at lock-up, 40% at practical completion, 10% retention). Sophiie tracks each stage, sends the correct invoice at the right time, and monitors when retention is due for release. You can also set up separate invoices for variations or extras approved during the build."
+    },
+    {
+      "q": "Does it integrate with my existing accounting software?",
+      "a": "Sophiie syncs with Xero, MYOB, and QuickBooks. Invoices, payments, and customer records flow both ways, so your accountant always has up-to-date data. You won't need to manually enter invoice details or reconcile payments—it all happens automatically."
+    },
+    {
+      "q": "What if a client disputes an invoice?",
+      "a": "You can pause automated reminders on a per-invoice basis while you resolve disputes. Add notes to the invoice record, attach supporting documents (variation approvals, photos, timesheets), and adjust line items if needed. Once resolved, the updated invoice is sent and reminders resume."
+    },
+    {
+      "q": "Can I invoice subcontractors separately from client invoices?",
+      "a": "Absolutely. You can create different invoice templates and workflows for client invoicing versus subcontractor payments. Track what you owe subbies against what clients owe you, and see job profitability in real time. This is especially useful for managing cash flow on large projects where subbie payments are due before you receive the next progress claim."
+    }
+  ],
+  "otherTrades": []
+}

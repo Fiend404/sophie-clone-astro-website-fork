@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-snow-removal",
+  "pageTitle": "Smart Scheduling for Snow Removal",
+  "metaDescription": "AI-powered scheduling software for snow removal businesses. Optimise routes, reduce no-shows with SMS reminders, and manage your crew's calendar from one place.",
+  "heroTitle": "Never Double-Book a Plow Run Again",
+  "heroSubtitle": "Smart scheduling software that optimises your snow removal routes, sends automatic customer reminders, and keeps your entire crew coordinated—even during overnight storms.",
+  "featuresHeading": "Everything You Need to Schedule Snow Removal Jobs Efficiently",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Storm-Ready Route Optimisation",
+      "desc": "Sophiie's AI automatically sequences your snow removal jobs by proximity, priority contracts, and forecast timing. When a storm hits at 2am, your drivers get optimised routes that minimise travel between driveways, car parks, and commercial lots—saving fuel and clearing more properties per shift.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Real-Time Crew Calendar Management",
+      "desc": "See which drivers are assigned to which zones, track job progress as they plow, and reassign routes on-the-fly when conditions change. Your entire crew works from the same live calendar—no more radio calls asking \"who's doing the shopping centre?\"",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Drag-and-Drop Storm Rescheduling",
+      "desc": "When a forecast changes and you need to move 40 properties from Thursday to Wednesday night, just drag the block of jobs to the new time slot. Sophiie automatically sends updated SMS alerts to every affected customer and recalculates crew assignments.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Automated \"We're On Our Way\" SMS Alerts",
+      "desc": "Customers get a text 30 minutes before your truck arrives, so they can move vehicles off driveways or clear obstructions. This simple automation reduces callbacks, prevents damage disputes, and keeps residential clients happy during early-morning plowing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Priority Contract Scheduling",
+      "desc": "Mark your essential service contracts (hospitals, emergency routes, 24-hour businesses) as high-priority. Sophiie ensures these properties get scheduled first during every storm event, and alerts you if a priority site risks missing its SLA window.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Snow Removal Routes",
+      "desc": "Import your existing customer list—residential driveways, commercial car parks, strata complexes. Sophiie learns each property's size, access constraints, and priority level. Set service windows (e.g. \"clear by 7am\") for different contract tiers.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Builds Storm Response Plans",
+      "desc": "When a snowfall event is forecast, Sophiie generates optimised plowing schedules based on predicted accumulation, your crew availability, and contract priorities. Routes are sequenced to minimise backtracking and fuel waste.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Crews Work From Live Mobile Calendars",
+      "desc": "Your drivers see their assigned route on their phone—property addresses, special instructions (\"use back entrance\", \"watch for low awning\"), and live updates if you reassign jobs. They mark each site complete as they finish, giving you real-time visibility.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Customers Get Automatic Updates",
+      "desc": "Sophiie sends SMS alerts: \"Snow removal scheduled for tonight between 1am–4am\" and \"We're 30 minutes away—please move vehicles.\" After service, customers receive a completion message. No more midnight phone calls asking when you'll arrive.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie integrate with weather forecasts to trigger scheduling?",
+      "a": "Yes. Sophiie can monitor forecast data and alert you when snow accumulation is expected. While it doesn't auto-dispatch crews (you maintain full control), it can pre-build suggested schedules based on predicted storm timing and your contract priorities, saving you hours of manual route planning."
+    },
+    {
+      "q": "How does route optimisation work for large property portfolios?",
+      "a": "Sophiie uses geolocation data to cluster properties by zone and sequence them to minimise drive time. For a 200-property portfolio, it might suggest three crew routes that keep each truck within a tight geographic area. You can override any suggested route if local knowledge (traffic patterns, one-way streets) requires adjustment."
+    },
+    {
+      "q": "What if a storm changes intensity and we need to reschedule mid-event?",
+      "a": "Drag jobs to new time slots or reassign them to different crew members in real-time. Sophiie immediately sends updated SMS alerts to affected customers and recalculates route sequences. Your drivers see the changes instantly on their mobile calendars—no need to phone everyone individually."
+    },
+    {
+      "q": "Can I track which properties have been cleared during overnight operations?",
+      "a": "Absolutely. As each driver marks a job complete in their mobile app, the property's status updates on your master calendar. You get live visibility into which sites are done, which are in progress, and which haven't been started—critical when managing SLA contracts that require clearing by a specific time."
+    }
+  ],
+  "otherTrades": []
+}

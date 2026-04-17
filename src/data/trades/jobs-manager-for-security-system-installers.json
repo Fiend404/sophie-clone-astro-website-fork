@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-security-system-installers",
+  "pageTitle": "Jobs Manager for Security System Installers",
+  "metaDescription": "Centralised job tracking for security system installers. Track every alarm install, CCTV upgrade, and access control job from enquiry to invoice with automated handovers.",
+  "heroTitle": "Track Every Security Install From First Call to Final Invoice",
+  "heroSubtitle": "Stop losing track of alarm installs, CCTV upgrades, and access control jobs. Sophiie's Jobs Manager gives security system installers a single view of every job — with notes, photos, status updates, and clean team handovers.",
+  "featuresHeading": "Everything You Need to Manage Security Installation Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job Timelines for Every Security Installation",
+      "desc": "Each alarm system install, CCTV upgrade, or access control job gets its own timeline. Track site surveys, equipment orders, installation dates, commissioning notes, and final handover documentation. Every phone call, site photo, and customer instruction is logged against the job record. Perfect for multi-day installations where you need to know exactly what was done, when, and by whom.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Clean Handovers Between Installation Teams",
+      "desc": "Pass jobs seamlessly from sales to surveyor to installer to commissioning tech. Each team member sees exactly what's been done, what equipment is on-site, and what's left to complete. No more double-handling or missed wiring notes. Attach zone diagrams, panel photos, and access codes directly to the job record. Everyone works from the same information.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Track Job Stages From Quote to Completion",
+      "desc": "See every security job move through clear stages: quoted → site surveyed → equipment ordered → scheduled → installed → commissioned → invoiced. Know instantly which alarm installs are waiting on equipment, which CCTV jobs are ready for commissioning, and which access control systems need final testing. Filter jobs by stage, installer, or urgency to prioritise your team's workload.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Equipment and Material Tracking Per Job",
+      "desc": "Log panels, cameras, sensors, cables, and accessories against each job. Track what's been ordered, what's on-site, and what's been installed. Attach supplier invoices and equipment serial numbers. Perfect for warranty tracking and compliance audits. Know exactly which cameras went to which site and when they were commissioned.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Site Photos and Documentation Library",
+      "desc": "Upload wiring diagrams, zone maps, panel photos, and commissioning certificates directly to each job. Your installers can reference the site survey photos while on-site. Attach customer handover packs, user manuals, and maintenance schedules. Everything's organised by job and accessible from any device — no more digging through email or lost USB sticks.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Created from Initial Enquiry",
+      "desc": "When a customer calls about a new alarm system or CCTV upgrade, Sophiie creates a job record automatically. Job type, property details, and customer requirements are logged instantly. The job appears in your pipeline at 'enquiry' stage, ready for site survey scheduling.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Site Survey Notes and Equipment Logged",
+      "desc": "Your surveyor uploads site photos, notes cable runs, marks panel locations, and lists required equipment. All attached to the job timeline. When the quote is accepted, the job moves to 'equipment ordering' stage and your supplier list is generated from the survey notes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Installation Team Sees Full Job History",
+      "desc": "Your installer opens the job on-site and sees every survey note, wiring diagram, and customer instruction. They log progress, upload panel photos, and mark zones as tested. Commissioning tech picks up where they left off with full context. No phone calls asking 'what was supposed to happen here?'",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Job Marked Complete, Ready for Invoicing",
+      "desc": "Once commissioning is signed off, the job moves to 'complete' stage. All labour hours, equipment costs, and travel time are logged. Customer handover pack is uploaded. The job is flagged for invoicing with all costs already tracked and ready to bill.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track warranty dates and service schedules for each alarm system we install?",
+      "a": "Yes. Each job record can include equipment serial numbers, installation dates, and warranty expiry. You can set follow-up reminders for annual servicing or battery replacements. Perfect for building recurring maintenance revenue and staying compliant with Australian Standards for alarm monitoring."
+    },
+    {
+      "q": "How do we handle multi-stage jobs like staged CCTV rollouts across multiple sites?",
+      "a": "Create separate job records for each site or stage, all linked to the same customer account. Each job has its own timeline, equipment list, and status. You can see the entire project progress at a glance, while installers focus on their specific job. Ideal for commercial clients with multiple premises."
+    },
+    {
+      "q": "Can installers access job details while on-site without phone signal?",
+      "a": "The Sophiie mobile app caches job details, photos, and notes when you last had signal. Installers can view site surveys, wiring diagrams, and customer instructions offline. Any updates they make sync back to the job record once they're back online."
+    },
+    {
+      "q": "Do you integrate with our equipment suppliers or security panel software?",
+      "a": "Sophiie integrates with common accounting platforms (Xero, MYOB, QuickBooks) for purchase orders and invoicing. For panel-specific software or supplier catalogues, you can attach supplier invoices and equipment lists directly to each job. We're always expanding integrations based on customer needs — reach out if you have a specific requirement."
+    }
+  ],
+  "otherTrades": []
+}

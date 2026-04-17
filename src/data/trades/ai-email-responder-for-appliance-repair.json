@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-appliance-repair",
+  "pageTitle": "AI Email Responder for Appliance Repair",
+  "metaDescription": "Sophiie's AI email responder handles customer enquiries, confirms bookings, and answers FAQs automatically for appliance repair businesses. Never miss an email again.",
+  "heroTitle": "Never Miss Another Customer Email While You're Fixing Appliances",
+  "heroSubtitle": "Sophiie's AI email responder handles customer enquiries, confirms bookings, and sends quotes while you're on the tools. Professional, instant replies 24/7.",
+  "featuresHeading": "AI Email Management Built for Appliance Repair Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Replies to Appliance Repair Enquiries",
+      "desc": "Sophiie reads incoming emails about broken washing machines, faulty ovens, or fridge repairs and responds immediately with your availability, service area, and call-out fees. AI identifies the appliance type, fault description, and urgency level, then sends a professional reply using your business's tone. Customers get answers in minutes, not hours, even when you're mid-repair or parts shopping.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations for Service Calls",
+      "desc": "When customers email to confirm or reschedule appliance repairs, Sophiie handles it automatically. Sends booking confirmations with date, time, address, and what to expect. Includes pre-service reminders with preparation tips (e.g. 'Please ensure access to the back of your fridge'). Updates your calendar and notifies you of changes. Reduces no-shows by keeping customers informed without you lifting a finger.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "FAQ Answers for Common Appliance Questions",
+      "desc": "Customers constantly email asking 'Do you fix Samsung fridges?', 'What brands do you service?', 'How much is a call-out?', or 'Do you carry parts?'. Sophiie's AI pulls answers from your knowledge base and replies instantly. Handles questions about appliance brands (Westinghouse, Fisher & Paykel, Bosch, LG), warranty work, parts availability, and service guarantees. Frees you from typing the same email 20 times a week.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Smart Routing for Complex Repair Queries",
+      "desc": "Not every email needs AI. When a customer sends diagnostic photos, asks about commercial appliance repairs, or has a technical warranty question, Sophiie recognises it needs a human. Tags the email as high-priority, notifies you via SMS, and drafts a holding reply ('Thanks for the photos, our senior tech will review and get back to you within 2 hours'). You handle the complex stuff, AI handles everything else.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Attachment Library for Common Documents",
+      "desc": "Sophiie automatically attaches service area maps, appliance care guides, warranty information, and payment terms to relevant emails. Customer asks 'Do you service my area?' — AI replies with your coverage map. 'What payment methods?' — sends terms and EFT details. Upload PDFs, checklists, or maintenance guides once, and Sophiie includes them in replies when appropriate. Saves you from digging through folders or retyping the same info.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on Your Appliance Services",
+      "desc": "Upload your service menu, brand list (Samsung, Bosch, Electrolux, etc.), call-out fees, service areas, and common repair FAQs. Tell Sophiie your tone (friendly tradie vs professional service centre). Takes 15 minutes. Sophiie learns your business inside-out.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Email Inbox",
+      "desc": "Link your business email (Gmail, Outlook, or custom domain). Sophiie monitors incoming messages 24/7. You still get every email — AI just handles replies automatically based on the content. You can review, edit, or override any response.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI Responds While You're On Site",
+      "desc": "Customer emails 'My washing machine won't spin'. Sophiie reads it, identifies it as a washer repair enquiry, and replies: 'Hi [Name], we can help. Next available is Thursday 2pm or Friday 10am. Call-out fee $95. Book your preferred time here: [link]'. All while you're diagnosing a fridge compressor.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review and Refine Over Time",
+      "desc": "Check Sophiie's sent emails weekly. See what's working, tweak responses, add new FAQs. AI learns from your edits and gets better at matching your style. After a month, it handles 80–90% of emails with zero input. You reclaim evenings and weekends.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle technical appliance repair questions?",
+      "a": "Sophiie answers common questions about brands you service, call-out fees, service areas, and booking availability. For technical diagnostics or complex warranty queries, it recognises the need for human input, sends a holding reply, and flags the email for your review. You teach it your knowledge base — the more detail you provide, the more it can handle autonomously."
+    },
+    {
+      "q": "What if a customer emails photos of a broken appliance?",
+      "a": "Sophiie detects attachments and routes photo-based enquiries to you with a priority tag. It sends an automated acknowledgment ('Thanks for the photos, we'll review and get back to you within 2 hours') so the customer knows you've received them. You get an SMS alert and can reply with a diagnosis or quote when you have time between jobs."
+    },
+    {
+      "q": "Does it work with my existing email address?",
+      "a": "Yes. Sophiie integrates with Gmail, Outlook, and custom domain emails. Customers email you as normal — Sophiie monitors the inbox and handles replies in the background. You still receive every email and can step in anytime. No need to change your email address or force customers to use a new contact method."
+    },
+    {
+      "q": "How does Sophiie know what appliance brands and models I service?",
+      "a": "During setup, you provide a list of brands (e.g. Fisher & Paykel, Westinghouse, Bosch, Samsung, LG), appliance types (fridges, ovens, dishwashers, washing machines, dryers), and any exclusions (e.g. 'We don't service commercial kitchens'). Sophiie uses this to give accurate responses. Update it anytime as your service offerings change."
+    }
+  ],
+  "otherTrades": []
+}

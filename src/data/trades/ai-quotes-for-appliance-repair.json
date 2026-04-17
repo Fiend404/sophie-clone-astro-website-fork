@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-appliance-repair",
+  "pageTitle": "AI Quotes for Appliance Repair",
+  "metaDescription": "Professional AI-powered quoting software for appliance repair businesses. Generate accurate quotes instantly, automate follow-ups, and convert more jobs.",
+  "heroTitle": "Turn More Repair Enquiries Into Booked Jobs",
+  "heroSubtitle": "AI-powered quoting software that creates professional quotes for fridge, washing machine, and dryer repairs in seconds—not hours.",
+  "featuresHeading": "Everything You Need to Quote Appliance Repairs Faster",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Quotes for Every Appliance Type",
+      "desc": "Create professional quotes for fridge compressor replacements, washing machine drum bearings, dryer heating elements, dishwasher pump repairs, and oven thermostat work. Sophiie's AI pulls from your pricing templates for call-out fees, diagnostic charges, common parts (door seals, motors, pumps, thermostats), and labour rates. Each quote is tailored to the specific appliance make, model, and fault described by the customer.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Customisable Templates Per Repair Type",
+      "desc": "Set up quote templates for your most common jobs: fridge gas regassing, washing machine door seal replacement, dryer belt and pulley work, dishwasher control board repairs, oven element replacements. Include diagnostic fees, parts markup percentages, travel charges, and warranty terms. Sophiie auto-fills the template based on the customer's appliance issue, giving you consistent pricing across all quotes.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Follow-Ups That Convert",
+      "desc": "Send your quote, then let Sophiie handle the follow-up. If the customer hasn't responded in 24 hours, Sophiie sends a friendly SMS reminder. After 3 days, it can offer a small discount or ask if they'd like to reschedule. Track every quote's status—sent, viewed, accepted, declined, or expired—so you know exactly which appliance repair jobs are moving forward and which need a nudge.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Quote-to-Job Conversion Tracking",
+      "desc": "See which types of appliance repairs convert best. Is your fridge quote acceptance rate higher than dishwasher quotes? Are customers accepting quotes for dryer belt replacements but declining oven repairs? Sophiie shows you conversion rates by appliance type, repair category, quote value, and response time—so you can refine your pricing and follow-up strategy.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Professional Branding and Warranty Terms",
+      "desc": "Every quote carries your business logo, ABN, contact details, and warranty information. Include terms for parts and labour guarantees (e.g. 12 months on compressor replacements, 6 months on door seals). Add payment terms, deposit requirements, and cancellation policies. Customers receive a PDF quote via email or SMS that looks polished and trustworthy—no more handwritten scribbles or generic Word docs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Describes the Appliance Fault",
+      "desc": "When a customer calls about their broken washing machine, fridge, or dryer, they explain the issue—whether it's a leak, strange noise, won't turn on, or error code. Sophiie's AI captures the appliance type, brand, model (if known), and fault description. This detail feeds directly into the quoting engine.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Generates a Quote in Seconds",
+      "desc": "Sophiie matches the fault to your repair templates—say, a Samsung dryer belt replacement or a Westinghouse fridge thermostat swap. It calculates the quote using your preset pricing: call-out fee, diagnostic charge, parts cost, labour hours, and any travel surcharge. The quote is generated before you've even finished the job you're on.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Quote Sent via SMS and Email",
+      "desc": "The customer receives a professional PDF quote with a breakdown of costs, warranty terms, and a link to accept or ask questions. They can review it on their phone while you're still on the tools. Sophiie logs when they open the quote, so you know they've seen it.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Ups and Booking",
+      "desc": "If the customer accepts, Sophiie books the repair into your calendar and sends a confirmation. If they don't respond, Sophiie follows up automatically—reminding them about their broken fridge or offering a small discount to close the deal. You never have to chase quotes manually again.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle quotes for all appliance brands and models?",
+      "a": "Yes. Sophiie's quoting engine isn't brand-specific—it works for Samsung, LG, Westinghouse, Bosch, Fisher & Paykel, Electrolux, and any other brand. You set up templates by repair type (e.g. washing machine bearing replacement, fridge compressor swap), and Sophiie applies your pricing regardless of brand. If you need brand-specific pricing (e.g. Fisher & Paykel parts cost more), you can create separate templates."
+    },
+    {
+      "q": "How does Sophiie know what to charge for parts and labour?",
+      "a": "You configure pricing templates during setup. For example, your 'fridge thermostat replacement' template might include a $95 call-out fee, $80 diagnostic, $120 for the part, and 1.5 hours labour at your hourly rate. Sophiie applies this template whenever a customer describes a thermostat fault. You can adjust templates anytime as parts costs or labour rates change."
+    },
+    {
+      "q": "What happens if the customer wants to negotiate the quote?",
+      "a": "If a customer replies to the quote via SMS or email asking for a discount or clarification, Sophiie flags the conversation for you. You can jump in and respond directly, or let Sophiie handle simple questions (e.g. 'Does this include the call-out fee?'). For negotiation, you stay in control—Sophiie won't change pricing without your approval."
+    },
+    {
+      "q": "Can I offer fixed-price quotes for common repairs?",
+      "a": "Absolutely. Many appliance repair businesses offer fixed pricing for common jobs—like $180 for a washing machine door seal, or $250 for a dryer belt and pulley. Set up fixed-price templates in Sophiie, and the AI will apply them automatically when the customer describes a matching fault. This speeds up quoting even more and gives customers certainty on cost."
+    }
+  ],
+  "otherTrades": []
+}

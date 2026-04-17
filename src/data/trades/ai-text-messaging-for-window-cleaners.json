@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-window-cleaners",
+  "pageTitle": "AI Text Messaging for Window Cleaners | Sophiie.ai",
+  "metaDescription": "Automated SMS for window cleaning businesses. Appointment confirmations, on-the-way alerts, quote follow-ups and review requests. Unified inbox.",
+  "heroTitle": "Never Miss a Message While You're Up the Ladder",
+  "heroSubtitle": "AI-powered text messaging that confirms bookings, sends on-the-way alerts, follows up quotes, and requests reviews—all while you focus on the windows.",
+  "featuresHeading": "Everything You Need to Manage Customer Texts",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations",
+      "desc": "Send instant SMS confirmations when a residential or commercial window cleaning job is booked. Includes date, time, property address, and service type (residential, shopfront, high-rise). Reduces no-shows by reminding customers 24 hours before you arrive with equipment.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Every Job",
+      "desc": "Automatically text customers when you're 15–30 minutes away. Particularly valuable for commercial accounts where access needs to be arranged, or residential jobs where customers need to move vehicles or unlock gates. Improves customer experience and reduces wasted time on site.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Smart Quote Follow-Ups",
+      "desc": "Send automated follow-up texts 3 days after sending a quote for commercial window cleaning contracts or one-off residential jobs. AI personalises the message based on job size and customer history. Tracks which quotes have been opened and reminds you to follow up high-value opportunities.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Automated Review Requests",
+      "desc": "Text customers 24 hours after job completion asking for a Google review. Includes a direct link to your Google Business profile. Timing is automatic—you don't need to remember to ask. Works for both one-off jobs and regular maintenance customers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI-Suggested Replies and Templates",
+      "desc": "When customers text with questions about pricing, availability, or rescheduling, Sophiie suggests replies based on your service list and calendar. Save templates for common scenarios: 'Can you come tomorrow?', 'How much for a 3-bedroom house?', 'Do you do interior and exterior?'. Reply from your phone or desktop.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Window Clean",
+      "desc": "Whether they call, text, or book online, Sophiie instantly sends an SMS confirmation with the job details: date, time, service type (residential, commercial, one-off, regular), and property address. Customer receives confirmation within seconds.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automated Reminder the Day Before",
+      "desc": "24 hours before the scheduled job, Sophiie texts a reminder to the customer. For commercial jobs, includes instructions like 'Please ensure car park access is available'. For residential, 'We'll be there tomorrow 9am–11am to clean your windows'. Reduces no-shows by 32%.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "On-the-Way Alert When You're Close",
+      "desc": "When you're 15 minutes away, Sophiie sends an automatic 'on-the-way' text. Customer can move cars, unlock gates, or prepare access. You arrive to a ready site. Works for multi-story commercial jobs where timing matters for building access.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review Request After Job Completion",
+      "desc": "24 hours after you mark the job complete, Sophiie texts the customer thanking them and asking for a Google review. Includes a direct link to your Google Business profile. You get more 5-star reviews without having to remember to ask every customer.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I customise the text messages for different job types?",
+      "a": "Yes. You can create separate SMS templates for residential window cleaning, commercial contracts, high-rise work, and one-off jobs. Each template can include job-specific details like access instructions, parking requirements, or expected duration. Sophiie automatically uses the right template based on the job type."
+    },
+    {
+      "q": "What happens if a customer replies to an automated text?",
+      "a": "Customer replies come straight to your unified SMS inbox. You'll see the full conversation history, their upcoming jobs, and any outstanding quotes. Sophiie suggests replies based on their question, or you can type your own. All messages thread back to the customer record and job timeline."
+    },
+    {
+      "q": "Can I send texts from my existing business mobile number?",
+      "a": "Yes. Sophiie can send and receive SMS from your current business number, so customers see a familiar number. Alternatively, you can use a Sophiie number. All messages sync to the unified inbox regardless of which number is used."
+    },
+    {
+      "q": "How do on-the-way alerts work for multi-property commercial runs?",
+      "a": "For window cleaners with multiple commercial properties in a day (shops, offices, body corporates), Sophiie sends individual on-the-way alerts for each property based on your GPS location and scheduled arrival time. Each customer gets their own personalised message when you're 15–30 minutes away from their specific site."
+    }
+  ],
+  "otherTrades": []
+}

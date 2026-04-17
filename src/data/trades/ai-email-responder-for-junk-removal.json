@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-junk-removal",
+  "pageTitle": "AI Email Responder for Junk Removal",
+  "metaDescription": "AI-powered email management for junk removal businesses. Auto-reply to enquiries, confirm bookings, send pricing, and manage customer communications 24/7.",
+  "heroTitle": "Never Miss Another Junk Removal Enquiry",
+  "heroSubtitle": "Sophiie's AI Email Responder handles your inbox 24/7 — auto-replying to quote requests, confirming bookings, answering pricing questions, and routing complex enquiries to you. Stop losing jobs to competitors who reply faster.",
+  "featuresHeading": "Email Automation Built for Junk Removal Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Responses to Removal Enquiries",
+      "desc": "When customers email about couch removals, office clearouts, or deceased estate jobs, Sophiie replies instantly with your pricing structure, availability windows, and what info you need (location, access, volume, hazardous items). No more waiting hours or days while prospects book your competitors. Auto-attaches your service area map and before/after photos.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Email Triage for Different Job Types",
+      "desc": "Sophiie recognises residential vs commercial removals, single-item vs full clearouts, standard vs hazardous waste jobs. Routes urgent asbestos/chemical queries to you immediately. Auto-replies to routine mattress or fridge removals with pricing and booking links. Tags emails by job size (1m³, 4m³, 10m³ truck loads) so you can prioritise your day.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations & Pre-Job Reminders",
+      "desc": "Once a customer books online or replies to confirm a quote, Sophiie sends detailed confirmation emails with your arrival window, what to have ready (hazardous items separated, vehicle access cleared), payment terms, and cancellation policy. Day-before reminders reduce no-shows. Includes PDF attachment of your terms and conditions.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "FAQ Auto-Responses for Common Questions",
+      "desc": "Sophiie handles the repetitive emails: 'Do you take mattresses/whitegoods/green waste?', 'What areas do you service?', 'How much for a 2-bedroom unit clearout?', 'Do I need to be home?'. Pulls answers from your knowledge base, matches your tone (friendly local operator or professional commercial service), and includes links to your service page or pricing guide.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Document Library for Quotes, Receipts & Compliance",
+      "desc": "Store your standard quote templates, waste disposal certificates, insurance docs, and payment receipts. Sophiie auto-attaches the right documents based on email context — quote request gets pricing PDF, completed job gets tax invoice and EPA disposal docket. Keeps all email threads linked to the job record for audit trail and warranty claims.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on Your Services & Pricing",
+      "desc": "Upload your service list (residential/commercial removals, skip bins, hazardous waste), pricing structure (by truck size, volume, or item), service areas, and common FAQs. Add attachments like your terms and conditions, before/after photos, and waste disposal certificates. Sophiie learns your tone — whether you're a budget operator or premium eco-friendly service.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Email Inbox",
+      "desc": "Link your business email (info@, bookings@, or your personal address). Sophiie monitors incoming enquiries in real-time. When a customer emails about a couch removal or office clearout, Sophiie analyses the request (job type, location, urgency) and either auto-replies with pricing and availability, or flags it for your review if it's complex (e.g. asbestos, multi-story access issues).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Sophiie Handles Routine Replies & Routes Exceptions",
+      "desc": "For standard enquiries (single-item pickups, household clearouts in your service area), Sophiie sends instant replies with pricing, next available slots, and a booking link. For commercial jobs, deceased estates, or hazardous waste, Sophiie forwards to you with a summary and suggested reply. You approve or edit before sending. Over time, Sophiie learns which jobs you want flagged.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Auto-Send Confirmations, Reminders & Follow-Ups",
+      "desc": "Once a job is booked, Sophiie emails confirmation with arrival time, access instructions, and payment terms. Day-before reminder emails reduce no-shows. After the job, Sophiie sends a thank-you email with invoice attached and a request for a Google review. If a quote goes unanswered for 3 days, Sophiie sends a polite follow-up. All emails thread back to the customer and job record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle pricing enquiries for different truck sizes and volumes?",
+      "a": "Yes. You set your pricing structure (e.g. $150 for 2m³, $350 for 6m³, $650 for 10m³ truck), and Sophiie auto-replies with the relevant rate based on the customer's description. If they say 'full garage clearout', Sophiie can estimate truck size needed or ask follow-up questions (number of rooms, bulky items, stairs) to provide an accurate quote."
+    },
+    {
+      "q": "What if someone emails about asbestos, chemicals, or other hazardous waste?",
+      "a": "Sophiie flags hazardous waste enquiries (asbestos, paint, batteries, chemicals) and routes them to you immediately for manual review. It won't auto-quote on regulated waste. You can train Sophiie on which items you handle (e.g. whitegoods, green waste, e-waste) and which you don't (e.g. asbestos, medical waste), so it sets expectations correctly."
+    },
+    {
+      "q": "Does Sophiie integrate with my existing email address?",
+      "a": "Yes. Sophiie connects to your current business email via IMAP/SMTP (works with Gmail, Outlook, Xero inbox, any standard provider). Customers email your normal address, Sophiie reads and replies from that address, and you see all correspondence in your inbox as usual. No need to change your email or train customers on a new address."
+    },
+    {
+      "q": "Can I review AI replies before they're sent?",
+      "a": "You choose. For routine FAQs and pricing queries, Sophiie can auto-send instantly (that's where you save the most time). For commercial jobs, large estates, or anything flagged as 'needs human review', Sophiie drafts a reply and sends it to you for approval. You can adjust the sensitivity — start with 'approve all' mode, then tighten it as you build trust."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "invoicing-for-carpenters",
+  "pageTitle": "Invoicing for Carpenters",
+  "metaDescription": "Professional invoicing software for carpenters. Create and send invoices tied to completed jobs, automate payment reminders, and integrate with Xero and MYOB.",
+  "heroTitle": "Get Paid Faster with Automated Invoicing for Carpenters",
+  "heroSubtitle": "Stop chasing payments and losing track of invoices. Sophiie creates professional invoices from completed jobs, sends automated reminders, and tracks every dollar from timber framing to deck builds.",
+  "featuresHeading": "Complete Invoicing Solution for Carpentry Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-to-Invoice Automation",
+      "desc": "Every completed carpentry job automatically generates a professional invoice. From kitchen installations to deck builds, custom joinery to renovation projects — Sophiie pulls job details, labour hours, materials used, and agreed pricing into a branded invoice ready to send. No more manual entry, no forgotten line items, no undercharging for extras.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie follows up on outstanding invoices so you don't have to. Sends polite payment reminders at customisable intervals — 7 days, 14 days, 30 days overdue. Tracks which customers pay on time and which need chasing. Reduces overdue invoices by keeping payment top-of-mind without awkward phone calls or forgotten follow-ups.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Xero, MYOB & QuickBooks Integration",
+      "desc": "Seamlessly sync invoices with your accounting software. Every invoice created in Sophiie flows directly into Xero, MYOB, or QuickBooks — no double-handling, no manual data entry, no reconciliation headaches at BAS time. Your bookkeeper gets clean, accurate records of every deck, pergola, kitchen fit-out, and timber repair job.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Cash Flow Tracking by Job Type",
+      "desc": "See exactly where your money is coming from. Track invoiced vs paid amounts by job type — decking, framing, renovations, custom joinery. Identify which services are most profitable, which customers pay promptly, and where cash is tied up in overdue invoices. Make smarter decisions about which jobs to prioritise and which customers to chase.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable Invoice Templates",
+      "desc": "Professional, branded invoices for every carpentry job. Customise templates by service type — decking, kitchen installs, pergolas, renovations. Include your ABN, payment terms, bank details, and detailed line items. Add photos of completed work, attach warranties, and include care instructions. Clients receive clear, professional invoices that reflect the quality of your craftsmanship.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete the Job",
+      "desc": "Finish a decking project, kitchen installation, or custom joinery job. Mark the job as complete in Sophiie and add any final notes, extras, or variations to the original scope. All materials used, labour hours, and agreed pricing are already tracked in the job record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Invoice Generated Automatically",
+      "desc": "Sophiie creates a professional invoice pulling all details from the completed job. Itemised line items for timber, hardware, labour, site cuts, and any variations. Your branding, ABN, payment terms, and bank details are pre-filled. Review, adjust if needed, and send with one click.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customer Receives & Pays",
+      "desc": "Invoice is emailed to the customer with a payment link. They can pay by card, bank transfer, or other methods you've set up. Sophiie records payment status in real-time and updates your accounting software. You see exactly which invoices are paid, pending, or overdue.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Ups",
+      "desc": "If payment isn't received, Sophiie sends polite reminders at the intervals you set. Tracks overdue invoices and flags customers who consistently pay late. You focus on the tools and the timber — Sophiie handles the paperwork and payment chasing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice for materials separately from labour on carpentry jobs?",
+      "a": "Yes. Sophiie lets you create itemised invoices with separate line items for timber, hardware, fixings, labour hours, site cuts, and any other costs. You can break down a deck build into materials, framing labour, finishing labour, and extras — or invoice it as a single fixed price. Completely flexible to match how you quote and bill."
+    },
+    {
+      "q": "Does Sophiie integrate with Xero or MYOB for BAS and tax time?",
+      "a": "Yes. Every invoice created in Sophiie syncs directly to Xero, MYOB, or QuickBooks. Your accountant or bookkeeper gets clean, accurate records of all carpentry jobs without manual data entry. At BAS time, everything is already reconciled and categorised."
+    },
+    {
+      "q": "What happens if a customer disputes an invoice for a renovation or custom job?",
+      "a": "Sophiie tracks the full job timeline — original quote, agreed variations, progress notes, photos, and completion sign-off. You can pull up the complete record to show what was agreed, what changed, and what was delivered. This makes resolving disputes much faster and protects you from 'scope creep' invoice arguments."
+    },
+    {
+      "q": "Can I set different payment terms for different types of carpentry work?",
+      "a": "Yes. You can customise payment terms by job type. For example, 50% deposit + 50% on completion for large deck builds or renovations, 7-day terms for small repairs, or progress payments for multi-stage kitchen installs. Sophiie applies the right terms automatically based on the job type and sends reminders accordingly."
+    }
+  ],
+  "otherTrades": []
+}

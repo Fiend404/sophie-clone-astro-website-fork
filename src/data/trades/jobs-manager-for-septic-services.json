@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-septic-services",
+  "pageTitle": "Jobs Manager for Septic Services",
+  "metaDescription": "Track every septic job from enquiry to invoice. Sophiie's Jobs Manager gives septic businesses complete visibility over pumping, inspections, and maintenance.",
+  "heroTitle": "Never Lose Track of Another Septic Job",
+  "heroSubtitle": "Sophiie's Jobs Manager keeps every pump-out, inspection, and maintenance job organised from first call to final invoice—so you can focus on the work, not the paperwork.",
+  "featuresHeading": "Everything You Need to Manage Septic Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Job Timeline for Every Septic Service",
+      "desc": "Every septic job—pump-outs, inspections, installations, repairs—gets a dedicated timeline. Track when the enquiry came in, when you quoted for the pump-out, when the truck was dispatched, when the tank was serviced, and when the invoice was sent. Add photos of sludge levels, tank condition, and drain field issues. Attach compliance certificates and council reports. Everything's in one place, so you never have to dig through old texts or notebooks to find job details.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Track Job Stages from Enquiry to Payment",
+      "desc": "Sophiie automatically moves septic jobs through stages: enquiry → quoted → scheduled → in progress → complete → invoiced. See at a glance which pump-outs are booked for tomorrow, which inspections are waiting on customer approval, and which jobs are finished but not yet invoiced. No more guessing where each job sits or losing track of follow-ups on quoted work.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Notes, Photos, and Service History in One Place",
+      "desc": "Log notes after every septic service: tank capacity, last pump-out date, sludge depth, baffle condition, any issues spotted. Attach photos of the tank access, effluent filter, or drain field problems. When the customer calls back in 12 months for their next service, you've got the complete history—no need to ask them questions you should already know the answers to.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Team Handover Without the Phone Tag",
+      "desc": "Your office manager books the job, your truck operator does the pump-out, and you handle the invoicing. With Sophiie's Jobs Manager, everyone sees the same job record. The operator adds notes and photos from site, you review them later, and the next crew member who visits that property has the full service history. No more 'what did we do last time?' conversations.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Flag Urgent Jobs and Compliance Deadlines",
+      "desc": "Mark emergency pump-outs or blocked systems as urgent so they don't get buried under routine maintenance. Set reminders for compliance inspections, council reporting deadlines, or follow-up services. Sophiie tracks which jobs need attention first, so you're not scrambling when a customer's septic tank is overflowing or a compliance certificate is due.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Created from Enquiry",
+      "desc": "Customer calls about a septic pump-out or inspection. Sophiie logs the enquiry and creates a job record with the customer's details, tank location, and service type. The job appears in your pipeline instantly—no manual data entry, no risk of forgetting to follow up.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Job Moves Through Stages Automatically",
+      "desc": "When you send a quote for a septic installation or drain field repair, the job moves to 'quoted'. Customer accepts? It shifts to 'scheduled'. Truck dispatched? 'In progress'. Tank pumped and service finished? 'Complete'. Invoice sent? 'Invoiced'. Every stage change is tracked and visible to the whole team.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Add Notes and Photos from Site",
+      "desc": "Your operator finishes a pump-out and adds notes: 'Tank at 80% capacity, recommended annual service, baffle in good condition'. They upload photos of the tank access and effluent filter. Next time that customer books, you've got the service history ready—no need to ask them how long since the last pump-out.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Close the Loop with Invoicing",
+      "desc": "Job marked complete? Sophiie prompts you to send the invoice. The job record links to the invoice, payment status, and any follow-up required. You can see which septic services are finished but unpaid, and set reminders to chase overdue accounts. Nothing slips through.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track recurring septic maintenance jobs?",
+      "a": "Yes. Sophiie's Jobs Manager tracks one-off jobs (emergency pump-outs, inspections) and recurring maintenance contracts. Set up annual or bi-annual pump-out schedules, and Sophiie will prompt you when it's time to contact the customer for the next service. Each repeat visit adds to the job history, so you build a complete service record over time."
+    },
+    {
+      "q": "Can my truck operators update job status from the field?",
+      "a": "Absolutely. Your team can access Sophiie from their phones while on site. They can update job status (started, in progress, complete), add notes about tank condition or issues found, and upload photos—all tied directly to the job record. You see the updates in real time without needing to call them."
+    },
+    {
+      "q": "How does Jobs Manager handle compliance and council reporting?",
+      "a": "You can attach compliance certificates, inspection reports, and council documentation to each job. Set reminders for reporting deadlines or follow-up inspections. Everything's stored on the job timeline, so when council asks for proof of a pump-out or inspection, you can pull it up in seconds instead of hunting through filing cabinets."
+    },
+    {
+      "q": "What if I need to track multiple services for the same customer?",
+      "a": "Each customer can have multiple jobs. If you do a pump-out in January, a drain field repair in March, and an annual inspection in December, each service gets its own job record with its own timeline, notes, and photos. They all link back to the customer profile, so you see the complete service history whenever they contact you."
+    }
+  ],
+  "otherTrades": []
+}

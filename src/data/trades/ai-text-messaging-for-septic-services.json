@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-septic-services",
+  "pageTitle": "AI Text Messaging for Septic Services",
+  "metaDescription": "Automated SMS messaging for septic businesses. Send appointment reminders, on-the-way alerts, pump-out confirmations and review requests.",
+  "heroTitle": "Stop Playing Phone Tag with Septic Customers",
+  "heroSubtitle": "Automated text messaging that keeps customers informed from booking to pump-out completion—while you're on the job site",
+  "featuresHeading": "AI Text Messaging Built for Septic Service Workflows",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment & Pump-Out Reminders",
+      "desc": "Send SMS confirmations when customers book septic pump-outs, inspections, or emergency repairs. Automated reminders 24 hours before scheduled services reduce no-shows by keeping tank pump-outs and maintenance top-of-mind. Customers can confirm or reschedule via text reply.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts for Septic Jobs",
+      "desc": "Automatically notify customers when your truck leaves the previous job site and is heading to their property. Includes estimated arrival time and technician details. Reduces 'where are you?' calls and ensures someone's home to unlock tank access points.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Unified SMS Inbox for All Customer Messages",
+      "desc": "All text conversations with customers about tank pump-outs, maintenance schedules, or emergency blockages live in one threaded inbox. Linked to customer records and job timelines so anyone on your team can see the full message history and service context.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "AI-Suggested Replies for Common Septic Queries",
+      "desc": "Sophiie suggests text responses based on your past messaging patterns and septic industry knowledge. Quick replies for 'how often should I pump my tank?', 'do you service grease traps?', or 'what does the inspection include?'. Edit before sending or tap to approve.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Customisable SMS Templates for Septic Workflows",
+      "desc": "Pre-built message templates for pump-out confirmations, maintenance plan renewals, quote follow-ups, and review requests. Customise language for residential vs commercial septic jobs. One tap to send, or schedule messages to go out at optimal times.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books Septic Service",
+      "desc": "When a customer books a tank pump-out or inspection (via phone, web, or email), Sophiie automatically sends an SMS confirmation with job details, scheduled date, and what to prepare (e.g. 'please ensure tank access is clear').",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automated Reminder Sent 24 Hours Before",
+      "desc": "Day before the pump-out, Sophiie texts the customer a reminder with arrival window and technician name. Customer can reply to confirm or reschedule. You see all responses in the unified inbox, threaded to the job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "On-the-Way Alert When Truck Departs",
+      "desc": "When you finish the previous job and mark 'on the way', Sophiie sends the customer an SMS: 'We've left [previous suburb] and will arrive at your property in ~25 minutes.' Reduces 'are you still coming?' calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Post-Job Follow-Up & Review Request",
+      "desc": "After you complete the pump-out and mark the job finished, Sophiie texts a thank-you message with invoice link and service summary. 3 days later, sends a friendly review request to happy customers. All messages log to the customer timeline.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can customers reply to automated septic service texts?",
+      "a": "Yes. All automated messages (appointment confirmations, reminders, on-the-way alerts) come from a real phone number customers can reply to. Replies land in your unified inbox where you or your team can respond. Sophiie can suggest replies based on context, or you can type manually."
+    },
+    {
+      "q": "Does Sophiie send maintenance plan renewal reminders via SMS?",
+      "a": "Absolutely. Set up recurring message templates for annual or bi-annual septic pump-out reminders. Sophiie texts customers when their maintenance plan is due for renewal, with a link to rebook or a prompt to call. Tracks who's responded and who needs follow-up."
+    },
+    {
+      "q": "Can I customise message templates for different septic services?",
+      "a": "Yes. Create separate templates for residential tank pump-outs, commercial grease trap servicing, septic inspections, and emergency repairs. Include service-specific details like 'tank size serviced' or 'inspection report attached'. Edit templates anytime to match your tone."
+    },
+    {
+      "q": "How does the unified SMS inbox work with multiple technicians?",
+      "a": "All customer texts feed into one shared inbox visible to your whole team. Messages automatically link to the relevant job and customer record. If a customer texts about their pump-out while you're on another job, any team member can see the conversation history and job context to reply accurately."
+    }
+  ],
+  "otherTrades": []
+}

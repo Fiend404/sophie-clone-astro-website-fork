@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-auto-detailing",
+  "pageTitle": "AI Phone Answering for Auto Detailing",
+  "metaDescription": "Never miss another booking. Sophiie's AI phone answering handles calls 24/7 for your auto detailing business, captures leads, and books appointments while you focus on the work.",
+  "heroTitle": "Never Miss Another Auto Detailing Booking",
+  "heroSubtitle": "AI phone answering that captures every enquiry, books appointments, and handles customer calls 24/7—so you can focus on delivering flawless finishes instead of playing phone tag.",
+  "featuresHeading": "AI Phone Answering Built for Auto Detailing Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Call Answering for Your Auto Detailing Business",
+      "desc": "Sophiie answers every inbound call with a natural AI voice, day or night. Whether you're wet-sanding a bonnet or applying ceramic coating in the bay, your phone is always covered. Customers get immediate answers about your services—paint correction, full details, ceramic coating, interior detailing—and Sophiie captures their details instantly. After-hours calls from fleet managers or car enthusiasts don't go to voicemail; they're answered professionally and turned into bookings.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Intelligent Lead Capture During Every Call",
+      "desc": "Sophiie greets callers, identifies their needs—full detail, paint correction, headlight restoration, ceramic coating—and captures essential details: name, phone number, vehicle type, service requested, and urgency. No more scrambling to write down details on the back of a microfibre cloth. Every enquiry is logged with complete information, so you can follow up with confidence and provide accurate quotes based on the vehicle and service scope.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automatic Appointment Booking While You Work",
+      "desc": "Sophiie doesn't just take messages—it books appointments directly into your calendar based on your availability. Customers calling to book a full detail or ceramic coating get an appointment confirmed on the spot, with automated SMS confirmation sent immediately. No more back-and-forth texts trying to find a time. Your calendar fills automatically while you're focused on delivering showroom-quality finishes.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Real-Time Call Summaries and Spam Filtering",
+      "desc": "After every call, you receive an instant summary: who called, what service they need, their vehicle details, and urgency level. Sophiie screens out spam calls, robocalls, and time-wasters, so you only see genuine enquiries. Stop wasting time calling back price-shoppers who have no intention of booking. Every notification you get is a real lead worth your attention—someone ready to book a detail, paint correction, or ceramic coating.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Overflow and Peak Period Call Handling",
+      "desc": "During busy seasons—spring detailing rush, pre-Christmas bookings, or fleet contract peaks—call volume can overwhelm even the best-run detailing business. Sophiie handles overflow seamlessly, ensuring no caller gets a busy signal or goes to voicemail. Every enquiry is answered, every lead is captured, and every potential booking is secured, even when you're flat-out with back-to-back appointments.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Your Availability and Services",
+      "desc": "Configure your detailing service offerings—full details, paint correction, ceramic coatings, interior cleaning, headlight restoration—and set your available booking slots. Sophiie learns your schedule, bay availability, and service durations to manage appointments intelligently.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Answers Every Call",
+      "desc": "When a customer calls to book a detail or ask about ceramic coating, Sophiie greets them naturally, asks about their vehicle and service needs, and captures all relevant details—no robotic menus, no hold music, no missed opportunities.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Appointments Booked Automatically",
+      "desc": "Sophiie checks your calendar, offers available time slots based on the service requested, and books the appointment on the spot. The customer receives instant SMS confirmation with appointment details, and the job appears in your schedule ready to go.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get Real-Time Lead Summaries",
+      "desc": "Receive instant notifications with full call summaries: customer name, contact details, vehicle type, requested service, and urgency. Review genuine leads between jobs and follow up on high-value opportunities like fleet contracts or ceramic coating packages.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie explain different detailing services to customers?",
+      "a": "Yes. You configure Sophiie with your service menu—full details, paint correction, ceramic coatings, interior detailing, headlight restoration, engine bay cleaning—and pricing structures. When customers call asking about the difference between a basic wash and full detail, or what's involved in paint correction, Sophiie explains clearly and helps them choose the right service for their vehicle."
+    },
+    {
+      "q": "What if someone calls about a specific vehicle or custom job?",
+      "a": "Sophiie captures all the details—vehicle make, model, condition, specific requests (e.g. swirl mark removal, pet hair removal, oxidation correction)—and flags it for your review if it's outside standard service parameters. You can then call back with a custom quote. For standard services, Sophiie books the appointment immediately and logs all vehicle-specific notes."
+    },
+    {
+      "q": "Does it work after hours and on weekends?",
+      "a": "Absolutely. Auto detailing enquiries don't stop at 5pm. Car enthusiasts research detailing services at night, fleet managers call on weekends, and people notice swirl marks on Sunday morning. Sophiie answers 24/7, captures every lead, and books appointments even when you're off the tools. You wake up to a calendar full of confirmed bookings."
+    },
+    {
+      "q": "Can Sophiie handle fleet enquiries and commercial accounts?",
+      "a": "Yes. Sophiie recognises higher-value enquiries—fleet detailing, dealership contracts, corporate accounts—and captures detailed requirements including fleet size, service frequency, and specific needs. These are flagged as priority leads so you can follow up personally with a tailored quote for ongoing commercial work."
+    }
+  ],
+  "otherTrades": []
+}

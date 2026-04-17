@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-refrigeration-services",
+  "pageTitle": "AI Phone Answering for Refrigeration Services",
+  "metaDescription": "Never miss another cold room emergency or commercial refrigeration enquiry. Sophiie's AI phone answering captures every call 24/7 and books jobs instantly.",
+  "heroTitle": "Never Miss Another Cold Room Emergency",
+  "heroSubtitle": "AI phone answering that captures every refrigeration enquiry 24/7 — from supermarket breakdowns to restaurant cool room failures — and books them straight into your calendar.",
+  "featuresHeading": "AI Phone Answering Built for Refrigeration Technicians",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Emergency Call Coverage",
+      "desc": "Sophiie answers every refrigeration call around the clock with natural AI voice. Captures critical details — cool room temperature readings, refrigerant type, urgency level, site location — and immediately alerts your on-call technician via SMS for genuine emergencies.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Call Screening for Refrigeration Enquiries",
+      "desc": "AI identifies the call type instantly — commercial cool room breakdown, residential fridge repair, maintenance contract enquiry, or spam. Routes emergency breakdowns to your mobile, schedules routine servicing, and blocks warranty scam calls automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Hands-Free Job Capture While You Work",
+      "desc": "Every inbound call is transcribed and logged with caller details, refrigeration system type, fault description, and urgency. No more stopping mid-repair to take notes or trying to remember who called about the bottle shop display fridge.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Instant Call Summaries and Lead Alerts",
+      "desc": "Get real-time SMS or email summaries after every call: caller name, callback number, equipment details (brand, model, issue), and urgency rating. Know immediately if it's a $5k cold room breakdown or a routine filter change enquiry.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Calendar Booking During Calls",
+      "desc": "AI checks your availability and books non-emergency jobs directly into your calendar during the call. Maintenance appointments, filter changes, and routine servicing get scheduled instantly — customers hang up with confirmed booking times.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls About Refrigeration Issue",
+      "desc": "Restaurant manager calls at 11pm about warm cool room. Sophiie answers instantly, asks about temperature readings, contents at risk, and how long the issue's been happening.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Captures Critical Details",
+      "desc": "Sophiie logs equipment type (3-door Skope cool room), fault symptoms (rising temp, compressor running hot), caller contact, site address, and urgency. Identifies it as emergency requiring same-night callout.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Instant Alert to Your Mobile",
+      "desc": "You receive SMS: 'URGENT — Cool room breakdown, Restaurant XYZ, temp 12°C and rising, stock at risk. Caller: John 0412 XXX XXX. Full details in app.' You call back within minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Job Logged and Tracked",
+      "desc": "Emergency job is automatically created with call recording, customer details, equipment specs, and timeline. You arrive on-site with full context, fix the refrigerant leak, and the job's already in your system for invoicing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle urgent cold room breakdowns and emergency refrigeration calls?",
+      "a": "Yes. Sophiie is trained to identify refrigeration emergencies based on temperature thresholds, stock risk, and urgency keywords. For critical calls (rising cool room temps, failed compressors, refrigerant leaks), it immediately alerts your on-call technician via SMS with full details while still on the phone with the customer. Non-urgent enquiries like maintenance bookings are scheduled into your calendar automatically."
+    },
+    {
+      "q": "Does the AI understand refrigeration-specific terminology and equipment types?",
+      "a": "Absolutely. Sophiie is trained on commercial refrigeration vocabulary — cool rooms, blast freezers, display fridges, compressors, condensers, evaporators, refrigerant types (R404A, R134a, R290), and common fault symptoms. It can capture equipment brand/model details, temperature readings, and fault descriptions accurately, so you arrive on-site fully briefed."
+    },
+    {
+      "q": "What happens to calls that come in while I'm already on a job?",
+      "a": "Sophiie answers every call even when you're servicing a unit or unreachable. It captures the enquiry, assesses urgency, and either books it into your calendar (for routine work) or sends you an immediate alert (for emergencies). You'll never lose a supermarket breakdown or restaurant cool room job because you were busy on another site."
+    },
+    {
+      "q": "Can I customise how Sophiie handles different types of refrigeration calls?",
+      "a": "Yes. You set the rules: emergency keywords (temperature rising, stock spoiling, compressor failed), after-hours escalation protocols, which job types need immediate callback vs calendar booking, and custom questions for different refrigeration systems (commercial vs residential, cool rooms vs freezers). Sophiie adapts to your business workflow and service priorities."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-email-responder-for-window-cleaners",
+  "pageTitle": "AI Email Responder for Window Cleaners",
+  "metaDescription": "Sophiie's AI Email Responder handles customer enquiries, booking confirmations, and FAQs for window cleaning businesses 24/7. Never miss an email again.",
+  "heroTitle": "Let AI Handle Your Window Cleaning Emails While You're on the Ladders",
+  "heroSubtitle": "Sophiie's AI Email Responder answers customer enquiries, confirms bookings, and manages your inbox 24/7—so you can focus on delivering spotless results, not sorting through emails.",
+  "featuresHeading": "AI Email Management Built for Window Cleaning Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Instant Responses to Quote Requests and Service Enquiries",
+      "desc": "When customers email asking about residential window cleaning, high-rise commercial work, or gutter cleaning add-ons, Sophiie's AI analyses the enquiry and replies immediately with relevant service information, pricing guidelines, and availability. Captures property details, number of windows, access requirements, and preferred timing. Automatically attaches rate cards or service area maps from your document library. Converts email enquiries into trackable leads while you're on site with other jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated Booking Confirmations and Rescheduling",
+      "desc": "After a booking is made, Sophiie sends professional confirmation emails with job date, service type (interior/exterior, frames, screens), and arrival window. When customers email to reschedule due to weather concerns or access issues, the AI checks availability, proposes alternative dates, and updates the calendar automatically. Handles common requests like 'can you come earlier?' or 'we need to push back a week' without you touching the keyboard. Reduces back-and-forth email threads from 4-5 exchanges down to one.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "FAQ Responses for Service Areas, Timing, and Methods",
+      "desc": "Window cleaning customers ask the same questions repeatedly: Do you service our suburb? How often should windows be cleaned? Do you clean inside and out? Can you reach third-storey windows? Sophiie's AI draws from your knowledge base to answer instantly and accurately. References your equipment (water-fed poles, squeegees, pure water systems), service radius, and cleaning frequency recommendations. Sends before-and-after examples or testimonials when relevant. Frees you from typing the same answers 20 times a week.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Payment and Invoice Query Handling",
+      "desc": "When customers email about invoice details, payment methods, or query a charge, Sophiie retrieves the job record and responds with specifics—what was cleaned, any add-on services (screens, tracks, frames), and payment options. Resends invoices if requested, confirms payment receipt, or explains line items like travel fees or high-access surcharges. Routes complex billing disputes to you while handling routine 'where's my invoice?' or 'can I pay by bank transfer?' questions automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Smart Routing and Attachment Library",
+      "desc": "Sophiie identifies when an email requires your personal attention—complex access issues, commercial contracts, or complaint escalations—and flags it immediately while sending a holding response to the customer. For routine emails, the AI pulls from your attachment library: insurance certificates for commercial clients, high-rise safety documentation, cleaning method guides, or maintenance schedules. Maintains your business's tone and terminology across all responses, whether you're a sole operator or managing a team of cleaners.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Email Arrives from Customer",
+      "desc": "A property manager emails asking about monthly window cleaning for a 12-unit apartment complex, including interior common areas and exterior all floors. Sophiie receives the enquiry in your inbox instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Analyses Enquiry Details",
+      "desc": "Sophiie identifies key requirements: commercial property, 12 units, monthly service, interior and exterior, multi-storey access needed. Checks your knowledge base for commercial rates, high-rise equipment capabilities, and contract terms.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Professional Response Sent Automatically",
+      "desc": "Within seconds, Sophiie replies confirming you service commercial properties, outlining your water-fed pole system for upper floors, and requesting a site visit to provide accurate quoting. Attaches your insurance certificate and commercial reference list. Creates a lead record in your CRM.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Follow-up Emails Handled Until You Engage",
+      "desc": "Property manager replies asking about scheduling and whether you can work outside business hours. Sophiie answers with your availability for early morning or weekend work, proposes a site inspection date, and updates the job record. When pricing questions get specific, Sophiie flags you to take over the conversation personally.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI handle technical questions about window cleaning methods and equipment?",
+      "a": "Yes. Sophiie learns your specific methods—whether you use traditional squeegee techniques, water-fed poles, or pure water systems—and references them accurately when customers ask. You configure the knowledge base with details about your equipment reach (e.g., '3-storey capability with extension poles'), cleaning solutions (eco-friendly, streak-free formulas), and service inclusions (frames, sills, tracks, screens). The AI won't invent capabilities you don't have, and routes complex technical queries to you when needed."
+    },
+    {
+      "q": "What happens if a customer emails about accessing difficult high-rise or heritage windows?",
+      "a": "Sophiie identifies high-risk or complex access scenarios—heritage buildings with delicate frames, high-rise requiring harness work, or properties needing council permits—and immediately flags these for your personal review while sending a professional acknowledgment to the customer. You can configure trigger keywords like 'abseiling', 'heritage', 'listed building', or 'above 4 storeys' to ensure these enquiries always reach you. The AI gathers initial details (building height, window type, access points) so you have context before responding."
+    },
+    {
+      "q": "Can Sophiie send before-and-after photos or service area maps automatically?",
+      "a": "Absolutely. Upload your before-and-after galleries, service radius maps, equipment photos, or rate cards to the attachment library. When customers email asking 'do you cover [suburb]?' or 'can I see examples of your work?', Sophiie attaches the relevant documents automatically. You can also create conditional attachments—commercial clients get insurance certificates and safety documentation, residential enquiries get pricing guides and testimonial sheets. Every attachment is tracked to the customer record."
+    },
+    {
+      "q": "How does the AI maintain our tone when replying to both residential and commercial clients?",
+      "a": "During setup, you define separate tone profiles for residential (friendly, conversational) and commercial (professional, detailed) communications. Sophiie detects client type based on email content—property managers, body corporates, and facility managers get formal responses with contract terms and compliance documentation; homeowners get warmer, simpler language focused on convenience and results. You can review and approve tone samples during onboarding, and the AI adapts over time as you refine responses. Every email is logged, so you can audit consistency."
+    }
+  ],
+  "otherTrades": []
+}

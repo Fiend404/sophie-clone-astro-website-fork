@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-appliance-repair",
+  "pageTitle": "AI Text Messaging for Appliance Repair",
+  "metaDescription": "Automated SMS messaging for appliance repair businesses. Send appointment confirmations, on-the-way alerts, quote follow-ups and review requests.",
+  "heroTitle": "Stop Playing Phone Tag — Text Your Appliance Repair Customers Instead",
+  "heroSubtitle": "Sophiie's AI-powered text messaging keeps customers informed with automated appointment confirmations, on-the-way alerts, and quote follow-ups — all threaded to job records so nothing slips through the cracks.",
+  "featuresHeading": "AI Text Messaging Built for Appliance Repair Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations and Reminders",
+      "desc": "Send SMS confirmations the moment a fridge, washing machine, or oven repair is booked. Automated reminders 24 hours before the appointment reduce no-shows by up to 32%. Customers can confirm or reschedule with a simple reply — no phone tag required.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts That Build Trust",
+      "desc": "Automatically text customers when your technician is 15–30 minutes away from their dishwasher or dryer repair. Includes tech name, photo, and estimated arrival time. Customers love the transparency — especially when they're waiting at home for a repair window.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Ups That Convert",
+      "desc": "Sophiie automatically sends a friendly SMS follow-up 48 hours after you quote a microwave repair or oven replacement. Gentle nudges without being pushy — just enough to remind customers you're ready to help when they are. Tracks which quotes are opened and responded to.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Post-Job Review Requests That Boost Your Reputation",
+      "desc": "Send automated SMS review requests 24 hours after completing a washing machine install or fridge repair. Includes direct links to Google, Facebook, or your preferred platform. Happy customers are more likely to leave reviews when you make it this easy — and timing is everything.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Unified Messaging Inbox with Job Context",
+      "desc": "All SMS conversations thread back to the customer record and job timeline. See the full history — whether it's a warranty claim on a dishwasher repair or a follow-up on a dryer that's still making noise. AI suggests replies based on context, so you can respond in seconds without hunting for details.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Book a Job, Trigger the Message",
+      "desc": "The moment you confirm a refrigerator repair or stove service call, Sophiie sends an automated SMS confirmation to the customer with date, time, and service details. No manual texting required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Send On-the-Way Alerts Automatically",
+      "desc": "When your tech marks the job as 'en route' in Sophiie, the customer gets a text: 'John is on the way to fix your washing machine — ETA 20 minutes.' Updates them without tying up your phone line.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Follow Up on Quotes and Invoices via SMS",
+      "desc": "Sophiie tracks which customers haven't responded to your dishwasher replacement quote or haven't paid their oven repair invoice. Automated SMS follow-ups keep the conversation moving without feeling like you're chasing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Request Reviews and Build Your Reputation",
+      "desc": "After completing a fridge repair or dryer install, Sophiie sends a timed SMS asking for a review. Happy customers tap the link and leave feedback while the job is still fresh in their mind — boosting your online reputation organically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can customers reply to the automated SMS messages?",
+      "a": "Yes — all Sophiie text messages are two-way. Customers can confirm appointments, ask questions, or reschedule. Their replies go straight into your unified messaging inbox, threaded to the job record, so you have full context when you respond."
+    },
+    {
+      "q": "Does Sophiie send texts for quote follow-ups and overdue invoices?",
+      "a": "Absolutely. You can set up automated SMS follow-ups for quotes that haven't been accepted and invoices that are overdue. Sophiie tracks the status and sends gentle, professional reminders on your behalf — no manual chasing required."
+    },
+    {
+      "q": "How does Sophiie know when to send 'on-the-way' alerts for appliance repair jobs?",
+      "a": "Your technician marks the job as 'en route' in the Sophiie app (or it can trigger automatically based on calendar time). Sophiie then sends an SMS to the customer with the tech's name, photo, and estimated arrival time. Simple, automatic, and customers love it."
+    },
+    {
+      "q": "Can I customise the SMS templates for different appliance repair services?",
+      "a": "Yes — Sophiie lets you create custom SMS templates for different job types (e.g. washing machine repairs vs. fridge installs). You can personalise tone, timing, and content, then let the AI handle the sending based on job milestones."
+    }
+  ],
+  "otherTrades": []
+}

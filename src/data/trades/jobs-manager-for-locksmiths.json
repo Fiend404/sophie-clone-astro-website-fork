@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-manager-for-locksmiths",
+  "pageTitle": "Jobs Manager for Locksmiths",
+  "metaDescription": "Track every locksmith job from emergency callout to final invoice. Centralised job management with status updates, photos, and team handovers for locksmith businesses.",
+  "heroTitle": "Track Every Lock Job From Callout to Completion",
+  "heroSubtitle": "Stop losing track of emergency callouts, rekeying jobs, and installation work. Sophiie's Jobs Manager keeps every locksmith job organised with status updates, photos, and clean team handovers.",
+  "featuresHeading": "Everything You Need to Manage Locksmith Jobs",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Complete Job Timeline for Every Callout",
+      "desc": "Each locksmith job gets its own timeline from first enquiry to final invoice. Track emergency lockouts, rekey jobs, safe installations, and security upgrades with every detail in one place. See exactly what stage each job is at—quoted, accepted, scheduled, in progress, complete, or invoiced. No more lost details between your van and the office.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Photo Documentation and Job Notes",
+      "desc": "Attach photos of existing locks, damaged hardware, key codes, and completed installations directly to each job record. Add notes about master key systems, cylinder specifications, or customer access codes. Everything stays with the job timeline so you can reference it months later when the customer rings back about their commercial rekey or safe combination.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Clean Team Handovers Between Jobs",
+      "desc": "When your apprentice starts a lock installation and your senior locksmith finishes it, the job timeline keeps everyone informed. See who quoted it, who ordered the hardware, who did the initial cut, and who completed final testing. Perfect for locksmith businesses running multiple vans or handling after-hours emergency callouts across different team members.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Track Job Stages from Quote to Invoice",
+      "desc": "See every locksmith job move through its lifecycle: quoted (sent pricing for master key system) → accepted (customer approved rekey quote) → scheduled (booked in for Monday morning) → in progress (on site changing cylinders) → complete (locks tested and working) → invoiced (payment sent). Know exactly which emergency callouts are waiting on parts and which commercial jobs are ready to invoice.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Task Assignment and Status Updates",
+      "desc": "Assign specific tasks within each locksmith job—order restricted keyway cylinders, cut keys for master system, install deadbolts, test access control, invoice customer. Your team can update job status in real-time from their ute or the workshop. You'll know if the commercial rekey is delayed waiting for cylinders or if the emergency lockout is complete and invoiced.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Job Created from Enquiry",
+      "desc": "When a customer calls about a lockout or requests a quote for rekeying their office, Sophiie creates a new job record automatically. The job captures customer details, property address, lock type (residential, commercial, automotive), urgency level, and specific requirements like master key systems or restricted keyways.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Add Photos and Job Notes",
+      "desc": "Your locksmith takes photos of existing locks, key codes stamped on cylinders, or damaged hardware during the site visit. These attach directly to the job timeline. Add notes about cylinder brands, keyway types, master key levels, or customer access requirements. All documentation stays with the job record for future reference.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track Progress and Team Handovers",
+      "desc": "As the job moves from quoted to scheduled to in progress, the timeline updates automatically. If one locksmith quotes the commercial rekey and another completes the installation, both can see the full job history—what was quoted, what cylinders were ordered, what keys were cut. Perfect for businesses running multiple vans or handling emergency callouts after hours.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Complete and Invoice",
+      "desc": "When locks are installed, tested, and keys handed over, mark the job complete. The timeline shows the full journey from first enquiry to final invoice. You can see exactly which emergency lockouts are invoiced, which master key systems are waiting on restricted cylinders, and which commercial rekeys need follow-up. Every job detail is tracked in one place.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track emergency lockout jobs and scheduled rekey work separately?",
+      "a": "Yes. Each job in Sophiie's Jobs Manager has its own record with urgency level, job type (emergency lockout, rekey, installation, safe work), and status. You can filter and view emergency callouts separately from scheduled commercial work. The timeline shows exactly when each job came in, who handled it, and what stage it's at—perfect for locksmith businesses juggling urgent residential lockouts with planned office rekeying projects."
+    },
+    {
+      "q": "How do job handovers work when different locksmiths handle different stages?",
+      "a": "Every action is logged on the job timeline—who quoted it, who ordered cylinders, who cut keys, who installed locks, who tested the system. When one locksmith starts a master key system quote and another completes the installation weeks later, they both see the full history including photos of existing locks, cylinder specifications, and customer requirements. Clean handovers mean no details get lost between your van and the workshop."
+    },
+    {
+      "q": "Can I attach photos of lock cylinders and key codes to each job?",
+      "a": "Absolutely. Upload photos of existing locks, damaged hardware, key code stamps, cylinder brands, or completed installations directly to the job record. This is essential for locksmith work—when a customer rings six months later asking about their commercial rekey or master key system, you can pull up the job and see exactly what cylinders were installed, what keyway was used, and what the original lock configuration looked like."
+    },
+    {
+      "q": "Does the Jobs Manager track which stage each locksmith job is at?",
+      "a": "Yes. Every job moves through defined stages: quoted → accepted → scheduled → in progress → complete → invoiced. You can see at a glance which emergency lockouts are complete and invoiced, which commercial rekey jobs are waiting on restricted cylinders to arrive, which safe installations are scheduled for next week, and which master key system quotes are still pending customer approval. The full lifecycle is tracked in one centralised place."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-renovation-contractors",
+  "pageTitle": "AI Phone Answering for Renovation Contractors",
+  "metaDescription": "Never miss another renovation enquiry. Sophiie's AI phone answering service captures leads 24/7, books site inspections, and qualifies projects while you're on the tools.",
+  "heroTitle": "Never Miss Another Renovation Lead — Even When You're On Site",
+  "heroSubtitle": "Sophiie's AI receptionist answers every call, captures project details, books site inspections, and sends you qualified leads instantly. No more lost opportunities while you're mid-demo.",
+  "featuresHeading": "AI Phone Answering Built for Renovation Contractors",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Call Coverage During Peak Renovation Season",
+      "desc": "Answer every enquiry during busy periods when homeowners are researching spring renovations or post-Christmas upgrades. Sophiie handles overflow calls when you're quoting on-site, coordinating subcontractors, or inspecting existing structures. After-hours coverage captures weekend enquiries from couples planning their next project together.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Project Qualification and Scope Capture",
+      "desc": "Sophiie asks renovation-specific qualifying questions: room types, structural changes, permit requirements, preferred materials, and timeline flexibility. Differentiates between simple cosmetic updates and complex structural work. Captures budget expectations and decision-maker availability for site inspections, so you only spend time on serious enquiries.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Instant Site Inspection Booking",
+      "desc": "Sophiie books pre-quote site visits directly into your calendar based on project location and your availability. Sends automated SMS confirmations to homeowners with preparation instructions (measurements, existing plans, inspiration photos). Reduces back-and-forth scheduling by 80% — homeowners get confirmed appointments on the first call.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Real-Time Lead Summaries with Priority Flagging",
+      "desc": "Every answered call generates an instant summary: caller details, renovation scope, budget range, timeline urgency, and property location. High-value kitchen or bathroom renovations get priority flags. Multi-room projects are tagged for follow-up. Spam and time-wasters are filtered out before they reach you.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Custom Scripts for Different Renovation Types",
+      "desc": "Configure Sophiie's responses for kitchen remodels, bathroom renovations, extensions, granny flats, or heritage restorations. She explains your process, typical timelines, and what homeowners should prepare. Uses your terminology for finishes, fixtures, and building methods. Maintains your professional tone while capturing technical project requirements.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Homeowner Calls About Their Renovation Project",
+      "desc": "Sophiie answers instantly with your business name. She asks about the renovation type (kitchen, bathroom, extension), project scope, timeline, and budget expectations. For complex structural work, she captures details about current building condition and permit awareness.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Books Site Inspection While Caller's on the Line",
+      "desc": "Sophiie checks your availability and offers appointment times based on property location. Books the site visit, sends SMS confirmation to the homeowner with your address and what to prepare, and adds it to your calendar with full project notes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "You Receive Instant Lead Summary",
+      "desc": "Get an SMS and app notification with caller name, phone number, renovation scope, budget range, timeline urgency, and site inspection details. High-value full home renovations are flagged. Review the summary before the appointment.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Show Up Prepared to Win the Project",
+      "desc": "Arrive at the site inspection knowing the homeowner's budget, timeline expectations, and design preferences. Reference details from the call to build rapport. Convert more enquiries because you're responding fast and showing up informed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle technical renovation questions from homeowners?",
+      "a": "Sophiie captures project requirements and books site inspections, but doesn't provide technical advice or quotes over the phone. She's trained to explain your process, typical timelines, and what information you'll need during the site visit. For specific technical questions about structural changes, materials, or permits, she books an appointment for you to discuss in person or offers to have you call back."
+    },
+    {
+      "q": "How does the AI differentiate between cosmetic updates and structural renovations?",
+      "a": "Sophiie asks qualifying questions about scope: removing walls, adding square metres, changing rooflines, updating fixtures only, or reconfiguring layouts. She captures whether permits are likely needed, if structural engineers are required, and timeline expectations. This information is flagged in your lead summary so you can prioritise complex projects and prepare appropriately for site inspections."
+    },
+    {
+      "q": "What happens if a homeowner calls after hours with an urgent renovation issue?",
+      "a": "Sophiie captures the details and assesses urgency. For true emergencies (water damage, structural safety), she can trigger priority notifications. For standard enquiries outside business hours, she books site inspections and sends you a summary first thing in the morning. Homeowners appreciate instant responses even when your office is closed."
+    },
+    {
+      "q": "Can Sophiie book site inspections around my existing project schedule?",
+      "a": "Yes. Sophiie syncs with your calendar and only offers appointment times when you're available. You can block out periods when you're on site with other clients, coordinating trades, or at council for permit approvals. She respects travel time between locations and won't double-book inspection slots."
+    }
+  ],
+  "otherTrades": []
+}

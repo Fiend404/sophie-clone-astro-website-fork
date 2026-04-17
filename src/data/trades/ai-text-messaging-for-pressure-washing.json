@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-pressure-washing",
+  "pageTitle": "AI Text Messaging for Pressure Washing | Sophiie",
+  "metaDescription": "Automated SMS for pressure washing businesses. Send booking confirmations, job updates, quote follow-ups and review requests. AI-powered messaging that keeps customers informed.",
+  "heroTitle": "Never Lose Another Pressure Washing Job to Slow Text Responses",
+  "heroSubtitle": "Automated SMS that confirms bookings, sends arrival alerts, follows up quotes, and requests reviews — while you're out on the job blasting driveways and facades.",
+  "featuresHeading": "AI Text Messaging Built for Pressure Washing Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Booking Confirmations for Every Pressure Washing Job",
+      "desc": "The moment a customer books a driveway clean, house wash, or commercial facade job, Sophiie sends an instant SMS confirmation with date, time, surface type, and what to prepare. Customers know exactly when you're arriving — no more 'are we still on for today?' texts while you're setting up your rig.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way Alerts That Keep Customers Ready",
+      "desc": "Sophiie automatically sends 'on my way' texts when you're heading to the job. Perfect for pressure washing gigs where customers need to move cars off driveways, open gates, or clear outdoor furniture. Reduces waiting time and keeps jobs running smoothly — especially for back-to-back residential cleans.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Ups That Convert Without You Lifting a Finger",
+      "desc": "Sent a quote for a tennis court clean, deck restoration, or strata building wash? Sophiie follows up automatically at 3 days and 7 days if the customer hasn't responded. Gentle, professional reminders that turn 'maybe later' into booked jobs — while you're out pressure washing other properties.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Unified SMS Inbox Linked to Every Job",
+      "desc": "Every text thread — whether it's about a gutter clean, concrete sealing, or graffiti removal — is automatically linked to the customer record and job timeline. No more hunting through your phone to find that message about pool area cleaning or the commercial property manager's special requests. Everything's in one place.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "AI-Powered Review Requests After Every Completed Job",
+      "desc": "Sophiie waits 24 hours after you finish a driveway restoration, roof clean, or house wash, then sends a friendly SMS asking for a Google review. Includes a direct link so it takes 30 seconds for happy customers to leave 5 stars. More reviews mean more high-value commercial gigs and strata contracts.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Pressure Washing Job",
+      "desc": "A homeowner requests a quote for driveway cleaning via your website or phone. Sophiie captures the details (surface type, size, access) and instantly sends an SMS confirmation: 'Thanks for your enquiry! We'll text you a quote within 2 hours for your concrete driveway clean.'",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automated Appointment Reminders Go Out",
+      "desc": "Two days before the scheduled house wash or gutter clean, Sophiie texts: 'Hi [Name], we're coming Friday 9am for your pressure washing job. Please move outdoor furniture and ensure water access.' Day-of reminder at 8am. Customer is prepped, you arrive to a clear work area.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "You're En Route — Customer Gets Notified",
+      "desc": "You finish the previous deck restoration job and head to the next address. Sophiie auto-sends: 'We're on our way! Expect us in 15 minutes for your tennis court pressure clean.' Customer unlocks the gate, has the hose ready. You roll straight into the job — no delays.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Job Complete — Review Request Sent Automatically",
+      "desc": "You wrap up a pristine driveway restoration. Next morning, Sophiie texts: 'Hi [Name], thanks for choosing us! If you're happy with your driveway clean, we'd love a Google review: [link].' Customer leaves 5 stars. Your pressure washing business climbs local search rankings.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle SMS for different pressure washing services?",
+      "a": "Yes. You can set up custom message templates for driveways, house washes, commercial facades, gutter cleaning, deck restoration, graffiti removal, tennis courts, and any other service you offer. Each job type gets tailored confirmation and reminder texts that include relevant details like surface type, access requirements, and expected completion time."
+    },
+    {
+      "q": "What if a customer texts me a question while I'm mid-job?",
+      "a": "Sophiie monitors your SMS inbox and can auto-reply with common answers (pricing, availability, surface types you clean). For complex questions — like 'can you remove oil stains from my driveway?' — Sophiie flags it for you to respond when you're off the tools. You can also send AI-suggested replies with one tap during your lunch break."
+    },
+    {
+      "q": "How do the quote follow-up texts work for pressure washing jobs?",
+      "a": "When you send a quote for a commercial building wash, strata job, or large driveway restoration, Sophiie tracks it. If the customer hasn't responded in 3 days, they get a gentle follow-up: 'Hi [Name], just following up on your pressure washing quote. Any questions?' Another nudge at 7 days if still no reply. This typically recovers 20–30% of quotes that would otherwise go cold."
+    },
+    {
+      "q": "Can I customise the review request messages?",
+      "a": "Absolutely. You control the timing (we recommend 24 hours after job completion), the message tone, and what's included. For pressure washing, you might say: 'We hope your driveway looks brand new! If you're happy with the results, we'd appreciate a quick Google review.' Sophiie includes a direct link to your Google Business Profile so it's one-click easy for the customer."
+    }
+  ],
+  "otherTrades": []
+}

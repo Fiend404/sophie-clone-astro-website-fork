@@ -1,0 +1,82 @@
+{
+  "slug": "smart-scheduling-for-flooring-installers",
+  "pageTitle": "Smart Scheduling for Flooring Installers",
+  "metaDescription": "AI-powered scheduling for flooring installers. Reduce no-shows by 32%, optimise travel between jobs, and manage installations with automated SMS reminders.",
+  "heroTitle": "Stop Juggling Install Schedules in Your Head",
+  "heroSubtitle": "AI-powered scheduling for flooring installers. Book carpet, vinyl, and timber jobs faster, reduce no-shows, and keep your crew on track — all in one calendar.",
+  "featuresHeading": "Smart Scheduling Features Built for Flooring Installers",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Job-Type Aware Calendar Management",
+      "desc": "Create time blocks for measure-ups, carpet installs, vinyl laying, timber flooring, and removal jobs. Sophiie learns how long each job type typically takes based on your history, so scheduling estimates get more accurate over time. Colour-code by flooring type, crew member, or suburb for instant visual clarity.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Automated SMS Reminders That Cut No-Shows by 32%",
+      "desc": "Sophiie sends customers automatic SMS reminders 24 hours before their measure-up or installation. For morning jobs, customers get a 7am 'on the way' message with your ETA. Flooring businesses using automated reminders see no-show rates drop from ~15% to under 5%, saving hours of wasted drive time every week.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Drag-and-Drop Rescheduling with Instant Crew Updates",
+      "desc": "Rain delay? Material delivery running late? Drag the job to a new time slot and Sophiie automatically notifies the customer and your crew via SMS. No more phone tag or crew members showing up to the wrong address. Handles recurring maintenance contracts and multi-day commercial installs without manual calendar gymnastics.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Route-Optimised Job Scheduling",
+      "desc": "Sophiie suggests scheduling jobs in geographic clusters to minimise drive time between install sites. If you've got three vinyl jobs in Parramatta and two timber installs in Penrith, it'll flag inefficient routing and suggest better time slots. Saves 30–60 minutes per day in windscreen time, which adds up to 4–8 extra billable hours per week.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Team Calendar Sync and Availability Management",
+      "desc": "See your whole crew's schedule in one view. Each installer can update their availability (sick days, leave, training), and Sophiie won't book jobs in their blocked-out slots. Perfect for businesses juggling apprentices, subcontractors, and specialist fitters. Integrates with Google Calendar and Outlook so everyone stays synced.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books a Measure-Up or Install",
+      "desc": "When a customer calls or submits a web enquiry for carpet, vinyl, or timber flooring, Sophiie checks your real-time calendar availability. You can offer same-day measure-ups if you've got gaps, or book the full install 2–3 weeks out. The job goes straight into the calendar with all details (flooring type, square metres, property access notes).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sophiie Sends Automated Reminders",
+      "desc": "24 hours before the job, the customer gets an SMS confirmation with the date, time, and installer name. On the morning of installation, Sophiie sends an 'on the way' message when you mark the job as started. No more customers claiming they 'forgot' about the 7am start time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Drag to Reschedule, Sophiie Notifies Everyone",
+      "desc": "Material delivery delayed? Customer requests a different day? Just drag the job to a new slot. Sophiie instantly texts the customer with the new time and updates your crew's calendar. If you're rescheduling a multi-day commercial job, it adjusts all linked appointment blocks in one action.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Completed Jobs and Analyse Schedule Efficiency",
+      "desc": "Mark jobs complete from the calendar or mobile app. Sophiie logs actual vs. estimated time for each install, helping you spot patterns (e.g. timber installs always run 30 mins over). Use route optimisation insights to improve your weekly scheduling and reduce fuel costs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I schedule multi-day commercial flooring jobs?",
+      "a": "Yes. Create a job and assign multiple time blocks (e.g. Day 1: removal and prep, Day 2: vinyl laying, Day 3: finishing). Sophiie keeps all blocks linked to the same job record, so rescheduling one day automatically suggests new slots for the subsequent days. Perfect for office fit-outs, retail spaces, or large residential projects."
+    },
+    {
+      "q": "How does route optimisation work for flooring installers?",
+      "a": "Sophiie analyses job locations by suburb or postcode and flags when you've scheduled installs that require unnecessary cross-city driving. For example, if you've got a Bondi job at 9am and a Parramatta job at 11am, it'll suggest swapping with a closer afternoon job. Over a week, this typically saves 30–60 minutes per day in travel time."
+    },
+    {
+      "q": "Can customers see my calendar availability and book their own install time?",
+      "a": "Yes, if you enable the customer booking portal. You control which time slots are visible (e.g. only show Tuesdays and Thursdays for measure-ups, block out mornings for commercial jobs). Customers select a time, and the booking lands in your calendar with an automatic SMS confirmation sent to them. You can review and approve before it's locked in."
+    },
+    {
+      "q": "What happens if a customer no-shows for a scheduled installation?",
+      "a": "You can mark the job as 'no-show' in the calendar. Sophiie logs it on the customer's record and can automatically send a rescheduling request or a 'missed appointment' fee invoice (if that's your policy). Over time, you'll see which customers are repeat offenders, and you can require deposits from them for future bookings."
+    }
+  ],
+  "otherTrades": []
+}

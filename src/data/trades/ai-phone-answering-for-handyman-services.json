@@ -1,0 +1,82 @@
+{
+  "slug": "ai-phone-answering-for-handyman-services",
+  "pageTitle": "AI Phone Answering for Handyman Services",
+  "metaDescription": "Never miss a handyman job again. Sophiie's AI phone answering service captures every enquiry 24/7, books appointments, and screens spam calls — so you can stay on the tools.",
+  "heroTitle": "Never Miss Another Handyman Job While You're on the Tools",
+  "heroSubtitle": "Sophiie's AI answers every call 24/7, captures job details, books appointments, and screens spam — so you can focus on the work that pays",
+  "featuresHeading": "AI Phone Answering Built for Handyman Services",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Call Answering That Never Clocks Off",
+      "desc": "Sophiie answers every call instantly, day or night, weekends and public holidays. Handyman emergencies don't keep business hours — broken locks, storm damage, and urgent repairs happen at 9pm on a Sunday. Your AI receptionist captures the details, books the job, and alerts you if it's genuinely urgent, so you're not losing after-hours work to competitors.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Captures Every Job Detail While You're Hands-On",
+      "desc": "When you're drilling, sawing, painting, or assembling, you can't answer the phone properly. Sophiie asks callers exactly what needs fixing — whether it's a squeaky hinge, a wobbly deck rail, or a kitchen drawer off its runners — and records their description word-for-word. You get the full context before you even call back, so you can quote accurately and bring the right gear.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Books Appointments Directly Into Your Calendar",
+      "desc": "No more phone tag trying to find a time that works. Sophiie checks your availability in real-time and offers the customer appointment slots that suit their schedule and yours. It confirms the booking instantly via SMS, reducing no-shows. For handyman services juggling multiple small jobs across a day, this eliminates the back-and-forth and keeps your diary tight.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Screens Spam and Tyre-Kickers Automatically",
+      "desc": "Handyman numbers get flooded with spam calls, offshore telemarketers, and people fishing for free quotes with no intention of booking. Sophiie recognises these patterns and filters them out before they hit your phone. You only get notified about genuine enquiries from real customers who are ready to book work — saving you hours of wasted callbacks each week.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Instant Job Summaries Sent to Your Phone",
+      "desc": "As soon as a call ends, Sophiie sends you an SMS with the customer's name, contact details, job description, urgency level, and booked time slot. You get the full picture without listening to voicemails or deciphering scribbled notes. For urgent jobs — like a security door that won't lock or a fence blown over — you're alerted immediately so you can prioritise and respond while the lead is hot.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Calls Your Handyman Number",
+      "desc": "Whether it's 7am on a weekday or 10pm Saturday night, Sophiie picks up instantly. The AI greets the caller with your business name and asks how it can help — making a professional first impression even when you're mid-job or off the clock.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Captures Job Details and Urgency",
+      "desc": "Sophiie asks what needs fixing — a dripping tap, a gate that won't latch, shelves to install, grout repairs, whatever the job is. It records the description, property type, preferred timeframe, and whether it's urgent. The AI understands handyman-specific language and knows when to flag a job for immediate attention.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Books the Appointment Into Your Calendar",
+      "desc": "Sophiie checks your availability and offers time slots that work for the customer. Once agreed, it books the appointment, sends a confirmation SMS to the customer with your arrival window, and updates your calendar. No double-booking, no missed slots, no manual data entry.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "You Get an Instant Job Summary",
+      "desc": "A detailed SMS lands on your phone with everything you need: customer name, number, address, job description, and booked time. You can listen to the call recording if you need more context, then show up prepared with the right tools and materials. Urgent jobs are flagged immediately so you can respond while the lead is still warm.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI handle specific handyman job types like deck repairs or gutter cleaning?",
+      "a": "Yes. Sophiie understands common handyman job categories — repairs, installations, maintenance, assembly, painting, minor plumbing/electrical (unlicensed work), and more. You can train the AI with your service list and pricing structure, so it knows what you offer and what you don't. If a caller asks for something outside your scope (like licensed electrical work), Sophiie explains politely and can offer to refer them or take their details for follow-up."
+    },
+    {
+      "q": "What happens if someone calls about an emergency repair after hours?",
+      "a": "Sophiie captures all the details — what's broken, why it's urgent, and the customer's contact info — then sends you an immediate SMS alert flagged as urgent. You can decide whether to respond straight away or first thing in the morning. The AI doesn't make promises on your behalf; it just ensures you never miss an emergency callout opportunity because your phone was off or you were busy."
+    },
+    {
+      "q": "How does Sophiie handle vague requests like 'I need some odd jobs done'?",
+      "a": "The AI asks follow-up questions to get specifics: 'What kind of jobs are you thinking — repairs, installations, maintenance?' It prompts the caller to describe what's not working or what they want built/fixed. Most people clarify once asked. If they're still vague, Sophiie books a time for you to visit and assess, capturing their address and availability. You can always call back to confirm details before showing up."
+    },
+    {
+      "q": "Will the AI confuse customers who expect to talk to a real person?",
+      "a": "Sophiie uses a natural Australian voice and conversational phrasing, so most callers engage without realising it's AI — or they don't mind because it's fast and efficient. For handyman enquiries, customers usually just want to book someone quickly. If a caller specifically asks to speak to a human, Sophiie can take a message and flag it for you to call back personally."
+    }
+  ],
+  "otherTrades": []
+}

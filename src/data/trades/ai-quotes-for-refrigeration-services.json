@@ -1,0 +1,82 @@
+{
+  "slug": "ai-quotes-for-refrigeration-services",
+  "pageTitle": "AI Quotes for Refrigeration Services",
+  "metaDescription": "AI-powered quoting software for refrigeration businesses. Generate professional quotes instantly, automate follow-ups, and track conversion rates. Save hours on quotes every week.",
+  "heroTitle": "Stop Losing Refrigeration Jobs to Slow Quotes",
+  "heroSubtitle": "Sophiie's AI generates professional refrigeration quotes in minutes, not hours. Automated follow-ups turn more quotes into booked jobs while you're on the tools.",
+  "featuresHeading": "Everything You Need to Quote Refrigeration Jobs Faster",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Refrigeration-Specific Quote Templates",
+      "desc": "Pre-built templates for coolroom installations, refrigerant leak repairs, condenser replacements, preventative maintenance contracts, and emergency breakdown call-outs. Include line items for refrigerants (R134a, R404A, R290), recovery costs, pressure testing, and compliance documentation. Customise pricing by job type—domestic split systems vs commercial cold storage have different cost structures.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Instant Quote Generation from Job Notes",
+      "desc": "Turn site visit notes into professional quotes in under 2 minutes. Sophiie pulls equipment details (condenser capacity, evaporator type, refrigerant charge), labour estimates, and parts pricing into a formatted PDF. Include photos of failed components, temperature logs, or pressure readings. Quotes include your ABN, licensing details, and warranty terms automatically.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Automated Quote Follow-Ups",
+      "desc": "Sophiie tracks which quotes are opened, ignored, or expired. Sends automated SMS and email reminders at 3 days, 7 days, and 2 weeks. For high-value commercial refrigeration projects (coolroom builds, HVAC retrofits), escalates unanswered quotes to you for a personal phone call. Tracks quote-to-job conversion rates by service type so you can see which work is most profitable.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Dynamic Pricing for Refrigerant and Parts",
+      "desc": "Update refrigerant costs, compressor prices, and supplier markups in real-time. When R32 prices spike or a key part goes on backorder, adjust pricing across all active quotes with one click. Set different margins for equipment supply vs labour-only jobs. Include tiered pricing for maintenance contracts (quarterly services vs annual inspections).",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Quote Approval and Variation Tracking",
+      "desc": "Customers approve quotes via SMS link—no printing, signing, or scanning. When scope changes mid-job (additional refrigerant leak found, compressor needs replacing), generate variation quotes instantly. Links back to the original quote so you have a clear paper trail. Tracks quote versions, approval dates, and variations for warranty and compliance records.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Job Details On-Site",
+      "desc": "During the service call, note the equipment details (coolroom dimensions, refrigerant type, faulty components), customer requirements, and urgency. Voice-record notes into Sophiie or type them in—AI extracts the key details and flags what needs pricing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "AI Generates the Quote",
+      "desc": "Sophiie pulls your refrigeration pricing rules, parts库, and labour rates to build a line-itemised quote. Includes equipment specs, refrigerant recovery costs, travel time, and compliance testing. Adds terms, ABN, and licensing credentials automatically. Review and adjust in under 60 seconds.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send and Track Quote Engagement",
+      "desc": "Email or SMS the quote to the customer as a PDF. Sophiie tracks when they open it, how long they spend reading it, and if they forward it to a facilities manager or business partner. You see real-time engagement metrics—know which quotes are hot and which need a nudge.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Automated Follow-Ups Close More Jobs",
+      "desc": "If the customer doesn't respond, Sophiie sends polite reminders every few days. High-value commercial quotes get escalated to you for a personal call. Once approved, the quote converts to a job in your Jobs Manager, and scheduling, invoicing, and customer records link automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I include refrigerant recovery and disposal costs in the quote?",
+      "a": "Yes. Sophiie's quote templates let you add line items for refrigerant recovery, degassing, disposal fees, and environmental compliance charges. Especially important for commercial refrigeration jobs where R404A or R22 phase-outs require proper handling. You can set default recovery costs per kg of refrigerant, or adjust manually based on the job size."
+    },
+    {
+      "q": "How does Sophiie handle variation quotes when scope changes mid-job?",
+      "a": "When you discover additional work—like a second refrigerant leak or a failed expansion valve—Sophiie generates a variation quote linked to the original. The customer sees the extra cost clearly separated from the approved work. Once they approve the variation, it's added to the job timeline and final invoice automatically. Keeps everything transparent and reduces payment disputes."
+    },
+    {
+      "q": "Can I set different pricing for commercial vs domestic refrigeration work?",
+      "a": "Absolutely. Create separate quote templates for domestic split systems, walk-in coolrooms, commercial HVAC refrigeration, and industrial cold storage. Set different labour rates, call-out fees, and equipment markups for each. Sophiie applies the right template based on job type, so a supermarket coolroom repair gets priced differently to a residential aircon service."
+    },
+    {
+      "q": "Does Sophiie track which types of refrigeration quotes convert best?",
+      "a": "Yes. The quote analytics dashboard shows conversion rates by service type—preventative maintenance vs emergency repairs, equipment supply vs labour-only, coolroom installs vs refrigerant top-ups. You can see which work is most profitable and where you're losing quotes (price too high, too slow to respond, competitor undercut). Helps you refine pricing and focus on the jobs that actually pay."
+    }
+  ],
+  "otherTrades": []
+}

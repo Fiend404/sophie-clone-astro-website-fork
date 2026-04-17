@@ -1,0 +1,82 @@
+{
+  "slug": "ai-chatbot-for-window-cleaners",
+  "pageTitle": "AI Chatbot for Window Cleaners",
+  "metaDescription": "AI chatbot for window cleaning businesses. Answers website enquiries 24/7, books jobs, captures leads, and hands off to your team when needed. No missed opportunities.",
+  "heroTitle": "Never Miss a Window Cleaning Enquiry Again",
+  "heroSubtitle": "AI chatbot that answers visitor questions, books jobs, and captures leads on your website 24/7 — even when you're up a ladder or between sites",
+  "featuresHeading": "AI Chatbot Built for Window Cleaning Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "24/7 Instant Response to Website Visitors",
+      "desc": "Your AI chatbot greets every website visitor instantly, whether it's 6am or 10pm. Answers common questions about residential vs commercial window cleaning, pricing for multi-storey buildings, gutter cleaning add-ons, and service availability. Potential customers get immediate answers instead of waiting hours for an email reply or leaving your site to check a competitor.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "Smart Lead Capture and Qualification",
+      "desc": "The chatbot asks the right questions to qualify window cleaning enquiries: property type (residential, commercial, high-rise), number of windows or building size, frequency needed (one-off, fortnightly, monthly), special requirements like pressure washing or skylight cleaning. All lead details flow straight into your CRM with urgency flags for high-value commercial jobs.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Direct Job Booking from Your Website",
+      "desc": "Let customers book their window cleaning appointments directly through the chatbot. It checks your calendar availability, offers suitable time slots, confirms the booking, and sends an automated SMS confirmation. Works for regular residential clients and one-off jobs. Reduces the back-and-forth that usually delays bookings by days.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Knowledge Base Powered Responses",
+      "desc": "Train your chatbot with your specific window cleaning services, pricing structure, service areas, payment terms, and safety certifications. It answers questions about working at heights insurance, pure water systems, commercial building access requirements, and strata-approved methods. Updates instantly when you add new services or change pricing — no tech skills needed.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Seamless Handoff to Your Team",
+      "desc": "When a visitor asks something beyond the chatbot's knowledge base or requests a complex quote for a high-rise building, it smoothly hands the conversation to your team. You get a notification with the full chat transcript and lead details. Pick up the conversation via SMS, email, or phone without the customer repeating themselves.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Add the Chatbot Widget to Your Website",
+      "desc": "Copy a single line of code into your website (or get your web designer to do it in 5 minutes). The chatbot appears in the bottom corner of every page. Customise the welcome message, colours, and logo to match your window cleaning brand. No monthly fees to web developers or complicated integrations.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Train It on Your Services and FAQs",
+      "desc": "Upload your service list, pricing guide, and frequently asked questions. Tell it about your commercial vs residential rates, your service radius, whether you clean frames and tracks, if you offer gutter cleaning. The AI learns your business specifics and answers enquiries just like you would — but instantly, at any hour.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Let It Capture Leads and Book Jobs",
+      "desc": "When a visitor enquires about a quote for their office building windows or wants to book a fortnightly residential clean, the chatbot collects property details, preferred timing, and contact info. Qualified leads go straight into your Jobs Manager. Simple booking requests get scheduled into your calendar automatically with SMS confirmation sent to the customer.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Review Conversations and Optimise",
+      "desc": "Check the chatbot dashboard weekly to see what questions visitors are asking. If you notice repeated questions about high-rise window cleaning or pure water system benefits, add that content to the knowledge base. Track conversion rates from chat enquiry to booked job. Every conversation makes your chatbot smarter and more effective at capturing window cleaning work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chatbot handle quotes for commercial window cleaning jobs?",
+      "a": "The chatbot can gather all the details needed for a commercial quote — building height, number of windows, access requirements, frequency, special services like pressure washing or skylight cleaning. For complex commercial jobs, it flags the enquiry as high-priority and hands it to you with all the details collected, so you can provide an accurate quote without the customer having to repeat everything."
+    },
+    {
+      "q": "Will it confuse customers or give wrong information about my window cleaning services?",
+      "a": "You control exactly what the chatbot knows by training it on your specific services, pricing, and policies. It only answers questions based on the knowledge base you provide. If a customer asks something it doesn't know (like a complex strata building requirement), it immediately offers to connect them with your team rather than guessing. You can update its knowledge anytime as your services evolve."
+    },
+    {
+      "q": "What happens if someone wants to book a job outside my service area?",
+      "a": "Define your service areas in the chatbot settings (suburbs, postcodes, or radius from your location). When a visitor enquires from outside your zone, the chatbot politely explains you don't service that area and can suggest they try again if they have a property within your coverage. Saves you time responding to enquiries you can't service while keeping the interaction professional."
+    },
+    {
+      "q": "Can it differentiate between residential and commercial window cleaning enquiries?",
+      "a": "Yes. The chatbot asks qualifying questions early in the conversation to determine property type, size, and job complexity. It routes high-value commercial enquiries (office buildings, shopping centres, multi-storey residential) to your team with priority flags, while simple residential bookings can go straight to your calendar. You see each enquiry categorised correctly in your Jobs Manager."
+    }
+  ],
+  "otherTrades": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ai-text-messaging-for-concreters",
+  "pageTitle": "AI Text Messaging for Concreters",
+  "metaDescription": "Automated SMS messaging for concreting businesses. Send appointment confirmations, on-the-way alerts, and quote follow-ups. Reduce no-shows and keep customers updated.",
+  "heroTitle": "Never Miss a Message While You're on the Pour",
+  "heroSubtitle": "Automated SMS messaging that keeps customers updated from quote to cured concrete — without you touching your phone.",
+  "featuresHeading": "AI Text Messaging Built for Concreting Businesses",
+  "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
+  "phoneSectionImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp",
+  "features": [
+    {
+      "title": "Automated Appointment Confirmations and Reminders",
+      "desc": "Send SMS confirmations as soon as a concreting job is booked, plus automatic reminders 24 hours before. Customers get site prep instructions (e.g. 'ensure formwork is ready', 'clear vehicle access') and know exactly when to expect you. Reduces no-shows by keeping the job front-of-mind.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924686165348e3fa581ff84_247.jpg"
+    },
+    {
+      "title": "On-the-Way and ETA Updates",
+      "desc": "Automatically text customers when you're leaving the previous job and heading to theirs. Update them if you're running late due to a previous pour taking longer. Customers appreciate transparency and won't be ringing asking where you are while you're driving the truck.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691c2e328fa672a591b0a_Content%203%20(1).jpg"
+    },
+    {
+      "title": "Quote Follow-Ups That Don't Get Forgotten",
+      "desc": "After sending a quote for a driveway, patio, or slab, Sophiie automatically follows up by SMS after 3 days if there's no response. Then again at 7 days. Tracks which quotes have been opened and which customers need a nudge. Converts more quotes without manual chasing.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246999464dc56185cee6c2_easy-manage.jpg"
+    },
+    {
+      "title": "Message Templates for Common Scenarios",
+      "desc": "Pre-written SMS templates for site prep requirements ('please ensure water and power access'), weather delays ('pour postponed due to rain, rescheduled for Thursday'), curing instructions ('keep concrete wet for 7 days'), and payment reminders. One tap sends a professional message — no retyping.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691fb7d11d9657c92f7c3_Content%204.jpg"
+    },
+    {
+      "title": "Unified Inbox Linked to Job Timelines",
+      "desc": "All customer texts thread back to the job record. See the entire message history for a slab job — from initial enquiry texts to final payment confirmation — in one place. No more scrolling through your phone trying to remember what a customer asked three weeks ago.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69246a55f69740b71a34a978_set-ai.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Customer Books or Enquires",
+      "desc": "Customer books a driveway pour or requests a quote. Sophiie instantly sends an SMS confirmation with job details and site prep instructions (e.g. 'please have formwork inspected and ready').",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51c514df0de8c143052ae_anim1.json"
+    },
+    {
+      "num": "02",
+      "title": "Automatic Reminders and Updates",
+      "desc": "24 hours before the pour, Sophiie texts a reminder. On the day, when you mark the job as 'en route', it sends an on-the-way message. If you're delayed, it updates the customer automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d0951338cca4e47b9c5_anim2.json"
+    },
+    {
+      "num": "03",
+      "title": "Customer Texts Back",
+      "desc": "Customer replies asking a question or confirming. Sophiie flags the message in your inbox and suggests a template reply (e.g. 'concrete will be ready to walk on in 24 hours'). You approve or customise and send.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d29f19bd6969811e4a8_anim20.json"
+    },
+    {
+      "num": "04",
+      "title": "Post-Job Follow-Up",
+      "desc": "After the pour is complete, Sophiie sends curing instructions and invoice details by SMS. A few days later, it requests a Google review if the customer was happy. All messages stay linked to the job record.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e75d09863753a2feb426a2_anim3.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I customise the SMS templates for different concrete jobs?",
+      "a": "Yes. You can set up different templates for driveways, slabs, patios, footpaths, or commercial pours. Each template can include job-specific instructions (e.g. site prep, curing times, access requirements). Sophiie learns your tone and suggests replies based on the job type."
+    },
+    {
+      "q": "What if a customer texts asking a technical question while I'm on a pour?",
+      "a": "Sophiie will flag the message as needing your attention and hold it in the inbox. It won't try to answer complex technical questions. You can reply when you're off the tools, or Sophiie can send a holding message like 'I'll get back to you this arvo once the pour's finished'."
+    },
+    {
+      "q": "Does it send reminders if a concrete delivery is delayed?",
+      "a": "Yes. If you update the job status or reschedule due to weather or supplier delays, Sophiie automatically texts the customer with the new timeframe. You can also trigger a manual 'running late' message with one tap."
+    },
+    {
+      "q": "Can customers reply to the automated texts?",
+      "a": "Absolutely. All messages are two-way SMS. Customers can reply to confirmations, ask questions, or confirm details. Every reply threads back into the unified inbox and links to the job record so you have full context."
+    }
+  ],
+  "otherTrades": []
+}
