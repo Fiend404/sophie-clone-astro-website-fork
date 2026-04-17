@@ -1,0 +1,167 @@
+{
+  "slug": "locksmith-app",
+  "pageTitle": "Locksmith App | 24/7 AI Office Manager | Sophiie AI",
+  "metaDescription": "Run your locksmith business on autopilot. Sophiie captures emergency calls and enquiries, qualifies jobs, schedules callouts, sends quotes and invoices, and keeps every customer message in one place.",
+  "heroTitle": "Locksmith App",
+  "heroSubtitle": "24/7 AI Office Manager for Locksmiths",
+  "featuresHeading": "Why choose locksmith app?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/locksmiths/sec-image.jpg",
+  "features": [
+    {
+      "title": "AI Phone Answering for Locksmiths",
+      "desc": "Sophiie answers 24/7, qualifies jobs (emergency lockouts, rekeying, security installations, auto locksmithing), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-5.jpg"
+    },
+    {
+      "title": "Locksmith Scheduling Software",
+      "desc": "Sophiie checks technician availability, travel time and emergency priority to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg"
+    },
+    {
+      "title": "Field Management Software for Locksmith Companies",
+      "desc": "Capture details at first contact and keep assignments, site notes, lock types, security system specs and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg"
+    },
+    {
+      "title": "AI Messaging for Locksmith Business",
+      "desc": "Centralise SMS and email so quotes, confirmations, arrival ETAs and access instructions auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-msg.jpg"
+    },
+    {
+      "title": "AI Website Chatbot for Locksmith Services",
+      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about emergency lockouts, pricing and availability, turning casual browsing into booked jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie",
+      "desc": "Add your services (emergency lockouts, rekeying, security installations, safe opening, auto locksmithing), pricing, and service regions so she understands your business.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect Your Tools",
+      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other locksmith software via Zapier or API.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Forward Calls & Messages",
+      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Your Workflow",
+      "desc": "Bookings, quotes, invoices, follow-ups and recurring maintenance reminders all run seamlessly in sync.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will this locksmith app work with our current calendar and accounting?",
+      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your locksmith business."
+    },
+    {
+      "q": "Can we keep using our existing CRM or field management software?",
+      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing locksmith software."
+    },
+    {
+      "q": "Does the app handle after-hours emergency callouts?",
+      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent lockouts and security breaches."
+    },
+    {
+      "q": "Can Sophiie book jobs directly into our calendar?",
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and job urgency are checked so callouts are assigned to the right technician."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/locksmith-business-software",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Business Software",
+      "title": "Locksmith Business Software",
+      "description": "24/7 AI Office Manager for Locksmith Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-software",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Software",
+      "title": "Locksmith Software",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-answering-service",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Answering Service",
+      "title": "Locksmith Answering Service",
+      "description": "24/7 AI Office Manager for Locksmith Businesses"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-assistant",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Assistant",
+      "title": "Locksmith Assistant",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-crm",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith CRM Software",
+      "title": "Locksmith CRM Software",
+      "description": "24/7 AI Office Manager for Locksmith Businesses"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-dispatch-software",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Dispatch Software",
+      "title": "Locksmith Dispatch Software",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-estimates",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Estimates",
+      "title": "Locksmith Estimates",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-leads",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Business Software",
+      "title": "Locksmith Business Software",
+      "description": "24/7 AI Office Manager for Locksmith Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-management-software",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Management Software",
+      "title": "Locksmith Management Software",
+      "description": "24/7 AI Office Manager for Locksmith Companies"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith-quotes",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "Locksmith Quotes",
+      "title": "Locksmith Quotes",
+      "description": "24/7 AI Office Manager for Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/after-hours-locksmith",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "After Hours Locksmith",
+      "title": "After Hours Locksmith",
+      "description": "24/7 AI Office Manager for Emergency Locksmiths"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-locksmith",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Text Messaging for Locksmith Businesses",
+      "title": "AI Text Messaging for Locksmith Businesses",
+      "description": "Let Sophiie handle every customer text message with intelligent, instant responses that book jobs and keep clients informed around the clock."
+    }
+  ]
+}
