@@ -1,81 +1,81 @@
 {
   "slug": "jobs-manager-for-fencing",
   "pageTitle": "AI Jobs Manager for Tradies for Fencing | Sophiie AI",
-  "metaDescription": "Sophiie's AI jobs manager for fencing tradies captures, qualifies and schedules every fencing enquiry so your crews are always booked with the right jobs.",
+  "metaDescription": "Sophiie's AI jobs manager for fencing tradies tracks, assigns and optimises every fencing job so your crew stays productive and customers stay informed.",
   "heroTitle": "AI Jobs Manager for Tradies for Fencing",
-  "heroSubtitle": "24/7 AI jobs manager for Australian fencing businesses",
-  "featuresHeading": "Why choose Sophiie's AI jobs manager for fencing?",
+  "heroSubtitle": "24/7 AI jobs manager for Australian fencing contractors",
+  "featuresHeading": "Why choose Sophiie's AI jobs manager for fencing tradies?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/fencing/sec-image.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/fencing/ai-office.jpg",
   "features": [
     {
-      "title": "24/7 Fencing Job Capture",
-      "desc": "Every phone call, SMS and web enquiry about fencing work is captured and qualified around the clock, ensuring no job slips through while your team is on-site.",
+      "title": "Smart Crew Assignment",
+      "desc": "Sophiie automatically assigns each new fencing enquiry to the best available crew based on their current workload, location, and required skills like paling, colorbond, or retaining walls.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/content-5.jpg"
     },
     {
-      "title": "Smart Job Matching for Fencing",
-      "desc": "Sophiie matches each fencing job to the right crew based on their specialisation, location and availability, whether it's timber, Colorbond, pool or retaining walls.",
+      "title": "Real-Time Job Tracking",
+      "desc": "Every fencing job is tracked through stages from quote to completion, with real-time updates to crew availability as each task is finished.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/content-3.jpg"
     },
     {
-      "title": "Automated Scheduling & Dispatch",
-      "desc": "Once qualified, jobs are automatically scheduled into your team's calendar with realistic travel times between sites, similar to how [AI Jobs Manager for Tradies for Builders](/industries-why-sophiies/jobs-manager-for-builders) organises construction workflows.",
+      "title": "Automatic Weather & Delay Rescheduling",
+      "desc": "When weather delays or material shortages hit, Sophiie automatically reschedules affected jobs and notifies both crews and customers of new timelines.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/ai-office.jpg"
     },
     {
-      "title": "Customer Communication & Updates",
-      "desc": "Customers receive automated SMS confirmations with arrival windows and self-service rescheduling links, keeping them informed throughout the fencing project timeline.",
+      "title": "Mobile Job Dashboard",
+      "desc": "Sophiie provides a mobile-friendly dashboard showing all active fencing projects, crew locations, and upcoming deadlines for on-site management. Customer details are seamlessly synced with your [AI CRM Management for Appliance Repair](/industries-why-sophiies/customer-crm-for-appliance-repair).",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/ai-msg.jpg"
     },
     {
-      "title": "Real-Time Job Board for Crews",
-      "desc": "Your fencing teams see their daily schedule and job details in real-time through the mobile app, with materials lists and site notes pre-loaded for each job.",
+      "title": "Suburb-Based Route Optimisation",
+      "desc": "Sophiie optimises daily schedules by grouping jobs in the same suburb and sequencing tasks to minimise travel time between fencing sites.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Capture every fencing enquiry",
-      "desc": "Sophiie answers calls, texts and web forms 24/7, asking the right questions to qualify fencing jobs by type, size, location and urgency.",
+      "title": "Train Sophiie on your fencing crew",
+      "desc": "Load each fencing crew's skills, service suburbs, and current workload so Sophiie knows exactly who can handle which type of fencing job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Qualify and match the job",
-      "desc": "The AI determines if it's a Colorbond fence repair, timber installation or retaining wall job, then matches it to the most suitable fencing crew.",
+      "title": "Capture every fencing enquiry",
+      "desc": "Incoming calls, SMS, and web enquiries for fencing work are captured 24/7 and qualified with key details like fence type, length, and location.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Schedule with travel buffers",
-      "desc": "Jobs are booked into the crew's calendar with realistic travel times between suburbs, ensuring efficient routing across the fencing service area.",
+      "title": "Auto-assign and schedule jobs",
+      "desc": "Sophiie matches the job to the best available fencing crew based on skills and location, then schedules it into their workload with realistic time estimates.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Dispatch and communicate",
-      "desc": "Crews receive job details via the app while customers get confirmation SMS with arrival windows and contact details, just like [AI Jobs Manager for Tradies for Landscaping](/industries-why-sophiies/jobs-manager-for-landscapers) handles outdoor projects.",
+      "title": "Update crews and customers",
+      "desc": "Crews receive job details and customers get SMS updates at each stage, with automatic notifications for any schedule changes. For accurate quoting, integrate with [AI Quoting Software for Roofing](/industries-why-sophiies/quoting-for-roofers).",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Can Sophiie distinguish between different types of fencing jobs?",
-      "a": "Yes. Sophiie is trained to identify whether an enquiry is for timber fencing, Colorbond installation, pool fencing compliance, or retaining walls, ensuring proper crew matching."
+      "q": "Does the jobs manager track progress through each fencing job?",
+      "a": "Yes. Sophiie's jobs manager tracks every fencing job from enquiry through to completion, updating the crew's availability in real time as each stage is completed."
     },
     {
-      "q": "How does the AI handle after-hours fencing enquiries?",
-      "a": "Sophiie captures and qualifies every enquiry 24/7, asking the right questions about fence type, measurements and location, then schedules it for the next available crew."
+      "q": "Will Sophiie assign new fencing jobs to the right crew automatically?",
+      "a": "Yes. Sophiie automatically assigns each new fencing job to the best available crew based on their current workload, location, and required skills."
     },
     {
-      "q": "Will my fencing crews see job details on their phones?",
-      "a": "Yes. Each crew member receives real-time job details including materials needed, site address, customer contact and special instructions through the mobile app."
+      "q": "Can the system handle rescheduling when weather or materials delay a fencing job?",
+      "a": "Yes. When a job is delayed by weather or materials, Sophiie automatically reschedules the affected crew and notifies customers of the new timeline."
     },
     {
-      "q": "Can customers reschedule their fencing appointment themselves?",
-      "a": "Yes. Every confirmation SMS includes a self-service link where customers can reschedule to another available time slot if their plans change, reducing admin calls to your office. This automated rescheduling works similarly to how [AI Jobs Manager for Tradies for Handyman](/industries-why-sophiies/jobs-manager-for-handyman) manages flexible service appointments."
+      "q": "Can I see all my fencing jobs and crew status from my phone?",
+      "a": "Yes. Sophiie's jobs manager provides a clear overview of all active fencing projects, crew locations, and upcoming deadlines so you can manage your business on the go."
     }
   ],
   "otherTrades": [
