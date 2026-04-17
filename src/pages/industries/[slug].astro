@@ -133,36 +133,33 @@ const tradeIdxList = (n: number) => Array.from({ length: n }, (_, i) => `[data-t
 
 const gridCssRules = [
     `.trades-filter .trade-card { display: none; }`,
-    // feature=all + trade=all → first 12 by global-idx
-    `.trades-filter:has(#filter-all:checked):has(#trade-all:checked) .trade-card:where(${idxList(LIMIT)}) { display: block; }`,
-    `.trades-filter:has(#filter-all:checked):has(#trade-all:checked):has(#show-all:checked) .trade-card { display: block; }`,
-    // feature=X + trade=all → first 12 by cat-idx within feature
-    ...CATEGORY_ORDER.map(cat => `.trades-filter:has(#filter-${cat}:checked):has(#trade-all:checked) .trade-card--${cat}:where(${catIdxList(LIMIT)}) { display: block; }`),
-    ...CATEGORY_ORDER.map(cat => `.trades-filter:has(#filter-${cat}:checked):has(#trade-all:checked):has(#show-all:checked) .trade-card--${cat} { display: block; }`),
-    // feature=all + trade=Y → first 12 by trade-idx within trade
-    ...TRADE_ORDER.map(tr => `.trades-filter:has(#filter-all:checked):has(#trade-${tr}:checked) .trade-card--trade-${tr}:where(${tradeIdxList(LIMIT)}) { display: block; }`),
-    ...TRADE_ORDER.map(tr => `.trades-filter:has(#filter-all:checked):has(#trade-${tr}:checked):has(#show-all:checked) .trade-card--trade-${tr} { display: block; }`),
-    // feature=X + trade=Y → show all intersection (no limit — these sets are tiny)
-    ...CATEGORY_ORDER.flatMap(cat => TRADE_ORDER.map(tr => `.trades-filter:has(#filter-${cat}:checked):has(#trade-${tr}:checked) .trade-card--${cat}.trade-card--trade-${tr} { display: block; }`)),
-    // Trade row active-pill highlight
-    ...['all', ...TRADE_ORDER].map(tr => `.trades-filter:has(#trade-${tr}:checked) label[for="trade-${tr}"] { background: #2b84b4; color: white; border-color: #2b84b4; }`),
-    ...['all', ...TRADE_ORDER].map(tr => `.trades-filter:has(#trade-${tr}:checked) label[for="trade-${tr}"] .filter-count { background: rgba(255,255,255,0.25); color: white; }`),
+    // feature=all → first 12 by global-idx
+    `.trades-filter:has(#filter-all:checked) .trade-card:where(${idxList(LIMIT)}) { display: block; }`,
+    `.trades-filter:has(#filter-all:checked):has(#show-all:checked) .trade-card { display: block; }`,
+    // feature=X → first 12 by cat-idx within feature
+    ...CATEGORY_ORDER.map(cat => `.trades-filter:has(#filter-${cat}:checked) .trade-card--${cat}:where(${catIdxList(LIMIT)}) { display: block; }`),
+    ...CATEGORY_ORDER.map(cat => `.trades-filter:has(#filter-${cat}:checked):has(#show-all:checked) .trade-card--${cat} { display: block; }`),
     `.trades-filter:has(#show-all:checked) .show-all-btn { display: none; }`,
     `.trades-filter:has(#show-all:checked) .collapse-btn { display: inline-flex; }`,
 ].join('\n');
 
 const { industry } = Astro.props;
 const isIndustry = industry.type === 'industry';
+const isTradesCatalog = industry.slug === 'trades';
+const displayedTrades = isTradesCatalog ? indexedTrades : indexedTrades.slice(0, 24);
 
 const sectors = [
     { label: 'Automotive Services', slug: 'automotive' },
     { label: 'Financial Services', slug: 'financial' },
-    { label: 'Health and Wellness', slug: 'health' },
+    { label: 'Health', slug: 'health' },
+    { label: 'Health and Wellness', slug: 'health-and-wellness' },
     { label: 'Legal', slug: 'legal' },
     { label: 'Medical and Healthcare', slug: 'medical-and-healthcare' },
     { label: 'Professional Services', slug: 'professional-services' },
-    { label: 'Technology and IT', slug: 'technology' },
+    { label: 'Technology', slug: 'technology' },
+    { label: 'Technology and IT', slug: 'technology-and-it' },
     { label: 'Tourism', slug: 'tourism' },
+    { label: 'Trades', slug: 'trades' },
 ];
 
 const tradesFaqs = [
@@ -258,7 +255,7 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
         .collapse-btn { display: none; background: #f7f8f9; color: #1f2937; border: 1px solid #e5e7eb; }
         .collapse-btn:hover { background: #e5e7eb; }
     </style>
-    <style is:global set:html={gridCssRules}></style>
+    {!isIndustry && <style is:global set:html={gridCssRules}></style>}
 </head>
 <body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false, activeFaq: null }" @scroll.window="scrolled = (window.scrollY > 20)">
 
@@ -524,8 +521,8 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-6">
-                {indexedTrades.map((t: any) => (
-                    <div class={`trade-card trade-card--${t._cat} trade-card--trade-${t._trade} bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow`} data-global-idx={t._globalIdx} data-cat-idx={t._catIdx} data-trade-idx={t._tradeIdx}>
+                {displayedTrades.map((t: any) => (
+                    <div class={`trade-card trade-card--${t._cat} bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow`} data-global-idx={t._globalIdx} data-cat-idx={t._catIdx}>
                         <img src={t.heroSideImg || ''} alt={t.heroTitle} width="360" height="220" class="w-full h-[220px] object-cover rounded-t-2xl" loading="lazy" decoding="async"/>
                         <div class="p-6">
                             <span class="inline-block px-2.5 py-1 text-xs font-semibold text-brand bg-brand-50 rounded-full mb-3">{CATEGORY_LABELS[t._cat]}</span>
@@ -537,17 +534,28 @@ const pageDesc = isIndustry ? industry.metaDesc : 'AI virtual receptionist desig
                 ))}
             </div>
 
-            <input type="checkbox" id="show-all" class="filter-radio" tabindex="-1"/>
-            <div class="show-all-wrapper">
-                <label for="show-all" class="show-all-btn">
-                    Show all
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                </label>
-                <label for="show-all" class="collapse-btn">
-                    Show less
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
-                </label>
-            </div>
+            {isTradesCatalog ? (
+                <Fragment>
+                    <input type="checkbox" id="show-all" class="filter-radio" tabindex="-1"/>
+                    <div class="show-all-wrapper">
+                        <label for="show-all" class="show-all-btn">
+                            Show all
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </label>
+                        <label for="show-all" class="collapse-btn">
+                            Show less
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+                        </label>
+                    </div>
+                </Fragment>
+            ) : (
+                <div class="show-all-wrapper">
+                    <a href="/industries/trades/" class="show-all-btn">
+                        View all trades
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            )}
         </div>
     </div>
 </section>

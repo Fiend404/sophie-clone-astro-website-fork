@@ -1,0 +1,37 @@
+---
+export function getStaticPaths() {
+    const landingFiles = import.meta.glob('../../data/industry-landing/*.json', { eager: true });
+    const landingSlugs = new Set(
+        Object.values(landingFiles).map((m: any) => m.default.slug)
+    );
+
+    const tradeFiles = import.meta.glob('../../data/trades/*.json', { eager: true });
+    return Object.values(tradeFiles)
+        .map((m: any) => m.default)
+        .filter((t: any) => t?.slug && !t.slug.includes('/') && !landingSlugs.has(t.slug))
+        .map((t: any) => ({
+            params: { orphan: t.slug },
+            props: { newUrl: `/industries-why-sophiies/${t.slug}/` },
+        }));
+}
+
+const { newUrl } = Astro.props;
+const redirectContent = `0;url=${newUrl}`;
+---
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <meta http-equiv="refresh" content={redirectContent}/>
+    <link rel="canonical" href={newUrl}/>
+    <meta name="robots" content="noindex"/>
+    <title>Redirecting...</title>
+</head>
+<body>
+    <p>Redirecting to <a href={newUrl}>{newUrl}</a>...</p>
+    <script define:vars={{ newUrl }}>
+        window.location.replace(newUrl);
+    </script>
+</body>
+</html>
