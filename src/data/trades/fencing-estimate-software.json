@@ -1,81 +1,81 @@
 {
   "slug": "fencing-estimate-software",
   "pageTitle": "Fencing Estimate Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your fencing business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules installations, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's fencing estimate software captures measurements, calculates material costs and labour rates, and sends professional quotes to win more Australian fencing jobs.",
   "heroTitle": "Fencing Estimate Software",
-  "heroSubtitle": "24/7 AI Office Manager for Fencing Companies",
+  "heroSubtitle": "Accurate quote generation for Australian fencing contractors",
   "featuresHeading": "Why choose fencing estimate software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/fencing/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Fencing",
-      "desc": "Sophiie answers 24/7, qualifies jobs (timber, colorbond, pool fencing, gates, repairs), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Onsite Measurement Capture",
+      "desc": "Sophiie records fence dimensions, terrain details, and material preferences during customer enquiries to generate precise measurements for accurate quoting.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/content-5.jpg"
     },
     {
-      "title": "Fencing Estimating Software with Smart Scheduling",
-      "desc": "Sophiie checks crew availability, travel time and job requirements to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Material Cost Calculation",
+      "desc": "Automatically calculates timber, Colorbond, posts, concrete, and hardware costs based on current supplier pricing and your markup for each fencing job.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Fencing Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, measurements, materials lists and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Labour Rate Estimation",
+      "desc": "Factors in crew rates, installation complexity, and site access challenges to provide realistic labour estimates for residential and commercial fencing projects.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Fencing Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, material delivery updates and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Instant Quote Generation",
+      "desc": "Produces professional, branded fencing estimates with itemised material and labour breakdowns immediately after customer enquiry, helping you win jobs faster. Integrated with [Fencing Business Software](/industries-why-sophiies/fencing-software) for seamless job handover.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Fencing Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about fencing types, pricing and availability, turning casual browsing into booked jobs for your fencing small business.",
+      "title": "Quote Revision Tracking",
+      "desc": "Tracks all changes to fencing estimates as customers adjust scope or materials, maintaining version history and ensuring pricing accuracy throughout the quoting process.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (timber fencing, colorbond, pool fencing, gates, repairs), pricing, and service regions so she understands your business.",
+      "title": "Capture fencing requirements",
+      "desc": "Sophiie gathers fence type, dimensions, terrain details, and material preferences during initial customer enquiries.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other fencing software via Zapier or API.",
+      "title": "Calculate material costs",
+      "desc": "The software automatically prices timber, Colorbond, posts, concrete, and hardware based on current supplier rates and your markup.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Add labour estimates",
+      "desc": "Sophiie factors in crew rates, installation complexity, and site access to calculate accurate labour costs for the fencing job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, job reminders and follow-ups all run seamlessly in sync.",
+      "title": "Send professional quotes",
+      "desc": "Generates branded, itemised fencing estimates with clear breakdowns and sends them immediately to customers via SMS or email.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this fencing estimate software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your fencing company."
+      "q": "Does the software calculate material costs for different fencing types?",
+      "a": "Yes. Sophiie's estimate software includes current pricing for timber, Colorbond, aluminium, pool fencing, and all required hardware based on your preferred suppliers and markup percentages."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing fencing software."
+      "q": "Can we adjust labour rates for complex fencing jobs?",
+      "a": "Yes. You can set different labour rates for standard fencing versus complex installations like sloped terrain, commercial security fencing, or heritage-style designs."
     },
     {
-      "q": "Does the software handle after-hours enquiries?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing for urgent security fencing requests or commercial call-outs."
+      "q": "How quickly can customers receive a fencing estimate?",
+      "a": "Sophiie generates and sends professional quotes immediately after capturing all job details, often within minutes of the initial enquiry. All estimates are tracked through [Bid Tracking Software for Fencing Contractors](/industries-why-sophiies/bid-tracking-software-for-fencing-contractors) for follow-up."
     },
     {
-      "q": "Can Sophiie book fencing jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and crew skills are checked so jobs are assigned to the right person."
+      "q": "Does the estimate software handle variations and changes?",
+      "a": "Yes. When customers request changes to fence materials or scope, Sophiie creates revised quotes with clear itemised adjustments while maintaining the original estimate history for reference."
     }
   ],
   "otherTrades": [

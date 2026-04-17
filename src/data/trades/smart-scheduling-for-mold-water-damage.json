@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-mold-water-damage",
+  "pageTitle": "AI Scheduling Assistant for Mold & Water Damage Restoration | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for mould and water damage restoration prioritises emergencies, books follow-ups, and matches jobs to certified technicians so your team arrives prepared.",
+  "heroTitle": "AI Scheduling Assistant for Mold & Water Damage Restoration",
+  "heroSubtitle": "Smarter scheduling for Australian mould and water damage restoration businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for mould and water damage restoration?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/mold-water-damage/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/mold-water-damage/ai-office.jpg",
+  "features": [
+    {
+      "title": "Emergency Job Prioritisation",
+      "desc": "Sophiie automatically prioritises and schedules emergency water damage and mould remediation jobs based on severity, technician availability, and travel time to ensure urgent cases are handled first.",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/content-5.jpg"
+    },
+    {
+      "title": "Automated Follow-up Scheduling",
+      "desc": "The scheduling assistant books follow-up visits for drying checks, moisture testing, and remediation stages based on initial job timelines, ensuring continuity of care without manual diary juggling.",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/content-3.jpg"
+    },
+    {
+      "title": "Certification & Equipment Matching",
+      "desc": "Sophiie matches restoration jobs to technicians with the right certifications (IICRC, mould remediation) and equipment requirements, then schedules with realistic travel buffers between suburbs. This works seamlessly with [AI Quoting Software for Mold & Water Damage Restoration](/industries-why-sophiies/quoting-for-mold-water-damage) to ensure accurate job scoping.",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/ai-office.jpg"
+    },
+    {
+      "title": "Dynamic Timeline Adjustments",
+      "desc": "When drying times extend or remediation requires additional visits, Sophiie automatically reschedules subsequent appointments and notifies both technicians and customers by SMS to maintain project timelines.",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/ai-msg.jpg"
+    },
+    {
+      "title": "Real-time Schedule Visibility",
+      "desc": "Sophiie's scheduling assistant provides real-time visibility into technician locations, job progress, and upcoming appointments, helping restoration managers optimise daily routes and resource allocation.",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your team",
+      "desc": "Load each technician's certifications (IICRC, mould remediation), equipment specialisations, service suburbs, and working hours so Sophiie knows exactly who can handle which restoration job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every restoration enquiry",
+      "desc": "Incoming emergency calls, SMS, and web enquiries are captured 24/7 and routed into the scheduling engine with urgency levels and job requirements automatically identified.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-slot into technician calendars",
+      "desc": "Sophiie matches the job to the best available technician based on certifications, equipment needs, and location, then books it into their diary with travel-aware buffers.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and manage follow-ups",
+      "desc": "Customers receive SMS confirmations with technician details and appointment windows, plus self-service links to reschedule follow-up visits for drying checks and remediation stages.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the scheduler prioritise urgent water damage and mould jobs?",
+      "a": "Yes. Sophiie's scheduling assistant automatically prioritises urgent water damage and mould remediation jobs based on severity, available technicians, and travel time to ensure the most critical issues are addressed first."
+    },
+    {
+      "q": "Will the system schedule follow-up visits for drying checks and remediation stages?",
+      "a": "Yes. Sophiie automatically books follow-up visits for drying checks, moisture testing, and remediation stages based on the initial job's timeline and technician availability. This ensures continuity of care without manual diary management."
+    },
+    {
+      "q": "Does the scheduling assistant integrate with job management systems?",
+      "a": "Yes. Sophiie's scheduling assistant integrates with [AI Jobs Manager for Tradies](/industries-why-sophiies/jobs-manager-for-mold-water-damage) to provide real-time job status updates and automatically adjust schedules when drying times extend or remediation requires additional visits."
+    },
+    {
+      "q": "Can the system match jobs to technicians with specific certifications and equipment?",
+      "a": "Yes. Sophiie automatically schedules jobs based on technician certifications (IICRC, mould remediation), equipment requirements (air scrubbers, dehumidifiers), and travel buffers between suburbs to ensure the right team arrives with the right gear."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Quoting Software for Mold & Water Damage Restoration",
+      "title": "AI Quoting Software for Mold & Water Damage Restoration",
+      "description": "24/7 AI Office Manager for Mold & Water Damage Restoration"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Mold & Water Damage Restoration",
+      "title": "AI Invoice Generator for Mold & Water Damage Restoration",
+      "description": "24/7 AI Office Manager for Mold & Water Damage Restoration"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Pest Control",
+      "title": "AI Scheduling Assistant for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-plasterers",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Plastering",
+      "title": "AI Scheduling Assistant for Plastering",
+      "description": "24/7 AI Office Manager for Plastering"
+    },
+    {
+      "href": "/industries-why-sophiies/mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Office Manager for Mold & Water Damage Restoration",
+      "title": "AI Office Manager for Mold & Water Damage Restoration",
+      "description": "24/7 AI Office Manager for Mold & Water Damage Restoration Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

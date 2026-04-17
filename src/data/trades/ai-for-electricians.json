@@ -1,81 +1,81 @@
 {
   "slug": "ai-for-electricians",
   "pageTitle": "AI for Electricians | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your electrical business on autopilot with AI. Sophiie answers calls 24/7, qualifies jobs, books appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's AI for electricians automates your electrical business with 24/7 call answering, intelligent job scheduling, and automated customer communications.",
   "heroTitle": "AI for Electricians",
-  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
-  "featuresHeading": "Why choose AI for electricians?",
+  "heroSubtitle": "24/7 AI Office Manager for Australian electrical contractors",
+  "featuresHeading": "Why choose AI for your electrical business?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Electricians",
-      "desc": "Sophiie answers every call 24/7, qualifies the job type (emergency repairs, switchboard upgrades, solar, commercial fit-outs, test and tag), books directly into your calendar and stores full transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "AI-Powered Call Answering",
+      "desc": "Sophiie answers every electrical enquiry 24/7, qualifying job types from emergency repairs to solar installations and booking directly into your schedule without human intervention.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
     },
     {
-      "title": "AI Appointment Booking for Electrical Contractors",
-      "desc": "Sophiie checks electrician availability, travel time between jobs and skill requirements to propose the best appointment slot, then sends branded confirmations and reminders to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, keeping your schedule and revenue consistent.",
+      "title": "Intelligent Job Scheduling",
+      "desc": "Our AI matches electrical jobs to the right sparky based on licence class, location, and availability, then books with travel-aware buffers between appointments. This integrates seamlessly with [Scheduling Software for Electricians](/industries-why-sophiies/scheduling-software-for-electricians) for complete calendar management.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
     },
     {
-      "title": "AI Quoting & Invoicing for Electricians",
-      "desc": "Sophiie generates professional quotes during the enquiry and converts approved quotes to GST-compliant tax invoices the moment a job is complete, then sends them by SMS or email with a payment link. Invoices sync automatically to Xero, MYOB or QuickBooks so your books stay accurate without manual data entry.",
+      "title": "Automated Customer Communications",
+      "desc": "Sophiie sends automated SMS confirmations, reminders, and ETAs for every electrical job, reducing no-shows and keeping customers informed throughout their service journey.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Electrical Businesses",
-      "desc": "Centralise SMS and email so quotes, booking confirmations, safety notifications, ETAs and payment reminders auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Smart Job Qualification",
+      "desc": "The AI asks intelligent questions to understand electrical needs\u2014whether it's a switchboard upgrade, fault finding, or safety inspection\u2014then routes to the appropriately qualified electrician.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Electricians",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI chatbot. It answers enquiries about services, emergency response times, pricing and availability around the clock, turning casual browsing into booked jobs and captured leads without any manual effort.",
+      "title": "24/7 Web Chat Support",
+      "desc": "Your website visitors get instant answers about electrical services, availability, and pricing through Sophiie's AI chatbot, capturing leads even outside business hours. This conversational approach complements [Conversational AI for Electricians](/industries-why-sophiies/conversational-ai-for-electricians) for complete customer engagement.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency repairs, lighting, switchboards, solar, test and tag), pricing and service regions so she understands your electrical business.",
+      "title": "Configure Your Electrical Services",
+      "desc": "Set up your service offerings, pricing, and electrician qualifications so Sophiie understands what jobs your team can handle.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other electrician software via Zapier or API.",
+      "title": "Connect Business Systems",
+      "desc": "Sync your calendars, job management software, and accounting platforms so the AI has full visibility of your electrical operations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Route Communications to Sophiie",
+      "desc": "Forward your business phone line and connect website chat so all customer enquiries flow through the AI office manager.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, recurring safety-check reminders and follow-ups all run seamlessly in sync.",
+      "title": "Let AI Handle Daily Operations",
+      "desc": "Sophiie automatically answers calls, schedules jobs, sends confirmations, and updates your [Job Management Software for Electricians](/industries-why-sophiies/job-management-software-for-electricians) with new bookings.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this AI work with our current calendar and accounting software?",
-      "a": "Yes. Two-way calendar sync and Xero, MYOB or QuickBooks integration keep scheduling and billing accurate across your electrical business."
+      "q": "Can the AI understand complex electrical job requirements?",
+      "a": "Yes. Sophiie is trained on electrical terminology and asks targeted questions to determine whether a job requires a licensed electrician, solar specialist, or emergency response team."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and invoice data to your CRM or existing electrician software."
+      "q": "How does AI scheduling work for multiple electricians?",
+      "a": "The AI considers each electrician's qualifications, service suburbs, and current workload to match jobs appropriately, ensuring the right sparky gets the right work every time."
     },
     {
-      "q": "Does the AI handle after-hours electrical emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call electricians for urgent power outages and safety hazards."
+      "q": "Will customers know they're talking to AI?",
+      "a": "Sophiie communicates naturally like a professional office manager, handling electrical enquiries seamlessly while maintaining your business's professional reputation."
     },
     {
-      "q": "Can Sophiie book appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8, checking availability, travel time and electrician skills before confirming a slot."
+      "q": "Can the AI integrate with our existing electrical software?",
+      "a": "Yes. Sophiie connects with popular electrical business platforms, ensuring your AI-powered operations work harmoniously with your current [Business Software for Electricians](/industries-why-sophiies/business-software-for-electricians)."
     }
   ],
   "otherTrades": [

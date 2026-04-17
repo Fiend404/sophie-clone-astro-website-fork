@@ -1,0 +1,125 @@
+{
+  "slug": "customer-crm-for-flooring",
+  "pageTitle": "AI CRM Management for Flooring | Sophiie AI",
+  "metaDescription": "Sophiie's AI CRM Management for flooring businesses automatically organises customer records, tracks job history, and nurtures repeat business for floor layers and installers.",
+  "heroTitle": "AI CRM Management for Flooring",
+  "heroSubtitle": "24/7 AI CRM Management for Flooring Businesses",
+  "featuresHeading": "Why choose Sophiie's AI CRM Management for flooring?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg",
+  "features": [
+    {
+      "title": "Flooring-Specific Customer Profiles",
+      "desc": "Every customer record captures flooring-specific details like floor type, room dimensions, installation dates, and warranty periods\u2014organised automatically from enquiries and job notes.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg"
+    },
+    {
+      "title": "Job History Tracking",
+      "desc": "Sophiie logs every flooring job against the customer profile, creating a complete history of materials used, areas covered, and technician notes for future reference.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg"
+    },
+    {
+      "title": "Repeat Business Nurturing",
+      "desc": "The CRM identifies when customers are due for floor maintenance or might need additional rooms done, sending personalised follow-ups at optimal times.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg"
+    },
+    {
+      "title": "Trade-Specific Communication Logs",
+      "desc": "All customer interactions\u2014phone calls, SMS, emails\u2014are logged against their profile with flooring-specific context, keeping your team informed across jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
+    },
+    {
+      "title": "Cross-Trade CRM Integration",
+      "desc": "Flooring customer data syncs seamlessly with related trades like [AI CRM Management for Builders](/industries-why-sophiies/customer-crm-for-builders) when coordinating larger renovation projects.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Load Your Customer Base",
+      "desc": "Import existing flooring customers and their job histories, or let Sophiie start fresh with new enquiries as they come in.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture Every Flooring Enquiry",
+      "desc": "Sophiie qualifies incoming calls, SMS, and web form submissions for flooring work, creating detailed customer profiles automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Track Job Progress Automatically",
+      "desc": "As flooring jobs progress from quote to installation to completion, Sophiie updates customer records with notes, photos, and material details.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Nurture Customer Relationships",
+      "desc": "Sophiie schedules follow-up communications based on flooring type and installation date, helping you secure repeat business and referrals.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the CRM handle flooring-specific customer details?",
+      "a": "Yes. Sophiie captures flooring-specific information like floor materials, room dimensions, installation dates, and warranty details\u2014all organised automatically within each customer profile."
+    },
+    {
+      "q": "Can I track a customer's complete flooring history?",
+      "a": "Absolutely. Every job\u2014from initial consultation to installation and maintenance\u2014is logged against the customer profile with materials used, areas covered, and technician notes for future reference."
+    },
+    {
+      "q": "Will the CRM help with repeat flooring business?",
+      "a": "Yes. Sophiie identifies when customers might need maintenance or additional rooms done based on their flooring type and installation dates, sending timely follow-ups. It works alongside [AI CRM Management for Carpenters](/industries-why-sophiies/customer-crm-for-carpenters) for related renovation work."
+    },
+    {
+      "q": "How does it handle customer communications?",
+      "a": "All phone calls, SMS, and emails are automatically logged against the relevant customer profile with flooring-specific context, ensuring your team has complete visibility of every interaction."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Flooring",
+      "title": "AI Jobs Manager for Tradies for Flooring",
+      "description": "24/7 AI Office Manager for Flooring"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-phone-answering-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Phone Answering for Flooring",
+      "title": "AI Phone Answering for Flooring",
+      "description": "24/7 AI Office Manager for Flooring"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-handyman",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "AI CRM Management for Handyman",
+      "title": "AI CRM Management for Handyman",
+      "description": "24/7 AI Office Manager for Handyman"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-junk-removal",
+      "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
+      "alt": "AI CRM Management for Junk Removal",
+      "title": "AI CRM Management for Junk Removal",
+      "description": "24/7 AI Office Manager for Junk Removal"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Office Manager for Flooring",
+      "title": "AI Office Manager for Flooring",
+      "description": "24/7 AI Office Manager for Flooring Businesses"
+    },
+    {
+      "href": "/customer-crm",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI CRM Management",
+      "title": "AI CRM Management",
+      "description": "Sophiie's AI CRM Management for Australian trade businesses"
+    }
+  ]
+}

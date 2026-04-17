@@ -1,81 +1,81 @@
 {
   "slug": "flooring-inventory-software",
   "pageTitle": "Flooring Inventory Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your flooring business on autopilot. Sophiie captures calls and enquiries, tracks inventory, schedules installations, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's flooring inventory software tracks carpet rolls, timber boards and tile pallets in real time, allocates materials to jobs and sends low-stock alerts to keep your installations on schedule.",
   "heroTitle": "Flooring Inventory Software",
-  "heroSubtitle": "24/7 AI Office Manager for Flooring Companies",
-  "featuresHeading": "Why choose flooring inventory software?",
+  "heroSubtitle": "Smart inventory management for Australian flooring businesses",
+  "featuresHeading": "Why choose Sophiie's flooring inventory software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Flooring",
-      "desc": "Sophiie answers 24/7, qualifies jobs (carpet, tile, hardwood, vinyl, commercial flooring), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Real-Time Stock Tracking",
+      "desc": "Sophiie tracks carpet rolls, timber boards, tile pallets and underlay in real time across all your flooring warehouses and job sites, with automated low-stock alerts to prevent installation delays.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg"
     },
     {
-      "title": "Flooring Inventory Management Software",
-      "desc": "Track stock levels, material usage and orders in real time. Sophiie links inventory to jobs so you know exactly what tiles, carpet rolls or timber boards are allocated where, with low-stock alerts to prevent installation delays. Accurate inventory records support better cash flow management and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Job-Based Material Allocation",
+      "desc": "Every flooring job automatically reserves the required materials from inventory, ensuring carpet, tiles and timber are allocated before installers arrive on site. Works seamlessly with [Flooring Scheduling Software](/industries-why-sophiies/flooring-scheduling-software) to coordinate materials with installation timelines.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Flooring Companies",
-      "desc": "Capture details at first contact and keep assignments, site measurements, material calculations, installation photos and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between estimators and installers and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Batch & Lot Tracking",
+      "desc": "Sophiie maintains complete batch and lot tracking for flooring materials, allowing you to trace specific carpet rolls or tile batches from supplier delivery through to installation on customer floors.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Flooring Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, material delivery updates and installation ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Automated Reorder Alerts",
+      "desc": "Set minimum stock levels for every flooring material and receive automatic reorder alerts when carpet, underlay or adhesive supplies run low, keeping your installation teams fully supplied.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Flooring Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about flooring types, pricing and availability, turning casual browsing into booked consultations.",
+      "title": "Usage Analytics & Reporting",
+      "desc": "Generate detailed inventory reports showing material usage patterns across different flooring types and job sizes, helping you optimise stock levels and reduce waste. These insights feed directly into your [Flooring Estimating Software](/industries-why-sophiies/flooring-estimating-software) for more accurate project costing.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (carpet installation, tile laying, hardwood, vinyl, epoxy), pricing, inventory catalogue and service regions so she understands your business.",
+      "title": "Load Your Flooring Inventory",
+      "desc": "Load your complete flooring inventory catalogue including carpet rolls, timber packs, tile pallets, underlay and adhesives with current stock levels and supplier details.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, inventory systems, and field management tools via Zapier or API.",
+      "title": "Configure Stock Alerts",
+      "desc": "Set minimum stock thresholds for each material type and configure automatic reorder alerts to maintain optimal inventory levels across all flooring products.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-Allocate to Jobs",
+      "desc": "Sophiie automatically allocates carpet, timber or tiles from inventory as each flooring job is scheduled, reserving materials for upcoming installations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, inventory allocation and installation reminders all run seamlessly in sync.",
+      "title": "Track Usage & Replenish",
+      "desc": "Track material usage in real time as installers check out inventory, with automatic stock updates and replenishment suggestions based on upcoming job schedules.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this flooring inventory software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your flooring business."
+      "q": "Can we track inventory across different flooring materials like carpet, timber and tiles?",
+      "a": "Yes. Sophiie automatically tracks carpet rolls, timber boards, tiles, adhesives and trims as they're allocated to jobs, with real-time updates showing what's available for upcoming installations."
     },
     {
-      "q": "Can we track stock levels and material costs for each flooring job?",
-      "a": "Yes. Sophiie links inventory to specific jobs, tracking carpet rolls, tiles, adhesives and trims so you know exactly what's allocated and what remains in stock."
+      "q": "Will the software alert us when flooring materials are running low?",
+      "a": "Yes. Sophiie sends low-stock alerts when carpet rolls, underlay or tile pallets fall below your set thresholds, so you can reorder before installation delays occur."
     },
     {
-      "q": "Does the software handle after-hours flooring emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call installers for urgent repairs or water damage situations."
+      "q": "Can we place material orders through the inventory software?",
+      "a": "Yes. Sophiie links directly to your supplier ordering systems, allowing you to place orders for carpet, timber or tiles directly through the platform to maintain optimal stock levels."
     },
     {
-      "q": "Can Sophiie book site consultations directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and estimator skills are checked so appointments are assigned to the right person."
+      "q": "Does the software allocate specific inventory items to individual flooring jobs?",
+      "a": "Yes. Sophiie allocates specific carpet rolls, tile batches and timber packs to each job, ensuring installers arrive with exactly what's needed for that particular flooring installation."
     }
   ],
   "otherTrades": [

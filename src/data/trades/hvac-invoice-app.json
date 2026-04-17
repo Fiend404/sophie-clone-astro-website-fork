@@ -1,81 +1,81 @@
 {
   "slug": "hvac-invoice-app",
   "pageTitle": "HVAC Invoice App | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your HVAC business on autopilot with intelligent invoicing. Sophiie answers calls, qualifies jobs, schedules technicians, generates invoices, processes payments, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's HVAC invoice app generates professional invoices from completed jobs, tracks payments, and syncs with your accounting software\u2014all on autopilot for heating and cooling businesses.",
   "heroTitle": "HVAC Invoice App",
-  "heroSubtitle": "24/7 AI Office Manager for HVAC Companies",
-  "featuresHeading": "Why choose HVAC invoice software?",
+  "heroSubtitle": "Automated invoicing and billing for Australian HVAC contractors",
+  "featuresHeading": "Why choose Sophiie's HVAC invoice app?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for HVAC",
-      "desc": "Sophiie answers 24/7, qualifies jobs (installations, repairs, maintenance, emergency call-outs), captures customer details for invoicing, books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Auto\u2011Generated Job Invoices",
+      "desc": "Sophiie instantly creates professional invoices from completed HVAC jobs, pulling in labour hours, parts used, and your pricing for split systems, ducted installations, or repairs.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg"
     },
     {
-      "title": "HVAC Invoicing Software & Billing Automation",
-      "desc": "Generate professional invoices automatically when jobs complete. Sophiie tracks payment status, sends follow-up reminders, and syncs with Xero or QuickBooks to maintain healthy cash flow. Electronic invoicing meets ATO guidance that digital records help businesses meet their obligations while reducing payment delays.",
+      "title": "Transparent Parts & Labour Breakdown",
+      "desc": "Every invoice includes a detailed breakdown of materials, labour, and any emergency call\u2011out fees, giving your HVAC customers full transparency and reducing payment queries.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
     },
     {
-      "title": "Field Management Software for HVAC Technicians",
-      "desc": "Enable technicians to create invoices on-site using mobile field management tools. Capture job details, parts used, labor hours, and customer signatures directly from the field, converting completed work into instant invoices without office admin.",
+      "title": "Seamless Accounting Sync",
+      "desc": "Sophiie syncs all invoices and payments directly with Xero or QuickBooks, keeping your HVAC business accounts accurate without manual data entry.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for HVAC Billing",
-      "desc": "Centralise SMS and email so invoices, payment reminders, and receipt confirmations auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Instant Delivery & Payment Tracking",
+      "desc": "Send invoices instantly via SMS or email with secure payment links, and automate follow\u2011up reminders for any overdue amounts from your HVAC clients.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for HVAC Quotes & Invoicing",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, provides instant quotes that convert to invoices, and turns casual browsing into booked jobs.",
+      "title": "Recurring Maintenance Billing",
+      "desc": "Create and manage recurring invoices for HVAC maintenance plans and service agreements, ensuring your subscription billing is handled automatically. This integrates smoothly with your technician scheduling in [HVAC Scheduling Software](/industries-why-sophiies/hvac-scheduling-software).",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your HVAC services (split systems, ducted, commercial refrigeration, repairs), pricing structures, invoicing terms, and service regions so she understands your business.",
+      "title": "Set Up Your Billing Rules",
+      "desc": "Configure your HVAC service pricing, invoice templates, payment terms, and connect your Xero or QuickBooks account for seamless sync.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, QuickBooks, ServiceM8, Simpro or other HVAC software via Zapier or API for seamless invoicing.",
+      "title": "Capture Job Details",
+      "desc": "As technicians complete HVAC jobs, Sophiie captures all labour, parts, and materials used to automatically build the invoice.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site to capture invoice enquiries 24/7.",
+      "title": "Generate & Send Invoices",
+      "desc": "Professional invoices are generated with your branding and sent instantly to customers via their preferred SMS or email channel.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, payment reminders, recurring maintenance billing and follow-ups all run seamlessly in sync.",
+      "title": "Track Payments & Sync",
+      "desc": "Track payment status, send automated reminders for overdue amounts, and sync all settled invoices back to your accounting platform.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this HVAC invoice app work with our current accounting software?",
-      "a": "Yes. Two-way sync with Xero, QuickBooks and MYOB keeps your HVAC invoicing and books accurate without double entry."
+      "q": "Does the app automatically generate invoices from completed HVAC jobs?",
+      "a": "Yes. Sophiie automatically converts completed HVAC jobs into invoices, capturing all labour, parts, and materials used, then syncs them directly to your accounting software."
     },
     {
-      "q": "Can we keep using our existing field service management software?",
-      "a": "Yes. Use Zapier or API to push job details, completed work and invoice data to your existing HVAC software or CRM."
+      "q": "Can I set up recurring invoices for HVAC maintenance contracts?",
+      "a": "Yes. Sophiie supports recurring invoices for maintenance contracts and service agreements, ensuring your HVAC subscription billing runs on autopilot. This complements your broader business management in [HVAC Business Software](/industries-why-sophiies/hvac-business-software)."
     },
     {
-      "q": "Does the software handle emergency HVAC call-outs and invoicing?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians, and after-hours jobs are automatically queued for invoicing."
+      "q": "Do field technicians get digital signatures for HVAC invoices?",
+      "a": "Yes. Technicians can capture customer signatures, photos of work completed, and parts used on-site, which are instantly included in the professional invoice sent to the customer."
     },
     {
-      "q": "Can technicians generate invoices directly from completed jobs?",
-      "a": "Yes. Sophiie enables field staff to convert job details into professional invoices instantly, capturing parts, labor and customer signatures on mobile devices."
+      "q": "Will the app handle payment reminders and online payments?",
+      "a": "Yes. Sophiie automatically sends SMS and email payment reminders, and can securely process card payments online, keeping your HVAC cash flow healthy."
     }
   ],
   "otherTrades": [

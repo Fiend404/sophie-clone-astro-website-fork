@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-arborists",
+  "pageTitle": "AI Invoice Generator for Arborist & Tree Services | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for arborists creates compliant tree service invoices automatically, tracks payments, and integrates with your quoting workflow to get you paid faster.",
+  "heroTitle": "AI Invoice Generator for Arborist & Tree Services",
+  "heroSubtitle": "24/7 AI invoice generation for Australian arborist and tree service businesses",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for arborists?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/arborists/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/arborists/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Invoice Creation",
+      "desc": "When tree work is completed, Sophiie generates compliant invoices with itemised services, GST calculations, and your business details automatically.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/content-5.jpg"
+    },
+    {
+      "title": "Tree Service Item Templates",
+      "desc": "Pre-loaded with common arborist line items like stump grinding, tree removal, pruning, and emergency callouts so invoices are accurate and professional.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/content-3.jpg"
+    },
+    {
+      "title": "Quote-to-Invoice Conversion",
+      "desc": "Automatically converts approved quotes from [AI Quoting Software for Arborist & Tree Services](/industries-why-sophiies/quoting-for-arborists) into invoices with one click.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/ai-office.jpg"
+    },
+    {
+      "title": "Payment Tracking Dashboard",
+      "desc": "Monitor which tree service invoices are paid, overdue, or pending with real-time updates that sync with your customer records.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/ai-msg.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends polite SMS reminders for overdue invoices and provides secure payment links so clients can pay tree service bills instantly.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Invoice Settings",
+      "desc": "Set up your ABN, business details, payment terms, and preferred invoice templates for tree removal, pruning, and other arborist services.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Complete Tree Service Work",
+      "desc": "After finishing a job, mark it complete in your system and Sophiie pulls the details from your [AI Jobs Manager for Tradies for Arborist & Tree Services](/industries-why-sophiies/jobs-manager-for-arborists) to begin invoicing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Review and Send",
+      "desc": "Sophiie generates the invoice with all line items, GST, and payment details pre-filled for your review before sending to the customer.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track and Follow Up",
+      "desc": "Monitor payment status through the dashboard and let Sophiie automatically send reminders for overdue tree service invoices.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the invoice generator handle GST calculations for tree services?",
+      "a": "Yes. Sophiie automatically calculates GST on all taxable tree services and includes it correctly on every invoice sent to your customers."
+    },
+    {
+      "q": "Does it integrate with my existing quoting system?",
+      "a": "Yes. Sophiie connects directly with your [AI Quoting Software for Arborist & Tree Services](/industries-why-sophiies/quoting-for-arborists) to convert approved quotes into invoices automatically."
+    },
+    {
+      "q": "Can customers pay invoices online?",
+      "a": "Yes. Every invoice includes a secure payment link so clients can pay tree service bills instantly via card or bank transfer."
+    },
+    {
+      "q": "Will it track overdue invoices automatically?",
+      "a": "Yes. Sophiie monitors payment status and sends automated SMS reminders for overdue invoices according to your configured payment terms."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI CRM Management for Arborist & Tree Services",
+      "title": "AI CRM Management for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Arborist & Tree Services",
+      "title": "AI Jobs Manager for Tradies for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Auto Detailing",
+      "title": "AI Invoice Generator for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-bricklayers",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Bricklaying",
+      "title": "AI Invoice Generator for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/industries-why-sophiies/arborist",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Office Manager for Arborist & Tree Services",
+      "title": "AI Office Manager for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

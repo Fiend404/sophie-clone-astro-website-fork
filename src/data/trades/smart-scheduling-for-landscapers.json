@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-landscapers",
+  "pageTitle": "AI Scheduling Assistant for Landscaping | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for landscapers automatically books, organises and optimises every gardening job so your crews stay on schedule without manual diary juggling.",
+  "heroTitle": "AI Scheduling Assistant for Landscaping",
+  "heroSubtitle": "24/7 AI Scheduling Assistant for Landscaping Businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for landscapers?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/landscapers/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/landscapers/ai-office.jpg",
+  "features": [
+    {
+      "title": "Seasonal Job Scheduling",
+      "desc": "Sophiie automatically books spring lawn renovations, autumn leaf clearing and summer garden maintenance based on seasonal demand patterns and crew availability. It works seamlessly with scheduling systems used by other trades like [AI Scheduling Assistant for Carpentry](/industries-why-sophiies/smart-scheduling-for-carpenters).",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/content-5.jpg"
+    },
+    {
+      "title": "Weather-Aware Rescheduling",
+      "desc": "When heavy rain postpones outdoor work, Sophiie automatically reschedules landscaping jobs to the next suitable dry day and notifies customers by SMS with new time slots.",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/content-3.jpg"
+    },
+    {
+      "title": "Equipment-Aware Crew Allocation",
+      "desc": "Scheduled jobs are matched to crews based on available equipment like ride-on mowers, hedge trimmers or excavators, ensuring the right tools reach each site.",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/ai-office.jpg"
+    },
+    {
+      "title": "Travel-Optimised Route Planning",
+      "desc": "Sophiie groups landscaping jobs by suburb and calculates efficient travel routes between properties, minimising transit time between garden maintenance visits.",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/ai-msg.jpg"
+    },
+    {
+      "title": "Multi-Site Project Coordination",
+      "desc": "For large landscaping projects spanning multiple properties, Sophiie schedules sequential site visits with realistic buffers for travel and setup time between locations.",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your crews",
+      "desc": "Load each landscaping crew's service areas, equipment capabilities and working hours so Sophiie knows exactly which team can handle which gardening jobs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every landscaping enquiry",
+      "desc": "Incoming calls, SMS and web enquiries about lawn care, garden maintenance or landscaping projects are qualified 24/7 and routed into the scheduling engine.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-match jobs to crews",
+      "desc": "Sophiie matches each gardening job to the best available crew based on location, equipment requirements and existing schedule, booking it into their calendar.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm with weather updates",
+      "desc": "Customers receive SMS confirmations with scheduled time windows and weather-dependent reminders, plus self-service links to reschedule if conditions change.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie handle seasonal landscaping work like spring lawn renovations?",
+      "a": "Yes. Sophiie recognises seasonal patterns and automatically schedules recurring seasonal work like lawn renovations, autumn leaf clearing and summer garden maintenance based on historical demand."
+    },
+    {
+      "q": "What happens when bad weather postpones outdoor landscaping work?",
+      "a": "Sophiie automatically reschedules rain-affected jobs to the next suitable dry day and notifies customers with new time slots, minimising disruptions to your gardening schedule."
+    },
+    {
+      "q": "Does the scheduler account for different landscaping equipment requirements?",
+      "a": "Yes. Sophiie matches jobs to crews based on available equipment like ride-on mowers or excavators, ensuring the right tools are scheduled for each landscaping task, similar to how [AI Scheduling Assistant for Builders](/industries-why-sophiies/smart-scheduling-for-builders) handles construction equipment."
+    },
+    {
+      "q": "How does Sophiie optimise travel between landscaping properties?",
+      "a": "Sophiie groups gardening jobs by suburb and calculates efficient travel routes between properties, minimising transit time and fuel costs while maximising daily productivity for your landscaping crews."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-landscapers",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "AI Quoting Software for Landscaping",
+      "title": "AI Quoting Software for Landscaping",
+      "description": "24/7 AI Office Manager for Landscaping"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-landscapers",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Landscaping",
+      "title": "AI Invoice Generator for Landscaping",
+      "description": "24/7 AI Office Manager for Landscaping"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-lawn-care",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Lawn Care",
+      "title": "AI Scheduling Assistant for Lawn Care",
+      "description": "24/7 AI Office Manager for Lawn Care"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-locksmiths",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Locksmith",
+      "title": "AI Scheduling Assistant for Locksmith",
+      "description": "24/7 AI Office Manager for Locksmith"
+    },
+    {
+      "href": "/industries-why-sophiies/landscaping",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "AI Office Manager for Landscaping",
+      "title": "AI Office Manager for Landscaping",
+      "description": "24/7 AI Office Manager for Landscaping Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

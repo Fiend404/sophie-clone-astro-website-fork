@@ -1,81 +1,81 @@
 {
   "slug": "hvac-booking-software",
   "pageTitle": "HVAC Booking Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your HVAC business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's HVAC booking software automatically schedules appointments, manages technician availability, and sends SMS confirmations so your heating and cooling jobs run smoothly.",
   "heroTitle": "HVAC Booking Software",
-  "heroSubtitle": "24/7 AI Office Manager for HVAC Companies",
-  "featuresHeading": "Why choose HVAC booking software?",
+  "heroSubtitle": "Automated appointment scheduling for HVAC contractors",
+  "featuresHeading": "Why choose Sophiie's HVAC booking software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for HVAC",
-      "desc": "Sophiie answers 24/7, qualifies jobs (installations, repairs, maintenance, emergency call-outs), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Smart Technician Matching",
+      "desc": "Sophiie automatically matches HVAC jobs to the right technician based on specialisation, location, and current workload \u2014 no more manual schedule juggling. Works seamlessly with [HVAC Dispatch Software](/industries-why-sophiies/hvac-dispatch-software) once jobs are assigned.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg"
     },
     {
-      "title": "HVAC Scheduling Software",
-      "desc": "Sophiie checks technician availability, travel time and appointment windows to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "24/7 Online Booking",
+      "desc": "Customers can book heating and cooling services anytime through your website or messaging channels, with Sophiie confirming the appointment immediately via SMS.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
     },
     {
-      "title": "Field Management Software for HVAC Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, equipment photos, service history and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Aware Scheduling",
+      "desc": "Bookings include realistic travel buffers between suburbs so back-to-back HVAC jobs never clash or leave your technicians stuck in traffic.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for HVAC Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, pre-arrival notifications and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Automatic Rescheduling",
+      "desc": "When plans change or jobs run over, Sophiie automatically finds the next available slot and notifies both customer and technician by SMS.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for HVAC Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, system types, pricing and availability, turning casual browsing into booked appointments.",
+      "title": "Seasonal Availability Management",
+      "desc": "Sophiie adapts booking windows for peak heating and cooling seasons, ensuring your HVAC business can handle increased demand without manual intervention.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (split systems, ducted installs, repairs, maintenance plans, emergency breakdowns), pricing, and service regions so she understands your business.",
+      "title": "Set technician profiles",
+      "desc": "Configure each HVAC technician's specialisations, service areas, and working hours so Sophiie knows exactly who can handle which booking.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, AroFlo or other HVAC software via Zapier or API.",
+      "title": "Connect booking channels",
+      "desc": "Enable website bookings, phone enquiries, and messaging so customers can schedule HVAC services through their preferred method.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-assign appointments",
+      "desc": "Sophiie matches each booking to the best available technician and slots it into their calendar with travel-aware timing.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, seasonal maintenance reminders and follow-ups all run seamlessly in sync.",
+      "title": "Send confirmations",
+      "desc": "Customers receive immediate SMS confirmations with appointment details and self-service reschedule options if needed.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this HVAC booking software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your HVAC business."
+      "q": "Can the software match HVAC jobs to technicians with the right specialisations?",
+      "a": "Yes. Sophiie considers each technician's qualifications, service areas, and current workload to ensure heating, cooling, and installation jobs go to the right specialist."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing HVAC software."
+      "q": "Do customers get confirmation of their HVAC appointment?",
+      "a": "Yes. Every booking triggers an immediate SMS confirmation with the technician's name, scheduled time, and service details \u2014 the same automated system used by [HVAC Service Software](/industries-why-sophiies/hvac-service-software)."
     },
     {
-      "q": "Does the software handle after-hours HVAC emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent breakdowns or loss of heating/cooling."
+      "q": "How does the software handle last-minute schedule changes?",
+      "a": "Sophiie automatically finds alternative time slots when jobs run over or customers need to reschedule, then notifies both parties without manual intervention."
     },
     {
-      "q": "Can Sophiie book appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and technician skills are checked so jobs are assigned to the right person."
+      "q": "Can we manage peak season bookings without overwhelming our technicians?",
+      "a": "Yes. The system intelligently manages appointment density and travel buffers to ensure your HVAC team can handle seasonal demand spikes efficiently. This complements broader business management through [HVAC Business Software](/industries-why-sophiies/hvac-business-software)."
     }
   ],
   "otherTrades": [

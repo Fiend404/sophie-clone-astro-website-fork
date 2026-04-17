@@ -1,81 +1,81 @@
 {
   "slug": "hvac-billing-software",
   "pageTitle": "HVAC Billing Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your HVAC business on autopilot. Sophiie answers calls, qualifies jobs, schedules technicians, creates invoices instantly, and keeps every billing detail and customer message in one place.",
+  "metaDescription": "Sophiie's HVAC billing software automates invoice generation, recurring billing, GST-compliant tax coding, and payment reminders so you get paid faster without manual admin.",
   "heroTitle": "HVAC Billing Software",
-  "heroSubtitle": "24/7 AI Office Manager for HVAC Companies",
-  "featuresHeading": "Why choose HVAC billing software?",
+  "heroSubtitle": "Automated invoicing and payment tracking for HVAC contractors",
+  "featuresHeading": "Why choose Sophiie's HVAC billing software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for HVAC",
-      "desc": "Sophiie answers 24/7, qualifies jobs (installations, repairs, maintenance, ducted and split systems), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Invoice Generation",
+      "desc": "Sophiie automatically creates itemised invoices from completed HVAC jobs, pulling labour hours, parts used, and agreed rates, then sends them instantly via email or SMS with secure payment links.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg"
     },
     {
-      "title": "HVAC Scheduling Software with Billing Integration",
-      "desc": "Sophiie checks technician availability, travel time and service windows to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Recurring Billing for Maintenance",
+      "desc": "Set up recurring billing for maintenance contracts, service agreements, and filter replacements so invoices go out automatically on schedule, with payment tracking and renewal reminders.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
     },
     {
-      "title": "Field Management Software for HVAC Companies",
-      "desc": "Capture details at first contact and keep assignments, equipment specs, refrigerant logs, job status and billing codes in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "GST-Compliant Tax Coding",
+      "desc": "Sophiie applies correct tax codes (labour, parts, GST) to every line item, ensuring BAS-ready reporting and seamless export to your accounting platform. Job details from [HVAC Job Costing Software](/industries-why-sophiies/hvac-job-costing-software) flow directly into invoices.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for HVAC Business",
-      "desc": "Centralise SMS and email so quotes, invoices, payment reminders and service ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Payment Reminders & Late Fees",
+      "desc": "Automated payment reminders are sent before and after due dates, with late fees applied according to your terms, keeping cash flow steady across your HVAC business.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for HVAC Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Complete Billing Audit Trail",
+      "desc": "Every invoice is stored against the customer and job record, creating a complete audit trail for warranty claims, follow-up service, and financial reporting. Integrates with [HVAC Service Software](/industries-why-sophiies/hvac-service-software) for seamless service history.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (installations, repairs, maintenance, ducted air conditioning, split systems), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Billing Rules",
+      "desc": "Set up your service rates, labour charges, parts mark-ups, and tax codes so Sophiie knows how to price every HVAC job correctly.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, QuickBooks, MYOB, ServiceM8, Simpro or other HVAC software via Zapier or API.",
+      "title": "Sync Your Accounting Software",
+      "desc": "Connect Sophiie to your accounting software (Xero, QuickBooks, MYOB) for automatic invoice syncing and payment reconciliation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-Generate Invoices on Completion",
+      "desc": "Sophiie generates invoices automatically when jobs are marked complete, pulling hours, parts, and travel costs from the job record.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, recurring maintenance agreements and payment reminders all run seamlessly in sync.",
+      "title": "Send & Track Payments",
+      "desc": "Invoices are sent via email or SMS with payment links, followed by automated reminders and late fee applications if needed.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this HVAC billing software work with our current accounting software?",
-      "a": "Yes. Two-way sync with Xero, QuickBooks and MYOB keeps invoicing, payments and BAS reporting accurate across your HVAC business."
+      "q": "Can Sophiie generate invoices automatically from completed HVAC jobs?",
+      "a": "Yes. Sophiie automatically generates invoices from completed HVAC jobs, applying correct labour rates, parts costs, GST, and any agreed mark-ups, then sends them via email or SMS. For broader financial management, you can integrate with [HVAC Accounting Software](/industries-why-sophiies/hvac-accounting-software)."
     },
     {
-      "q": "Can we keep using our existing field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and billing data to ServiceM8, Simpro, AroFlo or other HVAC software you already use."
+      "q": "Does the software handle recurring billing for HVAC maintenance contracts?",
+      "a": "Yes. Sophiie creates recurring invoices for maintenance contracts, service agreements, and scheduled filter replacements, sending them automatically on the due date with payment links included."
     },
     {
-      "q": "Does the software handle after-hours HVAC emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent breakdowns or commercial call-outs."
+      "q": "Will the billing software correctly apply GST and tax codes for HVAC services?",
+      "a": "Yes. Sophiie matches each job to the correct tax code (labour, parts, GST) and exports line items to your accounting software, ensuring BAS reporting is accurate and compliant."
     },
     {
-      "q": "Can Sophiie generate invoices automatically from completed jobs?",
-      "a": "Yes. Sophiie creates itemised invoices immediately upon job completion, applying correct labour rates, parts costs and mark-ups, then sends them to customers via email or SMS."
+      "q": "Can Sophiie send payment reminders and apply late fees for overdue HVAC invoices?",
+      "a": "Yes. Sophiie sends automated payment reminders via SMS or email before and after the due date, and can apply late fees according to your payment terms to improve cash flow."
     }
   ],
   "otherTrades": [

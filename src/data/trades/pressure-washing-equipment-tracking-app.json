@@ -1,81 +1,81 @@
 {
   "slug": "pressure-washing-equipment-tracking-app",
   "pageTitle": "Pressure Washing Equipment Tracking App | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your pressure washing business on autopilot. Sophiie captures calls and enquiries, tracks equipment assignments, schedules jobs, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's equipment tracking app for pressure washing businesses monitors every pressure washer, surface cleaner, and chemical kit in real-time, ensuring crews always have the right gear for each job.",
   "heroTitle": "Pressure Washing Equipment Tracking App",
-  "heroSubtitle": "24/7 AI Office Manager for Pressure Washing Companies",
-  "featuresHeading": "Why choose pressure washing equipment tracking app?",
+  "heroSubtitle": "Track every pressure washer and surface cleaner so your cleaning crews never arrive without the right equipment",
+  "featuresHeading": "Why choose Sophiie's pressure washing equipment tracking app?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Pressure Washing",
-      "desc": "Sophiie answers 24/7, qualifies jobs (driveway cleaning, commercial lots, roof washing, deck restoration), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Real-Time Equipment Location Tracking",
+      "desc": "Track every pressure washer, surface cleaner, and chemical kit in real-time, with GPS location updates when equipment moves between job sites. This ensures your crews always have the right gear for each cleaning job.",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-5.jpg"
     },
     {
-      "title": "Pressure Washing Equipment Tracking & Scheduling",
-      "desc": "Sophiie logs which pressure washers, surface cleaners and chemicals are assigned to each job, tracks maintenance schedules, and checks availability to prevent double-booking. She proposes ideal slots based on crew and gear availability, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Job-Specific Equipment Assignment",
+      "desc": "Assign specific pressure washers, hoses, and surface cleaners to each job and crew, preventing double-booking and ensuring equipment availability matches scheduled work. Works seamlessly with your [Pressure Washing App](/industries-why-sophiies/pressure-washing-app) for complete job management.",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Pressure Washing Companies",
-      "desc": "Capture job details at first contact and keep assignments, site photos, equipment checklists, chemical usage and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Usage-Based Maintenance Scheduling",
+      "desc": "Schedule maintenance based on usage hours or calendar intervals for pressure washers, pumps, and surface cleaners, with automated reminders before critical servicing dates.",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Pressure Washing Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, equipment delivery ETAs and job updates auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Equipment Utilisation Analytics",
+      "desc": "Generate reports on equipment utilisation, downtime, and maintenance costs to optimise your pressure washing fleet investment and identify underused assets.",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Pressure Washing Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, equipment capabilities and availability, turning casual browsing into booked jobs.",
+      "title": "QR Code Equipment Check-Out",
+      "desc": "Scan QR codes on pressure washers and surface cleaners to instantly check equipment in or out, update job assignments, and log maintenance activities from the field.",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (residential driveways, commercial lots, roof cleaning, deck restoration), equipment inventory, pricing, and service regions so she understands your business.",
+      "title": "Load Your Equipment Inventory",
+      "desc": "Load your pressure washing equipment inventory including pressure washers, surface cleaners, hoses, chemical kits, and GPS trackers so Sophiie knows what you own.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other pressure washing software via Zapier or API.",
+      "title": "Configure Assignments & Maintenance",
+      "desc": "Assign each piece of equipment to specific crews or vehicles, set maintenance schedules based on usage hours, and define check-out procedures.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Scan to Check Equipment Out",
+      "desc": "Crews scan QR codes to check equipment in or out for each job, with real-time updates to availability and location tracking.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, equipment assignments, quotes, invoices, maintenance reminders and follow-ups all run seamlessly in sync.",
+      "title": "Monitor Usage & Optimise Fleet",
+      "desc": "Review equipment utilisation reports, maintenance alerts, and location history to optimise your pressure washing fleet management.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this pressure washing software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your pressure washing business."
+      "q": "Can the app track our pressure washing equipment and maintenance schedules?",
+      "a": "Yes. Sophiie logs each pressure washer, surface cleaner, and chemical kit to specific jobs, tracks maintenance intervals, and ensures crews are booked with the right equipment available."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, equipment logs and job activities to your CRM or existing pressure washing software."
+      "q": "Does the app update equipment status in real-time as jobs progress?",
+      "a": "Yes. Every equipment assignment is logged against the job, with real-time updates when gear is checked in or out. This prevents double-booking and ensures your [Pressure Washing Software](/industries-why-sophiies/pressure-washing-software) has accurate inventory data."
     },
     {
-      "q": "Does the software handle after-hours emergency cleanups?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call crews for urgent spills, commercial call-outs or post-graffiti cleanups."
+      "q": "Will the app prevent double-booking of our pressure washing equipment?",
+      "a": "Yes. Sophiie tracks which pressure washers, surface cleaners, and chemical kits are assigned to each crew and job, preventing gear conflicts across multiple sites."
     },
     {
-      "q": "Can Sophiie track our pressure washing equipment and maintenance schedules?",
-      "a": "Yes. Sophiie logs equipment assignments to specific jobs, tracks maintenance intervals for your pressure washers and surface cleaners, and ensures crews are booked with the right gear available."
+      "q": "Can the app schedule maintenance reminders for our pressure washing equipment?",
+      "a": "Yes. Maintenance alerts for pressure washers, pumps, and surface cleaners are scheduled based on usage hours or calendar intervals, helping you avoid breakdowns during critical cleaning jobs. This complements your broader [Pressure Washing Management Software](/industries-why-sophiies/pressure-washing-management-software)."
     }
   ],
   "otherTrades": [

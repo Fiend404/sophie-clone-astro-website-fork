@@ -1,81 +1,81 @@
 {
   "slug": "software-for-carpet-cleaners",
   "pageTitle": "Software for Carpet Cleaners | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your carpet cleaning business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's carpet cleaning software automates scheduling, job management, and customer communications for Australian carpet cleaning businesses, keeping your team organised and efficient.",
   "heroTitle": "Software for Carpet Cleaners",
-  "heroSubtitle": "24/7 AI Office Manager for Carpet Cleaning Companies",
+  "heroSubtitle": "Streamlined scheduling software for Australian carpet cleaning businesses",
   "featuresHeading": "Why choose software for carpet cleaners?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Carpet Cleaning",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential carpet, commercial carpet, upholstery cleaning, stain removal), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Smart Job Scheduling",
+      "desc": "Automatically matches carpet cleaning jobs to available technicians based on service type, location, and drying-time requirements. Works alongside [Software for Cleaning Services](/industries-why-sophiies/software-for-cleaning-services) for broader service management.",
       "img": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/content-5.jpg"
     },
     {
-      "title": "Carpet Cleaning Scheduling Software",
-      "desc": "Sophiie checks technician availability, travel time and drying-time windows to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Drying-Time Aware Booking",
+      "desc": "Schedules carpet cleaning jobs with proper drying-time buffers between appointments, preventing overlap and ensuring quality results for every customer.",
       "img": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Carpet Cleaning Companies",
-      "desc": "Capture details at first contact and keep assignments, property notes, room measurements, before/after photos, cleaning solutions used and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Service-Specific Technician Matching",
+      "desc": "Routes steam cleaning, dry cleaning, and stain removal jobs to technicians qualified for each specific service type, ensuring the right expertise for every job.",
       "img": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Carpet Cleaning Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, pre-cleaning preparation instructions and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Residential vs Commercial Scheduling",
+      "desc": "Distinguishes between residential carpet cleaning and commercial jobs, adjusting scheduling logic for property size, access hours, and crew requirements.",
       "img": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Carpet Cleaning Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Recurring Maintenance Scheduling",
+      "desc": "Automatically books follow-up carpet cleaning appointments based on customer preferences and maintenance schedules, building predictable recurring revenue.",
       "img": "https://sophie-trade-images.b-cdn.net/carpet-cleaners/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (steam cleaning, dry cleaning, upholstery, tile & grout, stain protection), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Services",
+      "desc": "Set up your carpet cleaning service types, pricing, technician qualifications, and service areas so Sophiie understands your business model.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other carpet cleaning software via Zapier or API.",
+      "title": "Sync Technician Calendars",
+      "desc": "Connect your team's availability schedules so Sophiie can match carpet cleaning jobs to the right technician at the right time.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Automate Job Assignment",
+      "desc": "Sophiie automatically assigns incoming carpet cleaning enquiries to available technicians based on location, service type, and drying-time needs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, recurring maintenance reminders and follow-ups all run seamlessly in sync.",
+      "title": "Manage Schedule Changes",
+      "desc": "Handle rescheduling requests and unexpected delays with automatic rebooking to minimise disruption to your carpet cleaning workflow.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this carpet cleaning software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your carpet cleaning business."
+      "q": "Can the software handle different drying times for various carpet cleaning methods?",
+      "a": "Yes. Sophiie accounts for varying drying times between steam cleaning, dry cleaning, and other methods when scheduling back-to-back carpet cleaning jobs."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing carpet cleaning software."
+      "q": "Does it distinguish between residential and commercial carpet cleaning scheduling?",
+      "a": "Yes. The software recognises property types and adjusts scheduling logic for access hours, crew requirements, and job duration accordingly."
     },
     {
-      "q": "Does the software handle after-hours water damage emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent water extraction or flood restoration call-outs."
+      "q": "Can we schedule recurring maintenance cleans automatically?",
+      "a": "Yes. Set maintenance intervals for regular customers and Sophiie will automatically book follow-up carpet cleaning appointments, similar to how [Commercial Cleaning Services Software](/industries-why-sophiies/commercial-cleaning-services-software) manages recurring contracts."
     },
     {
-      "q": "Can Sophiie book cleaning appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time, job duration and drying-time requirements are checked so appointments fit your day."
+      "q": "How does the software handle technician qualifications for different cleaning methods?",
+      "a": "Each technician's certifications for specific carpet cleaning methods are tracked, ensuring jobs are only scheduled to qualified team members."
     }
   ],
   "otherTrades": [

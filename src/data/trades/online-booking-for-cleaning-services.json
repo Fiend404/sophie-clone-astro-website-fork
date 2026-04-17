@@ -1,81 +1,81 @@
 {
   "slug": "online-booking-for-cleaning-services",
   "pageTitle": "Online Booking for Cleaning Services | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Streamline your cleaning business with intelligent online booking. Sophiie captures enquiries 24/7, schedules appointments, manages your calendar, and keeps every client communication in one place.",
+  "metaDescription": "Sophiie's online booking for cleaning services lets customers book appointments 24/7 while automatically scheduling cleaners based on availability, location, and travel time.",
   "heroTitle": "Online Booking for Cleaning Services",
-  "heroSubtitle": "24/7 AI Office Manager for Cleaning Companies",
+  "heroSubtitle": "Self-service booking software for Australian cleaning companies",
   "featuresHeading": "Why choose online booking for cleaning services?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/cleaning-services/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Cleaning Services",
-      "desc": "Sophiie answers 24/7, qualifies jobs (regular cleaning, deep cleaning, end-of-lease, commercial), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "24/7 Self-Service Booking",
+      "desc": "Let customers book cleaning appointments 24/7 through your website or SMS without waiting for office hours. Sophiie instantly checks cleaner availability and confirms the booking with an SMS containing service details and a self-service reschedule link.",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/content-5.jpg"
     },
     {
-      "title": "Cleaning Service Scheduling Software",
-      "desc": "Sophiie checks cleaner availability, travel time and appointment windows to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Cleaner Assignment",
+      "desc": "Sophiie automatically assigns bookings to available cleaners based on their service suburbs, licence requirements, and travel time between jobs, optimising your daily cleaning rounds.",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Cleaning Companies",
-      "desc": "Capture details at first contact and keep assignments, property notes, checklists, photos and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between cleaners and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Automatic Rescheduling",
+      "desc": "When a cleaner runs late or a customer needs to reschedule, Sophiie finds the next suitable time slot and updates both parties automatically, keeping your cleaning schedule running smoothly.",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Cleaning Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, arrival ETAs and access instructions auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Travel-Time Optimised Scheduling",
+      "desc": "Sophiie calculates realistic travel buffers between suburbs when booking back-to-back cleaning jobs, ensuring your team has enough time to move between locations without rushing. This complements the detailed job planning in [Commercial Cleaning Services Software](/industries-why-sophiies/commercial-cleaning-services-software) for larger contracts.",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Cleaning Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked cleaning appointments.",
+      "title": "Recurring Service Management",
+      "desc": "Manage recurring cleaning appointments with custom frequencies (weekly, fortnightly, monthly) that automatically populate your cleaner's calendar and send reminders to customers before each visit.",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (regular cleaning, deep cleaning, end-of-lease, commercial), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Cleaning Team",
+      "desc": "Set up each cleaner's service areas, working hours, and licence requirements so Sophiie knows exactly who can take which cleaning job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other cleaning business software via Zapier or API.",
+      "title": "Connect Booking Channels",
+      "desc": "Add your booking widget to your website and connect your business phone line so enquiries flow into Sophiie's scheduling engine 24/7.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Automate Appointment Booking",
+      "desc": "Sophiie matches each cleaning enquiry to the best available cleaner and books it into their calendar with travel-time buffers between jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, recurring service reminders and follow-ups all run seamlessly in sync.",
+      "title": "Send Confirmations & Reminders",
+      "desc": "Customers receive instant SMS confirmations and automated reminders before each cleaning appointment, with self-service options to reschedule if needed.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this online booking system work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your cleaning business."
+      "q": "Will the online booking system sync with our existing cleaner calendars?",
+      "a": "Yes. Sophiie integrates with Google Calendar and Outlook, syncing availability across all your cleaners so bookings never double-book or clash."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing cleaning service software."
+      "q": "Can customers book different types of cleaning services online?",
+      "a": "Yes. Customers can book regular cleaning services, one-off deep cleans, end-of-lease cleans, and commercial cleaning directly through your website or via SMS\u2014all managed through your [Software for Cleaning Services](/industries-why-sophiies/software-for-cleaning-services)."
     },
     {
-      "q": "Does the system handle after-hours booking enquiries?",
-      "a": "Yes. AI phone answering runs 24/7 so potential clients can book cleaning appointments even when your office is closed."
+      "q": "Do customers receive booking confirmations and reminders?",
+      "a": "Yes. Sophiie sends SMS confirmations immediately after booking and automated reminders 24 hours before the appointment to reduce no-shows. The same reminders are used by [Commercial Cleaning Services Software](/industries-why-sophiies/commercial-cleaning-services-software) for larger commercial clients."
     },
     {
-      "q": "Can Sophiie book cleaning appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and cleaner assignments are checked so jobs are scheduled correctly."
+      "q": "Can the system schedule cleaners based on their location and availability?",
+      "a": "Yes. Sophiie checks each cleaner's availability, service suburbs, and travel time between jobs to schedule appointments efficiently, avoiding wasted travel and ensuring timely arrivals."
     }
   ],
   "otherTrades": [

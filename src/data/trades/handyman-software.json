@@ -1,81 +1,81 @@
 {
   "slug": "handyman-software",
   "pageTitle": "Handyman Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your handyman business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's handyman software manages your entire business\u2014from job booking and scheduling to customer communications and field management\u2014all in one integrated platform.",
   "heroTitle": "Handyman Software",
-  "heroSubtitle": "24/7 AI Office Manager for Handyman Services",
-  "featuresHeading": "Why choose handyman software?",
+  "heroSubtitle": "Complete business management software for Australian handyman companies",
+  "featuresHeading": "Why choose Sophiie's handyman software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/handyman/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Handyman Services",
-      "desc": "Sophiie answers 24/7, qualifies jobs (general repairs, carpentry, painting, furniture assembly, maintenance), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Job Booking",
+      "desc": "Sophiie automatically books incoming handyman jobs into the first available slot based on tradesperson skills, location, and existing schedule, eliminating manual diary management.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/content-5.jpg"
     },
     {
-      "title": "Handyman Scheduling Software",
-      "desc": "Sophiie checks your availability, travel time and job duration to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Reschedule Management",
+      "desc": "When customers need to reschedule or jobs run over, Sophiie finds the next compatible time and sends instant SMS updates to both parties, keeping your schedule optimised.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Handyman Businesses",
-      "desc": "Capture details at first contact and keep assignments, site notes, job photos, materials lists and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Time Aware Scheduling",
+      "desc": "Sophiie factors realistic travel times between suburbs when scheduling back-to-back jobs, preventing scheduling clashes and ensuring handymen arrive on time for every appointment.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Handyman Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, material updates and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Skill-Based Job Matching",
+      "desc": "Sophiie matches each job to handymen with the right skills and tools for the task, whether it's carpentry, plumbing repairs, or general maintenance work. This works seamlessly with [Handyman Dispatch Software](/industries-why-sophiies/handyman-dispatch-software) for on-the-day coordination.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Handyman Services",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Automated Customer Communications",
+      "desc": "Customers receive branded SMS confirmations with arrival windows and self-service rescheduling links, while handymen get daily schedule updates via their preferred communication method.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (general repairs, maintenance, carpentry, painting, furniture assembly), pricing, and service regions so she understands your business.",
+      "title": "Set Up Your Services",
+      "desc": "Configure your handyman services, pricing, service areas, and team skills so Sophiie understands your business operations and can schedule jobs accurately.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other handyman software via Zapier or API.",
+      "title": "Integrate Your Systems",
+      "desc": "Connect your calendars, field management tools, and communication channels so Sophiie has real-time visibility of availability and can schedule appointments seamlessly.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Capture Every Enquiry",
+      "desc": "Route incoming calls, messages, and web enquiries to Sophiie, who qualifies each job and prepares it for scheduling based on your configured parameters.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, job reminders and follow-ups all run seamlessly in sync.",
+      "title": "Automate Scheduling & Follow-ups",
+      "desc": "Sophiie automatically books jobs into available slots, sends confirmations and reminders, manages rescheduling, and keeps all job information organised in one place. For self-service options, consider [Handyman Booking Software](/industries-why-sophiies/handyman-booking-software).",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this handyman software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your handyman business."
+      "q": "Can the software sync with my existing calendar and field management tools?",
+      "a": "Yes. Sophiie's handyman software syncs with Google Calendar, Outlook, and popular field management apps to ensure appointments are accurately scheduled and avoid double-bookings."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing handyman software."
+      "q": "Will the software assign jobs to the right handyman based on their skills?",
+      "a": "Yes. Sophiie automatically matches each job to the best available handyman based on skills, location, and availability, ensuring qualified tradespeople handle appropriate tasks."
     },
     {
-      "q": "Does the software handle after-hours emergency repairs?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call staff for urgent repairs or lockouts."
+      "q": "Do customers receive confirmation and reminders for their scheduled appointments?",
+      "a": "Yes. Sophiie sends SMS confirmations with job details, arrival windows, and self-service rescheduling links, reducing no-shows and last-minute cancellations."
     },
     {
-      "q": "Can Sophiie book jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and job types are checked so appointments are scheduled accurately."
+      "q": "Can the software manage rescheduling when jobs run over or plans change?",
+      "a": "Yes. Sophiie handles job rescheduling automatically, finding the next available slot and notifying both the customer and handyman, while maintaining customer history in [Handyman CRM Software](/industries-why-sophiies/handyman-crm)."
     }
   ],
   "otherTrades": [

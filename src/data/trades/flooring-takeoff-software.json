@@ -1,81 +1,81 @@
 {
   "slug": "flooring-takeoff-software",
   "pageTitle": "Flooring Takeoff Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your flooring business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules measure-ups and installs, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's flooring takeoff software calculates exact material quantities from floor plans and customer enquiries, generating accurate materials lists for carpet, timber, tile and vinyl installations.",
   "heroTitle": "Flooring Takeoff Software",
-  "heroSubtitle": "24/7 AI Office Manager for Flooring Contractors",
-  "featuresHeading": "Why choose flooring takeoff software?",
+  "heroSubtitle": "Accurate material calculations for Australian flooring contractors",
+  "featuresHeading": "Why choose Sophiie's flooring takeoff software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Flooring",
-      "desc": "Sophiie answers 24/7, qualifies jobs (carpet, tile, hardwood, vinyl, commercial takeoffs), books measure-ups into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Material Calculations",
+      "desc": "Upload floor plans or enter room dimensions to automatically calculate exact material quantities for carpet, timber, tiles, and vinyl, including standard waste percentages for each flooring type.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg"
     },
     {
-      "title": "Flooring Scheduling Software",
-      "desc": "Sophiie checks estimator availability, travel time and installation windows to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Enquiry-Driven Takeoff Creation",
+      "desc": "Sophiie captures room measurements, flooring preferences, and installation details from customer enquiries, automatically populating your takeoff files with accurate project specifications.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Flooring Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, room measurements, material calculations and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between estimators and installers and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Quote-Ready Materials Lists",
+      "desc": "Generate detailed materials lists with supplier SKUs, quantities, and pricing that flow directly into professional quotes for your flooring customers.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Flooring Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, material delay notices and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Project-Wide Data Sync",
+      "desc": "Sync takeoff data with your [Flooring Business Software](/industries-why-sophiies/flooring-business-software) to ensure material requirements align with scheduled installations and crew assignments.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Flooring Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about flooring types, pricing and availability, turning casual browsing into booked measure-ups.",
+      "title": "Version-Controlled Takeoff History",
+      "desc": "Maintain a complete history of every takeoff, including revisions, material changes, and final quantities, for accurate job costing and future reference.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (carpet, tile, hardwood, vinyl, commercial takeoffs), pricing, and service regions so she understands your flooring business.",
+      "title": "Set Up Your Material Library",
+      "desc": "Configure your standard flooring materials, waste percentages, and supplier pricing so Sophiie calculates accurate quantities and costs for every job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, Square, Floorforce, Measure Square or other flooring takeoff software via Zapier or API.",
+      "title": "Input Floor Plans or Dimensions",
+      "desc": "Import floor plans or enter room dimensions, and Sophiie automatically calculates material requirements based on the selected flooring type and installation pattern.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Materials List",
+      "desc": "Review the automatically generated materials list, adjust quantities if needed, and attach the takeoff to the customer's job file for estimator approval.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, material order confirmations and follow-ups all run seamlessly in sync.",
+      "title": "Export to Quoting System",
+      "desc": "Export the completed takeoff to your quoting system or [Flooring Estimating Software](/industries-why-sophiies/flooring-estimating-software) to create professional customer quotes.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this flooring takeoff software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your flooring company."
+      "q": "Does your takeoff software integrate with existing flooring estimating software?",
+      "a": "Yes. Sophiie's takeoff software integrates with popular flooring estimating platforms via Zapier or API, ensuring your material calculations and room measurements flow seamlessly into quotes."
     },
     {
-      "q": "Can we keep using our existing takeoff or estimating software?",
-      "a": "Yes. Use Zapier or API to push contacts, measurements and job activities to your flooring takeoff software or existing CRM."
+      "q": "How accurate are the material quantity calculations?",
+      "a": "Yes. The software automatically calculates waste percentages for each flooring type (carpet, timber, tiles) based on room dimensions and installation patterns, helping you order the right amount of materials. For comprehensive quote generation, consider [Flooring Estimating Software](/industries-why-sophiies/flooring-estimating-software)."
     },
     {
-      "q": "Does the software handle after-hours flooring enquiries?",
-      "a": "Yes. AI phone answering runs 24/7 to capture after-hours leads, qualify urgent requests and book measure-ups for the next business day."
+      "q": "Can the software generate materials lists from customer enquiries?",
+      "a": "Yes. Sophiie's takeoff software captures room dimensions, flooring type, and installation details from customer enquiries, automatically generating a detailed materials list for your estimators to review and approve."
     },
     {
-      "q": "Can Sophiie book measure-ups directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and flooring software. Availability, travel time and estimator skills are checked so appointments are assigned to the right person."
+      "q": "Will takeoff files link to scheduled measure-up appointments?",
+      "a": "Yes. Once a measure-up is scheduled via [Flooring Scheduling Software](/industries-why-sophiies/flooring-scheduling-software), Sophiie attaches the job details and site notes directly to the takeoff file for your estimator's reference."
     }
   ],
   "otherTrades": [

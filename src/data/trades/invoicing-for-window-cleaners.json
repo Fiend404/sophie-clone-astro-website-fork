@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-window-cleaners",
+  "pageTitle": "AI Invoice Generator for Window Cleaning | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for window cleaners creates compliant Australian tax invoices automatically from completed jobs, with branded templates and automated payment reminders.",
+  "heroTitle": "AI Invoice Generator for Window Cleaning",
+  "heroSubtitle": "Automated invoicing for Australian window cleaning businesses, from job completion to payment",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for window cleaning?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/window-cleaners/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/window-cleaners/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Tax Invoice Generation",
+      "desc": "Sophiie automatically creates Australian tax invoices from completed window cleaning job notes, calculating GST, applying your business branding, and including all required compliance details without manual data entry.",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/content-5.jpg"
+    },
+    {
+      "title": "Professional Branded Delivery",
+      "desc": "Invoices are sent via email or SMS immediately after job completion, with professional branding and secure payment links that allow customers to pay instantly with credit card or bank transfer.",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/content-3.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie tracks unpaid invoices and automatically sends polite payment reminders via SMS or email, reducing your time spent chasing payments and improving cash flow for your window cleaning business.",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/ai-office.jpg"
+    },
+    {
+      "title": "Flexible Billing for All Jobs",
+      "desc": "The system handles both one-off residential window cleaning jobs and recurring commercial contracts, automatically applying contract rates, frequency discounts, and custom pricing based on building type and window count.",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/ai-msg.jpg"
+    },
+    {
+      "title": "Seamless Job Management Integration",
+      "desc": "Sophiie integrates with your existing window cleaning job management system, pulling completed job details to create accurate invoices. This works seamlessly with [AI Scheduling Assistant for Window Cleaning](/industries-why-sophiies/smart-scheduling-for-window-cleaners) to ensure every scheduled job flows through to invoicing automatically.",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Business Profile",
+      "desc": "Connect Sophiie to your window cleaning job management system or manually enter your business details, GST registration, and invoice branding preferences.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture Completed Job Details",
+      "desc": "When a window cleaning job is completed, Sophiie pulls the job details including window counts, building types, service notes, and any additional charges.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Generate Compliant Invoices",
+      "desc": "Sophiie automatically generates a compliant Australian tax invoice with GST calculations, your branding, and secure payment links, ready for immediate delivery.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Deliver and Track Payments",
+      "desc": "Invoices are sent automatically via email or SMS, with payment reminders following up on overdue amounts to ensure you get paid faster.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the invoices be compliant with Australian tax requirements?",
+      "a": "Yes. Sophiie's AI generates Australian tax invoices with GST calculations, business details, and service descriptions automatically from completed job notes, eliminating manual entry errors."
+    },
+    {
+      "q": "How are invoices delivered to customers?",
+      "a": "Yes. Invoices are sent automatically via email or SMS with professional branding and secure payment links, and payment reminders are sent if invoices remain unpaid after the due date."
+    },
+    {
+      "q": "Can the system integrate with my existing window cleaning job management?",
+      "a": "Absolutely. Sophiie's invoice generator integrates with your existing job management system, pulling completed job details including window counts, building types, and service notes to create accurate invoices with minimal manual input. This works alongside [AI Jobs Manager for Tradies for Window Cleaning](/industries-why-sophiies/jobs-manager-for-window-cleaners) to streamline your entire workflow."
+    },
+    {
+      "q": "Does it handle both one-off and recurring window cleaning contracts?",
+      "a": "Yes. Sophiie generates invoices for both one-off residential window cleaning jobs and ongoing commercial contracts, automatically applying contract rates and frequency discounts where applicable. Repeat customer details from [AI CRM Management for Window Cleaning](/industries-why-sophiies/customer-crm-for-window-cleaners) ensure consistent billing information across all their properties."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-window-cleaners",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI CRM Management for Window Cleaning",
+      "title": "AI CRM Management for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-window-cleaners",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Window Cleaning",
+      "title": "AI Jobs Manager for Tradies for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Invoice Generator for HVAC",
+      "title": "AI Invoice Generator for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Appliance Repair",
+      "title": "AI Invoice Generator for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/window-cleaning",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Office Manager for Window Cleaning",
+      "title": "AI Office Manager for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

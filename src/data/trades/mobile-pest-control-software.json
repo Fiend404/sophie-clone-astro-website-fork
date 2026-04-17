@@ -1,81 +1,81 @@
 {
   "slug": "mobile-pest-control-software",
   "pageTitle": "Mobile Pest Control Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Manage your pest control field teams from anywhere. Sophiie's mobile pest control software captures calls, schedules jobs, manages field data, and keeps your team connected in real time.",
+  "metaDescription": "Sophiie's mobile pest control software schedules, dispatches, and tracks field technicians in real-time so your team can focus on treatments, not admin.",
   "heroTitle": "Mobile Pest Control Software",
-  "heroSubtitle": "24/7 AI Office Manager for Field Service Teams",
+  "heroSubtitle": "Mobile scheduling and dispatch for Australian pest control field teams",
   "featuresHeading": "Why choose mobile pest control software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Mobile Pest Control",
-      "desc": "Sophiie answers 24/7, qualifies jobs (general pest, termite, rodent, commercial), books into your field team's calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Real-Time Field Dispatch",
+      "desc": "Sophiie assigns incoming pest control jobs to the nearest available technician based on location, skill set, and current workload, with real-time updates to both office and field teams.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
     },
     {
-      "title": "Mobile Scheduling Software for Pest Control",
-      "desc": "Sophiie checks technician availability, travel time and treatment windows to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Mobile Job Management",
+      "desc": "Technicians receive complete job details, customer history, and treatment notes on their mobile devices, with offline access for remote sites and automatic sync when connection returns.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
     },
     {
-      "title": "Mobile Field Management Software for Pest Control",
-      "desc": "Capture details at first contact and keep assignments, site notes, treatment photos, chemical usage and job status accessible on mobile devices from enquiry to paid. Centralised digital records support smoother hand-offs between office and field teams and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "GPS Route Optimisation",
+      "desc": "Scheduled jobs include optimised travel routes between suburbs, minimising drive time and fuel costs while ensuring technicians arrive on time for each appointment.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Mobile Pest Control Teams",
-      "desc": "Centralise SMS and email so quotes, confirmations, pre-treatment prep instructions and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Live Technician Tracking",
+      "desc": "Office staff see real-time technician locations and job progress without disruptive check-in calls, enabling better coordination for urgent call-outs and schedule changes.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Pest Control Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about treatments, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Field Data Capture",
+      "desc": "Technicians record treatment details, chemical usage, and site photos directly in the mobile app, creating accurate digital records that sync with your [Pest Control CRM](/industries-why-sophiies/pest-control-crm).",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (general pest, termite inspections, rodent control, commercial contracts), pricing, and service regions so she understands your mobile pest control business.",
+      "title": "Configure Technician Profiles",
+      "desc": "Set up each technician's service areas, certifications, and vehicle details so Sophiie knows exactly who can handle which pest control jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other mobile pest control software via Zapier or API.",
+      "title": "Receive Mobile Enquiries",
+      "desc": "Calls, SMS, and web enquiries are captured 24/7 and qualified for urgency, pest type, and location before routing to available field teams.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Dispatch to Nearest Tech",
+      "desc": "Sophiie matches each job to the closest qualified technician with optimal travel routing and sends full details to their mobile device.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, recurring service reminders and follow-ups all run seamlessly in sync with your mobile field teams.",
+      "title": "Track and Update Progress",
+      "desc": "Technicians update job status in real-time while office staff monitor progress and handle schedule adjustments through the [Pest Control Dispatch Software](/industries-why-sophiies/pest-control-dispatch-software).",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this mobile pest control software work offline in the field?",
-      "a": "Yes. Sophiie integrates with mobile field management tools that support offline data capture, syncing automatically when connection is restored so technicians can work anywhere."
+      "q": "Does the software work offline for technicians in remote areas?",
+      "a": "Yes. Technicians can access job details, record treatments, and capture photos offline, with automatic sync when connection is restored so field data is never lost."
     },
     {
-      "q": "Can we track technician locations and job progress in real time?",
-      "a": "Yes. GPS tracking and status updates keep office staff informed of technician locations and job completion without disruptive calls to field teams."
+      "q": "Can we see where our technicians are in real-time?",
+      "a": "Yes. GPS tracking provides live location updates on a map view, helping dispatchers coordinate urgent jobs and optimise daily routes for efficiency."
     },
     {
-      "q": "Does the software handle after-hours pest emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent infestations or commercial call-outs."
+      "q": "How does it handle emergency pest call-outs?",
+      "a": "Sophiie identifies urgent enquiries based on pest type and customer description, then prioritises dispatch to available technicians with the shortest response times."
     },
     {
-      "q": "Can Sophiie book jobs directly into our mobile field service calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and technician skills are checked so jobs are assigned to the right mobile technician."
+      "q": "Can customers track their technician's arrival time?",
+      "a": "Yes. Customers receive SMS updates with technician details and estimated arrival windows, similar to features in [Pest Control SMS](/industries-why-sophiies/pest-control-sms), reducing wait-time enquiries."
     }
   ],
   "otherTrades": [

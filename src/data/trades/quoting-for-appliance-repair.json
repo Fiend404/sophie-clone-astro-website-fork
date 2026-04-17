@@ -1,0 +1,125 @@
+{
+  "slug": "quoting-for-appliance-repair",
+  "pageTitle": "AI Quoting Software for Appliance Repair | Sophiie AI",
+  "metaDescription": "Sophiie's AI quoting software for appliance repair businesses creates accurate, same-day quotes for fridge, oven, and washing machine repairs without manual data entry.",
+  "heroTitle": "AI Quoting Software for Appliance Repair",
+  "heroSubtitle": "Instant AI-generated quotes for Australian appliance repair technicians",
+  "featuresHeading": "Why choose Sophiie's AI quoting software for appliance repair?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Part & Labour Pricing",
+      "desc": "Sophiie instantly matches appliance models and fault descriptions to manufacturer-recommended parts and standard labour times, generating accurate quotes in minutes. Once approved, jobs flow seamlessly into [AI Jobs Manager for Tradies for Appliance Repair](/industries-why-sophiies/jobs-manager-for-appliance-repair) for tracking.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
+    },
+    {
+      "title": "Brand & Model Recognition",
+      "desc": "The AI identifies over 500 appliance brands and thousands of models from customer descriptions, pulling correct technical specifications and common fault histories for precise quoting.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
+    },
+    {
+      "title": "Same-Day Quote Delivery",
+      "desc": "Every enquiry received via phone, SMS, or web form gets a professional quote emailed or messaged back within the hour, turning lookers into booked jobs faster.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
+    },
+    {
+      "title": "Warranty & Recall Flagging",
+      "desc": "Sophiie checks each appliance against active manufacturer warranties and recall notices before quoting, ensuring your repair quote reflects any coverage or safety issues.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
+    },
+    {
+      "title": "Customer History Integration",
+      "desc": "Previous repair quotes and invoices for returning customers are automatically referenced, so repeat appliance issues get consistent pricing without manual lookups. All customer interactions sync with your [AI CRM Management for Appliance Repair](/industries-why-sophiies/customer-crm-for-appliance-repair).",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your pricing",
+      "desc": "Set your hourly labour rates, markups on common appliance parts, and standard service call fees so every quote reflects your actual business costs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every repair enquiry",
+      "desc": "Sophiie answers calls and messages 24/7, asking the right questions about appliance type, brand, model, and symptoms to gather quoting essentials.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "AI generates the quote",
+      "desc": "Using the captured details, Sophiie matches parts, calculates labour based on standard repair times, and builds a professional PDF quote ready for customer review.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Deliver and track acceptance",
+      "desc": "The quote is sent instantly via SMS or email, with a tracking link showing when the customer views it and whether they accept to book the repair.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How accurate are the AI-generated quotes for appliance repairs?",
+      "a": "Sophiie's quotes are based on manufacturer-recommended parts pricing, standard labour times for common repairs, and your configured rates. For complex or unusual faults, technicians can review and adjust before sending."
+    },
+    {
+      "q": "Can Sophiie quote for both domestic and commercial appliances?",
+      "a": "Yes. The system recognises domestic whitegoods as well as commercial kitchen, laundry, and refrigeration equipment, applying appropriate labour and parts pricing for each category."
+    },
+    {
+      "q": "What happens after a customer accepts a quote?",
+      "a": "Accepted quotes automatically create a job card with all details, ready for scheduling. The job flows into your workflow and can be tracked through completion using [AI Jobs Manager for Tradies for Appliance Repair](/industries-why-sophiies/jobs-manager-for-appliance-repair)."
+    },
+    {
+      "q": "Does the quoting software integrate with invoicing?",
+      "a": "Yes. Once a repair is completed, the accepted quote details transfer directly to [AI Invoice Generator for Appliance Repair](/industries-why-sophiies/invoicing-for-appliance-repair) for fast, accurate invoicing without re\u2011entering data."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/invoicing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Appliance Repair",
+      "title": "AI Invoice Generator for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI CRM Management for Appliance Repair",
+      "title": "AI CRM Management for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Quoting Software for Arborist & Tree Services",
+      "title": "AI Quoting Software for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Quoting Software for Auto Detailing",
+      "title": "AI Quoting Software for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Office Manager for Appliance Repair",
+      "title": "AI Office Manager for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Businesses"
+    },
+    {
+      "href": "/quoting",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Quoting Software",
+      "title": "AI Quoting Software",
+      "description": "Sophiie's AI Quoting Software for Australian trade businesses"
+    }
+  ]
+}

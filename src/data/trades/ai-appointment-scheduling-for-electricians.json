@@ -1,81 +1,81 @@
 {
   "slug": "ai-appointment-scheduling-for-electricians",
   "pageTitle": "AI Appointment Scheduling for Electricians | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Automate your electrical business with AI appointment scheduling. Sophiie checks availability, qualifies jobs, books into your calendar, sends confirmations and chases reschedules 24/7 without a receptionist.",
+  "metaDescription": "Sophiie's AI appointment scheduling for electricians books, confirms, and manages every job 24/7, so your sparkies' calendars stay full and your customers never miss a booking.",
   "heroTitle": "AI Appointment Scheduling for Electricians",
-  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
+  "heroSubtitle": "24/7 AI-powered appointment booking for Australian electrical contractors",
   "featuresHeading": "Why choose AI appointment scheduling for electricians?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
-      "title": "Smart Calendar Booking for Electrical Jobs",
-      "desc": "Sophiie checks electrician availability, travel time between jobs, emergency priority levels and skill requirements to propose the ideal appointment slot, then books it directly into your calendar. Behaviourally framed SMS confirmations have shown ~32% fewer missed appointments, keeping your schedule and revenue consistent.",
+      "title": "Intelligent Electrician Calendar Booking",
+      "desc": "Sophiie checks each electrician's availability, licence class, and service suburbs to book the ideal appointment slot directly into their calendar, eliminating manual diary juggling.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
     },
     {
-      "title": "24/7 AI Job Qualification & Booking",
-      "desc": "Sophiie answers enquiries around the clock, qualifies the job type (emergency call-out, switchboard upgrade, safety inspection, solar installation, commercial fit-out), collects site details and books the appointment without any manual input. Leads that come in after hours are captured and scheduled rather than lost.",
+      "title": "24/7 AI Job Qualification & Routing",
+      "desc": "Enquiries via calls, SMS, and web forms are qualified 24/7 for job type, urgency, and location, then routed to the scheduling engine with no manual triage required.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
     },
     {
-      "title": "Automated Reminders & Reschedule Handling",
-      "desc": "Sophiie sends branded appointment confirmations and day-before reminders by SMS or email, and handles reschedule requests from customers automatically by finding the next available slot. Reducing no-shows and last-minute gaps protects daily revenue without office staff needing to manage the calendar manually.",
+      "title": "Automated Appointment Confirmations & Reminders",
+      "desc": "Sophiie sends branded SMS confirmations and day-before reminders, and automatically handles reschedule requests by finding the next available qualified electrician.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
     },
     {
-      "title": "Multi-Electrician Dispatch & Routing",
-      "desc": "For teams with multiple electricians, Sophiie assigns bookings based on availability, location, licence type and job priority so the right person is always sent to the right job. Travel time is factored into slot proposals so your day runs to schedule rather than falling behind by lunchtime.",
+      "title": "Multi-Electrician Dispatch & Travel Buffers",
+      "desc": "For teams, Sophiie assigns bookings based on electrician location, licence type, and job priority, factoring in realistic travel buffers to keep your whole day on schedule. This complements broader workflows managed in [Job Management Software for Electricians](/industries-why-sophiies/job-management-software-for-electricians).",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
     },
     {
-      "title": "Calendar Sync with Existing Electrical Software",
-      "desc": "Sophiie plugs into Google Calendar, Outlook, ServiceM8, Simpro and Jobber via native sync or Zapier so bookings flow into whatever job management software your business already uses. No double entry, no conflicting schedules, no lost jobs.",
+      "title": "Seamless Calendar & Software Integration",
+      "desc": "Sophiie syncs with Google Calendar, Outlook, and popular trade software via Zapier or API, ensuring all appointments flow into your team's live schedule without conflicts.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your electrical services (emergency repairs, switchboard upgrades, safety inspections, commercial fit-outs), service regions, team availability rules and job priority settings.",
+      "title": "Configure your electrician team",
+      "desc": "Define each electrician's licence class, service suburbs, working hours, and job types so Sophiie knows exactly who can take which appointment.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Calendar & Tools",
-      "desc": "Sync Google Calendar, Outlook, ServiceM8, Simpro or Jobber so Sophiie books directly into your live schedule via Zapier or API.",
+      "title": "Sync your live calendars",
+      "desc": "Connect Sophiie to your team's Google Calendar, Outlook, or trade software so all bookings sync directly into your live schedule.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site so every enquiry channel feeds the same scheduler.",
+      "title": "Capture every enquiry channel",
+      "desc": "Route your business calls and messages to Sophiie so every enquiry is captured and qualified for scheduling, day or night.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Confirmations & Follow-Ups",
-      "desc": "Booking confirmations, day-before reminders, reschedule handling and post-job follow-ups all run automatically without touching the calendar.",
+      "title": "Automate booking & notifications",
+      "desc": "Sophiie automatically books the job, sends confirmations and reminders, and handles any reschedule requests, keeping your schedule optimised without manual work.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Can Sophiie book appointments directly into our electricians' calendars?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, ServiceM8 and Simpro, checking availability, travel time and job type before confirming the booking."
+      "q": "Can the AI scheduler book directly into our electricians' calendars?",
+      "a": "Yes. Sophiie links directly to Google Calendar, Outlook, ServiceM8 and Simpro, checking availability and booking appointments automatically without double entry."
     },
     {
-      "q": "Does the scheduling handle after-hours emergency call-outs?",
-      "a": "Yes. Sophiie qualifies urgent jobs around the clock and routes emergency call-outs to your on-call electrician immediately, so power faults and safety hazards are never missed."
+      "q": "Does it handle after-hours emergency call-out scheduling?",
+      "a": "Yes. Sophiie qualifies urgent electrical jobs 24/7 and can route emergency call-outs to your on-call electrician immediately, ensuring critical issues are scheduled without delay."
     },
     {
-      "q": "Can it assign jobs to the right electrician based on licence type or location?",
-      "a": "Yes. Sophiie matches each booking to the closest available electrician with the right licence and skill set, factoring in travel time so the day stays on schedule."
+      "q": "Can it assign appointments based on electrician licence and location?",
+      "a": "Yes. Sophiie matches each booking to the nearest available electrician with the correct licence class and skills, factoring in travel time between suburbs for efficient scheduling."
     },
     {
-      "q": "How does Sophiie reduce no-shows and last-minute cancellations?",
-      "a": "Sophiie sends SMS and email confirmations at booking and a reminder the day before. Customers who need to reschedule can do so via a reply link, with the next available slot filled automatically."
+      "q": "How does it handle last-minute cancellations and reschedules?",
+      "a": "Sophiie sends SMS confirmations and reminders, and provides a self-service reschedule link. If a customer cancels, Sophiie automatically fills the slot with the next suitable job from your waitlist or enquiry queue."
     }
   ],
   "otherTrades": [

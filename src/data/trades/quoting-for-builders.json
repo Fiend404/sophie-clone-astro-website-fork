@@ -1,0 +1,125 @@
+{
+  "slug": "quoting-for-builders",
+  "pageTitle": "AI Quoting Software for Builders | Sophiie AI",
+  "metaDescription": "Sophiie's AI quoting software for builders captures enquiries, calculates precise quotes, and secures jobs 24/7, turning leads into scheduled work instantly.",
+  "heroTitle": "AI Quoting Software for Builders",
+  "heroSubtitle": "Automated, accurate quotes for Australian building contractors",
+  "featuresHeading": "Why choose AI quoting software for builders?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/builders/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/builders/ai-office.jpg",
+  "features": [
+    {
+      "title": "24/7 Quote Enquiry Capture",
+      "desc": "Sophiie qualifies every incoming call, SMS, or web enquiry 24/7, asking key questions about the building project to gather all necessary details for an accurate quote.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/content-5.jpg"
+    },
+    {
+      "title": "Automatic Quote Generation",
+      "desc": "Based on your configured rates for labour, materials, and project types, Sophiie automatically generates a detailed, itemised quote for the customer, ensuring consistency and saving hours of manual calculation.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/content-3.jpg"
+    },
+    {
+      "title": "Instant Quote Delivery & Tracking",
+      "desc": "Generated quotes are sent instantly via SMS or email with a secure acceptance link. Sophiie tracks which quotes are viewed, accepted, or need follow-up, streamlining your sales pipeline.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/ai-office.jpg"
+    },
+    {
+      "title": "Centralised Quote Management",
+      "desc": "Sophiie organises all quotes, customer details, and project specifications in a central dashboard. Easily search and reference past quotes for repeat business or similar projects, integrating seamlessly with other trade-specific tools like [AI Quoting Software for Plumbing](/industries-why-sophiies/quoting-for-plumbers).",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/ai-msg.jpg"
+    },
+    {
+      "title": "Seamless Job Creation from Quotes",
+      "desc": "Accepted quotes automatically create a job in your schedule with all captured details, ensuring a smooth handover from sales to operations without double-handling information.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set your pricing rules",
+      "desc": "Configure your standard labour rates, material costs, and common project templates so Sophiie knows exactly how to price each job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every project enquiry",
+      "desc": "Sophiie answers calls and messages around the clock, asking detailed questions about the building project to capture everything needed for a quote.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Generate and send the quote",
+      "desc": "Using your pricing rules, Sophiie generates a detailed, itemised quote and sends it to the customer via their preferred channel.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track acceptance and schedule work",
+      "desc": "Track quote views and acceptances, then automatically schedule accepted jobs into your calendar with all project details attached.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie accurately quote for complex building projects?",
+      "a": "Yes. Sophiie asks the caller about the project scope, location, materials, and timeline, then calculates a quote based on your pre-set rates and labour costs. This structured approach ensures every enquiry receives a consistent, accurate estimate."
+    },
+    {
+      "q": "Does the AI use my actual pricing and rates?",
+      "a": "Yes. Sophiie can be trained on your standard rates for labour, materials, and common project types, then applies those rates to each new enquiry. You can review and adjust any quote before it's sent, just like you would with [AI Quoting Software for Carpentry](/industries-why-sophiies/quoting-for-carpenters)."
+    },
+    {
+      "q": "Will customers receive the quote and be able to accept it?",
+      "a": "Yes. Sophiie sends the quote via SMS or email with a secure link for the customer to review and accept. Once accepted, the job is automatically scheduled into your calendar, eliminating manual follow-up and data entry."
+    },
+    {
+      "q": "Can I track and manage all my quotes in one place?",
+      "a": "Yes. Sophiie stores all quote details, customer information, and acceptance status in one place. You can search past quotes by address, customer name, or project type, making it easy to reference previous work for similar jobs, much like [AI Quoting Software for Roofing](/industries-why-sophiies/quoting-for-roofers) does for roofers."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/invoicing-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Builders",
+      "title": "AI Invoice Generator for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI CRM Management for Builders",
+      "title": "AI CRM Management for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Quoting Software for Carpentry",
+      "title": "AI Quoting Software for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-cleaning-services",
+      "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+      "alt": "AI Quoting Software for Cleaning Services",
+      "title": "AI Quoting Software for Cleaning Services",
+      "description": "24/7 AI Office Manager for Cleaning Services"
+    },
+    {
+      "href": "/industries-why-sophiies/builders-job",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Office Manager for Builders",
+      "title": "AI Office Manager for Builders",
+      "description": "24/7 AI Office Manager for Builders Businesses"
+    },
+    {
+      "href": "/quoting",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Quoting Software",
+      "title": "AI Quoting Software",
+      "description": "Sophiie's AI Quoting Software for Australian trade businesses"
+    }
+  ]
+}

@@ -1,81 +1,81 @@
 {
   "slug": "answering-service-for-electricians",
   "pageTitle": "Answering Service for Electricians | 24/7 AI Receptionist | Sophiie AI",
-  "metaDescription": "Never miss another electrical emergency. Sophiie provides 24/7 answering services for electricians, capturing calls, qualifying jobs, scheduling appointments and handling customer enquiries while you focus on the tools.",
+  "metaDescription": "Sophiie's AI answering service for electricians captures every electrical call 24/7, qualifies emergency repairs, and books jobs directly into your calendar so no enquiry slips through.",
   "heroTitle": "Answering Service for Electricians",
-  "heroSubtitle": "24/7 AI Receptionist for Electrical Contractors",
-  "featuresHeading": "Why choose an answering service for electricians?",
+  "heroSubtitle": "24/7 AI phone answering service for Australian electrical contractors",
+  "featuresHeading": "Why choose an AI answering service for electricians?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
-      "title": "24/7 AI Phone Answering for Electricians",
-      "desc": "Sophiie answers every call around the clock, qualifies the job type (emergency repair, switchboard upgrade, new installation, safety inspection, commercial fit-out), captures caller details and books directly into your calendar. Call-screening is rising amid phone-based scams \u2014 about one in three reported scams start by phone \u2014 and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "24/7 Emergency Call Answering",
+      "desc": "Sophiie answers every electrical call around the clock, identifies urgent faults like power outages or switchboard failures, and immediately routes them to your on-call sparky via SMS or live transfer.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
     },
     {
-      "title": "Emergency Call Routing for Electrical Contractors",
-      "desc": "Sophiie identifies urgent fault calls \u2014 power outages, switchboard failures, safety hazards \u2014 and routes them immediately to your on-call electrician via SMS or phone transfer, any hour of the day. Routine enquiries are queued for the next business day so your team isn't disturbed unnecessarily overnight.",
+      "title": "Electrical Job Qualification",
+      "desc": "Every enquiry is automatically qualified for fault type, location, access details, and compliance requirements before being logged as a complete job record ready for dispatch to your electricians.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
     },
     {
-      "title": "Call Qualification & Job Capture",
-      "desc": "Before a job reaches your calendar, Sophiie confirms the site address, access details, fault description, preferred time and any compliance requirements. Fully qualified job records sync to ServiceM8, Simpro or your job management software so there is nothing to chase down before dispatch.",
+      "title": "After-Hours Overflow Handling",
+      "desc": "When your team is unavailable or lines are busy, Sophiie catches every overflow call, preventing lost electrical leads to competitors and keeping your pipeline full after hours.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
     },
     {
-      "title": "After-Hours & Overflow Answering",
-      "desc": "Sophiie handles every call your team misses \u2014 after hours, during busy periods or when all lines are engaged \u2014 so no electrical lead goes to a competitor. Missed calls are among the most common reasons tradespeople lose work, and a live AI answer keeps the enquiry in your pipeline.",
+      "title": "Call Screening & Scam Protection",
+      "desc": "Sophiie screens incoming electrical enquiries to filter out scam calls while properly qualifying genuine customer requests, protecting your team from time-wasting phone-based fraud attempts.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
     },
     {
-      "title": "Appointment Confirmations & SMS Reminders",
-      "desc": "Once a job is booked, Sophiie sends branded confirmation messages and pre-appointment reminders by SMS or email automatically. Behaviourally framed reminders have shown up to 32% fewer no-shows, keeping your electricians on the road and your schedule full.",
+      "title": "Direct Calendar Booking Integration",
+      "desc": "Qualified electrical jobs are booked directly into your team's calendars with travel-aware scheduling that works seamlessly with your [Job Management Software for Electricians](/industries-why-sophiies/job-management-software-for-electricians).",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency repairs, switchboard upgrades, lighting installations, safety inspections), service regions, on-call roster and escalation rules so she handles calls the way you would.",
+      "title": "Configure Your Electrical Services",
+      "desc": "Set up your service types including emergency repairs, switchboard upgrades, lighting installations, and safety inspections so Sophiie understands your electrical business.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, ServiceM8, Simpro or other electrical contractor software via Zapier or API so booked jobs land exactly where your team already works.",
+      "title": "Establish Call Routing Rules",
+      "desc": "Define your on-call roster, escalation procedures for urgent electrical faults, and how routine enquiries should be handled during and after business hours.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Your Calls",
-      "desc": "Route your business line to Sophiie for after-hours, overflow or full-time answering, and embed web chat or a booking form on your site.",
+      "title": "Forward Your Business Line",
+      "desc": "Route your electrical business phone number to Sophiie for 24/7 answering service, ensuring every customer call reaches your AI receptionist first.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Never Miss a Job",
-      "desc": "Every call is answered, qualified and logged \u2014 emergencies routed immediately, routine jobs confirmed and scheduled \u2014 so no lead slips through after hours or during a busy day.",
+      "title": "Monitor Captured Enquiries",
+      "desc": "Review fully qualified electrical job records that Sophiie captures, with emergency calls routed immediately and routine jobs scheduled for your team's next available slot.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Does the answering service handle after-hours electrical emergencies?",
-      "a": "Yes. Sophiie runs 24/7 and immediately routes urgent calls \u2014 power outages, switchboard failures, safety hazards \u2014 to your on-call electrician by SMS or live transfer."
+      "q": "Can the answering service identify electrical emergencies?",
+      "a": "Yes. Sophiie is trained to recognise urgent electrical faults like power outages, switchboard failures, and safety hazards, routing them immediately to your on-call electrician while queuing routine enquiries appropriately."
     },
     {
-      "q": "Can Sophiie book jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, ServiceM8 and Simpro, checking availability and travel time before confirming any appointment."
+      "q": "Does Sophiie work alongside our existing CRM?",
+      "a": "Absolutely. Sophiie integrates with popular electrical CRMs like ServiceM8 and Simpro, capturing complete caller details that sync directly to your [CRM for Electricians](/industries-why-sophiies/crm-for-electricians) as fully qualified job records."
     },
     {
-      "q": "What information does Sophiie capture from each caller?",
-      "a": "Site address, access details, fault description, preferred time and any compliance notes \u2014 everything your dispatcher needs is recorded and pushed to your job management software before the call ends."
+      "q": "What happens to calls when our team is busy?",
+      "a": "Sophiie handles overflow calls during peak periods, qualifying each electrical enquiry and booking appointments so no customer hangs up frustrated or takes their business elsewhere."
     },
     {
-      "q": "Can we use Sophiie just for overflow or after-hours, not full-time?",
-      "a": "Yes. Sophiie can be configured to answer only when your team is unavailable, handling after-hours calls and overflow during peak periods without replacing your existing front-of-house setup."
+      "q": "Can we use the service only for after-hours calls?",
+      "a": "Yes. Sophiie can be configured to answer exclusively after hours or during weekends, providing emergency electrical call coverage without replacing your daytime reception setup."
     }
   ],
   "otherTrades": [

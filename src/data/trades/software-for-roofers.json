@@ -1,81 +1,81 @@
 {
   "slug": "software-for-roofers",
   "pageTitle": "Software for Roofers | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your roofing business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules inspections, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's software for roofers centralises scheduling, job management, and customer communication for Australian roofing businesses, keeping every enquiry and site visit organised.",
   "heroTitle": "Software for Roofers",
-  "heroSubtitle": "24/7 AI Office Manager for Roofing Companies",
+  "heroSubtitle": "Complete roofing business management software for Australian roofing companies",
   "featuresHeading": "Why choose software for roofers?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/roofers/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Roofers",
-      "desc": "Sophiie answers 24/7, qualifies jobs (inspections, repairs, replacements, gutters, commercial roofing), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Crew Scheduling",
+      "desc": "Sophiie automatically schedules roofing crews based on job type, location, and availability, coordinating inspections, repairs, and installations across your entire team.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/content-5.jpg"
     },
     {
-      "title": "Roofing Scheduling Software",
-      "desc": "Sophiie checks inspector availability, travel time and site access to propose ideal slots for quotes or jobs, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Weather-Aware Rescheduling",
+      "desc": "When weather delays or customer requests arise, the software instantly rebooks roofing jobs into the next available slot and notifies all parties by SMS.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Roofing Companies",
-      "desc": "Capture details at first contact and keep assignments, roof notes, inspection photos, measurements and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Real-Time Job Tracking",
+      "desc": "Track every roofing job from enquiry to completion with real-time updates on crew locations, material requirements, and job progress in one centralised view.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Roofing Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, weather-delay notices and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Seamless Tool Integration",
+      "desc": "Sophiie syncs with your existing calendars and field tools, ensuring scheduling updates flow seamlessly between office management and on-site roofing crews.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Roofing Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked inspections and jobs.",
+      "title": "Customer Communication Automation",
+      "desc": "Roofing customers receive automated SMS confirmations with crew details, arrival windows, and self-service rescheduling links for complete convenience.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (inspections, repairs, full replacements, gutters, commercial roofing), pricing, and service regions so she understands your business.",
+      "title": "Set Up Your Roofing Business",
+      "desc": "Configure your roofing services, crew capabilities, service areas, and working hours so Sophiie understands your business operations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other roofing software via Zapier or API.",
+      "title": "Integrate Your Current Tools",
+      "desc": "Connect your existing calendars, field management tools, and communication platforms to create a unified roofing management system.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Capture Roofing Enquiries",
+      "desc": "Route incoming roofing enquiries through Sophiie to automatically qualify jobs, schedule crews, and capture all customer details.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, warranty follow-ups and maintenance reminders all run seamlessly in sync.",
+      "title": "Automate Daily Operations",
+      "desc": "Let Sophiie manage scheduling, crew coordination, customer updates, and job tracking while you focus on roofing work.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this roofing software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your roofing business."
+      "q": "Will this roofing software handle all our business management needs?",
+      "a": "Yes. Sophiie's roofing software centralises scheduling, job management, and customer communication in one platform, working alongside specialised tools like [Roofer CRM](/industries-why-sophiies/roofer-crm) for detailed customer records."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing roofing software."
+      "q": "Can we keep using our current field management system alongside this software?",
+      "a": "Yes. You can integrate with existing field management systems using Zapier or API, while Sophiie handles scheduling and customer communication as your central platform."
     },
     {
-      "q": "Does the software handle after-hours roofing emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call roofers for urgent leaks or storm damage call-outs."
+      "q": "Does the software match roofing jobs to the right qualified roofers?",
+      "a": "Yes. The software automatically schedules roofers based on their location, licence class, and availability, ensuring qualified crews are assigned to each roofing job."
     },
     {
-      "q": "Can Sophiie book roof inspections directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and inspection types are checked so appointments are assigned to the right estimator."
+      "q": "Will this software work for both residential and commercial roofing operations?",
+      "a": "Yes. Sophiie coordinates scheduling across your entire roofing business, ensuring all teams stay organised through comprehensive [Roofers Software](/industries-why-sophiies/roofers-software)."
     }
   ],
   "otherTrades": [

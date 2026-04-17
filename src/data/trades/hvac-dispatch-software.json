@@ -1,81 +1,81 @@
 {
   "slug": "hvac-dispatch-software",
   "pageTitle": "HVAC Dispatch Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your HVAC business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules technicians, dispatches crews, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's HVAC dispatch software automatically assigns the closest qualified technician to every job, optimises travel routes, and handles emergency repairs for heating and cooling businesses.",
   "heroTitle": "HVAC Dispatch Software",
-  "heroSubtitle": "24/7 AI Office Manager for HVAC Companies",
-  "featuresHeading": "Why choose HVAC dispatch software?",
+  "heroSubtitle": "Intelligent technician dispatch for Australian HVAC contractors",
+  "featuresHeading": "Why choose Sophiie's HVAC dispatch software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for HVAC Dispatch",
-      "desc": "Sophiie answers 24/7, qualifies jobs (emergency breakdowns, routine maintenance, installations, commercial contracts), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Emergency Repair Dispatch",
+      "desc": "Sophiie automatically dispatches the nearest available technician to urgent breakdowns based on real-time location, certification requirements, and traffic conditions across Australian suburbs.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg"
     },
     {
-      "title": "HVAC Dispatch Software with Smart Scheduling",
-      "desc": "Sophiie checks technician availability, location, skill sets (split systems, ducted, commercial refrigeration) and travel time to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Dynamic Technician Reassignment",
+      "desc": "When a technician runs over or needs backup, Sophiie instantly dispatches the next closest qualified technician to minimise customer wait times for heating and cooling services.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
     },
     {
-      "title": "Field Management Software for HVAC Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, equipment photos, refrigerant logs and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between dispatch and technicians and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Aware Dispatch Routing",
+      "desc": "Sophiie factors travel time between suburbs, traffic patterns, and job duration when dispatching technicians for back-to-back HVAC maintenance calls across your service region.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for HVAC Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, dispatch notifications with technician ETAs and arrival alerts auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Certification-Based Technician Matching",
+      "desc": "Sophiie dispatches technicians with the right certification level for each job type, whether it's split system repairs, ducted installations, or commercial refrigeration work.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for HVAC Services",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs for your HVAC company.",
+      "title": "Parts-Aware Dispatch Assignments",
+      "desc": "Sophiie dispatches technicians with necessary parts and equipment flagged based on the initial job enquiry, working seamlessly with [HVAC Service Software](/industries-why-sophiies/hvac-service-software) for complete field management.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (split system installs, ducted maintenance, emergency repairs, commercial HVAC), pricing, technician skills and service regions so she understands your dispatch needs.",
+      "title": "Configure Your Technician Team",
+      "desc": "Load each technician's certifications, service suburbs, vehicle type, and working hours so Sophiie knows exactly who can handle which HVAC dispatch job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro, AroFlo or other HVAC software via Zapier or API.",
+      "title": "Capture Every Service Call",
+      "desc": "Sophiie qualifies incoming emergency calls and routine maintenance requests 24/7, capturing all details needed for intelligent dispatch decisions.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Dispatch the Best Technician",
+      "desc": "Sophiie matches the job to the closest available technician with the right qualifications and dispatches them with travel-aware routing between suburbs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, dispatch, quotes, invoices, seasonal maintenance reminders and follow-ups all run seamlessly in sync.",
+      "title": "Send Real-Time Updates",
+      "desc": "Customers receive SMS notifications with technician ETAs and arrival alerts, while you get real-time job status updates throughout the dispatch process.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this HVAC dispatch software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your HVAC business."
+      "q": "Does HVAC dispatch software assign the right technician for emergency repairs?",
+      "a": "Yes. Sophiie matches each urgent breakdown or routine maintenance job to the closest available technician with the right certification and parts, factoring travel time across Australian suburbs."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and dispatch activities to your CRM or existing HVAC software."
+      "q": "Can the dispatch software optimise technician routes for multiple jobs in a day?",
+      "a": "Yes. Sophiie dispatches technicians based on real-time location updates and traffic conditions across Australian cities, ensuring efficient routing between HVAC jobs."
     },
     {
-      "q": "Does the software handle after-hours HVAC emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent breakdowns and no-cooling calls."
+      "q": "How does dispatch handle both emergency calls and scheduled maintenance appointments?",
+      "a": "Yes. Sophiie automatically dispatches urgent breakdowns to on-call technicians with priority routing, while scheduling routine maintenance for regular business hours. This works alongside [HVAC Scheduling Software](/industries-why-sophiies/hvac-scheduling-software) for complete calendar management."
     },
     {
-      "q": "Can Sophiie optimize dispatch routes and assign the right technician?",
-      "a": "Yes. Sophiie factors location, travel time, technician certifications and job urgency when scheduling and dispatching, ensuring the right tech arrives with the right skills."
+      "q": "Will customers receive real-time updates when their technician is dispatched?",
+      "a": "Yes. Sophiie sends customers SMS notifications with technician ETAs, arrival alerts, and service completion updates throughout the dispatch process."
     }
   ],
   "otherTrades": [

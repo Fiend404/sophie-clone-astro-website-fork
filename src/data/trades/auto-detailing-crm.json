@@ -1,7 +1,7 @@
 {
   "slug": "auto-detailing-crm",
   "pageTitle": "Auto Detailing CRM | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your auto detailing business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules appointments, tracks vehicle histories, and keeps every customer detail in one place.",
+  "metaDescription": "Sophiie's Auto Detailing CRM centralises customer profiles, vehicle service histories and detailing preferences, giving detailing businesses instant access to client records.",
   "heroTitle": "Auto Detailing CRM",
   "heroSubtitle": "24/7 AI Office Manager for Auto Detailing Businesses",
   "featuresHeading": "Why choose auto detailing CRM?",
@@ -9,28 +9,28 @@
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Auto Detailing",
-      "desc": "Sophiie answers 24/7, qualifies jobs (interior detailing, exterior detailing, ceramic coating, paint correction, mobile detailing), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Complete Customer Profiles",
+      "desc": "Centralise contact details, vehicle specifications and care preferences in one searchable record so every detailer knows exactly who's arriving and what their car needs.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
     },
     {
-      "title": "Auto Detailing CRM with Smart Scheduling",
-      "desc": "Sophiie checks bay or mobile unit availability, travel time and service duration to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Vehicle Service Timelines",
+      "desc": "Maintain comprehensive service histories for every vehicle with dated entries for ceramic coatings, interior details and paint corrections, complete with technician observations and product specifications.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Auto Detailers",
-      "desc": "Capture vehicle details, service history, customer preferences and job photos in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between bookers and detailers, and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Centralised Communication History",
+      "desc": "All SMS confirmations, email quotes and phone transcripts automatically attach to the customer record, creating a complete conversation archive that any team member can reference instantly.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Auto Detailing Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, pre-service instructions and care tips auto-send while replies thread back to the customer record. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Customer Preference Tracking",
+      "desc": "Capture specific requirements like pH-neutral products only, preferred drying methods or access instructions alongside vehicle data to personalise every service.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Auto Detailing",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about packages, pricing and availability, turning casual browsing into booked detailing jobs.",
+      "title": "Photo Documentation Storage",
+      "desc": "Before-and-after images, paint damage records and ceramic coating progress shots stay linked to specific service dates within the customer profile for long-term condition tracking.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
     }
   ],
@@ -62,20 +62,20 @@
   ],
   "faqs": [
     {
-      "q": "Will this auto detailing CRM work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your auto detailing business."
+      "q": "Can we transfer existing customer records into the CRM?",
+      "a": "Yes. Sophiie imports existing client lists, vehicle details and service histories via CSV upload, preserving every detail so your CRM starts with complete customer profiles."
     },
     {
-      "q": "Can we migrate existing customer records into Sophiie?",
-      "a": "Yes. Import your current customer database, service histories and vehicle details so Sophiie has full context from day one."
+      "q": "Does each vehicle get its own service history?",
+      "a": "Yes. Every vehicle gets its own timeline tracking specific treatments like ceramic coatings, paint corrections and interior details with dated entries and technician observations."
     },
     {
-      "q": "Does the CRM handle mobile detailing routes and logistics?",
-      "a": "Yes. Sophiie factors travel time between mobile appointments, optimises daily routes, and tracks van inventory and job status in the field."
+      "q": "Can mobile detailers access customer profiles on-site?",
+      "a": "Yes. Mobile detailers can access complete customer profiles, vehicle photos and special instructions on-site via the mobile app, ensuring they have all context before starting work."
     },
     {
-      "q": "Can Sophiie track individual vehicle service histories and preferences?",
-      "a": "Yes. Every vehicle gets a dedicated profile storing past services, paint condition notes, product preferences and photo documentation for personalised care."
+      "q": "Is communication history stored permanently?",
+      "a": "Yes. All SMS confirmations, email quotes and phone call transcripts automatically attach to the customer record, creating a permanent, searchable communication archive."
     }
   ],
   "otherTrades": [

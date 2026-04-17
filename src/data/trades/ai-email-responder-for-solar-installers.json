@@ -1,0 +1,125 @@
+{
+  "slug": "ai-email-responder-for-solar-installers",
+  "pageTitle": "AI Email Responder for Solar | Sophiie AI",
+  "metaDescription": "Sophiie's AI email responder for solar installers automatically replies to enquiries, qualifies leads, and books site assessments 24/7 without manual email handling.",
+  "heroTitle": "AI Email Responder for Solar",
+  "heroSubtitle": "24/7 AI email responder for Australian solar installation businesses",
+  "featuresHeading": "Why choose Sophiie's AI email responder for solar?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/solar-installers/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-office.jpg",
+  "features": [
+    {
+      "title": "24/7 Email Qualification",
+      "desc": "Sophiie instantly replies to solar enquiries, asking for roof orientation, shading details, and electricity usage to qualify leads while you're on site.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/content-5.jpg"
+    },
+    {
+      "title": "Automatic Site Assessment Booking",
+      "desc": "Once an enquiry is qualified, Sophiie books a site assessment directly into your calendar based on installer availability and suburb, just like [AI Email Responder for Electricians](/industries-why-sophiies/ai-email-responder-for-electricians) handles electrical bookings.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/content-3.jpg"
+    },
+    {
+      "title": "Solar-Specific Response Templates",
+      "desc": "Pre-loaded templates address common solar questions about feed-in tariffs, battery options, and government rebates with accurate, up-to-date information.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-office.jpg"
+    },
+    {
+      "title": "Attachment Handling for Solar Plans",
+      "desc": "Sophiie automatically extracts roof diagrams, electricity bills, and site photos from email attachments and attaches them to the job record for your assessment.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-msg.jpg"
+    },
+    {
+      "title": "Multi-Channel Enquiry Sync",
+      "desc": "Enquiries from web forms, SMS, and phone calls sync into the same email response system, ensuring no solar lead slips through the cracks.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your services",
+      "desc": "Configure your solar installation packages, available suburbs, and site assessment availability so Sophiie knows what you offer.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect your email accounts",
+      "desc": "Sophiie integrates with your business email to monitor and respond to incoming solar enquiries automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-qualify every lead",
+      "desc": "Sophiie asks prospects for roof details, shading, and electricity usage via email conversation to filter serious enquiries.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Book assessments automatically",
+      "desc": "Qualified leads are scheduled for site assessments based on your team's availability and location, with confirmation emails sent instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the AI understand solar-specific terminology?",
+      "a": "Yes. Sophiie is trained on solar industry terms like feed-in tariffs, kW systems, battery storage, and rebates, providing accurate responses just like [AI Email Responder for Roofing](/industries-why-sophiies/ai-email-responder-for-roofers) handles roofing terminology."
+    },
+    {
+      "q": "Can it handle attachments like roof diagrams?",
+      "a": "Yes. Sophiie automatically extracts and processes attachments including roof plans, electricity bills, and site photos, organising them with the enquiry for your review."
+    },
+    {
+      "q": "Does it work after hours when we're on installations?",
+      "a": "Yes. Sophiie responds 24/7 to email enquiries, qualifying leads and booking site assessments even when your office is closed or your team is on site."
+    },
+    {
+      "q": "Can customers reschedule their assessments?",
+      "a": "Yes. Every booking confirmation includes a self-service reschedule link, and Sophiie automatically adjusts your calendar and sends updated details to both parties."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Solar",
+      "title": "AI Scheduling Assistant for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Quoting Software for Solar",
+      "title": "AI Quoting Software for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-window-cleaners",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Email Responder for Window Cleaning",
+      "title": "AI Email Responder for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Email Responder for HVAC",
+      "title": "AI Email Responder for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/solar",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Office Manager for Solar",
+      "title": "AI Office Manager for Solar",
+      "description": "24/7 AI Office Manager for Solar Businesses"
+    },
+    {
+      "href": "/ai-email-responder",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Email Responder",
+      "title": "AI Email Responder",
+      "description": "Sophiie's AI Email Responder for Australian trade businesses"
+    }
+  ]
+}

@@ -1,81 +1,81 @@
 {
   "slug": "scheduling-software-for-electricians",
   "pageTitle": "Scheduling Software for Electricians | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your electrical business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's scheduling software for electricians automatically books, reschedules and optimises every electrical job so your sparkies always arrive on time without manual diary juggling.",
   "heroTitle": "Scheduling Software for Electricians",
-  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
+  "heroSubtitle": "Smarter scheduling software for Australian electrical contractors",
   "featuresHeading": "Why choose scheduling software for electricians?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Electricians",
-      "desc": "Sophiie answers 24/7, qualifies jobs (emergency callouts, switchboard upgrades, rewiring, safety inspections, commercial fit-outs), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Smart Electrician Matching",
+      "desc": "Sophiie automatically matches electrical jobs to the right sparky based on licence class, service suburbs, and availability, ensuring every call-out goes to a qualified technician.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
     },
     {
-      "title": "Electrician Scheduling Software",
-      "desc": "Sophiie checks sparky availability, travel time between suburbs and emergency response windows to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Travel-Aware Time Blocks",
+      "desc": "Schedule accounts for realistic travel buffers between suburbs so back-to-back electrical jobs never clash, keeping your team efficient and on time. This complements [Job Management Software for Electricians](/industries-why-sophiies/job-management-software-for-electricians) for complete job oversight.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Electricians",
-      "desc": "Capture details at first contact and keep assignments, site notes, test results, switchboard photos, compliance certificates and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Automatic Reschedule Handling",
+      "desc": "When an electrician runs over or a customer needs a new time, Sophiie finds the next compatible slot and notifies both parties by SMS with minimal disruption.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Electrical Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, ETAs for emergency callouts and pre-job safety notices auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Real-Time Calendar Sync",
+      "desc": "Live sync with electrician calendars ensures scheduling always reflects actual availability, preventing double-bookings and keeping your team's schedule accurate.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Electricians",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about rewiring, safety switches, smoke alarms and EV charger installations, turning casual browsing into booked jobs.",
+      "title": "Emergency Call-Out Prioritisation",
+      "desc": "Urgent electrical jobs are automatically flagged and scheduled ahead of routine work, with notifications sent to available on-call sparkies for rapid response.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency repairs, switchboard upgrades, rewiring, test and tag, EV charger installation), pricing, and service regions so she understands your electrical business.",
+      "title": "Configure your electrician team",
+      "desc": "Set up each sparky's licence class, service suburbs, working hours and specialisations so Sophiie knows exactly who can handle which electrical jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, AroFlo, Simpro or other electrician software via Zapier or API.",
+      "title": "Connect your scheduling tools",
+      "desc": "Sync with your existing calendars and field management systems to give Sophiie real-time visibility of your electrician availability and commitments.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Automate job assignment",
+      "desc": "Sophiie matches incoming electrical jobs to the most suitable available sparky based on location, skills and schedule, booking them instantly.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, compliance cert reminders and recurring maintenance schedules all run seamlessly in sync.",
+      "title": "Manage schedule changes",
+      "desc": "Handle rescheduling, cancellations and emergency call-outs automatically with smart notifications keeping both electricians and customers informed.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this scheduling software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your electrical contracting business."
+      "q": "Can Sophiie match electrical jobs to the right qualified sparky?",
+      "a": "Yes. Once you configure each electrician's licence class, service suburbs and specialisations, Sophiie only schedules jobs to technicians who are properly qualified and available."
     },
     {
-      "q": "Can we keep using our existing field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and electrical certificates to ServiceM8, AroFlo, Simpro or your existing electrician software."
+      "q": "Does the software account for travel time between electrical jobs?",
+      "a": "Yes. Sophiie automatically adds realistic travel buffers between suburbs based on distance and traffic patterns, preventing scheduling conflicts and ensuring your sparkies arrive on time."
     },
     {
-      "q": "Does the software handle after-hours electrical emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call electricians for urgent power outages, safety hazards and after-hours call-outs."
+      "q": "How does emergency electrical call-out scheduling work?",
+      "a": "Urgent jobs are flagged as emergencies and prioritised in the schedule, with immediate notifications sent to on-call sparkies who can respond quickly to critical electrical issues."
     },
     {
-      "q": "Can Sophiie book jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and technician qualifications (Level 2, solar accredited, etc.) are checked so jobs are assigned to the right sparky."
+      "q": "Can customers reschedule their electrical appointments themselves?",
+      "a": "Yes. Customers receive SMS confirmations with self-service reschedule links, reducing admin load for your team. This scheduling data integrates with [Job Tracking Software for Electricians](/industries-why-sophiies/job-tracking-software-for-electricians) for complete visibility."
     }
   ],
   "otherTrades": [

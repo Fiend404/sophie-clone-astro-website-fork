@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-pest-control",
+  "pageTitle": "AI Invoice Generator for Pest Control | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for pest control creates compliant Australian tax invoices automatically from completed jobs, with GST handling and payment tracking.",
+  "heroTitle": "AI Invoice Generator for Pest Control",
+  "heroSubtitle": "Automated invoicing for Australian pest control businesses, from job completion to payment",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for pest control?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automated Invoice Creation",
+      "desc": "Sophiie transforms completed pest control job notes into professional, compliant invoices with automated GST calculations, service descriptions, and your business branding.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
+    },
+    {
+      "title": "Compliant Australian Tax Invoices",
+      "desc": "Every invoice includes the correct ABN, GST treatment, and itemised service descriptions for termite inspections, rodent treatments, and general pest control to meet Australian tax office requirements.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
+    },
+    {
+      "title": "Payment Tracking & Reminders",
+      "desc": "Set custom payment terms, automated reminders, and track invoice status so you get paid faster for every pest control service without manual follow-up. This complements your [AI Quoting Software for Pest Control](/industries-why-sophiies/quoting-for-pest-control) which handles the quoting stage.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
+    },
+    {
+      "title": "Automated Payment Reconciliation",
+      "desc": "Sophiie automatically matches payments received against outstanding invoices, reconciling your pest control business accounts and reducing manual bookkeeping errors.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
+    },
+    {
+      "title": "Revenue Reporting & Insights",
+      "desc": "Generate detailed revenue reports by service type, technician, or period to track your pest control business performance directly from invoicing data.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Pricing",
+      "desc": "Set up your pricing, GST codes, service descriptions, and business branding so Sophiie knows exactly how to structure every pest control invoice.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Import Completed Jobs",
+      "desc": "Sophiie automatically pulls completed job details from your pest control work orders to populate service descriptions, quantities, and pricing on invoices.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Generate & Send Invoices",
+      "desc": "Sophiie generates compliant Australian tax invoices with correct GST treatment and sends them to customers via email or SMS immediately after job completion.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Payments & Remind",
+      "desc": "Sophiie tracks payment status, sends automated reminders, and reconciles payments against invoices, ensuring your pest control business gets paid faster.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will Sophiie create compliant Australian tax invoices?",
+      "a": "Yes. Once you've trained Sophiie on your pricing, GST codes, and service descriptions, it automatically generates compliant Australian tax invoices from completed pest control jobs."
+    },
+    {
+      "q": "Does the invoice generator pull data from completed pest control jobs?",
+      "a": "Yes. Sophiie pulls job details from completed pest control work to populate service descriptions, quantities, and pricing automatically, saving hours of manual data entry each week. This information can also feed into your [AI CRM Management for Pest Control](/industries-why-sophiies/customer-crm-for-pest-control) for customer history."
+    },
+    {
+      "q": "Can Sophiie chase overdue payments automatically?",
+      "a": "Yes. Sophiie sends automated payment reminders to customers via SMS or email based on your schedule, reducing follow-up time for overdue accounts from termite treatments or rodent control services."
+    },
+    {
+      "q": "Does the invoice generator integrate with accounting software?",
+      "a": "Yes. Sophiie can export invoice data directly to popular Australian accounting platforms, ensuring your pest control business's financial records stay synchronised without manual spreadsheet work."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI CRM Management for Pest Control",
+      "title": "AI CRM Management for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Pest Control",
+      "title": "AI Jobs Manager for Tradies for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-plasterers",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Plastering",
+      "title": "AI Invoice Generator for Plastering",
+      "description": "24/7 AI Office Manager for Plastering"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Plumbing",
+      "title": "AI Invoice Generator for Plumbing",
+      "description": "24/7 AI Office Manager for Plumbing"
+    },
+    {
+      "href": "/industries-why-sophiies/pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Office Manager for Pest Control",
+      "title": "AI Office Manager for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

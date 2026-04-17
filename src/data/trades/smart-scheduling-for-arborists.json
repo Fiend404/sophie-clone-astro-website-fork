@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-arborists",
+  "pageTitle": "AI Scheduling Assistant for Arborist & Tree Services | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for arborist & tree services books, reschedules, and optimises every tree job so your crew stays on schedule without manual diary management.",
+  "heroTitle": "AI Scheduling Assistant for Arborist & Tree Services",
+  "heroSubtitle": "Smarter scheduling for Australian arborist and tree service businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for arborists?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/arborists/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/arborists/ai-office.jpg",
+  "features": [
+    {
+      "title": "Tree-Specific Job Matching",
+      "desc": "Sophiie matches each tree job to the right arborist based on equipment needed, tree species expertise, and site access requirements \u2014 no more sending climbers to stump grinding jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/content-5.jpg"
+    },
+    {
+      "title": "Weather-Aware Rescheduling",
+      "desc": "When high winds or heavy rain force postponements, Sophiie automatically reschedules tree work to the next safe day and notifies customers via SMS with updated timing.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/content-3.jpg"
+    },
+    {
+      "title": "Equipment-Availability Scheduling",
+      "desc": "Scheduled jobs check which chipper, crane, or stump grinder is available that day so arborists arrive with the right gear without double-booking heavy machinery.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/ai-office.jpg"
+    },
+    {
+      "title": "Site-Access Time Buffers",
+      "desc": "Sophiie adds realistic travel and setup buffers between suburbs, accounting for narrow streets and tree-protection zones so crews don't waste time between jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/ai-msg.jpg"
+    },
+    {
+      "title": "Customer Preference Memory",
+      "desc": "Repeat customers' preferred time windows, parking notes, and contact preferences are remembered from your [AI CRM Management for Arborist & Tree Services](/industries-why-sophiies/customer-crm-for-arborists) for faster, personalised booking.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your crew",
+      "desc": "Load each arborist's certifications, equipment proficiencies, and service suburbs so Sophiie knows exactly who can handle which tree job safely.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every tree enquiry",
+      "desc": "Incoming calls, SMS, and web forms are qualified 24/7 and routed into the scheduling engine with job details like tree height, species, and access constraints.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-match to arborist calendar",
+      "desc": "Sophiie matches the tree job to the best available arborist with the right equipment and books it into their diary with weather-aware timing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm with site instructions",
+      "desc": "Customers receive SMS confirmation with the arborist's name, scheduled time window, and any site-specific instructions needed before the crew arrives.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the scheduler handle weather-related postponements for tree work?",
+      "a": "Yes. Sophiie monitors weather alerts and automatically reschedules high-risk jobs like tree felling during high winds to the next safe day, notifying both crew and customer."
+    },
+    {
+      "q": "Will the system match jobs to arborists with the right equipment?",
+      "a": "Yes. Once you've logged which chipper, crane, or stump grinder each arborist operates, Sophiie only schedules jobs to crew members with the necessary equipment available that day."
+    },
+    {
+      "q": "How does Sophiie handle repeat customers with specific preferences?",
+      "a": "Sophiie remembers each customer's preferred time windows, parking notes, and contact details from your CRM, ensuring repeat bookings match their preferences automatically."
+    },
+    {
+      "q": "Can customers reschedule if their plans change?",
+      "a": "Yes. Every confirmation SMS includes a self-service reschedule link that shows available slots from your arborists' calendars, keeping your schedule optimised without office calls."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Quoting Software for Arborist & Tree Services",
+      "title": "AI Quoting Software for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Arborist & Tree Services",
+      "title": "AI Invoice Generator for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Auto Detailing",
+      "title": "AI Scheduling Assistant for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-bricklayers",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Bricklaying",
+      "title": "AI Scheduling Assistant for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/industries-why-sophiies/arborist",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Office Manager for Arborist & Tree Services",
+      "title": "AI Office Manager for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

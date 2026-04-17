@@ -1,81 +1,81 @@
 {
   "slug": "plumbers-job-management-app",
   "pageTitle": "Plumbers Job Management App | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your plumbing business on autopilot with the ultimate job management app. Sophiie captures calls and enquiries, qualifies jobs, schedules appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's job management app for plumbers tracks every job from enquiry to completion, assigning tasks, tracking progress and keeping your team organised without manual admin.",
   "heroTitle": "Plumbers Job Management App",
-  "heroSubtitle": "24/7 AI Office Manager for Plumbing Companies",
-  "featuresHeading": "Why choose a job management app for plumbers?",
+  "heroSubtitle": "Complete plumbing job tracking and coordination for Australian plumbing businesses",
+  "featuresHeading": "Why choose Sophiie's plumbers job management app?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/plumbers/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Plumbers",
-      "desc": "Sophiie answers 24/7, qualifies jobs (emergency leaks, blocked drains, hot water systems, gas fitting, renovations), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automatic Job Assignment",
+      "desc": "Every plumbing enquiry is automatically assigned to the best available plumber based on location, licence class, job type and existing bookings, eliminating manual diary juggling.",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-5.jpg"
     },
     {
-      "title": "Job Management App with Smart Scheduling",
-      "desc": "Sophiie checks plumber availability, travel time and job urgency to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Reschedule Handling",
+      "desc": "When a plumber runs over or a customer needs a new time, Sophiie rebooks the job into the next compatible slot and notifies both parties by SMS with updated details.",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Plumbers",
-      "desc": "Capture details at first contact and keep assignments, site notes, compliance certificates, job photos and status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Aware Time Blocks",
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs so back-to-back plumbing callouts never clash or leave your team stranded in traffic.",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Plumbing Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, pre-arrival notices and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Complete Job Tracking",
+      "desc": "Track every plumbing job from first enquiry to completion with site notes, compliance certificates, job photos and status updates all in one organised timeline for your team. This complements broader business operations handled by [Management Software for Plumbers](/industries-why-sophiies/management-software-for-plumbers).",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Plumbing Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Mobile Field Updates",
+      "desc": "Plumbers can update job status, add site notes and upload photos directly from their mobile devices, keeping the office informed in real-time without phone calls. Mobile functionality is enhanced with the dedicated [Plumber App](/industries-why-sophiies/plumber-app).",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency plumbing, blocked drains, hot water repairs, gas fitting, bathroom renovations), pricing, and service regions so she understands your business.",
+      "title": "Train Sophiie on your crew",
+      "desc": "Load each plumber's licence class, service suburbs, working hours and specialisations so Sophiie knows exactly who can handle which plumbing jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other plumbing software via Zapier or API.",
+      "title": "Capture every plumbing enquiry",
+      "desc": "Incoming calls, SMS and web form enquiries are captured 24/7 and routed into the job management system with all relevant details recorded.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-assign and schedule jobs",
+      "desc": "Sophiie matches the job to the best available plumber and assigns it with travel-aware buffers, creating a complete job record with timeline.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, recurring maintenance reminders and follow-ups all run seamlessly in sync.",
+      "title": "Track progress and communicate",
+      "desc": "Customers receive SMS confirmations and reminders, while plumbers get mobile updates and can submit site notes and photos directly from the field.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this plumbers job management app work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your plumbing business."
+      "q": "Can the app assign plumbing jobs to the right plumber based on qualifications?",
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8, checking each plumber's availability, service suburbs and licence class to assign jobs to the right technician for the work type."
     },
     {
-      "q": "Can we keep using our existing field service software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and activities to your existing field management software or CRM."
+      "q": "Does the job management app keep all job details in one organised place?",
+      "a": "Yes. Every job is tracked from enquiry to completion in a centralised timeline that includes site notes, compliance certificates, job photos and status updates accessible to your whole team."
     },
     {
-      "q": "Does the job management app handle after-hours plumbing emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call plumbers for urgent leaks, burst pipes and gas emergencies."
+      "q": "Does the app account for travel time between plumbing jobs?",
+      "a": "Yes. Sophiie checks travel times between suburbs, provides realistic time buffers for traffic, and ensures back-to-back plumbing jobs are scheduled in logical geographic sequences."
     },
     {
-      "q": "Can Sophiie book plumbing jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and job type are checked so emergencies and routine maintenance are assigned to the right plumber."
+      "q": "Will customers get confirmation of their scheduled plumbing appointment?",
+      "a": "Yes. Customers receive SMS confirmations with the plumber's name, scheduled time window, and a self-service reschedule link for convenience and reduced no-shows. For complex scheduling needs, [Scheduling Software for Plumbers](/industries-why-sophiies/scheduling-software-for-plumbers) offers additional flexibility."
     }
   ],
   "otherTrades": [

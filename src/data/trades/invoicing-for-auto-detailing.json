@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-auto-detailing",
+  "pageTitle": "AI Invoice Generator for Auto Detailing | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for auto detailing creates branded, itemised invoices from job records, sends them automatically, and chases payments \u2014 get paid faster.",
+  "heroTitle": "AI Invoice Generator for Auto Detailing",
+  "heroSubtitle": "Professional invoicing for Australian auto detailing businesses",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for auto detailing?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Invoice Creation",
+      "desc": "Sophiie automatically creates fully itemised invoices from completed job records, pulling service details, parts, labour hours, and GST calculations \u2014 no manual data entry.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
+    },
+    {
+      "title": "Branded Professional Invoices",
+      "desc": "Every invoice is branded with your detailing business logo, ABN, payment terms, and bank details, then sent via email or SMS with a secure payment link. It integrates seamlessly with [AI Quoting Software for Auto Detailing](/industries-why-sophiies/quoting-for-auto-detailing) to turn quotes into invoices.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie tracks every invoice's status and sends automated SMS payment reminders at intervals you set, reducing time spent chasing overdue accounts.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
+    },
+    {
+      "title": "Accounting Integration & Reporting",
+      "desc": "All invoices and payments sync to your accounting software and provide real-time reports on revenue, outstanding amounts, and GST liabilities for your detailing business.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
+    },
+    {
+      "title": "Customer Payment Preferences",
+      "desc": "Sophiie stores customer payment preferences and can issue tax invoices or simpler receipts as needed, making reconciliation straightforward at month's end.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set up your business profile",
+      "desc": "Load your business details, ABN, logo, payment terms, and bank account information so Sophiie can stamp every invoice correctly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect completed jobs",
+      "desc": "Connect Sophiie to your job management system or mark jobs complete manually to trigger invoice generation.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Generate and send invoices",
+      "desc": "Sophiie creates a fully itemised invoice with services, parts, labour, and GST, then sends it via email or SMS with a payment link.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track and chase payments",
+      "desc": "Sophiie tracks payment status and sends automated reminders for overdue invoices, keeping your cashflow healthy.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the invoice include all the detail services and parts used?",
+      "a": "Yes. Sophiie pulls the exact services completed, parts used, and labour hours from the job record to generate a fully itemised invoice with GST already calculated."
+    },
+    {
+      "q": "Do customers get invoices automatically after a job?",
+      "a": "Yes. As soon as a job is marked complete, Sophiie generates the invoice and sends it via email or SMS with a secure payment link. It also syncs the payment status back to your [AI CRM Management for Auto Detailing](/industries-why-sophiies/customer-crm-for-auto-detailing)."
+    },
+    {
+      "q": "Can I set up my business details and payment terms?",
+      "a": "Yes. Sophiie can store your ABN, business details, payment terms, and bank account information to stamp every invoice correctly. It also tracks which customers need tax invoices versus simpler receipts."
+    },
+    {
+      "q": "Does Sophiie help with chasing overdue payments?",
+      "a": "Yes. Sophiie automatically chases unpaid invoices with polite SMS reminders at intervals you set, reducing the time you spend on collections. This works alongside your [AI Jobs Manager for Tradies for Auto Detailing](/industries-why-sophiies/jobs-manager-for-auto-detailing) to keep cashflow moving."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI CRM Management for Auto Detailing",
+      "title": "AI CRM Management for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Auto Detailing",
+      "title": "AI Jobs Manager for Tradies for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-bricklayers",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Bricklaying",
+      "title": "AI Invoice Generator for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Builders",
+      "title": "AI Invoice Generator for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Office Manager for Auto Detailing",
+      "title": "AI Office Manager for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

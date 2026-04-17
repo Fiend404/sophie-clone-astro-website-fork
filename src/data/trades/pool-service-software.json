@@ -1,81 +1,81 @@
 {
   "slug": "pool-service-software",
   "pageTitle": "Pool Service Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your pool service business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules routes, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's pool service software automates scheduling, route planning, and technician matching so your pool cleaning business runs efficiently with fewer admin headaches.",
   "heroTitle": "Pool Service Software",
-  "heroSubtitle": "24/7 AI Office Manager for Pool Service Companies",
-  "featuresHeading": "Why choose pool service software?",
+  "heroSubtitle": "Smart scheduling and route optimisation for Australian pool service companies",
+  "featuresHeading": "Why choose Sophiie's pool service software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pool-services/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Pool Services",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential cleaning, commercial maintenance, repairs, seasonal opening/closing), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automatic Pool Service Scheduling",
+      "desc": "Sophiie automatically slots every pool cleaning, maintenance, or repair enquiry into the first available technician's calendar based on location, service type, and existing bookings \u2014 no manual diary juggling required.",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/content-5.jpg"
     },
     {
-      "title": "Pool Service Scheduling Software",
-      "desc": "Sophiie checks technician availability, route density and travel time between pools to propose efficient slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Reschedule Handling",
+      "desc": "When a technician runs over or a customer needs a new time, Sophiie finds the next compatible slot and rebooks the job, notifying both the customer and technician by SMS to minimise disruptions.",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Pool Service Companies",
-      "desc": "Capture details at first contact and keep assignments, chemical logs, water test results, service photos and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between technicians and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Aware Time Blocks",
+      "desc": "Scheduled pool services include realistic travel buffers between suburbs so back-to-back cleans never clash or leave your team stuck in traffic between jobs.",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Pool Service Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, chemical balance alerts and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Qualification-Based Job Matching",
+      "desc": "Sophiie checks each technician's qualifications and certifications to match specialised jobs like equipment repairs or commercial maintenance to the right pool service professional.",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Pool Service Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about cleaning packages, repairs and availability, turning casual browsing into booked jobs.",
+      "title": "Route-Optimised Scheduling",
+      "desc": "Pool service schedules are optimised for route density, grouping jobs in the same suburb to minimise travel time and fuel costs while maximising daily service capacity. Customer history from your [Pool Service CRM](/industries-why-sophiies/pool-service-crm) helps anticipate service needs.",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (residential cleaning, commercial maintenance, repairs, equipment installation, seasonal opening/closing), pricing, and service regions so she understands your business.",
+      "title": "Train Sophiie on your team",
+      "desc": "Load each pool technician's qualifications, service suburbs, working hours, and vehicle details so Sophiie knows exactly who can handle which pool service job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Pool Brain or other pool service software via Zapier or API.",
+      "title": "Capture every pool service enquiry",
+      "desc": "Incoming calls, SMS, and web enquiries about pool cleans, maintenance, and repairs are captured 24/7 and routed into the scheduling engine with no manual triage.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-slot into the calendar",
+      "desc": "Sophiie matches the job to the best available technician and books it into their diary with travel-aware buffers and route optimisation for efficiency.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, chemical reminder notifications and seasonal follow-ups all run seamlessly in sync.",
+      "title": "Confirm and remind customers",
+      "desc": "Customers receive SMS confirmations and reminders before their scheduled pool service, with self-service reschedule links if plans change. Job details sync seamlessly with your [Pool Service App](/industries-why-sophiies/pool-service-app) for field access.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this pool service software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your pool service company."
+      "q": "Can the software assign pool cleaning jobs to the right technician?",
+      "a": "Yes. Sophiie matches each pool service job to the right technician based on their qualifications, service suburbs, and current schedule, ensuring only qualified pool techs are assigned."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing pool service management software."
+      "q": "Does the scheduling account for travel time between pool service appointments?",
+      "a": "Yes. Sophiie automatically checks each technician's calendar for conflicts and travel time between suburbs, then books the job into the next available slot that respects your service windows."
     },
     {
-      "q": "Does the software handle after-hours pool emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent chemical leaks, pump failures or filtration issues."
+      "q": "Will customers get confirmation of their scheduled pool service time?",
+      "a": "Yes. Customers receive SMS confirmations with the technician's name, scheduled time window, and a self-service link to reschedule if needed \u2014 all managed through the same scheduling engine."
     },
     {
-      "q": "Can Sophiie book service calls directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, route density and technician skills are checked so jobs are assigned to the right pool technician."
+      "q": "Can Sophiie sync with our existing pool service calendar?",
+      "a": "Yes. Sophiie syncs with popular calendar systems like Google Calendar and Outlook, so all scheduled pool cleans, maintenance visits, and repairs appear in your team's diaries automatically."
     }
   ],
   "otherTrades": [

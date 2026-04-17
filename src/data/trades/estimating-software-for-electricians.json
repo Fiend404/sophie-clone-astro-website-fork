@@ -1,81 +1,81 @@
 {
   "slug": "estimating-software-for-electricians",
   "pageTitle": "Estimating Software for Electricians | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Win more electrical jobs with fast, accurate estimates. Sophiie captures calls 24/7, qualifies leads, creates quotes, schedules site visits, and automates follow-ups so you never lose a bid.",
+  "metaDescription": "Sophiie's estimating software for electricians creates accurate quotes from every enquiry using live material pricing and labour rates, so you win more electrical jobs with confidence.",
   "heroTitle": "Estimating Software for Electricians",
-  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
-  "featuresHeading": "Why choose estimating software for electricians?",
+  "heroSubtitle": "Accurate, automated estimates for Australian electrical contractors",
+  "featuresHeading": "Why choose Sophiie's estimating software for electricians?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Electricians",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential repairs, commercial fit-outs, switchboard upgrades, emergency call-outs), books estimate appointments into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Live Material Pricing Integration",
+      "desc": "Sophiie pulls current wholesale electrical material costs directly into your estimates, ensuring every quote reflects real-time pricing for cables, switches, and fixtures without manual lookup.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
     },
     {
-      "title": "Electrical Estimating & Quoting Software",
-      "desc": "Generate accurate quotes in minutes. Sophiie calculates labour, materials and markup based on your pricing rules, then emails professional estimates to customers while copying you. Fast response times win more electrical work, with research showing businesses that quote within an hour are seven times more likely to secure the job.",
+      "title": "Labour Rate Calculations",
+      "desc": "Estimates automatically calculate labour hours based on job complexity\u2014from simple power point installations to full rewiring\u2014using your pre-set hourly rates for each electrician's licence class. This integrates seamlessly with [Job Costing Software for Electricians](/industries-why-sophiies/job-costing-software-for-electricians) for complete financial tracking.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
     },
     {
-      "title": "Scheduling Software for Electricians",
-      "desc": "Book site visits for quotes and jobs without the back-and-forth. Sophiie checks your availability, travel time between jobs and emergency priority slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Template-Based Quote Generation",
+      "desc": "Create professional electrical estimates in minutes using pre-built templates for common jobs like switchboard upgrades, lighting installations, or EV charger setups, with all compliance details included.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Electrical Contractors",
-      "desc": "Centralise SMS and email so quotes, estimate follow-ups, appointment reminders and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Customer-Specific Adjustments",
+      "desc": "Sophiie adapts estimates based on customer requirements, adding markups for after-hours work, travel to remote locations, or premium materials while keeping all calculations transparent.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Electricians",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, emergency rates and availability, capturing leads while you are on the tools.",
+      "title": "Quote Follow-Up Automation",
+      "desc": "Sent estimates are automatically tracked with follow-up reminders, so no electrical quote goes unanswered\u2014increasing your conversion rate without manual chasing.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (power points, lighting, switchboards, rewiring, EV chargers, solar), labour rates, material markups and service regions so she understands your electrical business.",
+      "title": "Configure Your Pricing Rules",
+      "desc": "Set your labour rates, material markups, and service fees so Sophiie understands how to price every electrical job accurately.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, MYOB, ServiceM8, Simpro or other electrical estimating software via Zapier or API.",
+      "title": "Capture Electrical Enquiries",
+      "desc": "Sophiie qualifies incoming calls, SMS, and web enquiries 24/7, gathering all details needed for precise estimating.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Detailed Estimates",
+      "desc": "The software creates itemised quotes showing materials, labour, travel, and compliance costs, ready for customer review.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Estimate requests, quotes, invoices, job reminders and follow-ups all run seamlessly in sync.",
+      "title": "Send and Track Quotes",
+      "desc": "Professional estimates are emailed directly to customers with tracking to monitor acceptance rates and follow up on pending quotes.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this estimating software work with our current electrical contractor tools?",
-      "a": "Yes. Two-way calendar sync and accounting integration with Xero or MYOB keep scheduling and billing accurate across your electrical business."
+      "q": "Can the estimating software handle different electrical job types?",
+      "a": "Yes. Sophiie creates accurate quotes for residential repairs, commercial fit-outs, emergency call-outs, and specialised work like solar or EV charger installations using your configured pricing rules."
     },
     {
-      "q": "Can we keep using our existing electrical estimating or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, quotes and job activities to your existing electrical contractor software or CRM."
+      "q": "Does it integrate with our current electrical business software?",
+      "a": "Yes. Sophiie connects with popular electrical contractor platforms via Zapier or API, ensuring your estimating data flows smoothly into your existing [Business Software for Electricians](/industries-why-sophiies/business-software-for-electricians)."
     },
     {
-      "q": "Does the software handle after-hours electrical emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call electricians for urgent faults, power outages or safety hazards."
+      "q": "How quickly can we send estimates to customers?",
+      "a": "Once configured, Sophiie generates and emails professional electrical quotes within minutes of qualifying the enquiry, dramatically improving your response time."
     },
     {
-      "q": "Can Sophiie create estimates and send them to customers?",
-      "a": "Yes. Sophiie can generate quotes based on your pre-set pricing rules and email professional estimates immediately after qualifying the job, speeding up your response time."
+      "q": "Can we adjust quotes for complex electrical projects?",
+      "a": "Yes. The software allows manual adjustments for unique requirements while maintaining all calculations transparently, ensuring accurate pricing for even the most complex electrical installations."
     }
   ],
   "otherTrades": [

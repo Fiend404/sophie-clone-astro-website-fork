@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-mold-water-damage",
+  "pageTitle": "AI Invoice Generator for Mold & Water Damage Restoration | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for mould and water damage restoration creates compliant invoices from job notes, handles GST, and chases payments so you get paid faster.",
+  "heroTitle": "AI Invoice Generator for Mold & Water Damage Restoration",
+  "heroSubtitle": "Automated, compliant invoicing for Australian mould and water damage restoration businesses",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for mould and water damage restoration?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/mold-water-damage/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/mold-water-damage/ai-office.jpg",
+  "features": [
+    {
+      "title": "Job Notes to Invoice Automation",
+      "desc": "Sophiie converts technician field notes, materials used, and labour hours into compliant invoices automatically \u2014 no manual data entry required for restoration work.",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/content-5.jpg"
+    },
+    {
+      "title": "Mould-Specific Line Items",
+      "desc": "Invoices automatically include standard mould remediation line items like containment, HEPA vacuuming, antimicrobial treatment, and drying equipment hire with correct descriptions.",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/content-3.jpg"
+    },
+    {
+      "title": "Water Damage Compliance",
+      "desc": "All invoices comply with Australian water damage restoration standards, including proper GST handling for insurance claims and clear documentation for assessors.",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/ai-office.jpg"
+    },
+    {
+      "title": "Insurance Claim Integration",
+      "desc": "Invoices are formatted specifically for insurance claims with required fields like policy numbers, claim references, and assessor details pre-populated from your [AI CRM Management for Mold & Water Damage Restoration](/industries-why-sophiies/customer-crm-for-mold-water-damage).",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/ai-msg.jpg"
+    },
+    {
+      "title": "Automated Payment Follow-up",
+      "desc": "Sophiie sends payment reminders to clients and insurance companies based on due dates, reducing your accounts receivable days for restoration jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Job Completion Details",
+      "desc": "Technicians submit field notes, materials used, and labour hours through the app after completing mould or water damage restoration work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Auto-Generate Compliant Invoice",
+      "desc": "Sophiie converts the job data into a properly formatted invoice with correct line items, GST calculations, and insurance claim documentation.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Review and Customise",
+      "desc": "You review the generated invoice, add any custom notes or adjustments, then approve it for sending to clients or insurance providers.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Send and Track Payments",
+      "desc": "Sophiie emails or SMSes the invoice with payment links, then automatically follows up on overdue payments based on your payment terms.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the invoice generator handle insurance claim documentation?",
+      "a": "Yes. Sophiie's invoice generator formats all invoices with insurance-specific fields like claim numbers, policy details, and assessor information required for water damage restoration insurance claims."
+    },
+    {
+      "q": "Can it convert technician field notes into invoice line items?",
+      "a": "Yes. Technicians' notes about containment setup, antimicrobial application, drying equipment used, and labour hours are automatically converted into standardised invoice line items with proper descriptions."
+    },
+    {
+      "q": "Does it calculate GST correctly for restoration work?",
+      "a": "Yes. Sophiie automatically applies correct GST calculations based on Australian tax regulations for mould and water damage restoration services, including handling insurance claim GST appropriately."
+    },
+    {
+      "q": "Will it integrate with our existing quoting system?",
+      "a": "Yes. Sophiie's invoice generator pulls job details directly from completed quotes created with [AI Quoting Software for Mold & Water Damage Restoration](/industries-why-sophiies/quoting-for-mold-water-damage), ensuring consistency between quoted and invoiced amounts."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI CRM Management for Mold & Water Damage Restoration",
+      "title": "AI CRM Management for Mold & Water Damage Restoration",
+      "description": "24/7 AI Office Manager for Mold & Water Damage Restoration"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Mold & Water Damage Restoration",
+      "title": "AI Jobs Manager for Tradies for Mold & Water Damage Restoration",
+      "description": "24/7 AI Office Manager for Mold & Water Damage Restoration"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Pest Control",
+      "title": "AI Invoice Generator for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-plasterers",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Plastering",
+      "title": "AI Invoice Generator for Plastering",
+      "description": "24/7 AI Office Manager for Plastering"
+    },
+    {
+      "href": "/industries-why-sophiies/mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Office Manager for Mold & Water Damage Restoration",
+      "title": "AI Office Manager for Mold & Water Damage Restoration",
+      "description": "24/7 AI Office Manager for Mold & Water Damage Restoration Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

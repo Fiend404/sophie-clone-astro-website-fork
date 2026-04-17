@@ -1,0 +1,125 @@
+{
+  "slug": "quoting-for-plasterers",
+  "pageTitle": "AI Quoting Software for Plastering | Sophiie AI",
+  "metaDescription": "Sophiie's AI quoting software for plasterers captures every enquiry, calculates materials and labour, and delivers professional quotes 24/7 to win more plastering jobs.",
+  "heroTitle": "AI Quoting Software for Plastering",
+  "heroSubtitle": "Automated, accurate quotes for Australian plastering contractors",
+  "featuresHeading": "Why choose Sophiie's AI quoting software for plasterers?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/plasterers/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/plasterers/ai-office.jpg",
+  "features": [
+    {
+      "title": "Plastering-Specific Quote Templates",
+      "desc": "Pre-built templates for common plastering jobs like cornice installation, wall sheeting, and ceiling repairs with industry-standard material and labour calculations.",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/content-5.jpg"
+    },
+    {
+      "title": "Material Calculation Engine",
+      "desc": "Automatically calculates plasterboard sheets, cornice metres, joint compound, and fixings based on room dimensions and job type \u2014 no manual maths required.",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/content-3.jpg"
+    },
+    {
+      "title": "Labour-Time Estimation",
+      "desc": "Estimates plastering hours based on job complexity, surface area, and finish type, just like [AI Quoting Software for Builders](/industries-why-sophiies/quoting-for-builders) does for construction projects.",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/ai-office.jpg"
+    },
+    {
+      "title": "24/7 Enquiry Capture",
+      "desc": "Calls, SMS, and web enquiries are captured round the clock, qualified for plastering scope, and queued for immediate quoting without waiting for business hours.",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/ai-msg.jpg"
+    },
+    {
+      "title": "Professional Quote Delivery",
+      "desc": "Formats polished quotes with your plastering business branding, itemised materials and labour, and secure payment options for instant customer acceptance. Works seamlessly with quoting systems for related trades like [AI Quoting Software for Carpentry](/industries-why-sophiies/quoting-for-carpenters).",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set your plastering rates",
+      "desc": "Configure your material markups, hourly labour rates, and standard job templates for different plastering services.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every enquiry",
+      "desc": "Sophiie answers calls and messages 24/7, qualifies the plastering job scope, and gathers room dimensions and photos for accurate quoting.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-generate the quote",
+      "desc": "The system calculates required materials, labour hours, and total cost based on your configured rates and delivers a professional quote instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Send and track acceptance",
+      "desc": "The quote is sent via SMS or email with a secure payment link, and Sophiie tracks when customers accept and pay to automatically schedule the job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the software understand plastering-specific materials?",
+      "a": "Yes. Sophiie includes standard plasterboard sizes, cornice profiles, joint compounds, and fixings in its material library, calculating exact quantities based on room dimensions."
+    },
+    {
+      "q": "Can I adjust labour rates for different plastering jobs?",
+      "a": "Yes. You set different hourly rates for basic sheeting, cornice installation, and decorative finishes so quotes reflect the actual skill and time required."
+    },
+    {
+      "q": "How accurate are the material calculations?",
+      "a": "Sophiie uses industry-standard waste factors and accounts for common plastering scenarios like multiple rooms, ceiling heights, and complex angles to minimise over-ordering or shortages."
+    },
+    {
+      "q": "Will quotes work for both residential and commercial plastering?",
+      "a": "Yes. The system adapts to different job scales, from small residential repairs to large commercial fit-outs, similar to how [AI Quoting Software for Painting](/industries-why-sophiies/quoting-for-painters) handles various painting projects."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/invoicing-for-plasterers",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Plastering",
+      "title": "AI Invoice Generator for Plastering",
+      "description": "24/7 AI Office Manager for Plastering"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-plasterers",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
+      "alt": "AI CRM Management for Plastering",
+      "title": "AI CRM Management for Plastering",
+      "description": "24/7 AI Office Manager for Plastering"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI Quoting Software for Plumbing",
+      "title": "AI Quoting Software for Plumbing",
+      "description": "24/7 AI Office Manager for Plumbing"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-pool-services",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+      "alt": "AI Quoting Software for Pool Service",
+      "title": "AI Quoting Software for Pool Service",
+      "description": "24/7 AI Office Manager for Pool Service"
+    },
+    {
+      "href": "/industries-why-sophiies/plastering",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
+      "alt": "AI Office Manager for Plastering",
+      "title": "AI Office Manager for Plastering",
+      "description": "24/7 AI Office Manager for Plastering Businesses"
+    },
+    {
+      "href": "/quoting",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
+      "alt": "AI Quoting Software",
+      "title": "AI Quoting Software",
+      "description": "Sophiie's AI Quoting Software for Australian trade businesses"
+    }
+  ]
+}

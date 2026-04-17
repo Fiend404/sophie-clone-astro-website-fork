@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-window-cleaners",
+  "pageTitle": "AI Scheduling Assistant for Window Cleaning | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for window cleaners books, reschedules, and optimises every job so your team always arrives prepared without manual admin.",
+  "heroTitle": "AI Scheduling Assistant for Window Cleaning",
+  "heroSubtitle": "Smarter scheduling for Australian window cleaning businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for window cleaning?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/window-cleaners/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/window-cleaners/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Job Scheduling",
+      "desc": "Sophiie automatically slots every enquiry into the first available window cleaner's calendar based on location, equipment type, and existing bookings, eliminating manual diary management and phone tag.",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/content-5.jpg"
+    },
+    {
+      "title": "Smart Reschedule Handling",
+      "desc": "When a customer needs to reschedule or a cleaner runs over, Sophiie finds the next compatible time slot and notifies both parties instantly by SMS, keeping your schedule fluid without admin work. This complements [AI Quoting Software for Window Cleaning](/industries-why-sophiies/quoting-for-window-cleaners) by converting quotes into booked jobs seamlessly.",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/content-3.jpg"
+    },
+    {
+      "title": "Travel-Aware Time Blocks",
+      "desc": "Every scheduled job includes realistic travel buffers between suburbs and factors in equipment setup time, so your window cleaners never get stuck in traffic or rush between appointments.",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/ai-office.jpg"
+    },
+    {
+      "title": "Route Optimisation for Cleaners",
+      "desc": "Sophiie optimises each cleaner's route for maximum efficiency, grouping jobs in nearby suburbs and prioritising regular customers to minimise travel time and fuel costs across your entire schedule.",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/ai-msg.jpg"
+    },
+    {
+      "title": "Customer-Aware Scheduling",
+      "desc": "Sophiie pulls customer history and preferences from your [AI CRM Management for Window Cleaning](/industries-why-sophiies/customer-crm-for-window-cleaners) to schedule repeat cleans at optimal intervals and ensure the right cleaner handles each property.",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your team",
+      "desc": "Configure each window cleaner's service suburbs, equipment capabilities, and working hours so Sophiie knows exactly who can handle which type of cleaning job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every enquiry",
+      "desc": "Incoming calls, SMS, and web enquiries are qualified 24/7 and routed directly into the scheduling engine with all necessary details for immediate booking.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-slot into the calendar",
+      "desc": "Sophiie matches the job to the nearest available cleaner with the right equipment and books it into their diary with proper travel buffers and setup time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and remind",
+      "desc": "Customers receive SMS confirmations with cleaner details and a self-service reschedule link, plus reminder texts before each appointment to reduce no-shows.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the scheduler assign jobs to the closest available cleaner?",
+      "a": "Yes. Sophiie matches each job to the nearest available window cleaner based on their service suburbs, equipment, and existing bookings, then books it into their diary with proper travel buffers between sites."
+    },
+    {
+      "q": "Can customers reschedule their window cleaning appointment easily?",
+      "a": "Yes. When a customer needs to change their appointment, Sophiie automatically finds the next available slot that fits both the customer's preference and your team's schedule, then sends SMS confirmations to both parties."
+    },
+    {
+      "q": "Does the scheduler account for travel time between jobs?",
+      "a": "Absolutely. Every scheduled job includes realistic travel time between suburbs, and Sophiie automatically factors in equipment setup and cleaning time to prevent back-to-back appointments from overlapping or rushing your crew."
+    },
+    {
+      "q": "Will customers get reminders about their scheduled cleaning?",
+      "a": "Yes. Once a job is scheduled, customers receive SMS confirmations with the cleaner's name, scheduled time window, and a secure self-service link for any changes. Sophiie also sends reminder texts 24 hours before each appointment to reduce no-shows."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-window-cleaners",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Quoting Software for Window Cleaning",
+      "title": "AI Quoting Software for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-window-cleaners",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Window Cleaning",
+      "title": "AI Invoice Generator for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for HVAC",
+      "title": "AI Scheduling Assistant for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Appliance Repair",
+      "title": "AI Scheduling Assistant for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/window-cleaning",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Office Manager for Window Cleaning",
+      "title": "AI Office Manager for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

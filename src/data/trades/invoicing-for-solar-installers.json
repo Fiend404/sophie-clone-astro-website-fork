@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-solar-installers",
+  "pageTitle": "AI Invoice Generator for Solar | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for solar installers creates compliant tax invoices automatically from completed installations, with branded templates and payment tracking.",
+  "heroTitle": "AI Invoice Generator for Solar",
+  "heroSubtitle": "Automated invoicing for Australian solar installation businesses",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for solar installers?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/solar-installers/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Solar Invoice Creation",
+      "desc": "Sophiie automatically creates itemised invoices from completed solar installations, pulling panel counts, inverter models, mounting hardware, and labour hours directly from your job notes.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/content-5.jpg"
+    },
+    {
+      "title": "Compliant Australian Tax Invoices",
+      "desc": "Every invoice includes correct GST calculations, your ABN, and complies with Australian tax office requirements for solar installation businesses. The same compliance framework is used by [AI Invoice Generator for Builders](/industries-why-sophiies/invoicing-for-builders) for construction invoicing.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/content-3.jpg"
+    },
+    {
+      "title": "Branded Professional Invoices",
+      "desc": "Invoices are sent with your company branding, logo, and contact details, presenting a professional image to homeowners after their solar system installation.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-office.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie tracks all outstanding invoices and sends automated payment reminders via SMS and email, reducing payment delays for solar installers.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-msg.jpg"
+    },
+    {
+      "title": "Accounting Software Integration",
+      "desc": "Generated invoices sync automatically with accounting software like Xero and MYOB, eliminating manual data entry and keeping your books accurate. This integration works similarly for other trades using [AI Invoice Generator for Plumbing](/industries-why-sophiies/invoicing-for-plumbers).",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect your job completion data",
+      "desc": "Connect Sophiie to your job management system or train it on your solar installation job completion process.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Auto-generate from completed jobs",
+      "desc": "Sophiie automatically generates itemised invoices when solar installations are marked complete, including all components and labour.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send branded invoices to customers",
+      "desc": "Invoices are sent to customers via email with your branding, payment details, and a secure payment link.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track payments and send reminders",
+      "desc": "Sophiie tracks payments and sends automated reminders for overdue invoices, ensuring you get paid faster.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are the invoices compliant with Australian tax requirements?",
+      "a": "Yes. Sophiie creates compliant Australian tax invoices with correct GST, your ABN, and itemised solar components like panels, inverters, and labour. It matches the same Australian invoicing standards used by [AI Invoice Generator for Electrical](/industries-why-sophiies/invoicing-for-electricians)."
+    },
+    {
+      "q": "Does Sophiie automatically generate invoices from completed solar jobs?",
+      "a": "Yes. Once a solar installation is marked complete in your job management system, Sophiie automatically generates the invoice with all line items, applies your branded template, and emails it to the customer. No manual data entry required."
+    },
+    {
+      "q": "Will Sophiie chase overdue payments for me?",
+      "a": "Yes. Sophiie tracks all outstanding invoices and sends polite payment reminders via SMS and email at intervals you set. This ensures solar installers get paid faster without awkward chasing."
+    },
+    {
+      "q": "Can the invoicing software integrate with my accounting system?",
+      "a": "Yes. Sophiie integrates with major Australian accounting platforms like Xero and MYOB, automatically syncing invoices and payments. This eliminates double data entry and keeps your books up to date."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI CRM Management for Solar",
+      "title": "AI CRM Management for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Solar",
+      "title": "AI Jobs Manager for Tradies for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-window-cleaners",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Window Cleaning",
+      "title": "AI Invoice Generator for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Invoice Generator for HVAC",
+      "title": "AI Invoice Generator for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/solar",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Office Manager for Solar",
+      "title": "AI Office Manager for Solar",
+      "description": "24/7 AI Office Manager for Solar Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

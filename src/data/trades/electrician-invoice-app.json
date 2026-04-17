@@ -1,81 +1,81 @@
 {
   "slug": "electrician-invoice-app",
   "pageTitle": "Electrician Invoice App | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Streamline your electrical business with an AI-powered invoice app. Sophiie captures calls, creates quotes, generates invoices, syncs with Xero, and chases payments\u2014so you get paid faster without the paperwork.",
+  "metaDescription": "Sophiie's electrician invoice app generates, sends and tracks invoices automatically for Australian sparkies, syncing with Xero and chasing payments so you get paid faster.",
   "heroTitle": "Electrician Invoice App",
-  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
-  "featuresHeading": "Why choose an electrician invoice app?",
+  "heroSubtitle": "Automated invoicing for Australian electrical contractors",
+  "featuresHeading": "Why choose Sophiie's electrician invoice app?",
   "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
   "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Electricians",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential, commercial, emergency), captures details for accurate quoting, and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Auto-Generate Invoices from Jobs",
+      "desc": "When electricians mark jobs complete, Sophiie instantly creates branded invoices with correct rates, GST, and line items\u2014no manual data entry needed. These flow seamlessly into your [Accounting Software for Electricians](/industries-why-sophiies/accounting-software-for-electricians) for BAS-ready reporting.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
     },
     {
-      "title": "Electrician Invoicing Software with Smart Scheduling",
-      "desc": "Sophiie checks sparky availability and travel time to book jobs, then auto-generates branded quotes and invoices ready for Xero sync. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Xero & MYOB Sync for Electricians",
+      "desc": "Every invoice created in Sophiie automatically syncs with your accounting software, keeping your electrical business books accurate and up-to-date without duplicate entry.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
     },
     {
-      "title": "Field Management & Invoicing for Electrical Companies",
-      "desc": "Capture job details at first contact and convert them instantly to quotes and invoices. Keep assignments, site notes, compliance certificates and payment status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends polite SMS reminders to customers when invoices are due or overdue, following up persistently so your electrical business maintains healthy cash flow.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Electrical Business",
-      "desc": "Centralise SMS and email so quotes, invoices, payment reminders and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Branded Electrical Invoice Templates",
+      "desc": "Customise invoice templates with your electrical company logo, ABN, payment terms, and service descriptions so every bill looks professional and builds trust with customers.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Electricians",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, provides instant quotes, and processes invoice requests\u2014turning casual browsing into booked and billed jobs.",
+      "title": "Job-to-Invoice Tracking",
+      "desc": "Track every electrical job from enquiry through to paid invoice in one timeline, making it easy to see which quotes converted and which invoices are outstanding. This complements your broader [Job Management Software for Electricians](/industries-why-sophiies/job-management-software-for-electricians) workflow.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (domestic wiring, switchboard upgrades, safety inspections, emergency call-outs), pricing structures, and invoicing terms so she understands your electrical business.",
+      "title": "Set up your invoice templates",
+      "desc": "Configure your electrical business branding, payment terms, GST settings, and service descriptions so every generated invoice looks professional.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, MYOB, ServiceM8 or other electrical software via Zapier or API for seamless invoicing and accounting.",
+      "title": "Connect your accounting software",
+      "desc": "Sync Sophiie with Xero, MYOB or QuickBooks so invoices flow automatically into your accounting system without manual data entry.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Mark jobs as complete",
+      "desc": "When your electricians finish electrical work, they simply mark the job complete in Sophiie\u2014triggering automatic invoice generation with all the correct details.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Quotes, invoices, payment reminders, recurring maintenance scheduling and follow-ups all run seamlessly in sync.",
+      "title": "Send and track payments",
+      "desc": "Sophiie emails or SMSs invoices to customers, then sends automated payment reminders and updates payment status as funds come in.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this electrician invoice app work with our current accounting software?",
-      "a": "Yes. Two-way sync with Xero, MYOB and QuickBooks keeps your books accurate\u2014invoices generated in Sophiie flow straight into your accounting system."
+      "q": "Will this electrician invoice app sync with our accounting software?",
+      "a": "Yes. Sophiie integrates directly with Xero, MYOB and QuickBooks, automatically syncing every invoice generated for your electrical business to keep your books accurate."
     },
     {
-      "q": "Can we keep using our existing electrical CRM or job management software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and invoice data to your existing electrical business software."
+      "q": "Can we customise invoice templates with our electrical business branding?",
+      "a": "Yes. You can add your company logo, ABN, payment terms, and detailed service descriptions to create professional invoices that reflect your electrical brand."
     },
     {
-      "q": "Does the software handle after-hours electrical emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call electricians for urgent faults or power outages."
+      "q": "Does the app handle GST calculations for electrical services?",
+      "a": "Yes. Sophiie automatically calculates GST at the correct rate for electrical services and includes it as a separate line item on every invoice, just like dedicated [Business Software for Electricians](/industries-why-sophiies/business-software-for-electricians)."
     },
     {
-      "q": "Can Sophiie generate invoices directly from completed jobs?",
-      "a": "Yes. Once a job is marked complete, Sophiie auto-generates an invoice using your preset rates and sends it to the customer via email or SMS, with automatic payment reminders scheduled."
+      "q": "Can Sophiie send automated payment reminders to customers?",
+      "a": "Yes. Once an invoice is sent, Sophiie automatically sends polite SMS reminders when payments are due or overdue, reducing your electrical business's payment collection time."
     }
   ],
   "otherTrades": [

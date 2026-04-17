@@ -9,73 +9,73 @@
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/roofers/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Roofers",
-      "desc": "Sophiie answers every call 24/7, qualifies the job type (roof repairs, re-roofing, guttering, storm damage, emergency leaks), books inspections into your calendar and stores full transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "24/7 AI Enquiry Capture",
+      "desc": "Sophiie answers every call 24/7, qualifies roofing job details, and schedules inspections based on crew availability and weather forecasts.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/content-5.jpg"
     },
     {
-      "title": "AI Quoting & Estimating for Roofing Jobs",
-      "desc": "Sophiie gathers roof specifications, pitch, material type and photos at first contact, then generates accurate branded quotes using your pre-set pricing templates. Faster turnaround on quotes means fewer leads lost to competitors who respond sooner, particularly for insurance and storm-damage claims where homeowners contact multiple roofers.",
+      "title": "Smart Crew Scheduling",
+      "desc": "Sophiie matches each roofing job to the right crew based on skills, location, and current workload, then books it into their calendar with travel time buffers.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/content-3.jpg"
     },
     {
-      "title": "AI Scheduling & Dispatch for Roofers",
-      "desc": "Sophiie checks crew availability, weather forecasts and material delivery windows to propose optimal inspection and job start slots, then sends branded confirmations that cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, keeping your schedule tight and your crew productive.",
+      "title": "Automatic Rescheduling",
+      "desc": "When weather delays a job or a customer reschedules, Sophiie automatically finds the next suitable slot and notifies both the crew and homeowner.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/ai-office.jpg"
     },
     {
-      "title": "AI Invoicing & Payment Follow-up",
-      "desc": "Sophiie raises invoices on job completion, syncs them to Xero or MYOB with the correct GST codes, and automatically chases overdue accounts by SMS or email on a schedule you set. Faster invoicing and polite AI-driven follow-up protects cash flow without your office staff making awkward calls.",
+      "title": "Weather-Aware Job Planning",
+      "desc": "Sophiie checks weather forecasts and material delivery timelines to schedule roofing jobs during optimal conditions, reducing downtime and callbacks.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/ai-msg.jpg"
     },
     {
-      "title": "AI Messaging & Website Chatbot for Roofers",
-      "desc": "Centralise SMS and email so quotes, inspection confirmations, material delays and ETAs auto-send while replies thread back to the job. Sophiie also handles your website enquiries via AI chat, turning casual browsing into booked inspections and captured leads around the clock.",
+      "title": "Customer Communication",
+      "desc": "Sophiie sends branded SMS confirmations and reminders for every scheduled inspection or job, keeping homeowners informed and reducing no-shows.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your roofing services (repairs, re-roofing, guttering, inspections, emergency leaks), pricing, warranty terms and service regions so she understands your business.",
+      "title": "Train Sophiie on your roofing business",
+      "desc": "Train Sophiie on your roofing services, crew skills, service regions, and scheduling preferences so she understands your business.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, MYOB, ServiceM8, Simpro or other roofing software via Zapier or API.",
+      "title": "Connect your calendars and tools",
+      "desc": "Connect your calendars and existing tools so Sophiie can check availability and schedule jobs without double-booking.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed AI web chat or booking forms on your site.",
+      "title": "Forward calls and messages",
+      "desc": "Route your business calls and messages to Sophiie so she can capture every enquiry and schedule jobs 24/7.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, inspection reminders and follow-ups all run automatically so your crew can focus on the roof, not the office.",
+      "title": "Automate scheduling and communication",
+      "desc": "Sophiie automatically schedules inspections and jobs, sends confirmations, and handles rescheduling so your crew focuses on roofing.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this AI for roofers work with our current calendar and accounting software?",
-      "a": "Yes. Two-way calendar sync and Xero or MYOB integration keep scheduling and invoicing accurate across your roofing business."
+      "q": "Can the AI handle roofing enquiries and schedule inspections automatically?",
+      "a": "Yes. Sophiie captures every enquiry 24/7, qualifies job details like roof type and damage, and schedules inspections based on crew availability and weather forecasts."
     },
     {
-      "q": "Can the AI handle emergency roofing calls after hours?",
-      "a": "Yes. Sophiie answers 24/7 with emergency routing to on-call roofers for urgent leaks, storm damage and safety hazards."
+      "q": "Will the AI prioritise emergency roofing jobs over routine bookings?",
+      "a": "Yes. Sophiie routes urgent leak and storm damage calls to your on-call team immediately, while scheduling non-emergency repairs for the next available slot."
     },
     {
-      "q": "Can the AI generate roofing quotes automatically?",
-      "a": "Yes. Sophiie collects job specifications, photos and site details at first contact and generates accurate quotes using your pre-set pricing, so leads get a response before they call your competition."
+      "q": "Does the AI integrate with our current scheduling calendar?",
+      "a": "Yes. Sophiie syncs with your existing calendar to check crew availability and avoids double-booking, ensuring every roofing job is scheduled accurately."
     },
     {
-      "q": "Can we customise the AI for our specific roofing services and terminology?",
-      "a": "Yes. Sophiie is trained on your services, material types, warranty terms and service regions so she responds accurately to every customer enquiry."
+      "q": "Can we train the AI on our specific roofing services and areas?",
+      "a": "Yes. Sophiie learns your specific roofing services, terminology, and service regions to handle enquiries and schedule jobs exactly as your team would."
     }
   ],
   "otherTrades": [

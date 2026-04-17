@@ -1,81 +1,81 @@
 {
   "slug": "pool-service-invoice",
   "pageTitle": "Pool Service Invoice Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Automate your pool service invoicing and billing. Sophiie answers calls, schedules cleanings, generates invoices from field data, sends payment reminders, and syncs with your accounting software.",
+  "metaDescription": "Sophiie's pool service invoice software automates billing from completed jobs, sends invoices instantly, manages recurring contracts, and syncs with your accounting system.",
   "heroTitle": "Pool Service Invoice Software",
-  "heroSubtitle": "24/7 AI Office Manager for Pool Service Companies",
-  "featuresHeading": "Why choose pool service invoice software?",
+  "heroSubtitle": "Automated invoicing and billing for Australian pool service companies",
+  "featuresHeading": "Why choose Sophiie's pool service invoice software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pool-services/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Pool Services",
-      "desc": "Sophiie answers 24/7, qualifies jobs (regular cleaning, green pool recovery, equipment repairs, commercial maintenance), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Invoice Generation",
+      "desc": "Sophiie creates professional invoices from completed pool service jobs, applying your pricing for cleaning, chemicals, repairs, and equipment with automated calculations.",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/content-5.jpg"
     },
     {
-      "title": "Pool Service Scheduling & Invoicing Software",
-      "desc": "Sophiie checks technician availability, travel time and pool locations to propose ideal slots, then auto-generates invoices upon job completion. Behaviourally framed SMS payment reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Instant Invoice Delivery",
+      "desc": "Invoices are sent via email or SMS with secure payment links upon job completion, reducing payment delays and manual follow-up. This approach mirrors the efficiency of [Pest Control Accounting Software](/industries-why-sophiies/pest-control-accounting) for trade businesses.",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Pool Service Companies",
-      "desc": "Capture service details (chemical readings, filter checks, repairs) at first contact and keep assignments, site notes, photos and invoice status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Recurring Billing Automation",
+      "desc": "Sophiie automates recurring invoices for regular pool maintenance contracts, with scheduled billing cycles and automatic payment reminders to customers.",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Pool Service Business",
-      "desc": "Centralise SMS and email so quotes, invoices, payment reminders and service confirmations auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Accounting System Integration",
+      "desc": "All invoices sync directly with Xero or QuickBooks, ensuring your accounts are always up-to-date without manual data entry. This integration complements broader workflow solutions like [Junk Removal Workflow Automation](/industries-why-sophiies/junk-removal-workflow-automation).",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Pool Service Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about pool maintenance, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Payment Tracking & Reconciliation",
+      "desc": "Sophiie tracks invoice status, sends payment reminders, and reconciles payments automatically, giving you real-time visibility into your pool service cash flow.",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (regular cleaning, chemical balancing, equipment repairs, green pool recovery), pricing, and service regions so she understands your pool service business.",
+      "title": "Configure Your Pricing",
+      "desc": "Set up your pool service pricing for cleaning, chemicals, repairs, and equipment so Sophiie knows exactly what to charge for each job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, QuickBooks, ServiceM8 or other pool service software via Zapier or API.",
+      "title": "Link Your Accounting System",
+      "desc": "Connect Sophiie to your accounting system (Xero or QuickBooks) for automatic invoice syncing and payment reconciliation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Invoices Automatically",
+      "desc": "Sophiie generates invoices from completed service jobs, applying the correct pricing and adding any notes from technicians.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, recurring billing, payment reminders and follow-ups all run seamlessly in sync.",
+      "title": "Send & Track Payments",
+      "desc": "Invoices are sent to customers via email or SMS with payment links, and Sophiie tracks payment status while syncing with your accounts.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this pool service software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero or QuickBooks integration keep scheduling and pool service invoicing accurate across your business."
+      "q": "Will the software create and send invoices automatically?",
+      "a": "Yes. Sophiie generates branded invoices from completed pool service jobs, applies your pricing rules, and sends them via email or SMS with secure payment links."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and invoice activities to your CRM or existing pool service software."
+      "q": "Can the software handle recurring billing for pool cleaning contracts?",
+      "a": "Yes. Sophiie automates recurring invoices for regular pool maintenance contracts, sends payment reminders, and reconciles payments with your accounting system."
     },
     {
-      "q": "Does the software handle recurring pool maintenance billing?",
-      "a": "Yes. Sophiie automates recurring invoices for regular pool cleaning contracts, sends payment reminders and reconciles payments without manual data entry."
+      "q": "Does the invoice software integrate with accounting systems like Xero?",
+      "a": "Yes. Sophiie syncs with Xero or QuickBooks, automatically updating your accounts when invoices are created, sent, or paid."
     },
     {
-      "q": "Can Sophiie create and send invoices directly to customers?",
-      "a": "Yes. Sophiie generates branded invoices from field data, sends them via email or SMS upon job completion, and tracks payment status automatically."
+      "q": "Can invoices be generated from field service data like chemical readings?",
+      "a": "Yes. Sophiie generates invoices from field service data, including chemical readings, filter checks, and repairs, ensuring accurate billing for every service call. This integration works seamlessly with [Pest Control Service Software](/industries-why-sophiies/pest-control-service-software) for similar field-to-invoice workflows."
     }
   ],
   "otherTrades": [

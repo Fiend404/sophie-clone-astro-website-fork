@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-handyman",
+  "pageTitle": "AI Invoice Generator for Handyman | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for handyman businesses creates, sends, and tracks invoices automatically so you get paid faster with zero paperwork.",
+  "heroTitle": "AI Invoice Generator for Handyman",
+  "heroSubtitle": "Automatic invoice generation for Australian handyman businesses",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for handyman?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/handyman/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/handyman/ai-office.jpg",
+  "features": [
+    {
+      "title": "Auto-Generated Job Invoices",
+      "desc": "Every completed handyman job automatically triggers a detailed invoice with labour hours, materials used, and GST calculation \u2014 no manual data entry required.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/content-5.jpg"
+    },
+    {
+      "title": "Client-Specific Invoice Templates",
+      "desc": "Sophiie remembers each client's billing preferences and automatically applies their preferred invoice format, just like [AI Invoice Generator for Builders](/industries-why-sophiies/invoicing-for-builders) does for construction clients.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/content-3.jpg"
+    },
+    {
+      "title": "Material Cost Integration",
+      "desc": "Handyman material purchases are automatically added to invoices with proper markups, ensuring every screw, bracket, and fixture is billed correctly.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-office.jpg"
+    },
+    {
+      "title": "Multi-Job Batch Invoicing",
+      "desc": "Create consolidated invoices for clients with multiple handyman jobs across different dates, saving hours of manual reconciliation each month.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-msg.jpg"
+    },
+    {
+      "title": "Payment Status Tracking",
+      "desc": "Every invoice's payment status is tracked automatically, with overdue reminders sent to clients and payment confirmations logged in your records.",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set up your billing rules",
+      "desc": "Configure your hourly rates, material markups, and GST settings so Sophiie knows exactly how to calculate each handyman invoice.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Complete handyman jobs",
+      "desc": "As you finish each repair or maintenance task, mark the job complete in Sophiie with hours worked and materials used.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Review auto-generated invoices",
+      "desc": "Sophiie creates fully itemised invoices with all details populated, ready for your final review before sending to clients.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Send and track payments",
+      "desc": "Invoices are emailed or SMS'd to clients automatically, with payment status tracked until funds are received and reconciled.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the invoice generator handle different handyman services?",
+      "a": "Yes. Sophiie creates customised invoices for any handyman service \u2014 from small repairs to larger maintenance jobs \u2014 with appropriate line items and descriptions."
+    },
+    {
+      "q": "Does it automatically add GST to invoices?",
+      "a": "Yes. Sophiie calculates and adds GST automatically based on your ABN status and the job's taxable components, just like [AI Invoice Generator for Plumbers](/industries-why-sophiies/invoicing-for-plumbers) does for plumbing invoices."
+    },
+    {
+      "q": "Can I invoice multiple jobs for the same client together?",
+      "a": "Absolutely. Sophiie can consolidate multiple handyman jobs into a single monthly invoice, saving you administrative time while keeping clients organised."
+    },
+    {
+      "q": "Will clients receive payment reminders automatically?",
+      "a": "Yes. Sophiie sends automated payment reminders for overdue invoices, helping ensure timely payment without awkward follow-up conversations."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-handyman",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "AI CRM Management for Handyman",
+      "title": "AI CRM Management for Handyman",
+      "description": "24/7 AI Office Manager for Handyman"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-handyman",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Handyman",
+      "title": "AI Jobs Manager for Tradies for Handyman",
+      "description": "24/7 AI Office Manager for Handyman"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-junk-removal",
+      "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Junk Removal",
+      "title": "AI Invoice Generator for Junk Removal",
+      "description": "24/7 AI Office Manager for Junk Removal"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-landscapers",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Landscaping",
+      "title": "AI Invoice Generator for Landscaping",
+      "description": "24/7 AI Office Manager for Landscaping"
+    },
+    {
+      "href": "/industries-why-sophiies/handyman-property-maintenance",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "AI Office Manager for Handyman",
+      "title": "AI Office Manager for Handyman",
+      "description": "24/7 AI Office Manager for Handyman Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

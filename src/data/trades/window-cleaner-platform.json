@@ -1,81 +1,81 @@
 {
   "slug": "window-cleaner-platform",
   "pageTitle": "Window Cleaner Platform | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your window cleaning business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules crews, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's window cleaner platform centralises job booking, crew scheduling, and route optimisation for Australian window cleaning businesses to run efficiently without manual admin.",
   "heroTitle": "Window Cleaner Platform",
-  "heroSubtitle": "24/7 AI Office Manager for Window Cleaning Companies",
-  "featuresHeading": "Why choose window cleaner platform?",
+  "heroSubtitle": "Centralised scheduling platform for Australian window cleaning companies",
+  "featuresHeading": "Why choose Sophiie's window cleaner platform?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/window-cleaners/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Window Cleaners",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential, commercial, high-rise, strata), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Centralised Job Booking Hub",
+      "desc": "All enquiries from phone, SMS, and web forms flow into one platform where Sophiie qualifies window cleaning jobs by type, urgency, and location before scheduling.",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/content-5.jpg"
     },
     {
-      "title": "Window Cleaner Scheduling Software",
-      "desc": "Sophiie checks crew availability, travel time and route density to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Intelligent Crew Assignment",
+      "desc": "Sophiie matches each window cleaning job to the best available crew based on their equipment, experience level, and current location, ensuring the right team handles each property. This complements broader [Window Cleaner Software](/industries-why-sophiies/window-cleaner-software) capabilities for complete business management.",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Window Cleaning Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, before/after photos, safety checklists and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Route-Optimised Scheduling",
+      "desc": "The platform groups jobs geographically and sequences them logically to minimise travel time between properties, keeping your window cleaning teams productive throughout their day.",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Window Cleaning Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, arrival times and weather-delay notices auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Real-Time Schedule Updates",
+      "desc": "When jobs run long or weather delays occur, Sophiie automatically adjusts subsequent appointments and notifies customers with new arrival windows, keeping everyone informed.",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Window Cleaning Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Recurring Clean Management",
+      "desc": "Set up regular window cleaning schedules for commercial or strata properties, with the platform automatically booking follow-up appointments and sending reminders before each service.",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (residential, commercial, high-rise, strata), pricing, and service regions so she understands your window cleaning business.",
+      "title": "Configure Your Cleaning Services",
+      "desc": "Define your window cleaning service types, crew capabilities, and geographic service areas so Sophiie understands what jobs your business can handle.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other window cleaning software via Zapier or API.",
+      "title": "Connect Your Field Teams",
+      "desc": "Sync each cleaner's calendar and mobile device to the platform so real-time availability and location data informs intelligent scheduling decisions.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Receive And Qualify Enquiries",
+      "desc": "Sophiie captures all incoming job requests 24/7, asking the right questions about property type, cleaning frequency, and access requirements before scheduling.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, recurring cleans and follow-ups all run seamlessly in sync.",
+      "title": "Dispatch Optimised Routes",
+      "desc": "The platform creates efficient daily routes for each crew, sends them detailed job sheets, and provides customers with accurate arrival time windows.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this window cleaner platform work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your window cleaning business."
+      "q": "Can the platform schedule different types of window cleaning jobs?",
+      "a": "Yes. Once configured with your service offerings, Sophiie can schedule everything from residential window cleaning to commercial high-rise and strata maintenance, matching each job to appropriately equipped crews."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing window cleaning software."
+      "q": "How does the platform handle scheduling for multiple cleaning teams?",
+      "a": "Sophiie considers each team's location, equipment, and current workload when assigning jobs, creating efficient routes that minimise travel time between properties across your entire operation."
     },
     {
-      "q": "Does the platform handle after-hours commercial enquiries?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call crews for urgent commercial or strata requests."
+      "q": "Can customers reschedule their window cleaning appointments?",
+      "a": "Yes. Customers receive SMS confirmations with self-service reschedule links, and Sophiie automatically finds the next available slot that fits both their needs and your crew availability."
     },
     {
-      "q": "Can Sophiie book window cleaning jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and crew skills are checked so jobs are assigned to the right team."
+      "q": "Does the platform integrate with other cleaning business tools?",
+      "a": "Yes. Sophiie connects with popular field management and accounting systems used by Australian cleaning businesses, ensuring your scheduling platform works seamlessly with your existing [Software for Cleaning Services](/industries-why-sophiies/software-for-cleaning-services) ecosystem."
     }
   ],
   "otherTrades": [

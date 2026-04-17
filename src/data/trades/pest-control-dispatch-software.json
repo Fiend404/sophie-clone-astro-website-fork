@@ -1,81 +1,81 @@
 {
   "slug": "pest-control-dispatch-software",
   "pageTitle": "Pest Control Dispatch Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Automate your pest control dispatch with AI. Sophiie answers calls, assigns jobs to the right technician, optimises routes, updates schedules in real-time, and keeps your field team coordinated 24/7.",
+  "metaDescription": "Sophiie's pest control dispatch software automatically assigns jobs to the closest available technician, optimises routes, and handles real-time schedule changes 24/7.",
   "heroTitle": "Pest Control Dispatch Software",
-  "heroSubtitle": "24/7 AI Dispatch & Scheduling for Pest Control Companies",
-  "featuresHeading": "Why choose pest control dispatch software?",
+  "heroSubtitle": "AI dispatch and routing for Australian pest control companies",
+  "featuresHeading": "Why choose Sophiie's pest control dispatch software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Pest Control Dispatch",
-      "desc": "Sophiie answers 24/7, qualifies emergency and routine calls, and dispatches directly to available technicians based on location, skills and workload. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automatic Job Dispatch",
+      "desc": "Sophiie automatically dispatches each pest control job to the closest available technician based on their location, specialisation, and current workload, eliminating manual assignment delays.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
     },
     {
-      "title": "Smart Dispatch Software for Pest Control",
-      "desc": "Sophiie checks technician availability, location, certifications (termite, rodent, fumigation) and travel time to auto-assign jobs and build efficient daily routes. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Real-Time Dispatch Adjustments",
+      "desc": "When a technician runs late or a customer reschedules, Sophiie instantly reassigns the job to the next qualified pest controller and updates all parties via SMS.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
     },
     {
-      "title": "Real-Time Field Management & Dispatch Tracking",
-      "desc": "Track job status from assigned to completed, with live updates when technicians are en route, on-site or job-complete. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Optimised Routing",
+      "desc": "Sophiie builds efficient daily routes for your pest control team by factoring travel time between suburbs, traffic conditions, and job duration to maximise daily treatments.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Dispatch Coordination",
-      "desc": "Auto-send technician ETAs, schedule changes and job details via SMS while centralising replies back to the dispatch timeline. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Live Technician Tracking",
+      "desc": "Sophiie monitors each technician's progress from dispatch to completion, providing live ETAs to customers and keeping your office updated on job status. This complements broader [Pest Control Software](/industries-why-sophiies/pest-control-software) capabilities.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Pest Control Booking",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it captures booking enquiries, qualifies urgency and feeds directly into your dispatch queue.",
+      "title": "24/7 Enquiry to Dispatch",
+      "desc": "Sophiie qualifies every incoming enquiry 24/7, capturing key details like pest type and urgency before dispatching directly to the appropriate technician's schedule.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your technician zones, specialisations (termite, general pest, commercial), service regions and dispatch rules so she understands how to route jobs intelligently.",
+      "title": "Set up your technician profiles",
+      "desc": "Configure each technician's service suburbs, specialisations (termite, rodent, general pest), and availability so Sophiie knows exactly who to dispatch where.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, ServiceM8, Simpro, FieldPulse or other dispatch software via Zapier or API for two-way job updates.",
+      "title": "Capture and qualify every job",
+      "desc": "Sophiie qualifies every phone, SMS, and web enquiry 24/7, capturing pest type, location, and urgency before routing it into the dispatch queue.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat so enquiries flow straight into your dispatch system.",
+      "title": "Auto-dispatch to the right tech",
+      "desc": "Sophiie automatically dispatches each qualified job to the best available technician based on location, skills, and current route efficiency.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Jobs auto-assign to the right tech, routes optimise by location, and customers receive live ETAs without manual coordination.",
+      "title": "Notify customers and track progress",
+      "desc": "Customers receive SMS confirmations with technician details and ETAs, while your team gets live updates on job progress and schedule changes.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this dispatch software integrate with our existing field management system?",
-      "a": "Yes. Use Zapier or API to connect ServiceM8, Simpro, FieldPulse or other pest control software so job assignments sync both ways in real-time."
+      "q": "Does the dispatch software consider travel time between jobs?",
+      "a": "Yes. Sophiie factors technician location, traffic patterns, and job duration to dispatch the closest available pest controller, minimising travel time between suburbs."
     },
     {
-      "q": "Can Sophiie handle emergency dispatch after hours?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing logic to dispatch urgent termite or infestation calls to your on-call technician immediately."
+      "q": "Can Sophiie handle last-minute technician changes?",
+      "a": "Yes. Sophiie automatically reassigns jobs to the next qualified technician and notifies customers of the updated schedule, keeping your pest control dispatch running smoothly."
     },
     {
-      "q": "Does the software consider technician location and travel time?",
-      "a": "Yes. Sophiie factors current location, travel distance, traffic windows and job duration when dispatching to minimise drive time and maximise daily capacity."
+      "q": "Will this dispatch software work with our current field management app?",
+      "a": "Yes. Sophiie integrates with popular pest control field apps via Zapier or API, ensuring dispatch assignments flow seamlessly into your existing [Pest Control Management Software](/industries-why-sophiies/pest-control-management-software)."
     },
     {
-      "q": "Can we update dispatch schedules if a technician calls in sick?",
-      "a": "Yes. Mark a technician unavailable and Sophiie automatically redispatches their jobs to the next available qualified tech and notifies affected customers."
+      "q": "Can the software handle emergency pest control dispatch after hours?",
+      "a": "Yes. Sophiie's 24/7 dispatch logic prioritises urgent rodent or termite infestations, routing them to on-call technicians immediately for rapid response."
     }
   ],
   "otherTrades": [

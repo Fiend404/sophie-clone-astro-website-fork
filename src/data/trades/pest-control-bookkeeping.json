@@ -1,81 +1,81 @@
 {
   "slug": "pest-control-bookkeeping",
   "pageTitle": "Pest Control Bookkeeping Software | AI Invoicing & Accounting | Sophiie AI",
-  "metaDescription": "Automate your pest control bookkeeping with Sophiie. AI invoicing, quote-to-cash workflows, expense tracking and BAS compliance\u2014synced with Xero, QuickBooks and MYOB.",
+  "metaDescription": "Sophiie's bookkeeping software for pest control businesses automates invoicing, tracks expenses, manages GST, and syncs with Xero\u2014keeping your books accurate while you focus on treatments.",
   "heroTitle": "Pest Control Bookkeeping Software",
-  "heroSubtitle": "AI Invoicing & Accounting for Pest Control Companies",
-  "featuresHeading": "Why choose pest control bookkeeping software?",
+  "heroSubtitle": "Automated bookkeeping for Australian pest control companies",
+  "featuresHeading": "Why choose Sophiie's pest control bookkeeping software?",
   "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
   "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
   "features": [
     {
-      "title": "AI Invoicing for Pest Control",
-      "desc": "Sophiie generates and sends professional invoices automatically after each treatment, complete with your branding and payment terms. Automated invoicing cuts admin time by up to 70% and improves cash flow\u2014a priority when 44% of Australian small businesses cite cash flow as a key concern.",
+      "title": "Job-to-Invoice Automation",
+      "desc": "Every completed pest treatment automatically generates a branded invoice with correct GST calculations and payment terms, syncing directly to your [Pest Control Accounting Software](/industries-why-sophiies/pest-control-accounting-software) for seamless financial tracking.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
     },
     {
-      "title": "Quote-to-Cash Automation",
-      "desc": "Convert approved quotes into invoices instantly when jobs are marked complete. Sophiie tracks deposits, payment status and sends branded reminders to cut overdue accounts. This closed-loop workflow ensures no billable treatments slip through cracks and supports smoother cash flow management.",
+      "title": "Expense Capture for Treatments",
+      "desc": "Chemical purchases, equipment costs, and vehicle expenses are captured via photo or email, categorised for pest control operations, and matched against specific jobs for accurate profitability tracking.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
     },
     {
-      "title": "Expense Tracking & Receipt Management",
-      "desc": "Capture chemical costs, equipment purchases and vehicle expenses via photo or email. Sophiie categorises transactions and stores digital receipts, meeting ATO guidance that electronic records help businesses meet their obligations while giving real-time visibility into job profitability.",
+      "title": "GST-Compliant BAS Reporting",
+      "desc": "Automated GST tracking on all invoices and expenses generates BAS-ready reports each quarter, ensuring your pest control business stays compliant with ATO requirements without spreadsheet headaches.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
     },
     {
-      "title": "GST & BAS Compliance",
-      "desc": "Automated GST calculations on every invoice and expense, with BAS-ready reports generated instantly. Sophiie tracks taxable supplies and input tax credits for your pest control business, supporting accurate quarterly BAS lodgement without the spreadsheet complexity.",
+      "title": "Accounting Platform Sync",
+      "desc": "Two-way integration with Xero, QuickBooks, and MYOB keeps your pest control books balanced in real-time, eliminating manual data entry and ensuring your accountant has accurate figures.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
     },
     {
-      "title": "Accounting Software Integration",
-      "desc": "Sync invoices, payments and expenses directly with Xero, QuickBooks Online or MYOB. Two-way integration keeps your books balanced in real-time, eliminating manual data entry and ensuring your accountant sees accurate, up-to-date figures for tax time.",
+      "title": "Payment Reconciliation",
+      "desc": "Customer payments are automatically matched against outstanding invoices, with bank feeds reconciling daily to give you a clear view of cash flow across all pest control jobs.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your service pricing, GST settings, chart of accounts and expense categories so she understands your pest control bookkeeping requirements.",
+      "title": "Set Up Your Chart of Accounts",
+      "desc": "Configure your pest control-specific expense categories, income accounts, and GST settings so Sophiie understands your business structure.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Accounting",
-      "desc": "Link Xero, QuickBooks, MYOB or other accounting software via API to sync customers, invoices and bank feeds automatically.",
+      "title": "Connect Accounting Software",
+      "desc": "Link Sophiie to your existing Xero, QuickBooks, or MYOB account for automatic synchronisation of all financial data.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Set Up Payment Methods",
-      "desc": "Enable credit card, direct debit and BPAY options so Sophiie can process payments and reconcile them against invoices instantly.",
+      "title": "Define Treatment Pricing",
+      "desc": "Load your service rates for different pest treatments, including recurring contract pricing and one-off job costs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Books",
-      "desc": "Invoices, expenses, reconciliations and BAS reports run seamlessly in the background while you focus on pest treatments.",
+      "title": "Automate Bookkeeping Tasks",
+      "desc": "Sophiie handles invoicing, expense tracking, payment reconciliation, and BAS reporting while you focus on running pest control operations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this integrate with our existing accounting software?",
-      "a": "Yes. Sophiie offers native two-way sync with Xero, QuickBooks Online and MYOB, plus Zapier connections to hundreds of other bookkeeping platforms."
+      "q": "Does this integrate with our current accounting software?",
+      "a": "Yes. Sophiie offers native two-way sync with Xero, QuickBooks Online, and MYOB, keeping your pest control books updated automatically without manual data entry."
     },
     {
       "q": "Can Sophiie handle GST calculations for pest control services?",
-      "a": "Yes. Sophiie automatically applies GST to taxable pest control services, tracks input credits on chemical purchases and generates BAS-ready reports for the ATO."
+      "a": "Yes. Sophiie automatically applies correct GST rates to taxable pest control services and tracks input credits on chemical purchases, with BAS-ready reports generated each quarter."
     },
     {
-      "q": "How does automated invoicing work for recurring pest control contracts?",
-      "a": "Sophiie generates recurring invoices based on your contract terms (monthly, quarterly, annual), sends them to customers and chases payments automatically while logging all transactions in your books."
+      "q": "How does bookkeeping work for recurring pest control contracts?",
+      "a": "Sophiie generates recurring invoices based on your contract terms and tracks all payments against those invoices, providing clear visibility into contract revenue and outstanding amounts."
     },
     {
-      "q": "Can we track job costs and profitability per pest control treatment?",
-      "a": "Yes. Sophiie tracks labour, chemical and equipment costs against each job, giving you real-time profit margins and helping identify your most profitable pest control services."
+      "q": "Can we track profitability per pest treatment type?",
+      "a": "Yes. Sophiie tracks labour, chemical, and equipment costs against each job, giving you real-time profit margins for different pest control services like termite treatments versus general pest spraying. This data syncs seamlessly with your broader [Pest Control Management Software](/industries-why-sophiies/pest-control-management-software)."
     }
   ],
   "otherTrades": [

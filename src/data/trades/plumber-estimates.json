@@ -1,81 +1,81 @@
 {
   "slug": "plumber-estimates",
   "pageTitle": "Plumber Estimates | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Automate your plumber estimates and quoting. Sophiie answers calls 24/7, qualifies jobs, books quote appointments, sends professional estimates and follows up to win more plumbing work.",
+  "metaDescription": "Sophiie's plumber estimates software generates accurate quotes instantly by assessing job complexity, materials, and labour, converting enquiries into booked jobs without manual admin.",
   "heroTitle": "Plumber Estimates",
-  "heroSubtitle": "24/7 AI Office Manager for Plumbing Estimates & Quotes",
-  "featuresHeading": "Why choose AI estimating for plumbers?",
+  "heroSubtitle": "Accurate plumbing estimates powered by AI for Australian plumbing businesses",
+  "featuresHeading": "Why choose Sophiie's plumber estimates software?",
   "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
   "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Plumber Estimates",
-      "desc": "Sophiie answers 24/7, qualifies emergency vs standard jobs, books quote consultations into your calendar and stores call transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Instant Quote Generation",
+      "desc": "Sophiie calculates plumbing estimates in seconds based on job type, materials, labour hours, and your pricing structure\u2014no manual calculations needed.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
     },
     {
-      "title": "Plumbing Estimating Software with Smart Scheduling",
-      "desc": "Sophiie checks your availability, travel time between jobs and quote appointment windows to propose ideal times, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "24/7 Enquiry Qualification",
+      "desc": "Every phone call, SMS, or web enquiry is captured and qualified for emergency vs standard jobs, ensuring urgent plumbing quotes are prioritised immediately.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
     },
     {
-      "title": "Field Management Software for Plumbing Quotes",
-      "desc": "Capture job details at first contact and keep site notes, photos, pipe specifications and quote status in one timeline from enquiry to approved job. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Material-Based Cost Calculation",
+      "desc": "Estimates factor in pipe types, fittings, fixtures, and labour rates specific to plumbing work, delivering accurate quotes that reflect real job costs.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Plumber Estimates",
-      "desc": "Centralise SMS and email so quotes, follow-ups, appointment reminders and estimate revisions auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Professional Quote Delivery",
+      "desc": "Branded estimates are automatically sent via SMS or email with clear breakdowns, expiry dates, and acceptance links for fast customer approval.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Plumbing Estimates",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about estimating, pricing and availability, turning casual browsing into booked quote appointments.",
+      "title": "Estimate Follow-Up Automation",
+      "desc": "Sophiie tracks sent quotes and automatically follows up with customers who haven't responded, turning more estimates into booked jobs without manual chasing.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency plumbing, renovations, gas fitting, blocked drains), pricing structure for estimates, and service regions so she understands your quoting process.",
+      "title": "Train Sophiie on your pricing",
+      "desc": "Configure your plumbing services, labour rates, material markups, and service areas so Sophiie understands how to build accurate estimates.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other plumbing software via Zapier or API to streamline your estimate workflow.",
+      "title": "Capture every plumbing enquiry",
+      "desc": "Sophiie answers calls 24/7 and qualifies each job's urgency and scope, gathering the details needed for precise quoting.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site to capture estimate enquiries.",
+      "title": "Generate instant estimates",
+      "desc": "Based on the job details, Sophiie calculates materials, labour, and total cost, then creates a professional quote ready for customer review.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Quote appointments, estimate follow-ups, invoice generation and customer communications all run seamlessly in sync.",
+      "title": "Send and track quotes",
+      "desc": "Estimates are delivered to customers with clear breakdowns, and Sophiie monitors responses to automatically follow up on pending quotes.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this plumber estimating software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep quote scheduling and billing accurate across your plumbing business."
+      "q": "Can Sophiie generate estimates for different types of plumbing work?",
+      "a": "Yes. Once configured with your service categories and pricing, Sophiie creates accurate quotes for everything from emergency leaks to bathroom renovations and commercial installations."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, estimates and job activities to your CRM or existing plumbing software."
+      "q": "How accurate are the automated plumbing estimates?",
+      "a": "Sophiie uses your configured labour rates, material costs, and markups to calculate quotes, ensuring estimates reflect your actual pricing structure for consistent accuracy."
     },
     {
-      "q": "Does the software handle after-hours emergency estimate calls?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call plumbers for urgent burst pipes or gas leaks requiring immediate quotes."
+      "q": "Can customers accept estimates directly from the quote?",
+      "a": "Yes. Each estimate includes a secure acceptance link that lets customers approve the quote online, which then automatically books the job into your [Plumber Booking Software](/industries-why-sophiies/plumber-booking)."
     },
     {
-      "q": "Can Sophiie book quote consultations directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and job type are checked so quote appointments are scheduled efficiently."
+      "q": "Does Sophiie integrate with our existing plumbing software?",
+      "a": "Yes. Sophiie connects with popular plumbing management platforms via Zapier or API, ensuring estimates flow seamlessly into your [Management Software for Plumbers](/industries-why-sophiies/management-software-for-plumbers)."
     }
   ],
   "otherTrades": [

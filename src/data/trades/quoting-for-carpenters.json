@@ -1,0 +1,125 @@
+{
+  "slug": "quoting-for-carpenters",
+  "pageTitle": "AI Quoting Software for Carpentry | Sophiie AI",
+  "metaDescription": "Sophiie's AI quoting software for carpentry captures every enquiry, calculates materials and labour, and delivers professional quotes 24/7 to win more jobs.",
+  "heroTitle": "AI Quoting Software for Carpentry",
+  "heroSubtitle": "Automated quoting for Australian carpenters and joiners",
+  "featuresHeading": "Why choose Sophiie's AI quoting software for carpentry?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/carpenters/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/carpenters/ai-office.jpg",
+  "features": [
+    {
+      "title": "24/7 Enquiry Qualification",
+      "desc": "Sophiie captures every carpentry enquiry 24/7 via phone, SMS, or web forms, asking detailed questions about timber species, dimensions, finishes, and site access to ensure nothing is missed.",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/content-5.jpg"
+    },
+    {
+      "title": "Automatic Quote Generation",
+      "desc": "Based on the qualified details, Sophiie automatically calculates material costs from current timber suppliers, adds your labour rates, and includes GST to generate a complete, professional quote.",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/content-3.jpg"
+    },
+    {
+      "title": "Instant Quote Delivery & Tracking",
+      "desc": "Quotes are instantly delivered to customers via SMS or email with a secure payment link, and Sophiie tracks when they're viewed and follows up automatically if there's no response.",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/ai-office.jpg"
+    },
+    {
+      "title": "Custom Project Pricing",
+      "desc": "Sophiie adapts to custom joinery, cabinetry, and structural carpentry projects, using intelligent pricing logic that scales from simple repairs to complex builds.",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/ai-msg.jpg"
+    },
+    {
+      "title": "Seamless Trade Integration",
+      "desc": "Sophiie's quoting engine integrates with your existing carpentry workflows and shares data with other trade-specific solutions like [AI Quoting Software for Flooring](/industries-why-sophiies/quoting-for-flooring) for multi-trade projects.",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure your pricing rules",
+      "desc": "Set your carpentry business rules, including timber supplier rates, labour costs per hour, and typical project markups so Sophiie understands your pricing structure.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture and qualify enquiries",
+      "desc": "Sophiie answers calls, SMS, and web enquiries 24/7, asking detailed questions about timber type, dimensions, finish, and site access to qualify every job thoroughly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Generate accurate quotes",
+      "desc": "The AI calculates material costs based on current timber prices, adds labour hours, includes GST, and generates a professional quote with a secure payment link.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Deliver and follow up",
+      "desc": "Quotes are sent instantly via SMS or email, tracked for views, and followed up automatically if the customer hasn't responded within your specified timeframe.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the software properly qualify carpentry enquiries?",
+      "a": "Yes. Sophiie qualifies every enquiry 24/7, asking about timber type, dimensions, finish, and site access to ensure your quote includes all necessary materials and labour hours."
+    },
+    {
+      "q": "Can it generate accurate quotes with materials and labour?",
+      "a": "Yes. Sophiie automatically calculates material costs based on current timber prices, adds labour rates, and includes GST \u2014 delivering a professional quote ready for customer approval."
+    },
+    {
+      "q": "Will it handle custom carpentry projects?",
+      "a": "Yes. Sophiie's quoting engine adapts to custom joinery, cabinetry, and structural carpentry projects, pulling in pricing logic from similar trades like [AI Quoting Software for Builders](/industries-why-sophiies/quoting-for-builders) for complex builds."
+    },
+    {
+      "q": "Do customers receive quotes instantly?",
+      "a": "Yes. Sophiie sends quotes via SMS or email with a secure payment link, tracks when they're viewed, and follows up automatically if the customer hasn't responded within your set timeframe."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/invoicing-for-carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Carpentry",
+      "title": "AI Invoice Generator for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI CRM Management for Carpentry",
+      "title": "AI CRM Management for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-cleaning-services",
+      "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+      "alt": "AI Quoting Software for Cleaning Services",
+      "title": "AI Quoting Software for Cleaning Services",
+      "description": "24/7 AI Office Manager for Cleaning Services"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI Quoting Software for Concrete & Paving",
+      "title": "AI Quoting Software for Concrete & Paving",
+      "description": "24/7 AI Office Manager for Concrete & Paving"
+    },
+    {
+      "href": "/industries-why-sophiies/carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Office Manager for Carpentry",
+      "title": "AI Office Manager for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry Businesses"
+    },
+    {
+      "href": "/quoting",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Quoting Software",
+      "title": "AI Quoting Software",
+      "description": "Sophiie's AI Quoting Software for Australian trade businesses"
+    }
+  ]
+}

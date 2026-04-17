@@ -1,81 +1,81 @@
 {
   "slug": "estimating-software-for-painters",
   "pageTitle": "Estimating Software for Painters | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your painting business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules consultations, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's estimating software for painters calculates material quantities, labour hours, and preparation time to generate accurate, branded quotes for every painting job.",
   "heroTitle": "Estimating Software for Painters",
-  "heroSubtitle": "24/7 AI Office Manager for Painting Companies",
+  "heroSubtitle": "Accurate paint and labour estimates for Australian painting businesses",
   "featuresHeading": "Why choose estimating software for painters?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/painters/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Painters",
-      "desc": "Sophiie answers 24/7, qualifies jobs (interior, exterior, residential, commercial, colour consultations), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Paint & Labour Calculations",
+      "desc": "Sophiie calculates material quantities, labour hours, and preparation time based on room dimensions, surface types, and paint coverage rates, eliminating manual measurements.",
       "img": "https://sophie-trade-images.b-cdn.net/painters/content-5.jpg"
     },
     {
-      "title": "Painter Estimating Software with Smart Scheduling",
-      "desc": "Sophiie checks team availability, travel time and project duration to propose ideal site visit slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Branded Estimate Generation",
+      "desc": "Generate professional PDF estimates with your painting business branding, itemised costs, and terms that can be sent directly to clients via SMS or email.",
       "img": "https://sophie-trade-images.b-cdn.net/painters/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Painting Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, colour specifications, surface prep requirements and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Centralised Client & Job Records",
+      "desc": "Store client measurements, colour selections, surface prep requirements, and historical quotes in one centralised job file for easy reference and repeat business.",
       "img": "https://sophie-trade-images.b-cdn.net/painters/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Painting Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, paint preparation instructions and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Accounting System Integration",
+      "desc": "Syncs with Xero and major accounting platforms to keep your painting quotes and invoices synchronised, reducing double-entry errors. This complements the broader management capabilities of [Software for Painters](/industries-why-sophiies/software-for-painters).",
       "img": "https://sophie-trade-images.b-cdn.net/painters/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Painting Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about painting services, pricing and availability, turning casual browsing into booked consultations.",
+      "title": "Photo-Based Measurement Capture",
+      "desc": "Sophiie captures measurements from photos or site visit notes and automatically calculates material requirements, ensuring accurate quotes for every painting job. This estimating focus works alongside the scheduling features of [Project Management Software for Painters](/industries-why-sophiies/project-management-software-for-painters).",
       "img": "https://sophie-trade-images.b-cdn.net/painters/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (interior painting, exterior painting, commercial projects, colour consultations), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Pricing & Services",
+      "desc": "Set up your painting services, material costs, labour rates, and coverage calculations so Sophiie understands how to price each job accurately.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other painting contractor software via Zapier or API.",
+      "title": "Gather Client Job Details",
+      "desc": "Capture client requirements through calls, messages, or site visits, including room dimensions, surface types, colour selections, and preparation needs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Accurate Estimates",
+      "desc": "Sophiie automatically calculates paint quantities, labour hours, and preparation time based on the job specifications and your configured rates.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, project reminders and follow-ups all run seamlessly in sync.",
+      "title": "Deliver Professional Quotes",
+      "desc": "Review and send professional branded estimates to clients via SMS or email, with all details stored for future reference and repeat business.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this estimating software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your painting business."
+      "q": "Does the estimating software sync with our accounting system?",
+      "a": "Yes. Sophiie's estimating software integrates with Xero and major accounting platforms to keep your painting quotes and invoices synchronised automatically."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing painter estimating software."
+      "q": "Can the software calculate paint quantities and labour costs automatically?",
+      "a": "Yes. Sophiie automatically calculates material quantities, labour hours, and preparation time based on room dimensions, surface types, and paint coverage rates for accurate quotes."
     },
     {
-      "q": "Does the software handle after-hours painting emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call painters for urgent water damage touch-ups or last-minute commercial deadlines."
+      "q": "Will Sophiie store client measurements and colour preferences with each estimate?",
+      "a": "Yes. Sophiie captures measurements from photos or site visit notes and stores them alongside colour selections and surface prep requirements in one centralised job file."
     },
     {
-      "q": "Can Sophiie book site consultations directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and project type are checked so consultations are assigned to the right estimator."
+      "q": "Can we send branded estimates directly to clients from the software?",
+      "a": "Yes. Sophiie generates professional PDF estimates with your painting business branding, itemised costs, and terms, which can be sent directly to clients via SMS or email."
     }
   ],
   "otherTrades": [

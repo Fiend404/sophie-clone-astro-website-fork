@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-appliance-repair",
+  "pageTitle": "AI Scheduling Assistant for Appliance Repair | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for appliance repair books, reschedules, and optimises every job so your technicians always arrive prepared without admin headaches.",
+  "heroTitle": "AI Scheduling Assistant for Appliance Repair",
+  "heroSubtitle": "Smarter scheduling for Australian appliance repair businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for appliance repair?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Job Scheduling",
+      "desc": "Sophiie automatically books every qualified appliance repair enquiry into the first available technician's calendar based on location, skills, parts inventory, and existing bookings \u2014 no manual diary juggling.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
+    },
+    {
+      "title": "Smart Reschedule Handling",
+      "desc": "When a technician runs over or a customer needs a new time, Sophiie instantly rebooks the job into the next compatible slot and notifies both parties by SMS, keeping your schedule flowing smoothly.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
+    },
+    {
+      "title": "Travel-Aware Time Blocks",
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs so back-to-back appliance repairs never clash or leave your technicians stranded in traffic.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
+    },
+    {
+      "title": "Parts & Skills Matching",
+      "desc": "Sophiie checks each technician's parts inventory and specialisations before scheduling jobs, ensuring they arrive with the right components for brands like Bosch, Fisher & Paykel, or Samsung.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
+    },
+    {
+      "title": "Urgent Repair Prioritisation",
+      "desc": "The system automatically identifies time-sensitive repairs like fridges and freezers, prioritising them for same-day or next-day scheduling while fitting less urgent jobs around them. Once scheduled, quotes can be generated through [AI Quoting Software for Appliance Repair](/industries-why-sophiies/quoting-for-appliance-repair).",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your team",
+      "desc": "Load each technician's service suburbs, appliance brand specialisations, parts inventory, and working hours so Sophiie knows exactly who can handle which repair job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every repair enquiry",
+      "desc": "Incoming calls, SMS, and web form enquiries for appliance repairs are qualified 24/7 and routed into the scheduling engine with no manual triage.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-slot into the calendar",
+      "desc": "Sophiie matches the job to the best available technician based on location, skills, and parts, then books it into their diary with travel-aware buffers.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and remind",
+      "desc": "Customers get an SMS confirmation and reminder before the appointment, with a self-service reschedule link if plans change. All customer interactions are tracked in the [AI CRM Management for Appliance Repair](/industries-why-sophiies/customer-crm-for-appliance-repair).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the scheduler match appliance jobs to the right technician?",
+      "a": "Yes. Sophiie matches each appliance repair job to the nearest available technician with the right skills and parts inventory, then books it into their schedule with realistic travel buffers between suburbs."
+    },
+    {
+      "q": "Will customers receive confirmation of their scheduled repair time?",
+      "a": "Yes. Customers receive immediate SMS confirmation with the technician's name, scheduled time window, and a self-service link to reschedule if needed. Sophiie automatically notifies technicians of their daily routes through the [AI Jobs Manager for Tradies](/industries-why-sophiies/jobs-manager-for-appliance-repair)."
+    },
+    {
+      "q": "Can the scheduler account for different appliance brands and parts availability?",
+      "a": "Yes. Sophiie checks each technician's parts inventory and specialisations before scheduling jobs, ensuring they arrive with the right components for brands like Bosch, Fisher & Paykel, or Samsung."
+    },
+    {
+      "q": "Does it prioritise urgent appliance repairs over routine maintenance?",
+      "a": "Yes. Sophiie automatically identifies time-sensitive repairs like fridges and freezers, prioritising them for same-day or next-day scheduling while fitting less urgent jobs around them."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Quoting Software for Appliance Repair",
+      "title": "AI Quoting Software for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Appliance Repair",
+      "title": "AI Invoice Generator for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Arborist & Tree Services",
+      "title": "AI Scheduling Assistant for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Auto Detailing",
+      "title": "AI Scheduling Assistant for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Office Manager for Appliance Repair",
+      "title": "AI Office Manager for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

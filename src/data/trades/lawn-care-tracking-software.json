@@ -1,81 +1,81 @@
 {
   "slug": "lawn-care-tracking-software",
   "pageTitle": "Lawn Care Tracking Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Track crews, jobs and equipment in real-time. Sophiie captures calls and enquiries, monitors job progress, schedules teams, and keeps every lawn care operation visible in one place.",
+  "metaDescription": "Sophiie's lawn care tracking software monitors crew locations, job progress, and service times in real-time so Australian lawn care businesses have complete operational visibility.",
   "heroTitle": "Lawn Care Tracking Software",
-  "heroSubtitle": "24/7 AI Office Manager for Lawn Care Companies",
-  "featuresHeading": "Why choose lawn care tracking software?",
+  "heroSubtitle": "Track every lawn care job from enquiry to completion",
+  "featuresHeading": "Why choose Sophiie's lawn care tracking software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Lawn Care",
-      "desc": "Sophiie answers 24/7, qualifies jobs (mowing, edging, fertilisation), captures site details for tracking and books into your calendar. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Real-Time Job Tracking",
+      "desc": "Monitor crew locations, job progress, and equipment status in real-time across all active lawn care jobs, with live updates from arrival through to completion.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg"
     },
     {
-      "title": "Lawn Care Tracking Software with Live Visibility",
-      "desc": "Monitor crew locations, job progress and equipment status in real-time. Sophiie checks technician availability, travel time and service routes to propose optimal schedules while maintaining a complete audit trail from arrival to completion.",
+      "title": "Property Time Tracking",
+      "desc": "Track actual time spent on each property including travel duration and service time, with automated capture that feeds directly into accurate billing and productivity reporting.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Lawn Care Companies",
-      "desc": "Capture details at first contact and keep assignments, property notes, GPS waypoints, before/after photos and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Complete Job Audit Trails",
+      "desc": "Maintain a complete digital audit trail for every lawn care job, including before/after photos, service notes, and completion timestamps that are essential for quality assurance and customer records. This tracking data supports broader operational insights available through [Lawn Care Reporting Software](/industries-why-sophiies/lawn-care-reporting-software).",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Lawn Care Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, crew arrival ETAs and job completion updates auto-send while replies thread back to the job. Real-time tracking notifications keep customers informed without manual check-ins.",
+      "title": "Crew Performance Tracking",
+      "desc": "Automatically track crew movements and job sequencing to identify efficiency patterns and optimise future scheduling based on actual field performance data.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Lawn Care Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Equipment & Asset Tracking",
+      "desc": "Track equipment usage and maintenance schedules alongside job completion, ensuring mowers and tools are properly maintained and available when needed for upcoming lawn care work.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (mowing, fertilisation, weed control), pricing, service regions and tracking preferences so she understands your operation.",
+      "title": "Set Up Your Tracking Parameters",
+      "desc": "Configure Sophiie with your service areas, crew details, and tracking preferences so she understands your specific lawn care operation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, GPS tracking devices, ServiceM8 or other lawn care software via Zapier or API.",
+      "title": "Connect Tracking Devices",
+      "desc": "Connect your existing tools including GPS tracking devices, calendars, and field management software to feed real-time data into the tracking system.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Capture Field Updates",
+      "desc": "Crews update job status and capture completion details through the app, with all tracking data automatically recorded against the specific property and service.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, crew tracking, job status updates, invoices and recurring service reminders all run seamlessly in sync with full visibility.",
+      "title": "Monitor Operations Dashboard",
+      "desc": "Review real-time tracking dashboards showing crew locations, job progress, and completion rates to optimise your lawn care operations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this lawn care tracking software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate while tracking data feeds into your existing lawn care systems."
+      "q": "Will this tracking software integrate with our current calendar and accounting?",
+      "a": "Yes. Sophiie syncs with your calendar and accounting software to ensure job tracking data flows directly into your existing workflow, maintaining accurate records for both scheduling and billing."
     },
     {
-      "q": "Can we track crew locations and job progress in real-time?",
-      "a": "Yes. Sophiie integrates with field management tools to provide live visibility of crew locations, job status updates and completion timestamps."
+      "q": "Can we monitor crew locations and job status in real-time?",
+      "a": "Yes. Sophiie provides real-time visibility of crew locations and job progress, with updates captured automatically from arrival to completion for complete operational oversight."
     },
     {
-      "q": "Does the software optimize routes while tracking time on site?",
-      "a": "Yes. Sophiie factors travel time, service regions and job priorities when scheduling, while maintaining records of actual time spent on each property for accurate billing and productivity tracking."
+      "q": "Does the software track time spent on each property for accurate billing?",
+      "a": "Yes. Sophiie tracks actual time spent on each property, including travel and service duration, which feeds directly into accurate billing and productivity analysis. This data is essential for comprehensive [Lawn Care Management](/industries-why-sophiies/lawn-care-management)."
     },
     {
-      "q": "Can customers receive automated arrival tracking updates?",
-      "a": "Yes. Sophiie sends automated SMS or email notifications with crew ETAs and job completion confirmations, reducing inbound status calls and improving customer satisfaction."
+      "q": "Will customers receive automated tracking updates about crew arrivals?",
+      "a": "Yes. Sophiie automatically sends customers arrival notifications and job completion updates, reducing status enquiries and keeping clients informed without manual check-ins. This tracking capability works seamlessly with our broader [Lawn Care System](/industries-why-sophiies/lawn-care-system)."
     }
   ],
   "otherTrades": [

@@ -1,81 +1,81 @@
 {
   "slug": "ai-pest-control",
   "pageTitle": "AI Pest Control | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Transform your pest control business with AI. Sophiie answers calls 24/7, triages infestations, schedules treatments, automates recurring contracts and manages every customer touchpoint so your technicians stay on the tools.",
+  "metaDescription": "Sophiie's AI pest control system identifies infestations, schedules treatments, and manages recurring service agreements so your technicians focus on eradication, not administration.",
   "heroTitle": "AI Pest Control",
-  "heroSubtitle": "24/7 AI Office Manager for Pest Control Companies",
+  "heroSubtitle": "AI-powered pest control management for Australian pest control companies",
   "featuresHeading": "Why choose AI pest control?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
   "features": [
     {
-      "title": "AI Infestation Triage & Phone Answering",
-      "desc": "Sophiie answers every call 24/7 and qualifies the infestation before a technician is involved \u2014 pest type (cockroaches, termites, rodents, spiders, ants), property type, urgency and access requirements are captured and logged. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "AI Pest Identification & Triage",
+      "desc": "Sophiie analyses customer descriptions to identify pest types, assess infestation severity, and prioritise urgent cases like termites or venomous spiders before routing to technicians.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
     },
     {
-      "title": "AI Scheduling Around Treatment Windows",
-      "desc": "Sophiie books appointments around chemical re-entry intervals, technician certifications and travel time between sites, then sends branded confirmations and pre-treatment prep instructions automatically. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, keeping your technician schedules full and compliant.",
+      "title": "Intelligent Treatment Scheduling",
+      "desc": "Sophiie books appointments around chemical re-entry intervals, technician certifications, and travel buffers between sites, ensuring compliance and efficient routing. This integrates seamlessly with your [Scheduling Software for Pest Control](/industries-why-sophiies/scheduling-software-for-pest-control) for a complete workflow.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
     },
     {
-      "title": "AI Recurring Service Contracts",
-      "desc": "Sophiie tracks quarterly, bi-annual and annual service agreements and triggers re-booking reminders before each cycle lapses, keeping commercial HACCP contracts and residential maintenance plans active without manual follow-up. Automated retention reduces churn and smooths revenue across slower periods.",
+      "title": "Automated Service Agreement Management",
+      "desc": "Sophiie tracks quarterly, bi-annual, and annual pest control contracts, triggering re-booking reminders before cycles lapse to maintain commercial HACCP compliance and residential maintenance plans.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Pest Control Workflows",
-      "desc": "Centralise SMS and email so pre-treatment prep guides, technician ETAs, post-treatment care instructions and warranty reminders auto-send at the right moment while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "AI Chatbot for Pest Identification",
+      "desc": "Sophiie's website chatbot helps visitors identify pest problems, explains treatment options, and converts enquiries directly into scheduled jobs without manual intervention.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
     },
     {
-      "title": "AI Chatbot for Pest Identification & Booking",
-      "desc": "Sophiie's website chatbot helps visitors identify their pest problem, explains available treatments and pricing, and converts enquiries directly into booked jobs \u2014 all without a staff member involved. Instant AI responses at the point of concern turn high-intent website visitors into confirmed appointments.",
+      "title": "Treatment Workflow Automation",
+      "desc": "Sophiie coordinates pre-treatment instructions, technician ETAs, post-treatment care guides, and warranty reminders through centralised messaging that matches how Australians prefer to communicate.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (general pest, termite inspections, rodent control, commercial contracts), pricing, service regions and any treatment-specific prep instructions so she qualifies jobs correctly.",
+      "title": "Train Sophiie on your services",
+      "desc": "Configure your pest control services, treatment protocols, chemical requirements, and service regions so Sophiie can accurately identify and triage infestations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other pest control software via Zapier or API so jobs, invoices and customer records flow automatically.",
+      "title": "Connect your pest control systems",
+      "desc": "Sync Sophiie with your existing field service software, calendars, and customer databases to ensure AI-captured job details flow seamlessly into your operations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site so no enquiry goes unanswered.",
+      "title": "Route enquiries to Sophiie",
+      "desc": "Forward calls, embed web chat, and connect booking forms so every pest control enquiry is handled by AI 24/7, regardless of when customers reach out.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, pre-treatment instructions, invoices, recurring contract reminders and follow-ups all run seamlessly without lifting a finger.",
+      "title": "Automate treatment workflows",
+      "desc": "Sophiie manages the entire pest control workflow from identification through to scheduling, reminders, and follow-ups, freeing technicians to focus on eradication.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "How does AI handle urgent pest call-outs like termites or venomous spiders?",
-      "a": "Sophiie operates 24/7 and triages urgency during the call \u2014 identifying the pest type, property access and risk level, then routing critical jobs to on-call technicians immediately while logging everything for your records."
+      "q": "How does AI identify different pest types accurately?",
+      "a": "Sophiie uses trained models that analyse customer descriptions of pests, property details, and infestation symptoms to accurately identify common Australian pests like cockroaches, termites, rodents, spiders, and ants."
     },
     {
-      "q": "Can AI pest control software manage recurring service agreements?",
-      "a": "Yes. Sophiie tracks your quarterly, bi-annual and annual contracts and automatically triggers re-booking reminders before each cycle lapses, so commercial HACCP contracts and residential maintenance plans stay active."
+      "q": "Can AI pest control handle urgent call-outs for dangerous pests?",
+      "a": "Yes. Sophiie operates 24/7 and triages urgency immediately, identifying high-risk cases like venomous spiders or termite infestations and routing them to on-call technicians with all necessary details logged."
     },
     {
-      "q": "Will Sophiie integrate with ServiceM8, Simpro or our existing field software?",
-      "a": "Yes. Sophiie connects with ServiceM8, Simpro, Xero and other pest control platforms via Zapier or API, so AI-captured job details flow straight into your existing workflow."
+      "q": "Does AI pest control integrate with our existing field service software?",
+      "a": "Yes. Sophiie connects with platforms like ServiceM8, Simpro, and Xero via API or Zapier, ensuring AI-captured job details flow seamlessly into your existing [Pest Control Software](/industries-why-sophiies/pest-control-software) ecosystem."
     },
     {
-      "q": "Does AI pest control work for both residential and commercial clients?",
-      "a": "Yes. Sophiie can be trained to handle different service tiers \u2014 from residential general pest treatments to commercial HACCP-compliant contracts \u2014 qualifying and routing each enquiry to the right technician."
+      "q": "Can AI manage recurring commercial pest control contracts?",
+      "a": "Absolutely. Sophiie tracks all service agreement cycles, triggers renewal reminders, and schedules recurring treatments automatically, ensuring HACCP compliance and consistent revenue for your pest control business."
     }
   ],
   "otherTrades": [

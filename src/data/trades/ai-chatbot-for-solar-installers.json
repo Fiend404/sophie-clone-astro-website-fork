@@ -1,0 +1,125 @@
+{
+  "slug": "ai-chatbot-for-solar-installers",
+  "pageTitle": "AI Chat Bot for Solar | Sophiie AI",
+  "metaDescription": "Sophiie's AI chat bot for solar installers captures, qualifies, and books every solar enquiry 24/7, ensuring no installation lead slips through when your team is busy.",
+  "heroTitle": "AI Chat Bot for Solar",
+  "heroSubtitle": "24/7 AI chat bot that captures and qualifies every solar enquiry",
+  "featuresHeading": "Why choose Sophiie's AI chat bot for solar installers?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/solar-installers/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-office.jpg",
+  "features": [
+    {
+      "title": "Solar-Specific Questioning",
+      "desc": "Sophiie asks targeted questions about roof orientation, shading, current energy usage, and rebate eligibility to capture complete solar job details instantly.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/content-5.jpg"
+    },
+    {
+      "title": "24/7 Lead Capture",
+      "desc": "Enquiries from website chat, SMS, and after-hours calls are answered immediately with solar-specific qualification, so no installation lead ever goes unanswered.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/content-3.jpg"
+    },
+    {
+      "title": "Automatic Job Booking",
+      "desc": "Once qualified, solar enquiries are automatically booked into your team's calendar with site visit details and customer contact information ready to go.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-office.jpg"
+    },
+    {
+      "title": "Rebate & Finance Guidance",
+      "desc": "The chat bot explains available solar rebates and finance options to prospects, helping them understand the investment before booking a consultation.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-msg.jpg"
+    },
+    {
+      "title": "Multi-Channel Follow-up",
+      "desc": "Sophiie sends SMS reminders with site access details and follows up via email with pre-visit checklists, similar to how [AI Chat Bot for HVAC](/industries-why-sophiies/ai-chatbot-for-hvac) manages customer communications.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on solar specifics",
+      "desc": "Configure the chat bot with your service areas, panel brands, installation types, and rebate information so it speaks knowledgeably about your solar offerings.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Connect your enquiry channels",
+      "desc": "Sophiie integrates with your website chat, SMS, and phone system to capture solar enquiries from every channel 24/7.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Qualify and capture details",
+      "desc": "The AI asks roof type, energy usage, and budget questions to qualify leads and capture complete job specifications automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Schedule consultations",
+      "desc": "Sophiie books qualified leads directly into your team's calendar with site details and customer information, just like [AI Chat Bot for Electricians](/industries-why-sophiies/ai-chatbot-for-electricians) schedules electrical appointments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the chat bot understand solar-specific questions?",
+      "a": "Yes. Sophiie is trained on solar terminology including panel types, inverter brands, rebates, and installation requirements to answer customer questions accurately."
+    },
+    {
+      "q": "Can it capture all the details needed for a solar quote?",
+      "a": "Absolutely. The chat bot asks about roof material, orientation, shading, current energy bills, and budget to gather everything your solar team needs for an accurate quote."
+    },
+    {
+      "q": "Will it work after hours when we're on installations?",
+      "a": "Yes. Sophiie operates 24/7, capturing and qualifying solar enquiries even when your installation team is busy on rooftops or unavailable."
+    },
+    {
+      "q": "Can the bot book appointments directly into our calendar?",
+      "a": "Yes. Once a solar enquiry is qualified, Sophiie books the consultation directly into your team's schedule with all captured details attached, similar to how [AI Chat Bot for Landscapers](/industries-why-sophiies/ai-chatbot-for-landscapers) handles booking."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Email Responder for Solar",
+      "title": "AI Email Responder for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Solar",
+      "title": "AI Scheduling Assistant for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-chatbot-for-window-cleaners",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Chat Bot for Window Cleaning",
+      "title": "AI Chat Bot for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-chatbot-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Chat Bot for HVAC",
+      "title": "AI Chat Bot for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/solar",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Office Manager for Solar",
+      "title": "AI Office Manager for Solar",
+      "description": "24/7 AI Office Manager for Solar Businesses"
+    },
+    {
+      "href": "/ai-chatbot",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Chat Bot",
+      "title": "AI Chat Bot",
+      "description": "Sophiie's AI Chat Bot for Australian trade businesses"
+    }
+  ]
+}

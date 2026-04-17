@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-bricklayers",
+  "pageTitle": "AI Invoice Generator for Bricklaying | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for bricklayers creates compliant invoices from job notes, handles GST, and chases payments so you get paid faster.",
+  "heroTitle": "AI Invoice Generator for Bricklaying",
+  "heroSubtitle": "Automated invoicing for Australian bricklayers, from job notes to payment",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for bricklaying?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/bricklayers/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/bricklayers/ai-office.jpg",
+  "features": [
+    {
+      "title": "Job Notes to Invoices",
+      "desc": "Sophiie transforms bricklaying job notes into detailed invoices with line items for bricks, mortar, labour, and GST \u2014 no manual data entry required.",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/content-5.jpg"
+    },
+    {
+      "title": "Compliant Trade Invoicing",
+      "desc": "Every invoice automatically includes your ABN, GST calculations, payment terms, and trade licence details to ensure compliance with Australian tax requirements. Similar trade-specific invoicing is available for [AI Invoice Generator for Carpentry](/industries-why-sophiies/invoicing-for-carpenters).",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/content-3.jpg"
+    },
+    {
+      "title": "Instant Delivery & Reminders",
+      "desc": "Invoices are sent instantly via SMS or email with secure payment links, and automatic reminders chase overdue accounts so your bricklaying business gets paid faster.",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/ai-office.jpg"
+    },
+    {
+      "title": "Real-time Payment Tracking",
+      "desc": "Sophiie tracks every invoice's status, shows which bricklaying jobs are paid or overdue, and provides clear cash flow reporting for your trade business.",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/ai-msg.jpg"
+    },
+    {
+      "title": "Accounting Software Sync",
+      "desc": "Generated invoices sync seamlessly with popular accounting software used by Australian tradies, eliminating double-handling of bricklaying revenue data.",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set your bricklaying rates",
+      "desc": "Connect Sophiie to your bricklaying job management system or enter your standard rates for bricks, mortar, labour, and other materials.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Convert job notes to invoices",
+      "desc": "Sophiie scans completed job notes, extracts line items, calculates totals with GST, and prepares a detailed invoice for each bricklaying project.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send invoices and reminders",
+      "desc": "Invoices are sent to customers via SMS or email with secure payment links, and automatic reminders are scheduled for any overdue accounts.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track payments and sync data",
+      "desc": "Track payment status, sync invoices with your accounting software, and get clear reports on your bricklaying business cash flow.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie create invoices from bricklaying job notes automatically?",
+      "a": "Yes. Sophiie pulls line items from your bricklaying job notes, calculates GST, labour, and materials, then generates a compliant invoice ready for email or SMS delivery."
+    },
+    {
+      "q": "Does the invoice generator handle GST and ABN requirements for bricklayers?",
+      "a": "Yes. Sophiie automatically includes your ABN, GST, payment terms, and required bricklaying trade details, ensuring every invoice meets Australian tax office standards."
+    },
+    {
+      "q": "Will customers receive invoices and payment reminders automatically?",
+      "a": "Yes. Sophiie sends invoices via SMS or email with a secure payment link, and sends automatic reminders for overdue accounts, just like [AI Invoice Generator for Builders](/industries-why-sophiies/invoicing-for-builders) does for construction clients."
+    },
+    {
+      "q": "Can the invoice generator sync with my accounting software?",
+      "a": "Yes. Sophiie's invoice generator integrates with popular accounting platforms used by Australian tradies, ensuring your bricklaying revenue data flows straight into your books."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-bricklayers",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI CRM Management for Bricklaying",
+      "title": "AI CRM Management for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-bricklayers",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Bricklaying",
+      "title": "AI Jobs Manager for Tradies for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Builders",
+      "title": "AI Invoice Generator for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Carpentry",
+      "title": "AI Invoice Generator for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry"
+    },
+    {
+      "href": "/industries-why-sophiies/bricklaying",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Office Manager for Bricklaying",
+      "title": "AI Office Manager for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

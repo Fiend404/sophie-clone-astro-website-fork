@@ -1,81 +1,81 @@
 {
   "slug": "job-costing-software-for-electricians",
   "pageTitle": "Job Costing Software for Electricians | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your electrical business on autopilot with job costing software built for electricians. Sophiie captures calls and enquiries, qualifies jobs, tracks labour and material costs, schedules appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's job costing software for electricians tracks labour hours, material costs, and travel time for every electrical job so you know exactly what each call-out will earn.",
   "heroTitle": "Job Costing Software for Electricians",
-  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
-  "featuresHeading": "Why choose job costing software for electricians?",
+  "heroSubtitle": "Accurate cost tracking for every electrical job",
+  "featuresHeading": "Why choose Sophiie's job costing software for electricians?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Electricians",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential repairs, commercial fit-outs, emergency call-outs), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Real-Time Labour Cost Tracking",
+      "desc": "Sophiie automatically tracks electrician hours on-site against quoted time, flagging overruns before they blow your budget. This feeds directly into your [Electricians Billing Software](/industries-why-sophiies/electricians-billing-software) for accurate invoicing.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
     },
     {
-      "title": "Smart Job Costing & Scheduling for Electricians",
-      "desc": "Sophiie tracks labour hours, material costs and travel time while checking electrician availability and skill sets to propose ideal slots. Automated reminders reduce no-shows, with behaviourally framed SMS reminders showing ~32% fewer missed appointments in NSW healthcare settings.",
+      "title": "Material Cost Allocation",
+      "desc": "Every cable, switchboard, and fitting is logged against the specific job, with supplier pricing pulled through to calculate exact material margins for electrical work.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Electrical Contractors",
-      "desc": "Capture job details at first contact and keep assignments, site notes, compliance certificates, before/after photos and material lists in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between field and office teams and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel Time Cost Capture",
+      "desc": "Sophiie calculates travel time between suburbs and adds it to job costs, ensuring you're paid for every minute your sparkies spend on the road between electrical call-outs.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Electrical Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, ETAs, invoice reminders and payment requests auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Quote-to-Cost Reconciliation",
+      "desc": "Compare original electrical quotes against actual job costs in real time, highlighting variances so you can adjust pricing for future similar work. This accuracy supports better quoting through [Quoting Software for Electricians](/industries-why-sophiies/quoting-software-for-electricians).",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Electricians",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Job Profitability Dashboard",
+      "desc": "See which types of electrical work (solar installations, commercial fit-outs, residential repairs) deliver the best margins, helping you focus on your most profitable jobs.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (residential electrical, commercial fit-outs, emergency repairs, solar installations), pricing structures, and service regions so she understands your business.",
+      "title": "Set Up Your Cost Categories",
+      "desc": "Define your labour rates by electrician licence class, material markups, and travel cost formulas so Sophiie knows how to calculate costs for every electrical job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other electrical contractor software via Zapier or API.",
+      "title": "Capture Job Details at Booking",
+      "desc": "When Sophiie books an electrical job, she records estimated materials, required licence class, and travel distance to establish baseline costs from the outset.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Track Actuals from the Field",
+      "desc": "Electricians update hours worked and materials used on-site, giving you real-time cost tracking against the original quote for each electrical installation or repair.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Job costing, bookings, quotes, invoices, recurring maintenance reminders and follow-ups all run seamlessly in sync.",
+      "title": "Review Job Profitability",
+      "desc": "Sophiie generates cost reports showing labour, material, and travel expenses against quoted prices, helping you price future electrical work more accurately.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this job costing software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your electrical contracting business."
+      "q": "Can the software track different labour rates for different electrician licence classes?",
+      "a": "Yes. You can set hourly rates for each licence class (A-Grade, Restricted, Apprentice), and Sophiie will apply the correct rate based on which electrician is assigned to the job."
     },
     {
-      "q": "Can we track materials and labour costs within the software?",
-      "a": "Yes. Sophiie captures job details including estimated materials and labour hours at booking, with actuals updated from the field, giving you real-time job costing visibility."
+      "q": "Does Sophiie integrate with our existing electrical accounting software?",
+      "a": "Yes. Sophiie syncs job cost data with Xero and other accounting platforms used by Australian electrical contractors, ensuring your financial records stay accurate."
     },
     {
-      "q": "Does the software handle after-hours electrical emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call electricians for urgent power outages, safety hazards and commercial call-outs."
+      "q": "Can we see job profitability while work is still in progress?",
+      "a": "Yes. Sophiie provides real-time cost tracking against quoted amounts, so you can see if a solar installation or commercial fit-out is running over budget before the job is complete."
     },
     {
-      "q": "Can Sophiie integrate with our existing electrical estimating software?",
-      "a": "Yes. Use Zapier or API to push contacts, quotes and job activities to your existing estimating or job costing software while Sophiie manages the front-office automation."
+      "q": "How does travel time costing work for electrical call-outs?",
+      "a": "Sophiie calculates travel time between job locations and adds it to your costs at your configured travel rate, ensuring you're compensated for time spent driving between suburbs. This integrates seamlessly with [Scheduling Software for Electricians](/industries-why-sophiies/scheduling-software-for-electricians) for accurate time allocation."
     }
   ],
   "otherTrades": [

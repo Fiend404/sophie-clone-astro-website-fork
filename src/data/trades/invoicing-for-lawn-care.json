@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-lawn-care",
+  "pageTitle": "AI Invoice Generator for Lawn Care | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for lawn care businesses creates compliant invoices from job notes, handles GST, and chases payments so you get paid faster.",
+  "heroTitle": "AI Invoice Generator for Lawn Care",
+  "heroSubtitle": "Automated invoicing for Australian lawn care businesses, from job notes to payment",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for lawn care?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg",
+  "features": [
+    {
+      "title": "Job Notes to Invoice",
+      "desc": "Sophiie automatically converts lawn care job notes into professional invoices, pulling mowing hours, fertiliser quantities, and equipment hire into line items.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg"
+    },
+    {
+      "title": "GST-Compliant Invoicing",
+      "desc": "Every invoice includes correct GST calculations for lawn care services, with ABN and tax invoice formatting ready for BAS lodgement.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg"
+    },
+    {
+      "title": "Automated Payment Chasing",
+      "desc": "Sophiie sends polite payment reminders and follows up on overdue lawn care invoices, so you spend less time chasing and more time mowing.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg"
+    },
+    {
+      "title": "Customer Payment Portal",
+      "desc": "Clients receive invoices with secure payment links and can settle instantly via card or bank transfer, reducing days outstanding.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg"
+    },
+    {
+      "title": "Integration with Job Management",
+      "desc": "Invoices automatically reference completed lawn care jobs from your [AI Jobs Manager for Tradies](/industries-why-sophiies/jobs-manager-for-lawn-care), ensuring every service is billed.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Job Details",
+      "desc": "Crews log mowing hours, fertiliser usage, and extra services via mobile app or SMS as they complete each lawn care job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Auto-Generate Invoice",
+      "desc": "Sophiie converts job notes into a professional invoice with correct line items, GST calculations, and your branding.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send to Customer",
+      "desc": "Invoices are emailed or SMS'd to customers with secure payment links and clear breakdowns of lawn care services provided.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track and Chase",
+      "desc": "Sophiie monitors payment status and sends automated reminders for overdue invoices, keeping your cashflow healthy.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the invoice generator handle GST correctly for lawn care?",
+      "a": "Yes. Sophiie automatically calculates GST on all lawn care services and formats invoices as tax invoices with your ABN for BAS compliance."
+    },
+    {
+      "q": "Can customers pay invoices online?",
+      "a": "Yes. Every invoice includes a secure payment link for instant card or bank transfer, reducing days outstanding and eliminating manual payment chasing."
+    },
+    {
+      "q": "Will the system create invoices from our lawn care job notes?",
+      "a": "Yes. Sophiie automatically converts job notes from mowing, fertilising, and other lawn care services into line items, pulling hours and materials from your [AI Jobs Manager for Tradies](/industries-why-sophiies/jobs-manager-for-lawn-care)."
+    },
+    {
+      "q": "Does Sophiie chase overdue invoices automatically?",
+      "a": "Yes. Sophiie sends polite payment reminders at 7, 14, and 30 days overdue, keeping your cashflow healthy while maintaining customer relationships."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-lawn-care",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI CRM Management for Lawn Care",
+      "title": "AI CRM Management for Lawn Care",
+      "description": "24/7 AI Office Manager for Lawn Care"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-lawn-care",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Lawn Care",
+      "title": "AI Jobs Manager for Tradies for Lawn Care",
+      "description": "24/7 AI Office Manager for Lawn Care"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-locksmiths",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Locksmith",
+      "title": "AI Invoice Generator for Locksmith",
+      "description": "24/7 AI Office Manager for Locksmith"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Mold & Water Damage Restoration",
+      "title": "AI Invoice Generator for Mold & Water Damage Restoration",
+      "description": "24/7 AI Office Manager for Mold & Water Damage Restoration"
+    },
+    {
+      "href": "/industries-why-sophiies/lawn-care",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI Office Manager for Lawn Care",
+      "title": "AI Office Manager for Lawn Care",
+      "description": "24/7 AI Office Manager for Lawn Care Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

@@ -1,81 +1,81 @@
 {
   "slug": "pest-control-booking-software",
   "pageTitle": "Pest Control Booking Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your pest control business on autopilot. Sophiie captures calls and online enquiries, qualifies jobs, schedules treatments directly into your calendar, and keeps every booking in one place.",
+  "metaDescription": "Sophiie's pest control booking software automates treatment scheduling, manages technician availability, and sends confirmations so your team arrives prepared for every job.",
   "heroTitle": "Pest Control Booking Software",
-  "heroSubtitle": "24/7 AI Office Manager for Pest Control Companies",
-  "featuresHeading": "Why choose pest control booking software?",
+  "heroSubtitle": "Automated booking and scheduling for pest control technicians",
+  "featuresHeading": "Why choose Sophiie's pest control booking software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Pest Control Booking",
-      "desc": "Sophiie answers 24/7, qualifies jobs (general pest, termite, rodent, commercial), books directly into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Real-Time Technician Availability",
+      "desc": "See which pest control technicians are free for new bookings based on their current schedule, travel time between jobs, and treatment durations. Integrates seamlessly with [Pest Control System](/industries-why-sophiies/pest-control-system) for complete operational visibility.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
     },
     {
-      "title": "Online Pest Control Booking System",
-      "desc": "Let customers book treatments online via web chat or embedded forms. Sophiie checks technician availability, travel time and treatment windows in real-time to propose ideal slots. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Automated Treatment Slot Matching",
+      "desc": "Sophiie matches each pest control enquiry with the right technician based on their certifications, service suburbs, and availability for general pest, termite, or rodent treatments.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
     },
     {
-      "title": "Pest Control Scheduling Software",
-      "desc": "Sophiie factors travel time between jobs, treatment durations and technician skills to propose ideal slots, then sends branded confirmations to cut no-shows. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Aware Scheduling",
+      "desc": "Booking software calculates realistic travel buffers between suburbs so back-to-back pest control jobs never overlap and technicians arrive on time for every appointment.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
     },
     {
-      "title": "AI Calendar Management for Pest Control",
-      "desc": "Two-way sync with Google Calendar, Outlook and field management tools keeps every technician's schedule accurate. Sophiie blocks travel time and treatment windows so your team isn't overbooked or left idle.",
+      "title": "Self-Service Rescheduling",
+      "desc": "Customers can reschedule their pest control appointments online or via SMS, with Sophiie automatically finding the next available slot that fits technician availability.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
     },
     {
-      "title": "AI Appointment Booking & Reminders",
-      "desc": "Automated confirmations, pre-treatment prep instructions and ETAs send via SMS or email while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Recurring Treatment Management",
+      "desc": "Schedule regular pest control services monthly, quarterly, or annually with automated reminders sent before each appointment to reduce no-shows.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (general pest, termite inspections, rodent control, commercial contracts), pricing, and service regions so she understands your booking requirements.",
+      "title": "Configure Technician Profiles",
+      "desc": "Set each pest control technician's certifications, service areas, working hours, and treatment specialties so Sophiie knows who can handle which bookings.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync Google Calendar, Outlook, Xero, ServiceM8, Simpro or other pest control software via Zapier or API for seamless booking integration.",
+      "title": "Connect Your Calendar Systems",
+      "desc": "Sync Google Calendar, Outlook, or field management tools so Sophiie has real-time availability data for all your pest control technicians.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site to capture enquiries 24/7.",
+      "title": "Capture Booking Enquiries",
+      "desc": "Sophiie handles incoming calls, web forms, and chat enquiries 24/7, qualifying each pest control request before scheduling.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, calendar updates, reminders, recurring service schedules and follow-ups all run seamlessly in sync without manual data entry.",
+      "title": "Automate Appointment Confirmation",
+      "desc": "Once booked, customers receive SMS confirmations with technician details, arrival windows, and self-service reschedule links for their pest control treatment.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this pest control booking software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your pest control business."
+      "q": "Can the booking software match specific pest treatments to qualified technicians?",
+      "a": "Yes. Sophiie schedules each pest control job to technicians with the appropriate certifications and experience for that treatment type, whether it's general pest, termite inspections, or rodent control."
     },
     {
-      "q": "Can customers book pest control services online without calling?",
-      "a": "Yes. Sophiie powers web chat and booking forms on your site, letting customers book termite inspections, general pest treatments and commercial services online 24/7."
+      "q": "How does the software handle last-minute booking changes?",
+      "a": "When customers reschedule, Sophiie automatically finds the next available technician slot and updates both calendars, keeping your [Pest Control Management Software](/industries-why-sophiies/pest-control-management-software) in sync."
     },
     {
-      "q": "Does the software handle emergency booking requests?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent infestations, while online booking captures after-hours enquiries immediately."
+      "q": "Can customers book pest control services outside business hours?",
+      "a": "Yes. Sophiie's online booking forms and AI phone answering work 24/7, capturing enquiries immediately and scheduling them for the next available technician slot."
     },
     {
-      "q": "Can Sophiie manage recurring treatment schedules?",
-      "a": "Yes. Sophiie books recurring services (monthly, quarterly, annual) automatically and sends reminder notifications before each appointment to reduce no-shows."
+      "q": "Does the software manage recurring commercial pest control contracts?",
+      "a": "Yes. Sophiie automatically schedules regular treatments for commercial clients and sends reminders before each service, ensuring compliance with ongoing pest management requirements."
     }
   ],
   "otherTrades": [

@@ -1,81 +1,81 @@
 {
   "slug": "appliance-repair-management-software",
   "pageTitle": "Appliance Repair Management Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Manage your appliance repair business from enquiry to paid. Sophiie tracks jobs, dispatches technicians, manages parts, stores customer appliance history and keeps your workflow running without the admin overhead.",
+  "metaDescription": "Sophiie's appliance repair management software tracks jobs, technicians, parts and customer appliance history so your repair business runs smoothly from enquiry to paid invoice.",
   "heroTitle": "Appliance Repair Management Software",
   "heroSubtitle": "24/7 AI Office Manager for Appliance Repair Companies",
-  "featuresHeading": "Why choose appliance repair management software?",
+  "featuresHeading": "Why choose Sophiie's appliance repair management software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
   "features": [
     {
-      "title": "Job Management for Appliance Repair",
-      "desc": "Sophiie logs every job from first contact through diagnosis, repair and payment in a single timeline \u2014 capturing appliance make, model, fault description, technician notes and customer sign-off. Centralised digital records meet ATO guidance that electronic records help businesses meet their obligations and make warranty and insurance disputes straightforward to resolve.",
+      "title": "Centralised Job Management",
+      "desc": "Track every appliance repair from first contact through diagnosis, parts replacement and customer sign-off in a single timeline, with all notes, photos and documentation stored against the job record.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
     },
     {
-      "title": "Technician Scheduling & Dispatch",
-      "desc": "Sophiie checks technician availability, skill set (refrigeration, washing machines, ovens, dishwashers, dryers) and travel time between jobs to assign the right person to the right repair. Behaviourally framed SMS confirmations and reminders have shown ~32% fewer missed appointments, keeping your team productive and your customers informed.",
+      "title": "Technician Skill Matching",
+      "desc": "Sophiie matches repair jobs to technicians based on their certified skills for fridges, washing machines, ovens and other appliances, ensuring the right specialist handles each fault. This scheduling integrates seamlessly with [Appliance Repair Scheduling Software](/industries-why-sophiies/appliance-repair-scheduling-software) for optimal calendar management.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
     },
     {
-      "title": "Parts & Inventory Tracking",
-      "desc": "Record parts used against each repair job, track stock levels across your warehouse and vans, and trigger reorder alerts when common components run low. Accurate parts data feeds directly into job costing so you know the true cost of every repair before you invoice.",
+      "title": "Parts Tracking Against Jobs",
+      "desc": "Record every component used on each repair job, track inventory across your warehouse and vans, and automate reorder alerts when common parts run low for uninterrupted service.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
     },
     {
-      "title": "Customer Appliance History & Repeat Business",
-      "desc": "Every customer's appliance register \u2014 make, model, serial number, past faults and repair history \u2014 is stored against their profile and accessible in seconds. Sophiie uses this history to flag warranty periods, recommend service intervals and prompt follow-ups that turn one-time callers into long-term customers.",
+      "title": "Appliance History Database",
+      "desc": "Store make, model, serial numbers and complete repair histories against customer profiles, giving technicians instant access to past faults and warranty information before they arrive on site.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
     },
     {
-      "title": "Reporting & Workflow Automation",
-      "desc": "Track job completion rates, technician utilisation, average repair value and parts spend across any date range. Sophiie automates the routine steps \u2014 booking confirmations, parts arrival notifications, invoice generation and overdue payment reminders \u2014 so your team stays focused on repairs, not admin.",
+      "title": "Automated Job Workflows",
+      "desc": "Sophiie automates confirmation messages, parts arrival notifications, invoice generation and payment reminders based on job status, keeping your repair business moving without manual follow-ups. These workflows feed directly into [Appliance Repair Customer Management Software](/industries-why-sophiies/appliance-repair-customer-management-software) for complete customer visibility.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your repair services (refrigerator, washing machine, dryer, dishwasher, oven, cooktop), technician profiles, service regions and parts catalogue so she understands your business.",
+      "title": "Configure Your Repair Services",
+      "desc": "Set up your appliance specialisations, technician certifications and service regions so Sophiie understands which repairs your business handles and who can do them.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or your existing appliance repair software via Zapier or API so jobs, parts and invoices flow without double entry.",
+      "title": "Connect Your Business Tools",
+      "desc": "Sync calendars, inventory systems and accounting software so job details, parts usage and billing data flow automatically between your management software and other business systems.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Assign Jobs & Dispatch Technicians",
-      "desc": "Sophiie matches incoming repair requests to the right technician based on skills, location and availability, then sends job details and parts lists straight to their device.",
+      "title": "Manage Jobs End-to-End",
+      "desc": "Sophiie tracks each repair from initial enquiry through diagnosis, parts ordering, technician dispatch, completion and customer satisfaction follow-up in one centralised system.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Confirmations, parts notifications, invoices, payment reminders and follow-up service prompts all run automatically from the moment a job is booked.",
+      "title": "Automate Post-Repair Processes",
+      "desc": "Generate invoices, send warranty documentation, schedule follow-up maintenance checks and update customer appliance histories automatically once jobs are marked complete.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this management software integrate with our existing calendar and accounting tools?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, Xero and ServiceM8 so scheduling, job records and billing stay accurate across your whole appliance repair operation."
+      "q": "Does this management software track parts used on each appliance repair?",
+      "a": "Yes. Every component fitted during a repair is recorded against the job record, updating inventory levels and feeding accurate costing data for invoicing through [Invoicing Software for Appliance Repair](/industries-why-sophiies/invoicing-software-for-appliance-repair)."
     },
     {
-      "q": "Can Sophiie track parts used on each repair job?",
-      "a": "Yes. Parts are recorded against the job record, feeding stock levels and reorder alerts while also populating job-cost and invoicing data automatically."
+      "q": "Can Sophiie match repair jobs to technicians with the right skills?",
+      "a": "Yes. Once technician certifications are configured, Sophiie automatically assigns refrigerator repairs to fridge specialists, oven repairs to oven technicians, and washing machine jobs to washing machine experts."
     },
     {
-      "q": "Does it store the history of each customer's appliances?",
-      "a": "Yes. Make, model, serial number, past faults and repair history are saved to each customer profile so your technicians arrive informed and warranty lookups take seconds."
+      "q": "Will customer appliance histories be accessible to technicians on site?",
+      "a": "Yes. Technicians can view make, model, serial numbers and complete repair histories from their mobile devices before and during appointments, helping with diagnosis and warranty verification."
     },
     {
-      "q": "Can Sophiie handle after-hours appliance emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 and logs urgent repair requests \u2014 broken refrigerators, heating failures \u2014 straight into the job queue for morning dispatch or emergency routing to an on-call technician."
+      "q": "Can the software automate follow-ups after repairs are completed?",
+      "a": "Yes. Sophiie automatically sends satisfaction surveys, warranty reminders and preventive maintenance prompts based on appliance type and repair history to build long-term customer relationships."
     }
   ],
   "otherTrades": [

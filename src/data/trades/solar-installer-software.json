@@ -1,81 +1,81 @@
 {
   "slug": "solar-installer-software",
   "pageTitle": "Solar Installer Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your solar installation business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules site visits, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's solar installer software automatically schedules site assessments, coordinates installation crews, and optimises every solar job so your team installs efficiently without manual admin.",
   "heroTitle": "Solar Installer Software",
-  "heroSubtitle": "24/7 AI Office Manager for Solar Installation Companies",
-  "featuresHeading": "Why choose solar installer software?",
+  "heroSubtitle": "Smarter scheduling and coordination for Australian solar installation companies",
+  "featuresHeading": "Why choose Sophiie's solar installer software?",
   "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
   "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Solar Installers",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential solar, commercial installations, battery storage, maintenance), books site assessments into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Site Assessment Scheduling",
+      "desc": "Sophiie automatically books solar site assessments based on surveyor availability, location, and required equipment, ensuring no double-bookings or travel conflicts. This specialised coordination works alongside [HVAC Scheduling Software](/industries-why-sophiies/hvac-scheduling-software) for similar trade scheduling needs.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
     },
     {
-      "title": "Solar Scheduling Software",
-      "desc": "Sophiie checks surveyor availability, installation crew capacity and electrical connection timelines to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Installation Crew Coordination",
+      "desc": "Solar panel installations are scheduled around electrical connection timelines, roof access requirements, and crew certifications to maximise daily efficiency across multiple sites.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
     },
     {
-      "title": "Field Management Software for Solar Companies",
-      "desc": "Capture roof specifications, shading analysis and energy requirements at first contact, then keep site surveys, panel layouts, installation photos, compliance docs and job status in one timeline from enquiry to STC claim. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Battery Storage Integration Planning",
+      "desc": "When customers add battery storage, Sophiie schedules the electrical upgrade and battery installation as a coordinated sequence, preventing timeline clashes between different trades.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Solar Installation Business",
-      "desc": "Centralise SMS and email so quotes, STC/rebate information, pre-installation preparation and crew ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "STC Documentation Workflow",
+      "desc": "Solar installer software tracks every step from site assessment to panel installation, automatically generating the documentation needed for Small-scale Technology Certificate claims without manual chasing.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Solar Installers",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about system sizing, financing options, rebates and availability, turning casual browsing into booked site assessments.",
+      "title": "Customer Communication Automation",
+      "desc": "Scheduled installation dates, crew arrival windows, and preparation requirements are automatically communicated to customers via SMS, keeping them informed throughout the solar installation process.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (residential solar, commercial systems, battery storage, inverter repairs, panel cleaning), pricing, and service regions so she understands your business.",
+      "title": "Configure Installation Workflows",
+      "desc": "Set up your solar installation process stages from site assessment to electrical connection, including crew requirements and equipment needs for each job type.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, SolarCRM or other solar software via Zapier or API.",
+      "title": "Sync Surveyor Calendars",
+      "desc": "Connect your solar assessors' availability so Sophiie can automatically schedule site visits based on location, roof type, and required assessment tools.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Match Jobs to Crew Skills",
+      "desc": "Sophiie assigns solar installations to crews based on certification levels, experience with specific panel brands, and access equipment requirements.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Site assessments, quotes, invoices, installation reminders, STC documentation and follow-ups all run seamlessly in sync.",
+      "title": "Automate Customer Updates",
+      "desc": "Customers receive automatic SMS confirmations for scheduled assessments and installations, with preparation instructions and contact details for their installation team.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this solar installer software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your solar installation business."
+      "q": "Can the software schedule site assessments around surveyor availability?",
+      "a": "Yes. Sophiie checks each solar surveyor's calendar, travel time between suburbs, and required assessment equipment to book site visits efficiently without double-booking."
     },
     {
-      "q": "Can we keep using our existing CRM or solar management software?",
-      "a": "Yes. Use Zapier or API to push contacts, site assessments and installation activities to your CRM or existing solar software."
+      "q": "Does it coordinate electrical connections with panel installations?",
+      "a": "Yes. The software schedules electrical connection appointments alongside panel installation timelines, ensuring your solar jobs proceed smoothly from assessment to commissioning."
     },
     {
-      "q": "Does the software handle after-hours solar emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent inverter faults or system failures."
+      "q": "Can we schedule battery storage installations separately from solar panels?",
+      "a": "Yes. Sophiie handles both integrated and separate scheduling for battery storage installations, coordinating with electrical upgrades and panel installation timelines as needed."
     },
     {
-      "q": "Can Sophiie book site assessments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, crew skills and equipment requirements are checked so assessments are assigned to the right surveyor."
+      "q": "Will the software work with our existing solar management tools?",
+      "a": "Yes. Sophiie integrates with popular solar software platforms via API or Zapier, ensuring scheduling data flows seamlessly into your existing [Software for Electricians](/industries-why-sophiies/software-for-electricians) and project management systems."
     }
   ],
   "otherTrades": [

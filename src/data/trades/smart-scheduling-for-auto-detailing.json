@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-auto-detailing",
+  "pageTitle": "AI Scheduling Assistant for Auto Detailing | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for auto detailing businesses books, reschedules, and optimises every detail job so your team stays productive without admin hassle.",
+  "heroTitle": "AI Scheduling Assistant for Auto Detailing",
+  "heroSubtitle": "Smarter scheduling for Australian auto detailing businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for auto detailing?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Job Slotting",
+      "desc": "Every detailing enquiry is assigned to the first available technician based on service type, vehicle size, and location \u2014 no manual diary coordination required.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
+    },
+    {
+      "title": "Service Type Matching",
+      "desc": "Sophiie recognises whether a job needs interior valet, ceramic coating, or paint correction, then schedules it with technicians trained for that specific service. This ensures accurate job allocation from the initial [AI Quoting Software for Auto Detailing](/industries-why-sophiies/quoting-for-auto-detailing) enquiry.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
+    },
+    {
+      "title": "Travel Time Optimisation",
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs so mobile detailing vans can complete back-to-back appointments without wasting time on the road.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
+    },
+    {
+      "title": "Flexible Rescheduling",
+      "desc": "When weather delays exterior work or customers need new times, Sophiie automatically finds the next available slot and updates both parties by SMS.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
+    },
+    {
+      "title": "Capacity-Aware Booking",
+      "desc": "The system tracks each technician's daily workload to prevent overbooking, ensuring quality detailing work isn't rushed and bays stay organised.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your team",
+      "desc": "Configure each technician's specialisations, service suburbs, and working hours so Sophiie knows exactly who can handle which detailing job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every enquiry",
+      "desc": "Incoming calls, SMS, and web forms are qualified 24/7 and routed into the scheduling engine with vehicle details and service requirements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-assign to technicians",
+      "desc": "Sophiie matches the job to the best available technician based on location, service type, and current workload, then books it into their calendar.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and prepare bays",
+      "desc": "Customers receive SMS confirmation with appointment details, while your team gets bay assignments and job specifications before arrival.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the scheduler match detailing jobs to specialised technicians?",
+      "a": "Yes. Once each technician's specialisations (interior valet, ceramic coating, paint correction) are configured, Sophiie only schedules jobs to technicians qualified for that specific service type."
+    },
+    {
+      "q": "How does it handle same-day cancellations or weather delays?",
+      "a": "Sophiie automatically finds the next available slot from your team's calendar and sends reschedule options to the customer via SMS, minimising lost revenue."
+    },
+    {
+      "q": "Will customers get reminders before their detailing appointment?",
+      "a": "Yes. Customers receive SMS reminders 24 hours before their scheduled time with preparation instructions and a self-service reschedule link if needed."
+    },
+    {
+      "q": "Can it integrate with my existing customer records?",
+      "a": "Yes. Sophiie pulls vehicle history and customer preferences from your [AI CRM Management for Auto Detailing](/industries-why-sophiies/customer-crm-for-auto-detailing) to provide personalised service recommendations and streamline repeat bookings."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Quoting Software for Auto Detailing",
+      "title": "AI Quoting Software for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Auto Detailing",
+      "title": "AI Invoice Generator for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-bricklayers",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Bricklaying",
+      "title": "AI Scheduling Assistant for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Builders",
+      "title": "AI Scheduling Assistant for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Office Manager for Auto Detailing",
+      "title": "AI Office Manager for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

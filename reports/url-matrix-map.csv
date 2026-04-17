@@ -1,0 +1,270 @@
+url,remote_sophiie_ai,local_4321,status
+/,YES,YES,MATCH
+/about-us,YES,YES,MATCH
+/acceptable-use-policy,YES,YES,MATCH
+/author/jacob-banks,NO,YES,LOCAL_ONLY (new page)
+/brand-kit,YES,YES,MATCH
+/contact-us,YES,YES,MATCH
+/free-demo-alt,YES,YES,MATCH
+/industries,YES,YES,MATCH
+/industries-why-sophiies/accountants,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/adventure-and-experience-providers,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/air-conditioning-hvac,YES,YES,MATCH
+/industries-why-sophiies/allied-health-services,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/appliance-repair,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/arborist,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/arborists,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/architects-and-designers,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/auto-detailing,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/bookkeepers,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/bricklaying,YES,YES,MATCH
+/industries-why-sophiies/builders-job,YES,YES,MATCH
+/industries-why-sophiies/car-dealerships,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/carpenters,YES,YES,MATCH
+/industries-why-sophiies/cleaners,YES,YES,MATCH
+/industries-why-sophiies/concreting,YES,YES,MATCH
+/industries-why-sophiies/consultants,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/corporate-legal-teams,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/creative-professionals,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/criminal-lawyers,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/dental-clinics,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/electricians,YES,YES,MATCH
+/industries-why-sophiies/family-law-firms,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/fencing,YES,YES,MATCH
+/industries-why-sophiies/financial-planners,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/fire-services,YES,YES,MATCH
+/industries-why-sophiies/fleet-managers,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/flooring,YES,YES,MATCH
+/industries-why-sophiies/general-practitioners,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/handyman-property-maintenance,YES,YES,MATCH
+/industries-why-sophiies/hardware-providers,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/holistic-health-practices,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/junk-removal,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/landscapers,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/landscaping,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/lawn-care,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/locksmith,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/managed-service-providers-msps,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/mold-water-damage,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/personal-trainers,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/pest-control,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/plastering,YES,YES,MATCH
+/industries-why-sophiies/plumber,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/plumbers,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/pool-maintenance,YES,YES,MATCH
+/industries-why-sophiies/pressure-washing,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/professional-painters,YES,YES,MATCH
+/industries-why-sophiies/roofing,YES,YES,MATCH
+/industries-why-sophiies/saas-companies,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/solar,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/spas-and-salons,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/specialist-practices,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/specialist-services,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/specialists,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/tech-consultants,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/tilers,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/tour-operators,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/travel-agencies,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/window-cleaning,NO,YES,LOCAL_ONLY (new page)
+/industries-why-sophiies/workshops-and-garages,YES,NO,REMOTE_ONLY (needs redirect)
+/industries-why-sophiies/yoga-and-fitness-studios,YES,NO,REMOTE_ONLY (needs redirect)
+/industries/automotive,YES,YES,MATCH
+/industries/financial,YES,YES,MATCH
+/industries/health,NO,YES,LOCAL_ONLY (new page)
+/industries/health-and-wellness,YES,YES,MATCH
+/industries/legal,YES,YES,MATCH
+/industries/medical-and-healthcare,YES,YES,MATCH
+/industries/professional-services,YES,YES,MATCH
+/industries/technology,NO,YES,LOCAL_ONLY (new page)
+/industries/technology-and-it,YES,YES,MATCH
+/industries/tourism,YES,YES,MATCH
+/industries/trades,YES,YES,MATCH
+/influencer-landing,YES,NO,REMOTE_ONLY (needs redirect)
+/location/au,YES,YES,MATCH
+/location/nz,YES,YES,MATCH
+/location/uk,YES,YES,MATCH
+/location/us,YES,YES,MATCH
+/news,YES,YES,MATCH
+/news/after-hours-call-answering-needs-assessment,NO,YES,LOCAL_ONLY (new page)
+/news/ai-assisted-job-assigning-for-electricians,YES,YES,MATCH
+/news/ai-call-center-alternatives,NO,YES,LOCAL_ONLY (new page)
+/news/ai-call-center-implementation-guide,NO,YES,LOCAL_ONLY (new page)
+/news/ai-for-aircon-technicians-smoother-schedules-faster-dispatch,YES,YES,MATCH
+/news/ai-for-mobile-mechanics-manage-breakdown-callouts,YES,YES,MATCH
+/news/ai-for-plumbers-the-smarter-way-to-capture-more-emergency-jobs,YES,YES,MATCH
+/news/ai-for-tradies-how-trade-businesses-are-changing-in-2026,YES,YES,MATCH
+/news/ai-invoice-follow-up-for-electricians-key-to-scalable-cash-flow,YES,YES,MATCH
+/news/ai-invoice-sendout-automating-the-billing-workflow-for-modern-plumbing-businesses,YES,YES,MATCH
+/news/ai-job-management-for-plumbing-companies,YES,YES,MATCH
+/news/ai-job-quote-creation-for-faster-hvac-system-replacements,NO,YES,LOCAL_ONLY (new page)
+/news/ai-job-quotes-instant-estimates-for-landscaping-pros,NO,YES,LOCAL_ONLY (new page)
+/news/ai-phone-answering-vs-real-human-answering-service,YES,YES,MATCH
+/news/ai-phone-receptionist-in-australia,YES,YES,MATCH
+/news/ai-receptionist-helping-tradies-respond-faster,YES,YES,MATCH
+/news/ai-receptionist-roi-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/ai-receptionists-vs-virtual-assistants,YES,YES,MATCH
+/news/ai-solutions-for-fire-safety-testing-businesses-in-australia,YES,YES,MATCH
+/news/ai-tools-helping-electricians-stay-fully-booked,YES,YES,MATCH
+/news/ai-virtual-receptionist,NO,YES,LOCAL_ONLY (new page)
+/news/ai-voice-agent-readiness-assessment,NO,YES,LOCAL_ONLY (new page)
+/news/answering-service-cost-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/answering-service-vs-ai-receptionist-comparison,NO,YES,LOCAL_ONLY (new page)
+/news/answering-service-vs-sophiie-ai,YES,YES,MATCH
+/news/appointment-no-show-cost-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/appointment-scheduling-software-comparison,NO,YES,LOCAL_ONLY (new page)
+/news/auto-reply-out-of-office-message-generator,NO,YES,LOCAL_ONLY (new page)
+/news/best-ai-call-center,NO,YES,LOCAL_ONLY (new page)
+/news/best-ai-receptionist-solutions-for-every-industry,YES,YES,MATCH
+/news/best-virtual-receptionist-services,NO,YES,LOCAL_ONLY (new page)
+/news/bilingual-answering-needs-assessment,NO,YES,LOCAL_ONLY (new page)
+/news/boost-landscaping-profits-with-instant-ai-invoice-sendout,YES,YES,MATCH
+/news/build-trust-with-ai-job-quote-creation-for-electricians,NO,YES,LOCAL_ONLY (new page)
+/news/business-automation-savings-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/business-phone-system-cost-comparison,NO,YES,LOCAL_ONLY (new page)
+/news/call-recording-roi-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/client-intake-form-generator,NO,YES,LOCAL_ONLY (new page)
+/news/compare,NO,YES,LOCAL_ONLY (new page)
+/news/cost-of-missed-calls,YES,YES,MATCH
+/news/crm-needs-assessment-quiz,NO,YES,LOCAL_ONLY (new page)
+/news/csat-score-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/customer-service-response-template-generator,NO,YES,LOCAL_ONLY (new page)
+/news/dentalmedical-needs-assessment,NO,YES,LOCAL_ONLY (new page)
+/news/do-you-need-an-ai-receptionist-quiz,NO,YES,LOCAL_ONLY (new page)
+/news/free-business-sms-template-generator,NO,YES,LOCAL_ONLY (new page)
+/news/free-phone-script-generator,NO,YES,LOCAL_ONLY (new page)
+/news/free-voicemail-greeting-generator,NO,YES,LOCAL_ONLY (new page)
+/news/get-landscaping-invoices-paid-faster-with-ai-follow-ups,NO,YES,LOCAL_ONLY (new page)
+/news/hold-time-customer-wait-cost-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/how-ai-assigns-the-nearest-plumber-to-emergency-call-outs,YES,YES,MATCH
+/news/how-ai-can-solve-summer-call-flood-for-hvac-businesses,YES,YES,MATCH
+/news/how-ai-generates-hvac-invoices-from-service-notes,YES,YES,MATCH
+/news/how-ai-helps-landscapers-create-detailed-job-quotes,NO,YES,LOCAL_ONLY (new page)
+/news/how-ai-invoice-creation-frees-up-electrical-contractors,YES,YES,MATCH
+/news/how-ai-invoice-creation-simplifies-seasonal-landscaping-workflows,YES,YES,MATCH
+/news/how-ai-invoice-follow-up-keeps-hvac-cash-flow-fluid,YES,YES,MATCH
+/news/how-ai-invoice-follow-ups-recover-unpaid-plumbing-bills,YES,YES,MATCH
+/news/how-ai-invoice-sendout-boosts-electricians-daily-revenue,YES,YES,MATCH
+/news/how-ai-job-management-software-helps-tradies-save-time-and-win-more-jobs,YES,YES,MATCH
+/news/how-ai-job-scheduling-assistant-manages-recurring-landscaping-schedules,YES,YES,MATCH
+/news/how-ai-quote-sending-wins-commercial-electrical-jobs,NO,YES,LOCAL_ONLY (new page)
+/news/how-ai-receptionists-help-farmers-market-businesses,YES,YES,MATCH
+/news/how-ai-speeds-up-hvac-quoting-during-the-autumn-rush,NO,YES,LOCAL_ONLY (new page)
+/news/how-ai-tools-can-help-building-inspection-businesses-in-australia,YES,YES,MATCH
+/news/how-australian-tradies-are-reclaiming-10-hours-a-week,YES,YES,MATCH
+/news/how-can-an-ai-email-responder-help-businesses-in-different-sectors,YES,YES,MATCH
+/news/how-can-electricians-respond-better-for-urgent-calls,YES,YES,MATCH
+/news/how-florists-can-use-an-ai-receptionist-to-manage-orders,YES,YES,MATCH
+/news/how-plumbers-use-ai-to-quote-on-the-spot,NO,YES,LOCAL_ONLY (new page)
+/news/how-smart-tradies-are-using-ai-to-get-paid-faster,YES,YES,MATCH
+/news/how-sophiie-is-changing-the-way-service-businesses-handle-phone-calls-and-admin,YES,YES,MATCH
+/news/how-to-keep-your-hvac-schedule-full-with-an-ai-powered-job-scheduling-assistant,YES,YES,MATCH
+/news/hvac-business-then-vs-now,YES,YES,MATCH
+/news/hvactrades-call-volume-estimator,NO,YES,LOCAL_ONLY (new page)
+/news/iva-vs-ivr,NO,YES,LOCAL_ONLY (new page)
+/news/ivr-providers,NO,YES,LOCAL_ONLY (new page)
+/news/ivr-testing-tools,NO,YES,LOCAL_ONLY (new page)
+/news/legal-intake-needs-assessment,NO,YES,LOCAL_ONLY (new page)
+/news/location-based-ai-job-assigning-for-landscapers,YES,YES,MATCH
+/news/meeting-scheduler-comparison,NO,YES,LOCAL_ONLY (new page)
+/news/missed-call-revenue-loss-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/moving-from-pipe-bursts-to-billing-with-instant-ai-invoice-creation,YES,YES,MATCH
+/news/phone-etiquette-scorecard,NO,YES,LOCAL_ONLY (new page)
+/news/property-management-cost-comparison,NO,YES,LOCAL_ONLY (new page)
+/news/real-estate-lead-response-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/receptionist-salary-hiring-cost-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/reduce-no-shows-for-residential-plumbing-with-ai-job-scheduling-assistant,YES,YES,MATCH
+/news/send-plumbing-quotes-on-site-instantly-with-ai,NO,YES,LOCAL_ONLY (new page)
+/news/smarter-call-handling-with-ai-phone-answering-in-australia,YES,YES,MATCH
+/news/sophiie-ai-office-manager-or-receptionist,YES,YES,MATCH
+/news/sophiie-vs-allo,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-bland-ai,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-dialzara,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-echowin,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-goodcall,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-greetmate,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-ionos-ai-receptionist,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-jotform-ai-phone-agent,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-lomanai,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-marlieai,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-my-ai-front-desk,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-newoai,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-nextiva-xbert,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-phonely,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-polyai,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-retell-ai,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-ringcentral-ai-receptionist,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-rosie,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-simple-phones,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-smithai,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-synthflow,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-upfirst,NO,YES,LOCAL_ONLY (new page)
+/news/sophiie-vs-virtual-reception,NO,YES,LOCAL_ONLY (new page)
+/news/speed-to-lead-response-time-calculator,NO,YES,LOCAL_ONLY (new page)
+/news/the-advantages-of-ai-support-for-hvac-teams-during-peak-season-call-spikes,YES,YES,MATCH
+/news/the-future-of-electrical-service-using-ai-job-scheduling-assistant-to-manage-your-project-calendar,YES,YES,MATCH
+/news/the-future-of-job-management-for-tradies-why-ai-is-a-game-changer,YES,YES,MATCH
+/news/the-future-of-voice-ai,YES,YES,MATCH
+/news/top-10-best-weavy-ai-alternative,YES,YES,MATCH
+/news/top-7-everyday-tasks-tradies-can-automate-with-ai,YES,YES,MATCH
+/news/top-customer-faqs-and-how-ai-receptionists-can-help,YES,YES,MATCH
+/news/tradiespace-sophiie-partnership,YES,YES,MATCH
+/news/unified-inbox-is-here,YES,YES,MATCH
+/news/using-ai-invoice-sendout-to-boost-hvac-cash-flow-instantly,YES,YES,MATCH
+/news/virtual-receptionist-alternatives,NO,YES,LOCAL_ONLY (new page)
+/news/virtual-receptionist-software,NO,YES,LOCAL_ONLY (new page)
+/news/voice-ai-call-center,NO,YES,LOCAL_ONLY (new page)
+/news/what-are-chatbots,YES,YES,MATCH
+/news/what-is-a-virtual-receptionist,NO,YES,LOCAL_ONLY (new page)
+/news/what-is-an-ai-virtual-assistant,YES,YES,MATCH
+/news/why-ai-job-assigning-is-the-secret-to-getting-hvac-techs-to-more-calls-per-day,YES,YES,MATCH
+/news/why-ai-voice-agents-are-the-future-for-aussie-businesses,YES,YES,MATCH
+/news/why-australian-businesses-need-an-ai-receptionist,YES,YES,MATCH
+/news/why-every-tradie-doing-home-service-needs-an-ai-receptionist,YES,YES,MATCH
+/news/why-mobile-mechanics-use-ai-to-prevent-double-bookings,YES,YES,MATCH
+/news/why-more-plumbing-companies-use-ai-for-booking-dispatch,YES,YES,MATCH
+/news/why-speed-to-lead-is-the-number-one-metric-for-cleaning-companies,YES,YES,MATCH
+/privacy-policy,YES,YES,MATCH
+/services/ai-chatbot,YES,YES,MATCH
+/services/ai-email-responder,YES,YES,MATCH
+/services/ai-phone-answering,YES,YES,MATCH
+/services/ai-text-messaging,YES,YES,MATCH
+/services/customer-crm,YES,YES,MATCH
+/services/invoicing,YES,YES,MATCH
+/services/jobs-manager,YES,YES,MATCH
+/services/quoting,YES,YES,MATCH
+/services/smart-scheduling,YES,YES,MATCH
+/services/train-sophiie,YES,YES,MATCH
+/solutions/ai-receptionist,YES,YES,MATCH
+/solutions/customer-service-and-support,YES,YES,MATCH
+/solutions/frequently-asked-questions,YES,YES,MATCH
+/solutions/survey-and-insights,YES,YES,MATCH
+/solutions/troubleshooting,YES,YES,MATCH
+/terms-of-service,YES,YES,MATCH
+/trade/air-conditioning-hvac,YES,YES,MATCH
+/trade/appliance-repair,NO,YES,LOCAL_ONLY (new page)
+/trade/arborist,YES,YES,MATCH
+/trade/auto-detailing,NO,YES,LOCAL_ONLY (new page)
+/trade/bricklaying,YES,YES,MATCH
+/trade/builders-job,YES,YES,MATCH
+/trade/carpenters,YES,YES,MATCH
+/trade/cleaners,YES,YES,MATCH
+/trade/concreting,YES,YES,MATCH
+/trade/electricians,YES,YES,MATCH
+/trade/fencing,YES,YES,MATCH
+/trade/fire-services,YES,YES,MATCH
+/trade/flooring,YES,YES,MATCH
+/trade/handyman-property-maintenance,YES,YES,MATCH
+/trade/junk-removal,NO,YES,LOCAL_ONLY (new page)
+/trade/landscaping,YES,YES,MATCH
+/trade/lawn-care,NO,YES,LOCAL_ONLY (new page)
+/trade/locksmith,NO,YES,LOCAL_ONLY (new page)
+/trade/mold-water-damage,NO,YES,LOCAL_ONLY (new page)
+/trade/pest-control,NO,YES,LOCAL_ONLY (new page)
+/trade/plastering,YES,YES,MATCH
+/trade/plumber,YES,YES,MATCH
+/trade/pool-maintenance,YES,YES,MATCH
+/trade/pressure-washing,NO,YES,LOCAL_ONLY (new page)
+/trade/professional-painters,YES,YES,MATCH
+/trade/roofing,YES,YES,MATCH
+/trade/solar,NO,YES,LOCAL_ONLY (new page)
+/trade/window-cleaning,NO,YES,LOCAL_ONLY (new page)

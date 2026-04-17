@@ -1,81 +1,81 @@
 {
   "slug": "locksmith-business-software",
   "pageTitle": "Locksmith Business Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your locksmith business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules technicians, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's locksmith business software runs your locksmith company on autopilot, managing scheduling, technician dispatch, customer communication, and job tracking in one central platform.",
   "heroTitle": "Locksmith Business Software",
-  "heroSubtitle": "24/7 AI Office Manager for Locksmith Companies",
-  "featuresHeading": "Why choose locksmith business software?",
+  "heroSubtitle": "Complete business management software for Australian locksmiths",
+  "featuresHeading": "Why choose Sophiie's locksmith business software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/locksmiths/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Locksmiths",
-      "desc": "Sophiie answers 24/7, qualifies jobs (emergency lockouts, rekeying, automotive, commercial master key systems), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Centralised Job Management",
+      "desc": "Track every locksmith job from emergency lockout enquiry through to completion, with all customer details, lock types, key codes, and site notes in one timeline. This centralised approach helps meet ATO record-keeping obligations while ensuring smooth technician handovers.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-5.jpg"
     },
     {
-      "title": "Locksmith Scheduling Software",
-      "desc": "Sophiie checks technician availability, travel time and job urgency to propose ideal slots for emergency and standard bookings, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Intelligent Technician Scheduling",
+      "desc": "Automatically match emergency and scheduled jobs to available locksmiths based on location, skill level, and service type, then book directly into their calendars with travel-aware time buffers. This works seamlessly with [Locksmith Dispatch Software](/industries-why-sophiies/locksmith-dispatch-software) for on-the-road coordination.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Locksmith Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, lock types, key codes, security photos and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Automated Customer Communication",
+      "desc": "Send branded quotes, appointment confirmations, ETAs for emergency call-outs, and completion notices automatically via SMS and email, with all replies threaded back to the relevant job record. This matches how Australians now prefer to communicate with trades.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Locksmith Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, ETAs for emergency call-outs and completion notices auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "24/7 Enquiry Capture",
+      "desc": "Answer calls and web enquiries around the clock, qualify emergency lockouts, rekeying requests, and commercial security jobs, then route qualified leads directly into your scheduling system without manual intervention.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Locksmith Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about emergency services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Integrated Business Operations",
+      "desc": "Sync with your existing accounting, calendar, and field management systems to ensure scheduling, billing, and customer records stay accurate across your entire locksmith operation. Customer relationships are automatically maintained through [Locksmith CRM Software](/industries-why-sophiies/locksmith-crm).",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency lockouts, rekeying, master key systems, automotive locksmithing, safe opening), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Services",
+      "desc": "Set up your locksmith services including emergency lockouts, rekeying, master key systems, automotive locksmithing, and safe opening with pricing and service regions.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other locksmith software via Zapier or API.",
+      "title": "Connect Your Systems",
+      "desc": "Sync your calendars, accounting software, and any existing field management tools via Zapier or API integration.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Route Customer Enquiries",
+      "desc": "Forward your business phone line to Sophiie and embed web chat or booking forms on your website to capture all customer contact.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, security maintenance reminders and follow-ups all run seamlessly in sync.",
+      "title": "Automate Workflows",
+      "desc": "Let Sophiie handle booking creation, quote generation, invoicing, and customer follow-ups automatically based on your configured rules.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this locksmith software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your locksmith business."
+      "q": "Will this software work with our existing accounting and calendar systems?",
+      "a": "Yes. Sophiie integrates with Xero, Google Calendar, Outlook, and ServiceM8 to ensure scheduling and billing stay synchronised across your locksmith business."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing locksmith software."
+      "q": "Can we keep using our current field management software?",
+      "a": "Yes. Use Zapier or API connections to push job details, customer contacts, and activities to your existing locksmith management systems."
     },
     {
-      "q": "Does the software handle after-hours emergency lockouts?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent lockouts and security breaches."
+      "q": "How does the software handle after-hours emergency calls?",
+      "a": "Sophiie answers calls 24/7, qualifies emergency lockouts and security breaches, then routes them to your on-call technicians with priority scheduling. This emergency response capability is complemented by [Locksmith Call Center](/industries-why-sophiies/locksmith-call-center) features for comprehensive call management."
     },
     {
-      "q": "Can Sophiie book jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and technician skills are checked so jobs are assigned to the right person."
+      "q": "Can Sophiie generate accurate quotes for locksmith jobs?",
+      "a": "Yes. Based on your configured pricing and services, Sophiie can generate quotes for lockouts, rekeying, installations, and master key systems, then schedule the job once accepted. For specialised quoting workflows, consider [Locksmith Estimates](/industries-why-sophiies/locksmith-estimates)."
     }
   ],
   "otherTrades": [

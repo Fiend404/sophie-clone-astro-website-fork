@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-plumbers",
+  "pageTitle": "AI Scheduling Assistant for Plumbing | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for plumbers books, reschedules, and optimises every job so your crew always turns up on time without admin.",
+  "heroTitle": "AI Scheduling Assistant for Plumbing",
+  "heroSubtitle": "Smarter scheduling for Australian plumbing businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for plumbers?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/plumbers/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/plumbers/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Job Matching",
+      "desc": "Every plumbing enquiry is matched to the right plumber based on trade specialisation, location, and availability \u2014 no manual diary juggling. This same intelligent matching works across other trades like [AI Scheduling Assistant for Handyman](/industries-why-sophiies/smart-scheduling-for-handyman) businesses.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-5.jpg"
+    },
+    {
+      "title": "Emergency Callout Priority",
+      "desc": "Urgent plumbing jobs like burst pipes or blocked drains are flagged and scheduled ahead of routine work, ensuring emergency plumbers are dispatched within the promised window.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-3.jpg"
+    },
+    {
+      "title": "Multi-Day Project Planning",
+      "desc": "Complex plumbing installations are scheduled across consecutive days with buffer time for materials and travel, keeping your crew productive and customers informed.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-office.jpg"
+    },
+    {
+      "title": "Travel-Aware Time Blocks",
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs so back-to-back plumbing callouts never clash or leave your team stuck in traffic.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-msg.jpg"
+    },
+    {
+      "title": "Smart Reschedule Handling",
+      "desc": "When a plumber runs over or a customer needs a new time, Sophiie automatically finds the next compatible slot and notifies both sides by SMS, similar to how [AI Scheduling Assistant for HVAC](/industries-why-sophiies/smart-scheduling-for-hvac) handles service adjustments.",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your crew",
+      "desc": "Load each plumber's trade specialisations, service suburbs, and working hours so Sophiie knows exactly who can take which job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every enquiry",
+      "desc": "Incoming calls, SMS, and web forms are qualified 24/7 and routed into the scheduling engine with no manual triage.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-slot into the calendar",
+      "desc": "Sophiie matches the plumbing job to the best available plumber and books it into their diary with travel-aware buffers.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and remind",
+      "desc": "Customers get an SMS confirmation and reminder before the appointment, with a self-service reschedule link if plans change.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the scheduler handle emergency plumbing callouts?",
+      "a": "Yes. Emergency plumbing jobs are automatically flagged and prioritised in the schedule, ensuring urgent work like burst pipes or blocked drains gets assigned to available plumbers first."
+    },
+    {
+      "q": "Will Sophiie match jobs to plumbers with the right specialisation?",
+      "a": "Yes. Once each plumber's trade specialisations are set (like gas fitting, roofing plumbing, or drainage), Sophiie only schedules jobs to plumbers qualified for that specific work."
+    },
+    {
+      "q": "How does Sophiie handle multi-day plumbing projects?",
+      "a": "Sophiie schedules complex installations across consecutive days with buffer time for materials and travel, keeping your crew productive and customers informed throughout the project."
+    },
+    {
+      "q": "Can customers reschedule their plumbing appointments?",
+      "a": "Yes. Customers receive a self-service reschedule link with their confirmation SMS, allowing them to choose a new time that fits your plumbers' availability, just like [AI Scheduling Assistant for Electricians](/industries-why-sophiies/smart-scheduling-for-electricians) handles electrical appointments."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI Quoting Software for Plumbing",
+      "title": "AI Quoting Software for Plumbing",
+      "description": "24/7 AI Office Manager for Plumbing"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Plumbing",
+      "title": "AI Invoice Generator for Plumbing",
+      "description": "24/7 AI Office Manager for Plumbing"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-pool-services",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Pool Service",
+      "title": "AI Scheduling Assistant for Pool Service",
+      "description": "24/7 AI Office Manager for Pool Service"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Pressure Washing",
+      "title": "AI Scheduling Assistant for Pressure Washing",
+      "description": "24/7 AI Office Manager for Pressure Washing"
+    },
+    {
+      "href": "/industries-why-sophiies/plumber",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI Office Manager for Plumbing",
+      "title": "AI Office Manager for Plumbing",
+      "description": "24/7 AI Office Manager for Plumbing Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

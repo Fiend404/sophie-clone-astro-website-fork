@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-pressure-washing",
+  "pageTitle": "AI Invoice Generator for Pressure Washing | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for pressure washing businesses creates compliant Australian tax invoices automatically from completed jobs, with branded templates and accounting integration.",
+  "heroTitle": "AI Invoice Generator for Pressure Washing",
+  "heroSubtitle": "Automated invoicing for Australian pressure washing businesses, from job notes to payment",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for pressure washing?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-office.jpg",
+  "features": [
+    {
+      "title": "Job Notes to Invoice Conversion",
+      "desc": "Sophiie automatically converts completed job notes into professional invoices, pulling details from your [AI Jobs Manager for Tradies for Pressure Washing](/industries-why-sophiies/jobs-manager-for-pressure-washing) to ensure every charge is captured.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-5.jpg"
+    },
+    {
+      "title": "Australian Tax-Compliant Templates",
+      "desc": "Every invoice includes correct GST calculations, ABN display, and Australian tax requirements specific to pressure washing services, with your business branding automatically applied.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-3.jpg"
+    },
+    {
+      "title": "Automated Payment Chasing",
+      "desc": "Sophiie sends automated payment reminders and follow-ups for overdue invoices, reducing the time your team spends chasing payments for pressure washing jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-office.jpg"
+    },
+    {
+      "title": "Accounting Software Integration",
+      "desc": "Invoices sync seamlessly with Australian accounting platforms like Xero and MYOB, eliminating manual data entry and ensuring your pressure washing business books stay current.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-msg.jpg"
+    },
+    {
+      "title": "Mobile Invoice Approval",
+      "desc": "Review and approve invoices on-site from your mobile device after completing pressure washing jobs, with instant delivery to customers via SMS or email.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Job Completion Details",
+      "desc": "When a pressure washing job is marked complete in Sophiie, all service details, materials used, and hours worked are automatically captured for invoicing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Auto-Generate Tax Invoice",
+      "desc": "Sophiie converts job data into a compliant Australian tax invoice with correct GST calculations, your branding, and payment terms.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Review and Send to Customer",
+      "desc": "The invoice is sent for your quick review before being delivered to the customer via their preferred channel (SMS, email, or both).",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Payment Status",
+      "desc": "Sophiie monitors payment status and automatically sends polite reminders for overdue invoices, updating your accounting system when payment is received.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the invoice generator handle GST correctly for pressure washing services?",
+      "a": "Yes. Sophiie automatically calculates GST based on Australian tax requirements for pressure washing businesses and includes all necessary tax information on every invoice."
+    },
+    {
+      "q": "Can I send invoices directly from my phone after finishing a job?",
+      "a": "Yes. Once you mark a pressure washing job as complete in the Sophiie app, you can review and send the invoice immediately from your mobile device while still on-site."
+    },
+    {
+      "q": "Will the invoices include our business branding?",
+      "a": "Yes. Sophiie applies your logo, business colours, and contact details to every invoice template, maintaining professional branding across all customer communications."
+    },
+    {
+      "q": "How does Sophiie handle overdue payments for pressure washing invoices?",
+      "a": "Sophiie automatically sends polite payment reminders at configured intervals and can escalate to your team if needed. This works alongside your [AI CRM Management for Pressure Washing](/industries-why-sophiies/customer-crm-for-pressure-washing) to maintain customer relationships while ensuring you get paid."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI CRM Management for Pressure Washing",
+      "title": "AI CRM Management for Pressure Washing",
+      "description": "24/7 AI Office Manager for Pressure Washing"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Pressure Washing",
+      "title": "AI Jobs Manager for Tradies for Pressure Washing",
+      "description": "24/7 AI Office Manager for Pressure Washing"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Painting",
+      "title": "AI Invoice Generator for Painting",
+      "description": "24/7 AI Office Manager for Painting"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-roofers",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Roofing",
+      "title": "AI Invoice Generator for Roofing",
+      "description": "24/7 AI Office Manager for Roofing"
+    },
+    {
+      "href": "/industries-why-sophiies/pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI Office Manager for Pressure Washing",
+      "title": "AI Office Manager for Pressure Washing",
+      "description": "24/7 AI Office Manager for Pressure Washing Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

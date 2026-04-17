@@ -1,0 +1,318 @@
+{
+  "bricklayers": {
+    "sec-image": {
+      "attempt": 1,
+      "score": 90,
+      "trade_identity": 100,
+      "activity_match": 80,
+      "setting_correct": 90,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 90,
+      "notes": "Red clay bricks are shown but they are hollow rather than solid."
+    },
+    "content-5": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    },
+    "trade-banner": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all aspects of the brief, depicting a bricklayer in action in a suburban Australian backyard, wearing appropriate PPE, and displaying all specified tools."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 89,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 90,
+      "ppe_correct": 95,
+      "composition": 90,
+      "overall": 89,
+      "notes": "The image shows a bricklayer, however he is looking at his phone rather than actively laying bricks and there's no visible mortar or tensioned string line in use beyond the line pins."
+    },
+    "ai-msg": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": ""
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 93,
+      "trade_identity": 100,
+      "activity_match": 80,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 93,
+      "notes": "The activity is not explicitly laying bricks with mortar and string line, rather interacting with a tablet although the elements are present."
+    }
+  },
+  "builders": {
+    "sec-image": {
+      "attempt": 1,
+      "score": 86,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 100,
+      "ppe_correct": 90,
+      "composition": 70,
+      "overall": 86,
+      "notes": "The main person is reviewing plans on a table instead of a clipboard, and other workers are also present."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 91,
+      "trade_identity": 90,
+      "activity_match": 80,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 91,
+      "notes": "The activity shows the worker looking at a smartphone, not a clipboard with house plans, although a clipboard and plans are present nearby."
+    },
+    "trade-banner": {
+      "attempt": 1,
+      "score": 94,
+      "trade_identity": 90,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 80,
+      "composition": 100,
+      "overall": 94,
+      "notes": "The brief asked for work boots, but the picture shows regular boots (work boots have some sort of steel toe, typically) as well as dark socks and shorts."
+    },
+    "content-5": {
+      "attempt": 1,
+      "score": 96,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 96,
+      "notes": "The left 60% of the image is not entirely plain; there are some light reflections and subtle architectural details in the background."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 88,
+      "trade_identity": 90,
+      "activity_match": 85,
+      "setting_correct": 95,
+      "ppe_correct": 80,
+      "composition": 90,
+      "overall": 88,
+      "notes": "The worker is holding a tablet rather than a clipboard, and work boots are not clearly visible."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 92,
+      "trade_identity": 90,
+      "activity_match": 85,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 92,
+      "notes": "The activity shows the builder reviewing plans on a table, not directly on a clipboard as specified, and the house is partially framed but not all timber."
+    },
+    "ai-msg": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all aspects of the brief."
+    }
+  },
+  "fire-services": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 97,
+      "trade_identity": 100,
+      "activity_match": 95,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 97,
+      "notes": "The image successfully captures all critical facts, only missing a pressure gauge on the fire extinguisher."
+    },
+    "content-5": {
+      "attempt": 1,
+      "score": 96,
+      "trade_identity": 90,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 96,
+      "notes": "The subject appears to be an Australian customer, but this cannot be confirmed visually from the image alone."
+    },
+    "content-3": {
+      "attempt": 1,
+      "score": 89,
+      "trade_identity": 90,
+      "activity_match": 85,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 75,
+      "overall": 89,
+      "notes": "The activity does not show the worker actively inspecting or tagging a fire extinguisher, and the smartphone obscures a clear view of the hands and what they are doing."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 87,
+      "trade_identity": 90,
+      "activity_match": 60,
+      "setting_correct": 95,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 87,
+      "notes": "The technician is holding a tablet and a wrench, but not an inspection tag, torch, pressure gauge, or clipboard for inspecting the fire extinguisher."
+    },
+    "ai-msg": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all criteria outlined in the brief."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 77,
+      "trade_identity": 90,
+      "activity_match": 85,
+      "setting_correct": 40,
+      "ppe_correct": 95,
+      "composition": 75,
+      "overall": 77,
+      "notes": "The image shows a fire safety technician performing an inspection, however, the setting appears to be a residential living room rather than a commercial office corridor."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 94,
+      "trade_identity": 95,
+      "activity_match": 85,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 94,
+      "notes": "The activity is slightly off as the technician is tapping the tablet screen but not visibly handling a service tag or clipboard at that moment, though they are present."
+    }
+  },
+  "plasterers": {
+    "trade-banner": {
+      "attempt": 1,
+      "score": 92,
+      "trade_identity": 90,
+      "activity_match": 95,
+      "setting_correct": 95,
+      "ppe_correct": 90,
+      "composition": 90,
+      "overall": 92,
+      "notes": "The image successfully captures a plasterer in action within a renovation setting, although the lighting could be more explicitly 'natural' and the 'mud pan' looks more like a paint tray."
+    },
+    "sec-image": {
+      "attempt": 1,
+      "score": 88,
+      "trade_identity": 95,
+      "activity_match": 90,
+      "setting_correct": 95,
+      "ppe_correct": 70,
+      "composition": 90,
+      "overall": 88,
+      "notes": "The plasterer is wearing work boots and kneepads but not knee pads explicitly, and is using a hawk and trowel (not a mud pan)."
+    },
+    "content-5": {
+      "attempt": 1,
+      "score": 96,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 70,
+      "overall": 96,
+      "notes": "The left 60% of the image is not completely plain; there is a vertical architectural detail visible near the window frame on the far left that slightly intrudes beyond the right 40% line."
+    },
+    "ai-office": {
+      "attempt": 1,
+      "score": 90,
+      "trade_identity": 100,
+      "activity_match": 60,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 90,
+      "overall": 90,
+      "notes": "The activity does not show skimming a smooth coat of wet plaster as the main action, but shows tapping on a tablet instead."
+    },
+    "ai-msg": {
+      "attempt": 1,
+      "score": 100,
+      "trade_identity": 100,
+      "activity_match": 100,
+      "setting_correct": 100,
+      "ppe_correct": 100,
+      "composition": 100,
+      "overall": 100,
+      "notes": "The image perfectly matches all critical facts in the brief. "
+    },
+    "content-3": {
+      "attempt": 2,
+      "score": 76,
+      "trade_identity": 90,
+      "activity_match": 40,
+      "setting_correct": 90,
+      "ppe_correct": 90,
+      "composition": 70,
+      "overall": 76,
+      "notes": "The activity is not skimming plaster, but rather looking at a smartphone. The tools are present but not being used."
+    },
+    "improve-customer": {
+      "attempt": 1,
+      "score": 93,
+      "trade_identity": 100,
+      "activity_match": 90,
+      "setting_correct": 90,
+      "ppe_correct": 90,
+      "composition": 95,
+      "overall": 93,
+      "notes": "The plasterer is wearing shorts instead of a full white work shirt, and there are no drop sheets visible."
+    }
+  }
+}

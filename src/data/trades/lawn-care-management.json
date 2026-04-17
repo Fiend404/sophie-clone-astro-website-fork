@@ -1,81 +1,81 @@
 {
   "slug": "lawn-care-management",
   "pageTitle": "Lawn Care Management | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Take control of your lawn care operations with Sophiie. Complete business management that answers calls 24/7, schedules crews, tracks jobs, automates quotes and invoices, and keeps every customer interaction organised in one place.",
+  "metaDescription": "Sophiie's lawn care management software schedules crews, handles rescheduling, optimises travel time, and manages recurring services so your operations run smoothly.",
   "heroTitle": "Lawn Care Management",
-  "heroSubtitle": "24/7 AI Office Manager for Lawn Care Companies",
-  "featuresHeading": "Why choose lawn care management?",
+  "heroSubtitle": "Complete scheduling and operations management for Australian lawn care businesses",
+  "featuresHeading": "Why choose Sophiie for lawn care management?",
   "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
   "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Lawn Care",
-      "desc": "Sophiie answers 24/7, qualifies jobs (mowing, edging, fertilisation, commercial contracts), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Crew Scheduling",
+      "desc": "Sophiie automatically books new jobs into available crew slots based on service type, location, and equipment requirements, eliminating double-bookings and scheduling conflicts.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
     },
     {
-      "title": "Lawn Care Scheduling & Crew Management",
-      "desc": "Sophiie checks crew availability, travel time and daily routes to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Rescheduling Management",
+      "desc": "When customers need to reschedule or crews run over, Sophiie finds the next available slot and updates all parties, keeping your lawn care management smooth.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
     },
     {
-      "title": "Field Management for Lawn Care Operations",
-      "desc": "Capture details at first contact and keep assignments, property notes, before/after photos, chemical records and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Time Optimised Planning",
+      "desc": "Schedules factor in realistic travel times between suburbs and job durations, ensuring crews have enough time for each lawn care service without rushing.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
     },
     {
-      "title": "AI Messaging & Contact Management",
-      "desc": "Centralise SMS and email so quotes, confirmations, weather-delay notices and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Recurring Service Management",
+      "desc": "Sophiie manages recurring weekly, fortnightly, or monthly lawn care services, automatically scheduling them around one-off jobs and seasonal variations.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Lawn Care",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs for your lawn care business.",
+      "title": "Real-Time Field Updates",
+      "desc": "Job schedules sync with your field operations, ensuring crews receive updated assignments and customers get accurate ETAs through the [Lawn Care App](/industries-why-sophiies/lawn-care-app).",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (mowing, fertilisation, weed control, hedging, seasonal tidy-ups), pricing, and service regions so she understands your lawn care management needs.",
+      "title": "Set up your crew profiles",
+      "desc": "Configure your crew skills, service areas, equipment, and working hours so Sophiie understands your lawn care management requirements.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other lawn care management software via Zapier or API.",
+      "title": "Integrate your current systems",
+      "desc": "Connect your existing calendars and field management tools to create a unified scheduling system for all lawn care operations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Capture and schedule jobs",
+      "desc": "Sophiie captures all job enquiries and automatically schedules them based on crew availability and service requirements.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Operations",
-      "desc": "Bookings, quotes, invoices, recurring service reminders and seasonal follow-ups all run seamlessly in sync.",
+      "title": "Maintain ongoing operations",
+      "desc": "Manage recurring services, handle rescheduling, and adjust schedules for weather or operational changes with automated updates.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this lawn care management system work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your lawn care operations."
+      "q": "Does the management system assign jobs to the right crew?",
+      "a": "Yes. Sophiie assigns jobs based on crew skills, equipment, and service areas, ensuring each lawn care job is managed by the right team with the right tools."
     },
     {
-      "q": "Is this management solution suitable for small lawn care businesses?",
-      "a": "Yes. Sophiie scales with you\u2014whether you're a solo operator or running multiple crews, the system adapts to your lawn care management needs."
+      "q": "Can Sophiie handle recurring lawn care schedules?",
+      "a": "Yes. Recurring mowing, fertilisation, and maintenance schedules are automatically managed and adjusted for seasonal changes or public holidays."
     },
     {
-      "q": "Does the system handle recurring maintenance schedules?",
-      "a": "Yes. Recurring weekly or fortnightly mowing runs are auto-scheduled, and Sophiie factors travel time and service regions when booking new customers into your management calendar."
+      "q": "Will this management solution work with our current lawn care tools?",
+      "a": "Yes. Sophiie integrates with your existing calendar and field management tools, creating a unified [Lawn Care Management Software](/industries-why-sophiies/lawn-care-management-software) platform."
     },
     {
-      "q": "Can Sophiie handle crew scheduling and route optimisation?",
-      "a": "Yes. Sophiie checks crew availability, skills and travel time to assign jobs efficiently, helping you manage field operations without the administrative overhead."
+      "q": "How does the system handle weather-related schedule changes?",
+      "a": "Yes. Sophiie automatically adjusts schedules for weather delays, rescheduling affected jobs while keeping your overall lawn care operations on track."
     }
   ],
   "otherTrades": [

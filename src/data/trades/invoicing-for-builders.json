@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-builders",
+  "pageTitle": "AI Invoice Generator for Builders | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for builders creates, sends and tracks construction invoices automatically, so you get paid faster without paperwork.",
+  "heroTitle": "AI Invoice Generator for Builders",
+  "heroSubtitle": "Automated invoicing for Australian construction businesses",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for builders?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/builders/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/builders/ai-office.jpg",
+  "features": [
+    {
+      "title": "Job-to-Invoice Automation",
+      "desc": "When a construction job is marked complete, Sophiie automatically generates a detailed invoice with materials, labour hours, and GST breakdown \u2014 no manual data entry required.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/content-5.jpg"
+    },
+    {
+      "title": "Builder-Specific Line Items",
+      "desc": "Invoices include trade-specific line items like concrete pours, framing labour, and council permit fees that builders actually charge, similar to [AI Invoice Generator for Carpentry](/industries-why-sophiies/invoicing-for-carpenters) for other construction trades.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/content-3.jpg"
+    },
+    {
+      "title": "Progress Claim Invoicing",
+      "desc": "For larger projects, Sophiie tracks completion milestones and generates progress claim invoices automatically at each stage, ensuring regular cash flow throughout the build.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/ai-office.jpg"
+    },
+    {
+      "title": "Retention Tracking",
+      "desc": "The system automatically calculates and tracks retention amounts on commercial jobs, reminding you when retention periods expire so you can invoice the final payment.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/ai-msg.jpg"
+    },
+    {
+      "title": "Multi-Site Billing",
+      "desc": "Generate consolidated invoices for builders working across multiple sites, with separate line items for each location and job type, just like [AI Invoice Generator for Roofing](/industries-why-sophiies/invoicing-for-roofers) handles for roofing contractors.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect your job records",
+      "desc": "Link Sophiie to your job management system so completed construction work automatically triggers invoice creation.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Set your billing templates",
+      "desc": "Configure your standard builder invoice templates with company branding, payment terms, and preferred line item categories.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Automate invoice generation",
+      "desc": "As jobs reach completion milestones, Sophiie creates detailed invoices with materials, labour, and GST calculations ready for review.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Send and track payments",
+      "desc": "Invoices are emailed to clients automatically with payment links, while Sophiie tracks overdue amounts and sends follow-up reminders.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the invoice generator handle builder-specific items like materials and labour?",
+      "a": "Yes. Sophiie includes pre-configured line items for common construction materials, labour hours, equipment hire, and council fees that builders regularly invoice for."
+    },
+    {
+      "q": "Can I customise invoice templates with my builder branding?",
+      "a": "Absolutely. You can upload your company logo, set payment terms, and customise the layout to match your construction business branding."
+    },
+    {
+      "q": "How does it handle progress claims for larger building projects?",
+      "a": "Sophiie tracks completion milestones and automatically generates progress claim invoices at each stage, ensuring you invoice for work completed throughout the project timeline."
+    },
+    {
+      "q": "Will the system integrate with my existing builder software?",
+      "a": "Yes, Sophiie connects with common construction management platforms to pull job completion data, similar to how [AI Invoice Generator for Plumbing](/industries-why-sophiies/invoicing-for-plumbers) integrates with plumbing business systems."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI CRM Management for Builders",
+      "title": "AI CRM Management for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Builders",
+      "title": "AI Jobs Manager for Tradies for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Carpentry",
+      "title": "AI Invoice Generator for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-cleaning-services",
+      "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Cleaning Services",
+      "title": "AI Invoice Generator for Cleaning Services",
+      "description": "24/7 AI Office Manager for Cleaning Services"
+    },
+    {
+      "href": "/industries-why-sophiies/builders-job",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Office Manager for Builders",
+      "title": "AI Office Manager for Builders",
+      "description": "24/7 AI Office Manager for Builders Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

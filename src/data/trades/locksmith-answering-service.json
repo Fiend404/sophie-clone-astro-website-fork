@@ -1,81 +1,81 @@
 {
   "slug": "locksmith-answering-service",
   "pageTitle": "Locksmith Answering Service | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Never miss a lockout call again. Sophiie provides 24/7 locksmith answering service, dispatches emergency jobs, schedules appointments, and keeps every customer message organised.",
+  "metaDescription": "Sophiie's locksmith answering service never misses a call, answering 24/7, qualifying emergencies, and capturing every enquiry for Australian locksmith businesses.",
   "heroTitle": "Locksmith Answering Service",
-  "heroSubtitle": "24/7 AI Office Manager for Locksmith Businesses",
-  "featuresHeading": "Why choose a locksmith answering service?",
+  "heroSubtitle": "24/7 AI phone answering for Australian locksmith companies",
+  "featuresHeading": "Why choose Sophiie's locksmith answering service?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/locksmiths/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Locksmiths",
-      "desc": "Sophiie answers every call 24/7, whether it's an emergency lockout at 2am or a scheduled rekeying request. She qualifies urgency, captures location details, and dispatches emergency jobs immediately while booking routine work into your calendar. With Australians increasingly screening calls due to phone scams, having a professional AI receptionist ensures legitimate customers get through instantly.",
+      "title": "Round-the-Clock Call Answering",
+      "desc": "Sophiie answers every incoming call 24/7, identifying emergency lockouts from routine enquiries and capturing critical details like location, lock type, and urgency level. This ensures no customer gets voicemail during after-hours emergencies.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-5.jpg"
     },
     {
-      "title": "Emergency Dispatch & Call Routing",
-      "desc": "Sophiie distinguishes between emergency lockouts, security breaches and standard appointments, routing urgent calls to your on-call technician while scheduling non-urgent work for business hours. She checks technician availability and location to minimise response times when customers are locked out.",
+      "title": "Emergency Priority Identification",
+      "desc": "Sophiie distinguishes between urgent lockouts, security breaches, and standard appointments, prioritising immediate dispatch for emergencies while scheduling non-urgent work. She can seamlessly pass qualified jobs to your [Locksmith Dispatch Software](/industries-why-sophiies/locksmith-dispatch-software) for technician assignment.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg"
     },
     {
-      "title": "AI Contact Hub for Locksmith Companies",
-      "desc": "Centralise every customer interaction\u2014calls, SMS, emails and web enquiries\u2014in one searchable timeline. Access lock details, security codes, property notes and job history instantly from your phone or laptop, ensuring you arrive prepared with the right tools and blanks.",
+      "title": "Multi-Channel Enquiry Capture",
+      "desc": "Beyond phone calls, Sophiie captures SMS messages, web form submissions, and website chat enquiries, consolidating all customer contact into a single timeline for your locksmith team to review and action.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Locksmith Business",
-      "desc": "Automate ETA updates, appointment confirmations and quote follow-ups via SMS and email. When you're picking locks or cutting keys, Sophiie handles the communication, threading every message back to the job so nothing gets lost.",
+      "title": "Call Qualification & Information Gathering",
+      "desc": "Sophiie asks essential questions during each call\u2014property type, lock brand, key situation, access details\u2014so your technicians arrive prepared with the right tools and blanks, reducing return visits.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Locksmith Services",
-      "desc": "Capture after-hours enquiries directly from your website with Sophiie, a smart AI Chatbot solution. She qualifies leads, answers pricing questions for standard services, and books appointments\u2014turning panicked late-night browsing into confirmed jobs before competitors even wake up.",
+      "title": "Customer Communication Handling",
+      "desc": "Sophiie provides callers with clear next steps, confirms appointment details via SMS, and manages customer expectations about response times and pricing. All captured information flows into your [Locksmith CRM Software](/industries-why-sophiies/locksmith-crm) for complete customer records.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency lockouts, rekeying, lock installation, automotive, commercial), pricing, and service regions so she understands your locksmith business.",
+      "title": "Train Sophiie on your services",
+      "desc": "Configure your emergency response procedures, service areas, pricing structures, and after-hours protocols so Sophiie answers calls accurately for your locksmith business.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other locksmith software via Zapier or API.",
+      "title": "Route calls to Sophiie",
+      "desc": "Forward your business phone line to Sophiie's AI answering service and activate website chat to capture digital enquiries alongside phone calls.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Qualify every enquiry",
+      "desc": "Sophiie answers each call, identifies urgency level, gathers location and lock details, and determines whether it's an emergency dispatch or scheduled appointment.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Emergency dispatches, bookings, quotes, invoices and follow-ups all run seamlessly in sync.",
+      "title": "Direct to appropriate action",
+      "desc": "Emergency calls trigger immediate technician dispatch notifications, while non-urgent enquiries are scheduled or added to your lead pipeline for follow-up.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Can Sophiie handle emergency lockout calls differently from standard enquiries?",
-      "a": "Yes. Sophiie is trained to identify emergency keywords (locked out, broken key, security breach) and immediately dispatches these to your on-call technician via SMS or phone, while scheduling non-urgent jobs like rekeying or lock upgrades into your calendar."
+      "q": "Can Sophiie identify emergency lockout calls versus routine enquiries?",
+      "a": "Yes. Sophiie is trained to recognise keywords like 'locked out', 'broken key', and 'security breach', prioritising these calls for immediate dispatch while scheduling standard appointments during business hours."
     },
     {
-      "q": "Will this answering service work with our existing locksmith dispatch software?",
-      "a": "Yes. Sophiie integrates with ServiceM8, Simpro, Xero and other trade tools via Zapier or API, pushing job details directly into your existing workflow without double data entry."
+      "q": "Does the answering service work 24/7 for after-hours locksmith calls?",
+      "a": "Yes. Sophiie answers calls around the clock, capturing emergency jobs overnight and on weekends when most locksmith businesses experience peak demand for lockout services."
     },
     {
-      "q": "Does the service operate 24/7 for after-hours locksmith calls?",
-      "a": "Yes. Sophiie answers calls around the clock, capturing emergency jobs while you sleep and dispatching them according to your on-call roster, ensuring you never lose a late-night lockout customer to competitors."
+      "q": "What information does Sophiie gather during a locksmith call?",
+      "a": "Sophiie captures essential details including property type (home, car, business), lock brand and model, key situation (lost, broken, stuck), access information, and location\u2014everything needed for your technicians to arrive prepared."
     },
     {
-      "q": "Can Sophiie provide quotes for standard locksmith services over the phone?",
-      "a": "Yes. Once trained on your pricing structure (service call fees, after-hours rates, rekeying costs), Sophiie can provide accurate quotes during the initial call, setting clear expectations before you arrive on site."
+      "q": "Can Sophiie handle calls for different types of locksmith services?",
+      "a": "Yes. Once trained on your service offerings, Sophiie can qualify calls for emergency lockouts, rekeying, lock installation, automotive locksmithing, and commercial security work, routing each appropriately within your [Locksmith Business Software](/industries-why-sophiies/locksmith-business-software)."
     }
   ],
   "otherTrades": [

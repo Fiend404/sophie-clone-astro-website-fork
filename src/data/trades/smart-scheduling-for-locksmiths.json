@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-locksmiths",
+  "pageTitle": "AI Scheduling Assistant for Locksmith | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for locksmiths books, reschedules, and optimises every lockout and installation job so your team arrives on time without admin.",
+  "heroTitle": "AI Scheduling Assistant for Locksmith",
+  "heroSubtitle": "Smarter scheduling for Australian locksmith businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for locksmiths?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/locksmiths/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg",
+  "features": [
+    {
+      "title": "Emergency & Scheduled Job Booking",
+      "desc": "Every call is qualified as emergency or scheduled work, then slotted into the first available locksmith's calendar based on skills, location, and existing bookings \u2014 no manual diary juggling.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-5.jpg"
+    },
+    {
+      "title": "Smart Reschedule Handling",
+      "desc": "When a locksmith runs over or a customer needs a new time, Sophiie automatically rebooks the job into the next compatible slot and notifies both sides by SMS.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg"
+    },
+    {
+      "title": "Travel-Aware Time Blocks",
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs so back-to-back lockouts never clash or leave your team stuck in traffic.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg"
+    },
+    {
+      "title": "Skill-Based Job Matching",
+      "desc": "Sophiie matches each job to locksmiths with the right skills for the lock type (residential, commercial, automotive) and tools available on their van.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-msg.jpg"
+    },
+    {
+      "title": "Customer & Locksmith Notifications",
+      "desc": "Customers get SMS confirmations with ETA windows and self-service reschedule links, while locksmiths receive updated run sheets on their phones \u2014 just like [AI Scheduling Assistant for Electricians](/industries-why-sophiies/smart-scheduling-for-electricians) use for their teams.",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your team",
+      "desc": "Load each locksmith's skills (residential, commercial, automotive), service suburbs, working hours, and van tool inventory so Sophiie knows exactly who can take which job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every enquiry",
+      "desc": "Incoming emergency calls, SMS, and web enquiries are qualified 24/7 and routed into the scheduling engine with no manual triage.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-slot into the calendar",
+      "desc": "Sophiie matches the job to the best available locksmith and books it into their diary with travel-aware buffers between suburbs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and update run sheets",
+      "desc": "Customers receive SMS confirmations with ETA windows and self-service reschedule links, while locksmiths get updated run sheets on their phones.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does it handle emergency lockout calls differently to scheduled appointments?",
+      "a": "Yes. Sophiie qualifies every emergency and non-urgent call, then books the job into the next available slot based on your locksmiths' skills, location, and current schedule."
+    },
+    {
+      "q": "Can the scheduler match jobs to the right locksmith's skills?",
+      "a": "Yes. Sophiie only schedules jobs to locksmiths who are qualified for the specific lock type, have the right tools on their van, and are working in that suburb that day."
+    },
+    {
+      "q": "Will customers get confirmation of their scheduled time?",
+      "a": "Yes. Customers receive SMS confirmations with the locksmith's name, ETA window, and a self-service link to reschedule if needed \u2014 the same system used by [AI Scheduling Assistant for Handyman](/industries-why-sophiies/smart-scheduling-for-handyman) businesses."
+    },
+    {
+      "q": "What happens when a locksmith runs over on a previous job?",
+      "a": "Sophiie rebooks the job into the next compatible slot, notifies both the customer and locksmith by SMS, and updates the daily run sheet \u2014 similar to how [AI Scheduling Assistant for Plumbing](/industries-why-sophiies/smart-scheduling-for-plumbers) businesses manage overruns."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-locksmiths",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Quoting Software for Locksmith",
+      "title": "AI Quoting Software for Locksmith",
+      "description": "24/7 AI Office Manager for Locksmith"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-locksmiths",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Locksmith",
+      "title": "AI Invoice Generator for Locksmith",
+      "description": "24/7 AI Office Manager for Locksmith"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Mold & Water Damage Restoration",
+      "title": "AI Scheduling Assistant for Mold & Water Damage Restoration",
+      "description": "24/7 AI Office Manager for Mold & Water Damage Restoration"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Pest Control",
+      "title": "AI Scheduling Assistant for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control"
+    },
+    {
+      "href": "/industries-why-sophiies/locksmith",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Office Manager for Locksmith",
+      "title": "AI Office Manager for Locksmith",
+      "description": "24/7 AI Office Manager for Locksmith Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

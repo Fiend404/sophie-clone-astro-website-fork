@@ -1,0 +1,125 @@
+{
+  "slug": "ai-email-responder-for-pressure-washing",
+  "pageTitle": "AI Email Responder for Pressure Washing | Sophiie AI",
+  "metaDescription": "Sophiie's AI email responder for pressure washing businesses reads, qualifies, and replies to every enquiry instantly, capturing more leads while you're on the job.",
+  "heroTitle": "AI Email Responder for Pressure Washing",
+  "heroSubtitle": "Automated email responses for Australian pressure washing businesses",
+  "featuresHeading": "Why choose Sophiie's AI email responder for pressure washing?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-office.jpg",
+  "features": [
+    {
+      "title": "Instant Email Triage & Reply",
+      "desc": "Sophiie reads every incoming email, identifies pressure washing job requests, and drafts a personalised reply with service options and next steps\u2014all within 60 seconds.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-5.jpg"
+    },
+    {
+      "title": "Automatic Enquiry Qualification",
+      "desc": "The AI asks qualifying questions about surface type, square metreage, and staining to determine job complexity and provide accurate initial information, filtering out tyre-kickers.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-3.jpg"
+    },
+    {
+      "title": "Brand-Consistent Communication",
+      "desc": "Sophiie maintains consistent brand voice across all email responses, using your preferred terminology and ensuring every customer receives the same professional standard of communication.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-office.jpg"
+    },
+    {
+      "title": "Seamless Handoff to Scheduling",
+      "desc": "When emails require follow-up actions like scheduling or quoting, Sophiie seamlessly hands off qualified leads to your team or connected systems, keeping the workflow moving.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-msg.jpg"
+    },
+    {
+      "title": "Continuous Learning from Past Jobs",
+      "desc": "Sophiie learns from your past email interactions to improve its responses over time, recognising common pressure washing scenarios like roof cleaning or driveway restoration.",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Email Account",
+      "desc": "Connect your business email account and teach Sophiie your service suburbs, typical job types, and preferred response style.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Monitor Incoming Enquiries",
+      "desc": "Sophiie monitors your inbox 24/7, instantly identifying pressure washing enquiries among general correspondence.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Draft & Send Personalised Replies",
+      "desc": "The AI drafts a personalised reply, asks qualifying questions if needed, and sends it to the customer within minutes.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Log & Hand Off Qualified Leads",
+      "desc": "Sophiie logs every interaction and can hand off qualified leads to your scheduling or quoting workflow for follow-up.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the AI understand pressure washing-specific enquiries?",
+      "a": "Yes. Sophiie's AI is trained on common pressure washing enquiries about driveways, roofs, decks, and commercial surfaces, and can answer questions about service areas, typical cleaning times, and preparation requirements."
+    },
+    {
+      "q": "Does the email responder work outside business hours?",
+      "a": "Yes. Sophiie's email responder works 24/7, replying to after-hours enquiries within minutes to capture leads while you're off the tools. For enquiries that require scheduling, they are seamlessly passed to [AI Scheduling Assistant for Pressure Washing](/industries-why-sophiies/smart-scheduling-for-pressure-washing)."
+    },
+    {
+      "q": "Can it qualify email enquiries automatically?",
+      "a": "Yes. Sophiie automatically qualifies each email by asking for the property type, surface materials, and approximate area to determine the job scope before sending a detailed reply. This information is then ready for creating quotes using [AI Quoting Software for Pressure Washing](/industries-why-sophiies/quoting-for-pressure-washing)."
+    },
+    {
+      "q": "Will replies sound professional and match my brand?",
+      "a": "Yes. Sophiie sends professional, brand-consistent replies that include your business name, contact details, and a clear call-to-action, making every email exchange feel personal and trustworthy."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Pressure Washing",
+      "title": "AI Scheduling Assistant for Pressure Washing",
+      "description": "24/7 AI Office Manager for Pressure Washing"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI Quoting Software for Pressure Washing",
+      "title": "AI Quoting Software for Pressure Washing",
+      "description": "24/7 AI Office Manager for Pressure Washing"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Email Responder for Painting",
+      "title": "AI Email Responder for Painting",
+      "description": "24/7 AI Office Manager for Painting"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-roofers",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI Email Responder for Roofing",
+      "title": "AI Email Responder for Roofing",
+      "description": "24/7 AI Office Manager for Roofing"
+    },
+    {
+      "href": "/industries-why-sophiies/pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI Office Manager for Pressure Washing",
+      "title": "AI Office Manager for Pressure Washing",
+      "description": "24/7 AI Office Manager for Pressure Washing Businesses"
+    },
+    {
+      "href": "/ai-email-responder",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI Email Responder",
+      "title": "AI Email Responder",
+      "description": "Sophiie's AI Email Responder for Australian trade businesses"
+    }
+  ]
+}

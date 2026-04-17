@@ -1,81 +1,81 @@
 {
   "slug": "junk-removal-crm",
   "pageTitle": "Junk Removal CRM | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your junk removal business on autopilot with AI-powered CRM. Sophiie captures calls and enquiries, qualifies jobs, schedules pickups, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's CRM for junk removal businesses centralises customer records, job histories, and payment tracking so every haul from enquiry to invoice stays organised.",
   "heroTitle": "Junk Removal CRM",
-  "heroSubtitle": "24/7 AI Office Manager for Junk Removal Companies",
-  "featuresHeading": "Why choose junk removal CRM software?",
+  "heroSubtitle": "Customer records built for Australian junk removal companies",
+  "featuresHeading": "Why choose Sophiie's junk removal CRM?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/junk-removal/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Junk Removal",
-      "desc": "Sophiie answers 24/7, qualifies jobs (furniture removal, appliance disposal, estate cleanouts, construction debris), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Unified Customer Profiles",
+      "desc": "Every enquiry builds a complete customer profile with contact details, address history, and past job notes so your team knows exactly what was hauled before. This integrates seamlessly with [Junk Removal Software](/industries-why-sophiies/junk-removal-software) for a complete operations view.",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/content-5.jpg"
     },
     {
-      "title": "Junk Removal CRM Software",
-      "desc": "Sophiie acts as your centralised junk removal CRM, tracking leads from first call to completed haul, storing customer histories, job details and payment status. Centralised digital records support smoother hand-offs between office and field teams and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Job History Tracking",
+      "desc": "Each removal job is logged with photos, item lists, disposal receipts, and crew notes\u2014creating a searchable audit trail for warranty claims or repeat customer service.",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Junk Removal Companies",
-      "desc": "Capture job details at first contact and keep truck assignments, pickup locations, item lists, site photos and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Payment Status Dashboard",
+      "desc": "See at a glance which quotes are pending, which jobs are invoiced, and which payments are overdue, with automated reminders sent directly from the CRM.",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Junk Removal Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, arrival ETAs and disposal receipts auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Service Preference Tags",
+      "desc": "Tag customers by their typical removal needs (furniture, whitegoods, construction debris) so future enquiries can be matched with the right crew and pricing instantly.",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Junk Removal Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about pricing, truck sizes and availability, turning casual browsing into booked hauls.",
+      "title": "Field Crew Access",
+      "desc": "Drivers and removalists can view customer details, site notes, and special instructions on mobile while en route, ensuring smooth handovers from office to field.",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (furniture removal, appliance pickup, construction debris, estate cleanouts), pricing, and service regions so she understands your junk removal business.",
+      "title": "Import your customer base",
+      "desc": "Upload existing customer lists or sync with your current junk removal CRM to bring all contacts and job histories into one system.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other junk removal CRM software via Zapier or API.",
+      "title": "Configure job categories",
+      "desc": "Set up your service types, pricing tiers, and crew specialties so Sophiie can organise enquiries and match them to the right removal teams.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Connect field updates",
+      "desc": "Link the CRM to your dispatch tools so job statuses, photos, and completion notes flow automatically from truck to office.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, job reminders and follow-ups all run seamlessly in sync through your junk removal CRM.",
+      "title": "Automate follow-ups",
+      "desc": "Set rules for post-job thank\u2011yous, feedback requests, and repeat\u2011customer offers based on each customer's removal history and preferences.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this junk removal CRM work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your junk removal operations."
-    },
-    {
       "q": "Can we migrate our existing customer database into Sophiie?",
       "a": "Yes. Import your current customer list via CSV or connect your existing junk removal CRM via API to maintain continuity of records."
     },
     {
-      "q": "Does the CRM handle pricing estimates for different junk volumes?",
-      "a": "Yes. Sophiie can qualify jobs by volume (truckload, half-truck, single items) and provide automated pricing estimates based on your rate card."
+      "q": "Will the CRM track payment status across quotes and invoices?",
+      "a": "Yes. Sophiie shows each customer's payment history, outstanding invoices, and quote acceptance status in one dashboard, syncing with your accounting software."
     },
     {
-      "q": "Can Sophiie manage same-day and emergency junk removal requests?",
-      "a": "Yes. AI phone answering runs 24/7 with priority routing for urgent requests, checking crew availability in real-time to book same-day pickups."
+      "q": "Can field crews update job details from their phones?",
+      "a": "Yes. Drivers and removalists can add photos, notes, and completion certificates directly to the customer's profile using the mobile interface."
+    },
+    {
+      "q": "Does the CRM help with repeat business from past customers?",
+      "a": "Yes. Sophiie flags customers who've used your services before and can trigger automated follow\u2011up offers based on their removal history. This works alongside [Junk Removal Estimates](/industries-why-sophiies/junk-removal-estimates) for quick requotes."
     }
   ],
   "otherTrades": [

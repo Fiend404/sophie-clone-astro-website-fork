@@ -1,81 +1,81 @@
 {
   "slug": "accounting-software-for-auto-detailing",
   "pageTitle": "Accounting Software for Auto Detailing | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Streamline your auto detailing business with AI-powered accounting software. Sophiie handles quoting, invoicing, payments, Xero sync and BAS-ready reporting so your books stay accurate and your cash flow stays healthy.",
+  "metaDescription": "Sophiie's accounting software for auto detailing handles GST-compliant invoicing, Xero sync, job costing and BAS-ready reporting so your detailing business stays financially organised.",
   "heroTitle": "Accounting Software for Auto Detailing",
-  "heroSubtitle": "24/7 AI Office Manager for Auto Detailing Companies",
+  "heroSubtitle": "AI-powered accounting software built for auto detailing businesses",
   "featuresHeading": "Why choose accounting software for auto detailing?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
   "features": [
     {
-      "title": "Quoting & Tax Invoicing for Auto Detailers",
-      "desc": "Sophiie generates professional quotes and GST-compliant tax invoices instantly for interior detailing, exterior detailing, ceramic coating, paint correction and mobile detailing jobs. Digital invoicing meets ATO guidance that electronic records help businesses meet their tax obligations and shortens the time from job to payment.",
+      "title": "GST-Compliant Detailing Invoices",
+      "desc": "Generate professional tax invoices instantly for ceramic coating, paint correction, interior detailing and mobile services with correct GST calculations. Syncs seamlessly with [Accounting Software for Electricians](/industries-why-sophiies/accounting-software-for-electricians) for consistent financial workflows.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
     },
     {
-      "title": "Xero, MYOB & QuickBooks Sync",
-      "desc": "Every quote, invoice, payment and refund flows straight into Xero, MYOB or QuickBooks with the right GST codes and chart of accounts mapped to your detailing services. Reconciliations stay clean and your bookkeeper isn't re-keying line items at month-end.",
+      "title": "Xero Integration for Detailers",
+      "desc": "Every invoice, payment and expense flows straight into Xero with proper chart of accounts mapping for detailing services, eliminating manual data entry.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
     },
     {
-      "title": "Payments, Deposits & Overdue Chasing",
-      "desc": "Take card payments and deposits at booking, send tap-to-pay invoice links by SMS or email, and let Sophiie politely chase overdue accounts on a schedule you set. Faster collection cycles protect cash flow during quieter detailing weeks and reduce reliance on awkward follow-up calls.",
+      "title": "Job Costing by Detailing Service",
+      "desc": "Track product usage, labour hours and travel costs against each ceramic coating or paint correction job to see real margins and optimise pricing.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
     },
     {
-      "title": "Job Costing & Profit by Service",
-      "desc": "Track product usage, labour hours and travel against each detail so you can see real margin on a ceramic coat versus an interior shampoo or full mobile package. Sophiie surfaces your most profitable services and customer types so pricing decisions are backed by actual numbers.",
+      "title": "Automated Payment Collection",
+      "desc": "Send tap-to-pay invoice links by SMS after each detail and automate payment reminders to protect cash flow during quieter periods.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
     },
     {
-      "title": "BAS, GST & EOFY Reporting",
-      "desc": "Income, expenses, GST collected and GST paid stay categorised against every job, with digital copies of invoices and receipts attached. When BAS or end of financial year rolls around, your accountant pulls a clean export from Xero, MYOB or QuickBooks instead of chasing paperwork.",
+      "title": "BAS-Ready Financial Reporting",
+      "desc": "Income, expenses and GST stay categorised against every detailing job, producing clean exports for BAS lodgement and EOFY reporting. This accounting focus complements broader business management in [Auto Detailing Business Management Software](/industries-why-sophiies/auto-detailing-management-software).",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Set Up Services & Pricing",
-      "desc": "Load your detailing services (interior, exterior, ceramic coating, paint correction, mobile), package pricing, GST settings and payment terms so quotes and invoices generate correctly.",
+      "title": "Configure Detailing Services",
+      "desc": "Set up your detailing packages, pricing, GST settings and payment terms so quotes and invoices generate correctly for your specific services.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Accounting Tools",
-      "desc": "Sync Xero, MYOB or QuickBooks plus your payment processor (Stripe, Square or eftpos) so invoices, payments and fees reconcile automatically.",
+      "title": "Connect Accounting Software",
+      "desc": "Sync with Xero, MYOB or QuickBooks plus your payment processor so financial data flows automatically between systems.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Bill Straight from the Job",
-      "desc": "Quote at booking, invoice when the car is handed back, and send a payment link by SMS or email \u2014 all without leaving the job record.",
+      "title": "Invoice as You Complete Jobs",
+      "desc": "Convert quotes to GST-compliant invoices when vehicles are handed back, with payment links sent automatically to customers.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Reminders & Reporting",
-      "desc": "Sophiie chases overdue invoices and produces revenue, GST and job-profit reports on a schedule you choose, ready for BAS and EOFY.",
+      "title": "Automate Financial Reporting",
+      "desc": "Sophiie generates revenue, GST and job-profit reports on your schedule, ready for BAS lodgement and financial analysis.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this accounting software integrate with Xero or MYOB?",
-      "a": "Yes. Sophiie syncs seamlessly with Xero, MYOB and QuickBooks, automatically pushing invoices and payment data with the correct GST codes to keep your books accurate without double entry."
+      "q": "Will this accounting software integrate with Xero for auto detailers?",
+      "a": "Yes. Sophiie syncs seamlessly with Xero, automatically pushing detailing invoices and payment data with correct GST codes to keep your books accurate."
     },
     {
-      "q": "Can Sophiie generate a tax invoice as soon as the detail is finished?",
-      "a": "Yes. She converts approved quotes to GST-compliant tax invoices the moment a job is marked complete and sends them by SMS or email with a payment link for faster settlement."
+      "q": "Can Sophiie generate tax invoices for ceramic coating jobs?",
+      "a": "Yes. She converts approved quotes to GST-compliant tax invoices instantly when detailing jobs are completed, with payment links included."
     },
     {
-      "q": "Can Sophiie chase overdue invoices automatically?",
-      "a": "Yes. Sophiie monitors payment status in your accounting software and sends polite, branded reminders on a schedule you set, protecting cash flow without awkward chase-up calls."
+      "q": "How does job costing work for detailing services?",
+      "a": "Sophiie tracks product usage, labour hours and travel costs against each detailing service, showing real margins for ceramic coating versus interior shampoo packages. This accounting data complements customer management in [CRM for Mobile Auto Detailing Services](/industries-why-sophiies/crm-for-mobile-auto-detailing-services)."
     },
     {
-      "q": "How does it help with BAS and end-of-year tax time?",
-      "a": "Income, expenses and GST stay categorised against each detailing job, and your accountant can pull a clean BAS or EOFY export straight from the Xero, MYOB or QuickBooks sync."
+      "q": "Will it help with BAS preparation for detailing businesses?",
+      "a": "Yes. Income, expenses and GST stay categorised against every detailing job, producing clean BAS-ready exports that save hours at tax time."
     }
   ],
   "otherTrades": [

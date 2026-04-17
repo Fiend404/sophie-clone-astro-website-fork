@@ -1,81 +1,81 @@
 {
   "slug": "carpentry-estimating-software",
   "pageTitle": "Carpentry Estimating Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your carpentry estimating on autopilot. Sophiie captures calls and enquiries, qualifies jobs (kitchens, decks, renovations), schedules site visits, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's carpentry estimating software creates fast, accurate quotes from every enquiry, using live material pricing and labour rates so you win more jobs with confidence.",
   "heroTitle": "Carpentry Estimating Software",
-  "heroSubtitle": "24/7 AI Office Manager for Carpenters",
-  "featuresHeading": "Why choose carpentry estimating software?",
+  "heroSubtitle": "Accurate, automated estimates for Australian carpenters",
+  "featuresHeading": "Why choose Sophiie's carpentry estimating software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/carpenters/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Carpentry Quotes",
-      "desc": "Sophiie answers 24/7, qualifies estimating enquiries (kitchens, built-ins, decking, renovations, commercial fit-outs), books site inspections into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Estimate Creation",
+      "desc": "Sophiie captures every phone, web, and SMS enquiry, qualifies the job scope, and automatically books a site visit into your calendar, creating a structured estimate file from the initial conversation.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/content-5.jpg"
     },
     {
-      "title": "Carpentry Quoting Software",
-      "desc": "Generate accurate estimates faster with AI-assisted quoting. Sophiie captures job details, measurements, and material requirements during calls, then prepares structured quotes that sync with your accounting. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Live Material & Labour Pricing",
+      "desc": "Pulls real-time pricing from your supplier lists and labour rates to generate accurate, itemised quotes for kitchens, decking, built-ins, and renovations, ensuring your margins are protected on every job.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Carpenters",
-      "desc": "Keep every job organised from initial estimate to final payment. Store site notes, photos, material lists, and client approvals in one timeline. Centralised digital records support smoother hand-offs between quoting and installation teams, and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Seamless Quote Conversion",
+      "desc": "Once an estimate is approved, Sophiie can seamlessly convert it into a formal quote using [Carpentry Quoting Software](/industries-why-sophiies/carpentry-quoting-software) and track the proposal through to acceptance.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Carpentry Business",
-      "desc": "Centralise SMS and email so quotes, site visit confirmations, material delay updates and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Centralised Estimate Library",
+      "desc": "Stores all estimate details, client communications, and site photos in a central job file, making it easy to review, adjust, and reuse templates for similar carpentry projects.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Carpenters",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, rough pricing estimates and availability, turning casual browsing into booked site visits.",
+      "title": "Calendar & Accounting Sync",
+      "desc": "Syncs with calendar apps to schedule site visits and with accounting software like Xero to ensure every estimated job flows smoothly into your financial pipeline.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (kitchens, built-in wardrobes, decking, renovations, commercial joinery), pricing structure, and service regions so she understands your carpentry business.",
+      "title": "Configure Your Pricing",
+      "desc": "Load your service offerings, material supplier lists, labour rates, and standard pricing for common carpentry jobs like kitchens, decking, and renovations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, MYOB, Buildertrend, or other carpentry estimating software via Zapier or API.",
+      "title": "Capture & Qualify Enquiries",
+      "desc": "Sophiie qualifies incoming phone, web, and SMS enquiries, capturing project details, measurements, and timeline to build a preliminary estimate.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Detailed Estimates",
+      "desc": "Using your configured rates, Sophiie generates a detailed, itemised estimate with materials, labour, and any required site visit, then shares it with the client.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Enquiries, site visits, quotes, invoices, and follow-ups all run seamlessly in sync.",
+      "title": "Track & Convert to Jobs",
+      "desc": "Track estimate status, follow up automatically, and convert accepted estimates into formal quotes and scheduled jobs for your team.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this carpentry estimating software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero/MYOB integration keep scheduling and billing accurate across your carpentry business."
+      "q": "Does the estimating software integrate with Xero or MYOB?",
+      "a": "Yes. Sophiie's carpentry estimating software integrates with Xero and MYOB to sync your quotes and invoices, keeping your financial records organised as your business grows."
     },
     {
-      "q": "Can we keep using our existing project management or estimating tools?",
-      "a": "Yes. Use Zapier or API to push leads, quotes and job details to your existing carpentry software or CRM."
+      "q": "Can Sophiie create estimates from phone or web enquiries?",
+      "a": "Yes. Sophiie automatically captures measurements, materials, and labour requirements during phone or web enquiries, then structures them into detailed estimates for kitchens, decking, built-ins, and renovations."
     },
     {
-      "q": "Does the software handle after-hours quote enquiries?",
-      "a": "Yes. AI phone answering runs 24/7 to capture urgent enquiries and schedule site visits, ensuring you never miss a potential job."
+      "q": "Will the software qualify leads and book site visits?",
+      "a": "Yes. Sophiie qualifies every enquiry 24/7, asks about project scope and timeline, and books site visits directly into your calendar, ensuring you only visit serious prospects. This works alongside [Carpentry Software](/industries-why-sophiies/carpentry-software) for broader job management."
     },
     {
-      "q": "Can Sophiie book site inspections directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and industry tools. She checks your availability and travel time to book consultations at suitable times."
+      "q": "Are estimates based on up-to-date material and labour costs?",
+      "a": "Yes. Sophiie pulls pricing from your material supplier lists and labour rate sheets to generate accurate, itemised quotes that reflect current market rates for Australian carpenters."
     }
   ],
   "otherTrades": [

@@ -1,81 +1,81 @@
 {
   "slug": "inventory-management-software-for-electricians",
   "pageTitle": "Inventory Management Software for Electricians | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Track cables, switchgear and tools effortlessly while Sophiie runs your electrical business. AI phone answering captures stock enquiries and parts orders, field teams see real-time availability, and every item is traced from warehouse to invoice.",
+  "metaDescription": "Sophiie's inventory management software for electricians tracks cable reels, switchgear and tools in real-time, alerts when stock runs low, and integrates with your electrical workflow.",
   "heroTitle": "Inventory Management Software for Electricians",
-  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
+  "heroSubtitle": "Track electrical parts and tools across vans and warehouses without manual counts",
   "featuresHeading": "Why choose inventory management software for electricians?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Electrical Inventory Enquiries",
-      "desc": "Sophiie answers 24/7, qualifies stock enquiries (cable sizes, switchgear availability, tool hire), logs parts requests against jobs and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Real-Time Cable & Switchgear Tracking",
+      "desc": "Monitor cable reel lengths, circuit breaker stock and switchgear availability across all vans and warehouses with live updates as electricians use parts on jobs. Integrates with [Job Tracking Software for Electricians](/industries-why-sophiies/job-tracking-software-for-electricians) to link inventory usage directly to specific electrical work.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
     },
     {
-      "title": "Real-Time Inventory Tracking for Electricians",
-      "desc": "Sophiie tracks cable reels, circuit breakers and tools across vans and warehouses, alerts when stock runs below par levels and logs usage against specific jobs for accurate billing. Centralised digital records support smoother hand-offs between warehouse and field teams and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Automated Low-Stock Alerts",
+      "desc": "Set par levels for common electrical consumables and receive automatic alerts when cable, conduit or fittings run low, preventing job delays due to missing parts.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Electricians",
-      "desc": "Capture parts used at first contact and keep inventory assignments, serial numbers, warranty documents and job status in one timeline from enquiry to paid. Field teams scan items in and out of vans so the office always knows who has which breaker panels and cable drums.",
+      "title": "Van Stock Reconciliation",
+      "desc": "Electricians scan items in and out of their vans, keeping an accurate real-time record of which tools and materials are on each vehicle for every job.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Electrical Parts & Stock",
-      "desc": "Centralise SMS and email so stock enquiries, low-stock alerts, supplier ETAs and part substitution approvals auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Serialised Asset Management",
+      "desc": "Track individual serial numbers for high-value electrical equipment like switchboards and test gear, managing warranty periods, calibration schedules and service histories.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Electricians",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about cable availability, switchgear pricing and lead times, turning casual browsing into confirmed parts orders.",
+      "title": "Supplier Integration & Reordering",
+      "desc": "Connect directly with electrical wholesalers to automate reordering when stock reaches minimum levels, ensuring you never run out of essential parts for upcoming jobs.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your inventory catalogue (cables, switchgear, fixtures, tools), supplier details, and par levels so she understands your electrical stock requirements.",
+      "title": "Load Your Electrical Inventory",
+      "desc": "Add your catalogue of cables, switchgear, fittings and tools with supplier details and minimum stock levels so Sophiie understands your electrical parts ecosystem.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync inventory systems, Xero, ServiceM8, Simpro or electrical wholesaler portals via Zapier or API.",
+      "title": "Connect Warehouse & Vans",
+      "desc": "Sync your warehouse inventory system and set up van stock tracking so electricians can scan items in and out of vehicles as they attend jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or stock-check forms on your site.",
+      "title": "Set Reorder Triggers",
+      "desc": "Define par levels for each electrical item so Sophiie automatically alerts when stock runs low and can initiate reordering with your preferred suppliers.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Stock alerts, reordering, job costing, van-stock reconciliation and invoicing all run seamlessly in sync.",
+      "title": "Track Usage Against Jobs",
+      "desc": "As electricians use materials on site, inventory is automatically deducted from stock levels and linked to specific jobs for accurate [Job Costing Software for Electricians](/industries-why-sophiies/job-costing-software-for-electricians).",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this inventory software work with our electrical wholesaler systems?",
-      "a": "Yes. Sophiie integrates via API or Zapier with major electrical distributors, allowing automated reordering when cable or switchgear stocks run low."
+      "q": "Can we track inventory across multiple vans and warehouses?",
+      "a": "Yes. Sophiie maintains separate stock levels for each van and warehouse location, giving you visibility into where every cable reel and tool is across your electrical business."
     },
     {
-      "q": "Can we track both van stock and warehouse inventory?",
-      "a": "Yes. Sophiie maintains separate stock levels for each van and your main warehouse, alerting when field technicians need to restock from the depot."
+      "q": "Does it integrate with electrical wholesaler systems?",
+      "a": "Yes. Sophiie connects via API or Zapier with major electrical distributors, allowing automated reordering when stock of specific parts drops below your set levels."
     },
     {
-      "q": "Does the software handle serialised assets like switchboards and tools?",
-      "a": "Yes. Track individual serial numbers, warranty dates and calibration schedules for high-value electrical equipment and power tools."
+      "q": "Can we track serial numbers for expensive electrical equipment?",
+      "a": "Yes. Individual serial numbers for switchboards, test equipment and specialised tools are tracked with warranty dates, calibration schedules and maintenance history."
     },
     {
-      "q": "Can Sophiie alert us when we need to reorder cable or parts?",
-      "a": "Yes. Sophiie monitors stock levels against set par levels and automatically notifies suppliers or your purchasing manager when it's time to reorder."
+      "q": "How does inventory management help with job costing?",
+      "a": "Every part used on a job is automatically deducted from stock and linked to that specific electrical work, providing accurate material costs for [Electricians Billing Software](/industries-why-sophiies/electricians-billing-software) integration."
     }
   ],
   "otherTrades": [

@@ -1,81 +1,81 @@
 {
   "slug": "flooring-contractor-software",
   "pageTitle": "Flooring Contractor Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your flooring business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules installations, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's flooring contractor software manages installer scheduling, job assignments, and customer communications so your flooring business runs smoothly from enquiry to installation.",
   "heroTitle": "Flooring Contractor Software",
-  "heroSubtitle": "24/7 AI Office Manager for Flooring Companies",
-  "featuresHeading": "Why choose flooring contractor software?",
+  "heroSubtitle": "Complete software solution for Australian flooring contractors",
+  "featuresHeading": "Why choose Sophiie's flooring contractor software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Flooring Contractors",
-      "desc": "Sophiie answers 24/7, qualifies jobs (carpet, hardwood, tile, vinyl, laminate, epoxy, commercial), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automatic Installer Assignment",
+      "desc": "Sophiie automatically assigns every flooring enquiry to the best available installer based on their skills, location, and current diary, eliminating manual scheduling conflicts. This works seamlessly with [Flooring Scheduling Software](/industries-why-sophiies/flooring-scheduling-software) for complete job coordination.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg"
     },
     {
-      "title": "Flooring Business Software with Smart Scheduling",
-      "desc": "Sophiie checks installer availability, travel time and job duration to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Reschedule Management",
+      "desc": "When an installer runs over or a customer needs to change dates, Sophiie finds the next compatible time slot and sends SMS updates to both parties without office intervention.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Flooring Companies",
-      "desc": "Capture details at first contact and keep assignments, floor plans, material orders, site photos, moisture readings and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between estimators and crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Aware Job Scheduling",
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs so back-to-back flooring installations never clash, keeping your crews productive and on time. Customer history from your [Flooring CRM](/industries-why-sophiies/flooring-crm) is pulled in automatically for repeat clients.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Flooring Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, material delay notices and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Calendar Integration & Sync",
+      "desc": "Sophiie syncs with your existing calendars and field management apps to maintain a single source of truth for all flooring installations across residential and commercial projects.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Flooring Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about flooring types, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Automated Customer Confirmations",
+      "desc": "Customers receive automated SMS confirmations with installer details and scheduled time windows, plus self-service reschedule links to reduce no-shows and last-minute changes.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (carpet, hardwood, tile, vinyl, laminate, epoxy, commercial, residential), pricing, and service regions so she understands your business.",
+      "title": "Train Sophiie on your crew",
+      "desc": "Load each installer's skills (carpet, timber, tiles, vinyl), service suburbs, and working hours so Sophiie knows exactly who can handle which flooring job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other flooring software via Zapier or API.",
+      "title": "Capture every flooring enquiry",
+      "desc": "Incoming calls, SMS, and web enquiries are captured 24/7 and routed into the scheduling system with job details and customer requirements.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-assign and schedule jobs",
+      "desc": "Sophiie matches the job to the best available installer based on skills and location, then books it into their diary with travel-aware time buffers.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, material order follow-ups and installation reminders all run seamlessly in sync.",
+      "title": "Confirm and remind customers",
+      "desc": "Customers receive SMS confirmations with installer details and scheduled time windows, plus self-service reschedule links if plans change.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this flooring contractor software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your flooring business."
+      "q": "Can Sophiie book flooring installations directly into our calendar?",
+      "a": "Yes. Sophiie integrates with Google Calendar, Outlook, and field management apps to book installations directly into your crew's diaries, checking availability and installer skills for each job. For more advanced scheduling features, explore [Flooring Scheduling Software](/industries-why-sophiies/flooring-scheduling-software)."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing flooring software."
+      "q": "Does the software match jobs to the right flooring installer?",
+      "a": "Yes. Once you set each installer's skills, service suburbs, and working hours, Sophiie matches every job to the right qualified crew member based on flooring type, location, and availability."
     },
     {
-      "q": "Does the software handle after-hours flooring emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call installers for water damage, safety hazards or urgent commercial repairs."
+      "q": "Will customers get confirmation of their scheduled installation time?",
+      "a": "Yes. Customers receive SMS confirmations with installer details, scheduled time window, and a self-service link to reschedule if needed before their flooring installation."
     },
     {
-      "q": "Can Sophiie book installations directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and installer skills are checked so jobs are assigned to the right crew."
+      "q": "Can the software handle rescheduling when installations run over?",
+      "a": "Yes. Sophiie can rebook jobs into the next available slot when an installer runs over or a customer needs to change dates, and automatically notifies both parties by SMS."
     }
   ],
   "otherTrades": [

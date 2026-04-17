@@ -1,81 +1,81 @@
 {
   "slug": "locksmith-dispatch-software",
   "pageTitle": "Locksmith Dispatch Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your locksmith business on autopilot. Sophiie answers emergency calls 24/7, dispatches technicians, schedules jobs, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's locksmith dispatch software automatically assigns the closest qualified technician to every job, optimises travel routes, and handles emergency lockouts for security businesses.",
   "heroTitle": "Locksmith Dispatch Software",
-  "heroSubtitle": "24/7 AI Office Manager for Locksmiths",
-  "featuresHeading": "Why choose locksmith dispatch software?",
+  "heroSubtitle": "Intelligent technician dispatch for Australian locksmith businesses",
+  "featuresHeading": "Why choose Sophiie's locksmith dispatch software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/locksmiths/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Locksmiths",
-      "desc": "Sophiie answers 24/7, qualifies emergencies (lockouts, automotive, residential, commercial), dispatches the nearest available technician and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Intelligent Technician Assignment",
+      "desc": "Sophiie automatically assigns the closest available technician based on real-time location, specialisation (automotive, residential, commercial), and current job load for emergency lockouts and scheduled appointments.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-5.jpg"
     },
     {
-      "title": "Smart Dispatch & Scheduling for Locksmiths",
-      "desc": "Sophiie checks technician location, availability and specialisation (automotive, safes, access control) to dispatch the right tech for emergency lockouts or scheduled rekeying. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Priority-Based Emergency Dispatch",
+      "desc": "Emergency lockouts are instantly prioritised in the dispatch queue and routed to on-call technicians with the right skills, while non-urgent jobs are scheduled efficiently to maximise daily route density.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Locksmith Companies",
-      "desc": "Capture job details at first contact and keep assignments, site access notes, key codes, lock types and job status in one timeline from emergency call to paid invoice. Centralised digital records support smoother hand-offs between dispatch and technicians and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Optimised Travel Routing",
+      "desc": "Sophiie optimises travel routes between jobs, factoring in traffic patterns and suburb distances to reduce windshield time and get locksmiths to customers faster. This integrates with [Locksmith Software](/industries-why-sophiies/locksmith-software) for complete business management.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Locksmith Business",
-      "desc": "Centralise SMS and email so emergency ETAs, quotes for rekeying, job confirmations and access instructions auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Automated Job Communication",
+      "desc": "Dispatched technicians receive automated SMS with job details, customer contact information, and access notes, while customers get accurate ETAs and technician identification for security.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Locksmith Services",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about emergency lockouts, automotive key replacement and security upgrades, turning panic searches into dispatched jobs.",
+      "title": "Real-Time Dispatch Tracking",
+      "desc": "Sophiie monitors each technician's progress through their assigned jobs, providing real-time updates to the office and automatically adjusting dispatch schedules if delays occur. This works seamlessly with [Locksmith App](/industries-why-sophiies/locksmith-app) for field coordination.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency lockouts, rekeying, automotive, commercial access control, safe work), pricing, and service regions so she understands your dispatch priorities.",
+      "title": "Set Up Your Technician Profiles",
+      "desc": "Configure each locksmith's specialisations, service suburbs, availability, and vehicle details so Sophiie knows exactly who can handle which type of job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other locksmith software via Zapier or API.",
+      "title": "Capture and Qualify Jobs",
+      "desc": "Sophiie captures every emergency call and enquiry, qualifies the job type and urgency, and prepares it for intelligent dispatch to the right technician.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Automatically Dispatch Jobs",
+      "desc": "Based on technician location, skills, and availability, Sophiie automatically assigns each job and sends dispatch details to both the technician and customer.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Emergency dispatches, scheduled bookings, quotes, invoices and follow-ups all run seamlessly in sync.",
+      "title": "Track and Update Job Status",
+      "desc": "Sophiie monitors job progress, provides real-time ETAs to customers, and automatically handles rescheduling if technicians encounter unexpected delays.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this locksmith dispatch software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your locksmith business."
+      "q": "Does the dispatch software match technicians based on skills and location?",
+      "a": "Yes. Sophiie checks each technician's current location, availability, and specialisations (automotive, residential, commercial) to dispatch the nearest qualified locksmith for every job."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and dispatch activities to your CRM or existing locksmith software."
+      "q": "Can the software handle after-hours emergency lockouts?",
+      "a": "Yes. Emergency lockouts are automatically prioritised and routed to on-call technicians with the right specialisations, ensuring urgent security breaches get immediate attention. This works alongside [Locksmith Answering Service](/industries-why-sophiies/locksmith-answering-service) for 24/7 call handling."
     },
     {
-      "q": "Does the software handle after-hours emergency lockouts?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency dispatch routing to on-call technicians for urgent lockouts and security breaches."
+      "q": "Will this dispatch software work with our existing calendar and field apps?",
+      "a": "Yes. Sophiie integrates with popular calendars and field management tools to keep dispatch schedules accurate across your locksmith business."
     },
     {
-      "q": "Can Sophiie dispatch the right technician based on skills and location?",
-      "a": "Yes. Sophiie factors technician specialisations (automotive, residential, commercial), current location and availability to dispatch the nearest qualified tech for each job."
+      "q": "Can we keep using our current CRM or field management software?",
+      "a": "Yes. Sophiie can push job details and dispatch records to your existing CRM or field software via API or Zapier, keeping all customer information synchronised. This complements [Locksmith CRM Software](/industries-why-sophiies/locksmith-crm) for complete customer relationship management."
     }
   ],
   "otherTrades": [

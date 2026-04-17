@@ -1,81 +1,81 @@
 {
   "slug": "pressure-washing-estimate-app",
   "pageTitle": "Pressure Washing Estimate App | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your pressure washing business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules services, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's pressure washing estimate app creates accurate quotes on the spot, calculates pricing by surface area and job type, and sends professional estimates instantly to win more work.",
   "heroTitle": "Pressure Washing Estimate App",
-  "heroSubtitle": "24/7 AI Office Manager for Pressure Washing Companies",
-  "featuresHeading": "Why choose pressure washing business software?",
+  "heroSubtitle": "Instant, accurate pressure washing estimates that win more jobs",
+  "featuresHeading": "Why choose Sophiie's pressure washing estimate app?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pressure-washing/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Pressure Washing",
-      "desc": "Sophiie answers 24/7, qualifies jobs (driveway cleaning, house washing, roof cleaning, commercial pressure washing), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Surface Area Calculation",
+      "desc": "Upload photos or describe the job area and Sophiie automatically calculates square metres for driveways, patios, and house exteriors to generate precise quotes.",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-5.jpg"
     },
     {
-      "title": "Pressure Washing Scheduling Software",
-      "desc": "Sophiie checks crew availability, travel time and equipment requirements to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Job Type Pricing Templates",
+      "desc": "Set different pricing rules for soft washing, driveway cleaning, roof washing, and commercial pressure washing so every estimate matches the specific service required.",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Pressure Washing Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, before/after photos, surface types and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Instant Quote Generation",
+      "desc": "Enquiries received via phone, SMS, or web chat are turned into branded PDF estimates within minutes, speeding up booking decisions for time-sensitive customers.",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Pressure Washing Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, pre-job instructions and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Mobile Estimate Approval",
+      "desc": "Customers receive quotes via SMS with a one-tap approval link, reducing friction and turning estimates into booked jobs faster. This integrates seamlessly with [Pressure Washing CRM](/industries-why-sophiies/pressure-washing-crm) for follow-up.",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Pressure Washing Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about pressure washing services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Historical Quote Tracking",
+      "desc": "Every estimate is stored with surface measurements, pricing details, and customer responses so you can refine your quoting strategy based on what actually wins work.",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (pressure washing, soft washing, driveway cleaning, house washing, commercial cleaning), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Pricing",
+      "desc": "Set your rates per square metre for different surface types and service categories so Sophiie knows exactly how to calculate each estimate.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other pressure washing software via Zapier or API.",
+      "title": "Capture Job Details",
+      "desc": "Sophiie qualifies every enquiry 24/7, asking about surface area, access requirements, and special conditions needed for accurate quoting.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Instant Estimate",
+      "desc": "The app calculates the total price based on your configured rates and creates a professional PDF quote with your branding and service breakdown.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, follow-ups and seasonal maintenance reminders all run seamlessly in sync.",
+      "title": "Send for Approval",
+      "desc": "The estimate is delivered via SMS or email with a simple approval link, making it easy for customers to accept and book the job immediately.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this pressure washing software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your pressure washing business."
+      "q": "Can the app calculate estimates for different surface types?",
+      "a": "Yes. Sophiie applies different pricing rules for driveways, house exteriors, roofs, and commercial surfaces based on your configured rates per square metre."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing pressure washing software."
+      "q": "How quickly can customers receive their pressure washing quote?",
+      "a": "Within minutes of providing job details. Sophiie generates branded PDF estimates instantly and sends them via SMS or email for immediate review."
     },
     {
-      "q": "Does the software handle after-hours emergency call-outs?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent commercial or residential cleaning jobs."
+      "q": "Can customers approve and book directly from the estimate?",
+      "a": "Yes. Each quote includes a one-tap approval link that lets customers accept the price and schedule the service, which then flows into your [Pressure Washing Scheduling Software](/industries-why-sophiies/pressure-washing-app)."
     },
     {
-      "q": "Can Sophiie generate and send pressure washing estimates automatically?",
-      "a": "Yes. Sophiie calculates quotes based on surface area, job type and your pricing rules, then emails or SMSes branded estimates for customer approval."
+      "q": "Does the app store historical quotes for future reference?",
+      "a": "Yes. Every estimate is archived with surface measurements, pricing details, and customer responses so you can analyse what pricing strategies win the most work."
     }
   ],
   "otherTrades": [

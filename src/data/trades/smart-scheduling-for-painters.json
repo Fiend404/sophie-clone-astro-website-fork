@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-painters",
+  "pageTitle": "AI Scheduling Assistant for Painting | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for painters books, reschedules, and optimises every painting job so your crew always arrives prepared without manual diary management.",
+  "heroTitle": "AI Scheduling Assistant for Painting",
+  "heroSubtitle": "Smarter scheduling for Australian painting contractors",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for painting?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/painters/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/painters/ai-office.jpg",
+  "features": [
+    {
+      "title": "Job Complexity Matching",
+      "desc": "Sophiie automatically matches interior vs exterior, residential vs commercial, and specialty finishes to painters with the right skills and equipment for each job.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/content-5.jpg"
+    },
+    {
+      "title": "Drying Time Buffer Scheduling",
+      "desc": "Between-coat drying times are factored into the schedule so painters never waste hours waiting for surfaces to cure between visits. Works seamlessly with [AI Scheduling Assistant for Plastering](/industries-why-sophiies/smart-scheduling-for-plasterers) for coordinated wall-prep timing.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/content-3.jpg"
+    },
+    {
+      "title": "Multi-Room Project Coordination",
+      "desc": "Whole-house repaints are scheduled room-by-room with logical sequencing so painters move efficiently between areas without backtracking or disrupting drying rooms.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/ai-office.jpg"
+    },
+    {
+      "title": "Weather-Aware Outdoor Booking",
+      "desc": "Exterior painting jobs are automatically scheduled around forecasted rain, wind, and temperature conditions to minimise weather-related delays and rework.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/ai-msg.jpg"
+    },
+    {
+      "title": "Client Availability Synchronisation",
+      "desc": "Sophiie coordinates painting schedules with homeowner availability for interior jobs, ensuring access when needed and minimising disruption to household routines.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Define painter specialisations",
+      "desc": "Configure each painter's skills, equipment, and preferred service areas so Sophiie knows exactly who can handle which type of painting work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture painting enquiries",
+      "desc": "Incoming calls, SMS, and web forms are qualified 24/7 and routed into the scheduling system with details like interior/exterior, square metres, and finish requirements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-assign optimal painter",
+      "desc": "Sophiie matches the job requirements to the most suitable available painter and books it into their diary with appropriate drying buffers and travel time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm painting schedule",
+      "desc": "Clients receive SMS confirmation with painter details, scheduled dates, preparation instructions, and self-service rescheduling options if plans change.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie schedule multi-day painting projects correctly?",
+      "a": "Yes. Sophiie sequences multi-day painting projects with proper drying time buffers between coats and logical room progression, similar to how [AI Scheduling Assistant for Builders](/industries-why-sophiies/smart-scheduling-for-builders) coordinates construction phases."
+    },
+    {
+      "q": "How does it handle exterior painting around weather?",
+      "a": "Sophiie checks weather forecasts when scheduling exterior work and automatically reschedules if adverse conditions are predicted, ensuring optimal painting conditions and minimising rework."
+    },
+    {
+      "q": "Will it match specialty finishes to qualified painters?",
+      "a": "Yes. Once you've configured each painter's specialty skills (spray painting, faux finishes, heritage restoration), Sophiie only schedules specialty jobs to appropriately qualified team members."
+    },
+    {
+      "q": "Can clients reschedule painting appointments themselves?",
+      "a": "Yes. Every confirmation includes a self-service reschedule link that automatically finds the next available slot with the same painter or suitable alternative based on job requirements."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Quoting Software for Painting",
+      "title": "AI Quoting Software for Painting",
+      "description": "24/7 AI Office Manager for Painting"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Painting",
+      "title": "AI Invoice Generator for Painting",
+      "description": "24/7 AI Office Manager for Painting"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-roofers",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Roofing",
+      "title": "AI Scheduling Assistant for Roofing",
+      "description": "24/7 AI Office Manager for Roofing"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Solar",
+      "title": "AI Scheduling Assistant for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/professional-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Office Manager for Painting",
+      "title": "AI Office Manager for Painting",
+      "description": "24/7 AI Office Manager for Painting Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

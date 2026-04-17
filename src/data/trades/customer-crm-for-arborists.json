@@ -1,0 +1,125 @@
+{
+  "slug": "customer-crm-for-arborists",
+  "pageTitle": "AI CRM Management for Arborist & Tree Services | Sophiie AI",
+  "metaDescription": "Sophiie's AI CRM for arborists organises every customer's tree work history, automates follow-ups, and helps your team deliver personalised service without manual data entry.",
+  "heroTitle": "AI CRM Management for Arborist & Tree Services",
+  "heroSubtitle": "24/7 AI CRM management for Australian arborist and tree service businesses",
+  "featuresHeading": "Why choose Sophiie's AI CRM for arborist & tree services?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/arborists/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/arborists/ai-office.jpg",
+  "features": [
+    {
+      "title": "Complete Customer History",
+      "desc": "Every customer enquiry, quote, job, and invoice is automatically logged against their profile, creating a complete history of all tree work organised by property and client for easy reference.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/content-5.jpg"
+    },
+    {
+      "title": "Automatic Customer Recognition",
+      "desc": "Sophiie recognises repeat customers by phone number or email, instantly pulling up their property details, previous quotes, and special notes so your team can provide personalised service from the first moment.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/content-3.jpg"
+    },
+    {
+      "title": "Custom Tagging & Segmentation",
+      "desc": "Tag customers by tree species, service type (pruning, removal, stump grinding), or property characteristics to segment your database for targeted communications and seasonal service reminders.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/ai-office.jpg"
+    },
+    {
+      "title": "Automated Follow-up Reminders",
+      "desc": "Set automated reminders for follow-up quotes, annual tree inspections, or post-job check-ins to nurture customer relationships and secure repeat business without manual tracking.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/ai-msg.jpg"
+    },
+    {
+      "title": "Seamless Job Management Integration",
+      "desc": "Sophiie's CRM shares customer details and job histories with your [AI Jobs Manager for Tradies for Arborist & Tree Services](/industries-why-sophiies/jobs-manager-for-arborists), ensuring your crew has full context before they start any tree work.",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Import & organise your customer base",
+      "desc": "Sophiie imports your existing customer list and begins logging every new enquiry, quote, and job against the correct property and client profile.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Configure custom tags & segments",
+      "desc": "Set up custom tags for different tree species, service types, and property characteristics to segment your customer database effectively.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Set up automated follow-ups",
+      "desc": "Create automated reminders for follow-up quotes, annual inspections, and post-job check-ins to nurture customer relationships.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Access complete histories on the go",
+      "desc": "Your team accesses complete customer histories and property details on any device, ensuring personalised service during every interaction.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the CRM keep a full history of each customer's tree work?",
+      "a": "Yes. Sophiie's CRM automatically logs every enquiry, quote, job, and invoice against each customer's profile, so you have a complete history of all tree work organised by property and client."
+    },
+    {
+      "q": "Will Sophiie recognise repeat customers automatically?",
+      "a": "Yes. When a repeat customer calls or messages, Sophiie recognises their details and pulls up their property history, previous quotes, and any special notes from your [AI Quoting Software for Arborist & Tree Services](/industries-why-sophiies/quoting-for-arborists) to provide personalised service."
+    },
+    {
+      "q": "Can I tag customers by the type of tree work they need?",
+      "a": "Yes. You can set custom tags for different tree species, service types (pruning, removal, stump grinding), or property characteristics to segment your customer base for targeted communications and service reminders."
+    },
+    {
+      "q": "Does the CRM integrate with my scheduling system?",
+      "a": "Yes. Sophiie's CRM syncs customer details and job histories with your [AI Scheduling Assistant for Arborist & Tree Services](/industries-why-sophiies/smart-scheduling-for-arborists), ensuring your crew has all the context they need before arriving on site for scheduled work."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Arborist & Tree Services",
+      "title": "AI Jobs Manager for Tradies for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-phone-answering-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Phone Answering for Arborist & Tree Services",
+      "title": "AI Phone Answering for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI CRM Management for Auto Detailing",
+      "title": "AI CRM Management for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-bricklayers",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI CRM Management for Bricklaying",
+      "title": "AI CRM Management for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/industries-why-sophiies/arborist",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Office Manager for Arborist & Tree Services",
+      "title": "AI Office Manager for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services Businesses"
+    },
+    {
+      "href": "/customer-crm",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI CRM Management",
+      "title": "AI CRM Management",
+      "description": "Sophiie's AI CRM Management for Australian trade businesses"
+    }
+  ]
+}

@@ -1,81 +1,81 @@
 {
   "slug": "locksmith-software",
   "pageTitle": "Locksmith Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your locksmith business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's locksmith software manages your entire operation from job booking to scheduling, ensuring your technicians are always assigned to the right jobs at the right time.",
   "heroTitle": "Locksmith Software",
-  "heroSubtitle": "24/7 AI Office Manager for Locksmiths",
-  "featuresHeading": "Why choose locksmith software?",
+  "heroSubtitle": "Comprehensive software solution for Australian locksmith businesses",
+  "featuresHeading": "Why choose Sophiie's locksmith software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/locksmiths/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Locksmiths",
-      "desc": "Sophiie answers 24/7, qualifies jobs (emergency lockouts, rekeying, lock installations, automotive, safes), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Job Booking",
+      "desc": "Sophiie qualifies every enquiry, checks technician availability, travel buffers, and skill requirements, then books the job into the optimal slot in your locksmith's calendar.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-5.jpg"
     },
     {
-      "title": "Locksmith Scheduling Software",
-      "desc": "Sophiie checks technician availability, travel time and job duration (emergency vs scheduled work) to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Rescheduling Engine",
+      "desc": "When plans change, Sophiie automatically finds the next available qualified locksmith and rebooks the job, sending SMS updates to keep customers informed.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Locksmith Companies",
-      "desc": "Capture details at first contact and keep assignments, lock types, key codes, vehicle info for automotive jobs and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Aware Scheduling",
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs so back-to-back lockout calls never clash and your technicians arrive on time. Works seamlessly with [Locksmith Dispatch Software](/industries-why-sophiies/locksmith-dispatch-software) to keep your team moving efficiently.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Locksmith Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, ETAs and \"technician on the way\" notifications auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Customer-Aware Assignments",
+      "desc": "Sophiie pulls customer history and lock details from your [Locksmith CRM](/industries-why-sophiies/locksmith-crm) to schedule repeat visits faster and ensure the right technician with the correct key codes is assigned.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Locksmith Services",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about lockouts, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Automated Customer Comms",
+      "desc": "Customers receive SMS confirmations and reminders with self-service reschedule links, reducing no-shows and keeping your locksmiths' schedules full.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency lockouts, rekeying, lock installation, automotive locksmithing, safes, master key systems), pricing, and service regions so she understands your business.",
+      "title": "Train Sophiie on your team",
+      "desc": "Load each locksmith's qualifications, service suburbs, working hours, and specialisations so Sophiie knows exactly who can handle which lockout or installation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other locksmith software via Zapier or API.",
+      "title": "Capture every enquiry",
+      "desc": "Incoming calls, SMS, and web enquiries are qualified 24/7 and routed into the scheduling system with all necessary job details captured.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-assign and schedule",
+      "desc": "Sophiie matches the job to the best available locksmith based on location, skills, and availability, then books it into their diary with travel buffers.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, security audits and follow-ups all run seamlessly in sync.",
+      "title": "Confirm and dispatch",
+      "desc": "Customers get SMS confirmations and reminders, while your team receives daily schedules and job sheets through the [Locksmith Assistant](/industries-why-sophiies/locksmith-assistant).",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this locksmith software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your locksmith business."
-    },
-    {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing locksmith software."
-    },
-    {
-      "q": "Does the software handle after-hours emergency lockouts?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call locksmiths for urgent lockouts and security breaches."
-    },
-    {
       "q": "Can Sophiie book jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and technician skills (automotive vs residential) are checked so jobs are assigned to the right person."
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8, checking technician availability, travel time, and skill requirements to book jobs directly into the right locksmith's diary."
+    },
+    {
+      "q": "Does the software match jobs to the right locksmith?",
+      "a": "Yes. Sophiie checks each technician's qualifications, service suburbs, and working hours, then assigns jobs to the closest available locksmith with the right skills for the job."
+    },
+    {
+      "q": "Will customers get confirmation of their scheduled appointment?",
+      "a": "Yes. Customers receive an SMS confirmation with the technician's name, scheduled time window, and a self-service reschedule link as soon as the job is booked."
+    },
+    {
+      "q": "Can the software handle emergency lockout rescheduling?",
+      "a": "Yes. When a locksmith runs over or a customer needs to reschedule, Sophiie automatically finds the next available slot and notifies both parties via SMS."
     }
   ],
   "otherTrades": [

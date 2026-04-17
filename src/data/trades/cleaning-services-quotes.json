@@ -1,81 +1,81 @@
 {
   "slug": "cleaning-services-quotes",
   "pageTitle": "Cleaning Services Quotes | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Automate quotes for your cleaning business. Sophiie answers calls 24/7, qualifies jobs, sends instant cleaning services quotes, schedules crews, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's quoting software for cleaning services automatically generates accurate quotes based on property size and service type, sending professional estimates while the enquiry is hot.",
   "heroTitle": "Cleaning Services Quotes",
-  "heroSubtitle": "24/7 AI Office Manager for Cleaning Companies",
-  "featuresHeading": "Why automate your cleaning services quotes?",
+  "heroSubtitle": "Automated quoting software for Australian cleaning companies",
+  "featuresHeading": "Why choose Sophiie's cleaning services quotes?",
   "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
   "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Cleaning Services",
-      "desc": "Sophiie answers 24/7, qualifies jobs (regular domestic, end-of-lease, commercial, carpet cleaning), captures property details for accurate quotes and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Instant Quote Generation",
+      "desc": "Sophiie calculates cleaning quotes in real-time based on property size, service type, and your pricing rules, sending professional estimates via SMS or email while the enquiry is hot.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
     },
     {
-      "title": "Instant Cleaning Services Quotes",
-      "desc": "Sophiie calculates estimates based on property size, service type and your pricing rules, then sends branded quotes via SMS or email while the lead is hot. Fast response times significantly improve conversion rates for cleaning services quotes.",
+      "title": "Property-Specific Pricing",
+      "desc": "Different pricing rules for studios, apartments, houses, and commercial spaces ensure every cleaning quote accurately reflects property size and complexity. This integrates seamlessly with [Cleaning Services Management Software](/industries-why-sophiies/cleaning-services-management) for comprehensive job handling.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
     },
     {
-      "title": "Field Management Software for Cleaning Companies",
-      "desc": "Capture property details at first contact and keep assignments, access instructions, checklists, before/after photos and job status in one timeline from quote to paid. Centralised digital records support smoother hand-offs between teams and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "24/7 Quote Qualification",
+      "desc": "After-hours enquiries are captured and qualified automatically, with Sophiie gathering property details and service requirements to generate quotes even when your office is closed.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Cleaning Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, reschedule notices and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Branded Quote Templates",
+      "desc": "Professional, branded quote templates with your logo and company details build trust and consistency across every cleaning service estimate you send to customers.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Cleaning Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, provides instant cleaning services quotes, and turns casual browsing into booked jobs.",
+      "title": "Quote Follow-Up Automation",
+      "desc": "Sophiie automatically follows up on outstanding quotes with gentle reminders, helping convert more enquiries into booked cleaning jobs without manual chasing.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (regular cleaning, end-of-lease, carpet cleaning, commercial), pricing rules for quotes, and service regions so she understands your business.",
+      "title": "Set Your Pricing Rules",
+      "desc": "Configure your cleaning service pricing based on property types, service categories, and any special requirements so Sophiie can generate accurate quotes automatically.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other cleaning software via Zapier or API.",
+      "title": "Capture Quote Enquiries",
+      "desc": "Sophiie answers calls, SMS, and web enquiries 24/7, qualifying each cleaning job request and gathering essential property details for quote generation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Professional Quotes",
+      "desc": "Instant quotes are calculated based on your pricing rules and sent to customers with your branding, service breakdown, and terms\u2014all while the lead is still warm.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Quotes, bookings, invoices, recurring service reminders and follow-ups all run seamlessly in sync.",
+      "title": "Track Quote Conversions",
+      "desc": "Monitor which quotes convert to booked jobs and which need follow-up, with automated reminders helping you close more cleaning service business.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this work with our current calendar and accounting software?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate, ensuring your cleaning services quotes flow directly into your workflow."
+      "q": "Can Sophiie handle different pricing for various property types?",
+      "a": "Yes. Sophiie can be configured with specific pricing rules for studios, apartments, houses, and commercial spaces to generate accurate cleaning quotes automatically based on property size and service requirements."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, quotes and job activities to your CRM or existing cleaning business software."
+      "q": "Do quotes include our company branding?",
+      "a": "Yes. Every cleaning service quote includes your logo, company details, and professional formatting to maintain brand consistency and build customer trust."
     },
     {
-      "q": "Does the system handle after-hours quote enquiries?",
-      "a": "Yes. AI phone answering runs 24/7 to capture quote requests, qualify leads, and send instant estimates even when your office is closed."
+      "q": "Can we follow up on quotes automatically?",
+      "a": "Yes. Sophiie can send automated follow-up reminders for outstanding quotes, helping convert more enquiries into booked cleaning jobs without manual chasing. This works alongside [Cleaning Services Scheduling Software](/industries-why-sophiies/cleaning-services-scheduling-software) to transition quotes into scheduled jobs."
     },
     {
-      "q": "Can Sophiie calculate different prices for different property types?",
-      "a": "Yes. Sophiie can be trained with your specific pricing rules for studios, apartments, houses, and commercial spaces to generate accurate cleaning services quotes automatically."
+      "q": "What happens if a customer wants to modify their quote?",
+      "a": "Customers can request quote adjustments through the same channel they received it, and Sophiie will recalculate based on updated service requirements before sending a revised estimate."
     }
   ],
   "otherTrades": [

@@ -1,81 +1,81 @@
 {
   "slug": "auto-detailing-invoice-app",
   "pageTitle": "Auto Detailing Invoice App | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your auto detailing business on autopilot. Sophiie captures calls, qualifies detailing jobs, generates instant invoices, sends quotes, processes payments, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's auto detailing invoice app creates professional invoices instantly from completed detailing jobs, tracks payments, and syncs with accounting software for Australian detailing businesses.",
   "heroTitle": "Auto Detailing Invoice App",
-  "heroSubtitle": "24/7 AI Office Manager for Auto Detailing Businesses",
-  "featuresHeading": "Why choose auto detailing invoice software?",
+  "heroSubtitle": "Professional invoicing software built for Australian auto detailing businesses",
+  "featuresHeading": "Why choose Sophiie's auto detailing invoice app?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Auto Detailing",
-      "desc": "Sophiie answers 24/7, qualifies jobs (ceramic coating, paint correction, interior detailing, maintenance washes), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Instant Invoice Generation",
+      "desc": "Convert completed detailing jobs into professional invoices automatically with itemised services, products used, and labour time included.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
     },
     {
-      "title": "Auto Detailing Billing Software",
-      "desc": "Sophiie generates branded invoices instantly from completed services, tracks payments, sends reminders and syncs with your accounting. Electronic invoicing helps businesses meet ATO record-keeping obligations while reducing admin time and payment delays common in trade businesses.",
+      "title": "Branded Invoice Templates",
+      "desc": "Create custom invoices with your detailing business logo, colours, and contact details for consistent professional presentation.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
     },
     {
-      "title": "Field Management for Auto Detailers",
-      "desc": "Capture service details, before/after photos, products used and labour time on-site so invoices are accurate and detailed. Centralised digital records support smoother hand-offs between detailers and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Payment Tracking & Reminders",
+      "desc": "Monitor invoice status, send automated payment reminders, and track overdue invoices to maintain cash flow for your detailing shop.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Auto Detailing Business",
-      "desc": "Centralise SMS and email so quotes, invoices, payment reminders and appointment confirmations auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Accounting Software Integration",
+      "desc": "Sync invoice data seamlessly with [Accounting Software for Auto Detailing](/industries-why-sophiies/accounting-software-for-auto-detailing) to eliminate manual data entry and ensure accurate financial records.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Auto Detailing",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about detailing packages, pricing and availability, turning casual browsing into booked and invoiced jobs.",
+      "title": "Mobile Invoice Creation",
+      "desc": "Generate invoices on-site from mobile devices with before/after photos and service notes attached for complete documentation.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (ceramic coating, paint correction, interior detailing, maintenance packages), pricing, and service regions so she understands your detailing business.",
+      "title": "Configure Your Services",
+      "desc": "Set up your detailing packages, pricing tiers, and service options so Sophiie knows exactly what to include on each invoice.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, QuickBooks, Square, Stripe or other auto detailing software via Zapier or API.",
+      "title": "Capture Job Completion Details",
+      "desc": "Record services performed, products used, and labour hours when detailing jobs are finished, ready for invoice creation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Professional Invoices",
+      "desc": "Sophiie automatically creates branded invoices with all job details, pricing calculations, and your business information.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, payment reminders and follow-ups all run seamlessly in sync.",
+      "title": "Send & Track Payments",
+      "desc": "Invoices are delivered to customers via email or SMS with payment links included, while you monitor payment status in real-time.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this auto detailing invoice app work with our current accounting software?",
-      "a": "Yes. Two-way sync with Xero, QuickBooks and other accounting platforms keeps your books accurate without double entry."
+      "q": "Can the invoice app handle different detailing service packages?",
+      "a": "Yes. Sophiie supports multiple service tiers, add-ons, and custom packages so each invoice accurately reflects the specific detailing work completed."
     },
     {
-      "q": "Can we keep using our existing payment processor?",
-      "a": "Yes. Sophiie integrates with Stripe, Square and other payment gateways so customers can pay invoices online instantly."
+      "q": "Does it integrate with Australian accounting software?",
+      "a": "Yes. The app syncs with Xero, QuickBooks, and other accounting platforms used by Australian detailing businesses for seamless financial management."
     },
     {
-      "q": "Does the software handle after-hours detailing enquiries?",
-      "a": "Yes. AI phone answering runs 24/7 to capture leads, provide quotes and book appointments even when you're polishing."
+      "q": "Can customers pay invoices online through the app?",
+      "a": "Yes. Each invoice includes secure payment links so customers can pay instantly via card or bank transfer, reducing payment delays for your detailing business."
     },
     {
-      "q": "Can Sophiie generate invoices directly from completed detailing jobs?",
-      "a": "Yes. Sophiie converts job notes, services rendered and products used into professional invoices automatically, ready for immediate sending."
+      "q": "Will the app track overdue invoices automatically?",
+      "a": "Yes. Sophiie monitors payment status and sends automated reminders for overdue invoices, helping maintain consistent cash flow for your detailing operations. This complements the customer management features in [Auto Detailing CRM](/industries-why-sophiies/auto-detailing-crm)."
     }
   ],
   "otherTrades": [

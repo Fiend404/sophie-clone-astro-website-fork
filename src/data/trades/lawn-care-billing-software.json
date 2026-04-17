@@ -1,81 +1,81 @@
 {
   "slug": "lawn-care-billing-software",
   "pageTitle": "Lawn Care Billing Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Automate billing and invoicing for your lawn care business. Sophiie generates quotes, sends invoices, chases payments, and syncs with Xero\u2014so you get paid faster without the admin.",
+  "metaDescription": "Sophiie's lawn care billing software automates invoicing, payment reminders, and accounting sync so you get paid faster without manual paperwork.",
   "heroTitle": "Lawn Care Billing Software",
-  "heroSubtitle": "24/7 AI Office Manager for Lawn Care Billing & Invoicing",
-  "featuresHeading": "Why choose lawn care billing software?",
+  "heroSubtitle": "Automated invoicing and payment collection for Australian lawn care businesses",
+  "featuresHeading": "Why choose Sophiie's lawn care billing software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Lawn Care Billing",
-      "desc": "Sophiie answers billing enquiries 24/7, explains invoice queries, takes payment details securely, and escalates complex disputes to you. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "AI Billing Enquiry Handling",
+      "desc": "Sophiie answers billing enquiries 24/7, explains invoice details, takes secure payment information, and escalates complex disputes to your team.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg"
     },
     {
-      "title": "Automated Invoicing for Lawn Care Services",
-      "desc": "Generate branded invoices automatically after job completion, send via SMS or email, and sync with Xero for clean bookkeeping. Automated invoicing reduces payment delays and helps lawn care businesses maintain healthy cash flow without manual data entry.",
+      "title": "Automated Lawn Care Invoicing",
+      "desc": "Generate branded invoices automatically after each lawn care job, send via SMS or email, and sync with Xero for accurate bookkeeping.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg"
     },
     {
-      "title": "Quote-to-Cash Management for Lawn Care Companies",
-      "desc": "Convert quotes to invoices in one click, track payment status, and send automated reminders for overdue accounts. Centralised billing records support smoother hand-offs between field crews and office staff, meeting ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Quote-to-Invoice Conversion",
+      "desc": "Convert quotes to invoices in one click, track payment status across all jobs, and send automated reminders for overdue accounts. This complements the broader capabilities of [Lawn Care System](/industries-why-sophiies/lawn-care-system) for integrated operations.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Billing Reminders",
-      "desc": "Centralise SMS and email so payment reminders, invoice confirmations, and receipt notifications auto-send while replies thread back to the customer record. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Automated Payment Reminders",
+      "desc": "Send automated payment reminders via SMS and email, with replies threading back to the customer record for consistent communication.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Billing Support",
-      "desc": "Give your website visitors immediate billing support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers questions about pricing, invoice status, and payment methods, turning billing queries into settled accounts.",
+      "title": "Website Billing Support",
+      "desc": "Sophiie answers website questions about pricing, invoice status, and payment methods, helping customers settle accounts without office intervention.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your lawn care services, pricing tiers, payment terms, and accounting preferences so she understands your billing workflow.",
+      "title": "Train Sophiie on your billing",
+      "desc": "Add your lawn care services, pricing tiers, payment terms, and accounting preferences so Sophiie understands your billing workflow.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync Xero, QuickBooks, Stripe, or other accounting and payment platforms via Zapier or API for seamless invoice management.",
+      "title": "Connect your accounting tools",
+      "desc": "Sync Xero, QuickBooks, Stripe or other accounting and payment platforms for seamless invoice management and reconciliation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and enable billing enquiry handling via web chat or SMS.",
+      "title": "Forward billing enquiries",
+      "desc": "Route your business line to Sophiie and enable billing enquiry handling via phone, web chat or SMS for 24/7 coverage.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Billing",
-      "desc": "Quotes convert to invoices, payment reminders send automatically, and reconciliation happens in the background\u2014seamlessly in sync.",
+      "title": "Automate your billing cycle",
+      "desc": "Quotes convert to invoices automatically, payment reminders send on schedule, and reconciliation happens in the background.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
       "q": "Will this lawn care billing software work with our current accounting system?",
-      "a": "Yes. Two-way sync with Xero, QuickBooks and MYOB keeps your books accurate, while automated invoice generation reduces double-handling for your lawn care business."
+      "a": "Yes. Sophiie syncs with Xero, QuickBooks and MYOB to keep your lawn care books accurate while automatically generating invoices from completed jobs."
     },
     {
       "q": "Can Sophiie handle payment collection and credit card processing?",
-      "a": "Yes. Sophiie can guide customers through secure payment links, record payment confirmations, and update invoice statuses automatically when integrated with Stripe or Square."
+      "a": "Yes. When integrated with Stripe or Square, Sophiie can send secure payment links, record confirmations, and update invoice statuses automatically."
     },
     {
       "q": "Does the software handle recurring billing for regular lawn maintenance?",
-      "a": "Yes. Set up automated recurring invoices for weekly or fortnightly mowing contracts, with automatic payment reminders and subscription management."
+      "a": "Yes. Set up automated recurring invoices for regular mowing contracts, with payment reminders and subscription management handled by the software."
     },
     {
       "q": "Can we customise invoice templates and payment terms?",
-      "a": "Yes. Brand your invoices with your lawn care company logo, set custom payment terms (7 days, 14 days, etc.), and configure late fee rules to match your business policies."
+      "a": "Yes. Customise invoice templates with your logo, set payment terms, and configure late fee rules to match your lawn care business policies. For broader business management, consider [Lawn Care Business Software](/industries-why-sophiies/lawn-care-business-software) that includes billing alongside other tools."
     }
   ],
   "otherTrades": [

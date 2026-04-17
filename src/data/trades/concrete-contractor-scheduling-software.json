@@ -1,81 +1,81 @@
 {
   "slug": "concrete-contractor-scheduling-software",
   "pageTitle": "Concrete Contractor Scheduling Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your concrete business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules pours, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's scheduling software for concrete contractors books, reschedules, and optimises every pour so your crews and concrete trucks always arrive on time without admin.",
   "heroTitle": "Concrete Contractor Scheduling Software",
-  "heroSubtitle": "24/7 AI Office Manager for Concrete Companies",
-  "featuresHeading": "Why choose concrete contractor scheduling software?",
+  "heroSubtitle": "Smarter scheduling for Australian concrete contractors",
+  "featuresHeading": "Why choose Sophiie's concrete contractor scheduling software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/concreting/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/concreting/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Concrete Contractors",
-      "desc": "Sophiie answers 24/7, qualifies jobs (driveways, slabs, foundations, decorative concrete, commercial projects), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automatic Pour Scheduling",
+      "desc": "Sophiie automatically slots every concrete job into the first available crew's calendar based on location, equipment requirements, and existing bookings \u2014 no manual diary juggling.",
       "img": "https://sophie-trade-images.b-cdn.net/concreting/content-5.jpg"
     },
     {
-      "title": "Smart Scheduling for Concrete Contractors",
-      "desc": "Sophiie checks crew availability, concrete truck delivery windows and curing time requirements to propose ideal pour slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Reschedule Handling",
+      "desc": "When a pour runs over or weather forces a delay, Sophiie rebooks the job into the next compatible slot and notifies both crew and customer by SMS.",
       "img": "https://sophie-trade-images.b-cdn.net/concreting/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Concrete Companies",
-      "desc": "Capture details at first contact and keep assignments, site prep notes, pour photos, mix specifications and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel & Delivery-Aware Time Blocks",
+      "desc": "Scheduled pours include realistic travel buffers between suburbs and account for concrete truck delivery windows so back-to-back jobs never clash.",
       "img": "https://sophie-trade-images.b-cdn.net/concreting/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Concrete Business",
-      "desc": "Centralise SMS and email so quotes, pour confirmations, weather-delay notices and crew ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Crew & Equipment Matching",
+      "desc": "Sophiie checks each crew's equipment capabilities and job complexity to match the right team to every pour, ensuring efficient scheduling across your entire operation. This works seamlessly with [Project Management Software for Concrete Contractors](/industries-why-sophiies/project-management-software-for-concrete-contractors) for complete job oversight.",
       "img": "https://sophie-trade-images.b-cdn.net/concreting/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Concrete Contractors",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about concrete services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Automated Customer Confirmations",
+      "desc": "Customers receive SMS confirmations with crew details, scheduled time window, and a self-service reschedule link, reducing no-shows and last-minute changes.",
       "img": "https://sophie-trade-images.b-cdn.net/concreting/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (driveways, slabs, footings, decorative concrete, commercial pours), pricing, and service regions so she understands your business.",
+      "title": "Train Sophiie on your crews",
+      "desc": "Load each crew's service suburbs, equipment capabilities, and working hours so Sophiie knows exactly who can handle which concrete job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other concrete business software via Zapier or API.",
+      "title": "Capture every concrete enquiry",
+      "desc": "Incoming calls, SMS, and web forms are qualified 24/7 and routed into the scheduling engine with job details like pour type, location, and complexity.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-slot into the calendar",
+      "desc": "Sophiie matches the job to the best available crew, books it into their diary with travel and delivery buffers, and syncs with your calendar.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, pour reminders and follow-ups all run seamlessly in sync.",
+      "title": "Confirm and remind",
+      "desc": "Customers get an SMS confirmation and reminder before the pour, with a self-service reschedule link if plans change or weather intervenes.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this concrete contractor scheduling software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your concrete company."
+      "q": "Does the software automatically schedule pours based on crew availability and concrete delivery?",
+      "a": "Yes. Sophiie automatically checks crew availability, concrete truck delivery windows, and curing requirements to assign pours to the right crew at the optimal time."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing concrete business software."
+      "q": "Will the scheduling software integrate with our existing crew calendars?",
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8, updating in real-time as jobs are booked or rescheduled."
     },
     {
-      "q": "Does the software handle weather cancellations for concrete pours?",
-      "a": "Yes. When rain or extreme heat threatens a scheduled pour, Sophiie notifies affected customers via SMS or email and reschedules without manual admin, protecting your crew time and concrete quality."
+      "q": "Can the software handle weather-related rescheduling for concrete jobs?",
+      "a": "Yes. When weather threatens a scheduled pour, Sophiie automatically notifies affected customers and reschedules the job to the next available suitable slot."
     },
     {
-      "q": "Can Sophiie book concrete jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, truck delivery windows and curing requirements are checked so pours are assigned to the right crew with proper timing."
+      "q": "Can the scheduler match concrete jobs to the most appropriate crew?",
+      "a": "Yes. Sophiie checks each crew's service suburbs, equipment capabilities, and job complexity to match the right team to every pour, ensuring efficient scheduling across your entire operation."
     }
   ],
   "otherTrades": [

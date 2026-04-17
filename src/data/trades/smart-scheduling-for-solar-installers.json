@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-solar-installers",
+  "pageTitle": "AI Scheduling Assistant for Solar | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for solar installers automatically books, reschedules, and optimises every solar panel installation so your crew arrives on time without admin headaches.",
+  "heroTitle": "AI Scheduling Assistant for Solar",
+  "heroSubtitle": "Smarter scheduling for Australian solar installation businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for solar?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/solar-installers/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-office.jpg",
+  "features": [
+    {
+      "title": "Roof Assessment Scheduling",
+      "desc": "Sophiie schedules initial roof assessments based on installer availability, roof type compatibility, and customer location, ensuring the right technician visits first.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/content-5.jpg"
+    },
+    {
+      "title": "Panel Installation Coordination",
+      "desc": "Solar panel installations are scheduled in logical sequences\u2014racking first, then panels, then inverters\u2014with realistic time blocks between each stage to prevent crew clashes.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/content-3.jpg"
+    },
+    {
+      "title": "Weather-Dependent Rescheduling",
+      "desc": "When poor weather delays outdoor work, Sophiie automatically reschedules affected solar installations to the next suitable day and notifies customers by SMS.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-office.jpg"
+    },
+    {
+      "title": "Electrician Integration Matching",
+      "desc": "Grid-connection appointments with licensed electricians are automatically coordinated alongside panel installation dates, using the same scheduling logic as [AI Scheduling Assistant for Electrical](/industries-why-sophiies/smart-scheduling-for-electricians).",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/ai-msg.jpg"
+    },
+    {
+      "title": "Customer Site Preparation Reminders",
+      "desc": "Before each solar installation, customers receive automated SMS reminders about clearing roof access, securing pets, and having electrical switchboards accessible.",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure your installation workflow",
+      "desc": "Set up your standard solar installation stages\u2014assessment, racking, panels, inverters, commissioning\u2014with realistic time estimates for each phase.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture solar enquiries 24/7",
+      "desc": "Sophiie qualifies incoming calls, SMS, and web enquiries about solar installations around the clock, gathering roof details and customer preferences.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-schedule the complete job",
+      "desc": "The system books assessment visits first, then schedules the full installation sequence with appropriate buffers between stages and electrician coordination.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Manage weather delays proactively",
+      "desc": "Sophiie monitors weather forecasts and automatically reschedules outdoor installation stages when needed, keeping customers informed throughout.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Sophiie coordinate between roof installers and electricians?",
+      "a": "Yes. The scheduling assistant automatically aligns panel installation dates with licensed electrician availability for grid connections, ensuring both trades arrive in the correct sequence."
+    },
+    {
+      "q": "How does it handle weather-related rescheduling?",
+      "a": "Sophiie monitors local weather forecasts and automatically reschedules outdoor solar installation stages when rain or high winds are predicted, then notifies customers of the new dates."
+    },
+    {
+      "q": "Will customers know what stage their installation is at?",
+      "a": "Yes. Customers receive SMS updates for each scheduled stage\u2014assessment, racking, panel installation, and commissioning\u2014with clear time windows and preparation reminders."
+    },
+    {
+      "q": "Can it schedule based on roof type and complexity?",
+      "a": "Yes. Once configured with your team's expertise on different roof types, Sophiie matches complex tile or metal roof installations to experienced crews, similar to how [AI Scheduling Assistant for Roofing](/industries-why-sophiies/smart-scheduling-for-roofers) handles specialised roofing jobs."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Quoting Software for Solar",
+      "title": "AI Quoting Software for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Solar",
+      "title": "AI Invoice Generator for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-window-cleaners",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Window Cleaning",
+      "title": "AI Scheduling Assistant for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for HVAC",
+      "title": "AI Scheduling Assistant for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/solar",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Office Manager for Solar",
+      "title": "AI Office Manager for Solar",
+      "description": "24/7 AI Office Manager for Solar Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

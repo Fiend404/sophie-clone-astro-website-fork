@@ -1,81 +1,81 @@
 {
   "slug": "lawn-care-dispatch-software",
   "pageTitle": "Lawn Care Dispatch Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your lawn care dispatch operations on autopilot. Sophiie captures calls, qualifies jobs, schedules crews, optimises routes, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's dispatch software for lawn care businesses assigns, routes and manages field crews so every mowing, edging and fertilisation job arrives efficiently without manual coordination.",
   "heroTitle": "Lawn Care Dispatch Software",
-  "heroSubtitle": "24/7 AI Office Manager for Lawn Care Dispatch Operations",
-  "featuresHeading": "Why choose lawn care dispatch software?",
+  "heroSubtitle": "Smart crew dispatch for Australian lawn care companies",
+  "featuresHeading": "Why choose Sophiie's lawn care dispatch software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Lawn Care Dispatch",
-      "desc": "Sophiie answers 24/7, qualifies jobs (mowing, edging, fertilisation, commercial contracts), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Real-Time Crew Assignment",
+      "desc": "Incoming lawn care jobs are instantly matched to available crews based on location, service type and equipment readiness \u2014 no manual radio calls or spreadsheet tracking.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg"
     },
     {
-      "title": "Lawn Care Service Dispatch Software with Smart Scheduling",
-      "desc": "Sophiie checks crew availability, travel time and service routes to propose ideal slots and optimise daily runs, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Optimised Route Planning",
+      "desc": "Sophiie sequences daily jobs by suburb and travel time, creating efficient routes that minimise fuel use and maximise crew productivity across your service area. This complements [Routing Software for Lawn Care](/industries-why-sophiies/routing-software-for-lawn-care) for complete logistical control.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Lawn Care Dispatch",
-      "desc": "Capture details at first contact and keep assignments, property notes, before/after photos, route changes and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Dynamic Schedule Adjustments",
+      "desc": "When weather delays or urgent call-outs occur, Sophiie automatically reshuffles the day's assignments and notifies crews of their updated route via SMS.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Lawn Care Dispatch",
-      "desc": "Centralise SMS and email so quotes, confirmations, ETAs, route delays and crew arrival notices auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Field Status Tracking",
+      "desc": "Crews update job progress directly through the app, giving dispatchers real\u2011time visibility into who's on\u2011site, completed, or moving to the next property.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Lawn Care Dispatch Services",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs for your lawn care dispatch operation.",
+      "title": "Customer ETA Notifications",
+      "desc": "Automated SMS alerts inform customers when their crew is en route and provide an estimated arrival window, reducing call\u2011backs and missed appointments.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (mowing, fertilisation, weed control, hedging, seasonal tidy-ups), pricing, and service regions so she understands your dispatch operation.",
+      "title": "Configure your service zones",
+      "desc": "Define your operating suburbs, crew territories and service types so Sophiie knows which teams cover which areas.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other lawn care dispatch software via Zapier or API.",
+      "title": "Load crew availability",
+      "desc": "Set each crew's working hours, equipment capabilities and skill sets to ensure jobs are dispatched to the right people.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Accept incoming jobs",
+      "desc": "Sophiie qualifies lawn care enquiries 24/7 and passes them directly to the dispatch engine for immediate assignment.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, route optimisation, crew assignments and follow-ups all run seamlessly in sync.",
+      "title": "Dispatch and track crews",
+      "desc": "Crews receive their daily route with turn\u2011by\u2011turn navigation, while managers monitor progress and handle any schedule changes on the fly.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this lawn care dispatch software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your lawn care dispatch operation."
+      "q": "Can the software dispatch jobs based on crew equipment?",
+      "a": "Yes. When you configure each crew's mowers, trailers and specialised gear, Sophiie only assigns jobs that match their available equipment."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing lawn care software."
+      "q": "Does it handle last\u2011minute schedule changes?",
+      "a": "Sophiie automatically reassigns jobs when a crew runs late or calls in sick, finding the next available team and updating customer ETAs instantly."
     },
     {
-      "q": "Does the software handle after-hours emergency calls?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call crews for urgent commercial or residential call-outs."
+      "q": "Can customers track their crew's arrival time?",
+      "a": "Yes. Once dispatched, customers receive an SMS with a live ETA and a link to track progress \u2014 similar to how [Lawn Care Work Order Software](/industries-why-sophiies/lawn-care-work-order-software) keeps them informed."
     },
     {
-      "q": "Can Sophiie optimise routes and assign crews automatically?",
-      "a": "Yes. Sophiie factors travel time, crew skills and service regions when booking jobs, ensuring efficient daily runs without manual dispatching."
+      "q": "Will it integrate with our existing lawn care software?",
+      "a": "Yes. Sophiie syncs with popular field management platforms via API or Zapier, ensuring dispatch data flows seamlessly into your broader [Lawn Care Management Software](/industries-why-sophiies/lawn-care-management-software)."
     }
   ],
   "otherTrades": [

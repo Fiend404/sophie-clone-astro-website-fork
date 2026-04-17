@@ -1,81 +1,81 @@
 {
   "slug": "plumbers-accounting-software",
   "pageTitle": "Plumbers Accounting Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your plumbing business finances on autopilot. Sophiie captures calls, creates quotes and invoices, chases payments, syncs with Xero, and keeps every billing detail in one place.",
+  "metaDescription": "Sophiie's plumbing accounting software automates invoicing, expense tracking, and Xero sync so Australian plumbers can focus on jobs while their finances stay organised.",
   "heroTitle": "Plumbers Accounting Software",
-  "heroSubtitle": "24/7 AI Office Manager for Plumbing Businesses",
-  "featuresHeading": "Why choose plumbers accounting software?",
+  "heroSubtitle": "Automated accounting software built for Australian plumbing businesses",
+  "featuresHeading": "Why choose Sophiie's plumbers accounting software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/plumbers/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Plumbing",
-      "desc": "Sophiie answers 24/7, captures billing enquiries, takes payment details over the phone, and logs every financial interaction. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Job-to-Invoice Conversion",
+      "desc": "Every completed plumbing job is automatically converted into a GST-ready invoice with materials, labour, and parts tracked. This seamless workflow integrates with your [Plumber Invoicing Software](/industries-why-sophiies/plumber-invoicing) to ensure billing accuracy.",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-5.jpg"
     },
     {
-      "title": "Plumbing Invoicing Software",
-      "desc": "Sophiie converts completed jobs into branded invoices instantly, calculates GST, syncs with Xero or QuickBooks, and tracks payment status. Automated invoicing reduces admin time by up to 70% for trade businesses and ensures ATO compliance for tax reporting.",
+      "title": "Real-Time Expense Tracking",
+      "desc": "Track van stock, parts purchases, and subcontractor costs against specific plumbing jobs as they happen. Sophiie categorises expenses for accurate job costing and tax deduction claims.",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-3.jpg"
     },
     {
-      "title": "Field Management with Job Costing",
-      "desc": "Track materials, labour hours, and expenses against each job in real-time. Sophiie captures costs on-site and syncs them to your accounting software, giving you accurate profit margins per job and meeting ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Xero & QuickBooks Integration",
+      "desc": "Two-way sync with Xero or QuickBooks keeps your plumbing business books updated automatically. Invoices, payments, and expenses flow directly into your accounting software without manual entry.",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Payment Collection",
-      "desc": "Automate payment reminders, follow-ups on overdue invoices, and receipt confirmations via SMS and email. Behaviourally framed SMS reminders have shown ~32% fewer missed payments, improving cash flow for plumbing businesses without awkward phone calls.",
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends scheduled SMS reminders for overdue invoices using behaviourally framed messaging that improves payment rates without awkward follow-up calls.",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Instant Quotes",
-      "desc": "Give your website visitors immediate pricing using Sophiie, a smart AI Chatbot solution. It answers enquiries about rates, generates instant quotes that convert to invoices, and captures payment details, turning casual browsing into confirmed paid jobs.",
+      "title": "Profit Margin Reporting",
+      "desc": "Monitor real-time profitability per plumbing job with automated calculations comparing revenue against materials, labour, and overhead costs. This helps you identify your most profitable service areas.",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your plumbing services (emergency repairs, installations, maintenance), pricing tiers, and accounting preferences (Xero/QuickBooks) so she understands your billing workflow.",
+      "title": "Connect Your Accounting Software",
+      "desc": "Sync Sophiie with your Xero or QuickBooks account to establish two-way data flow for all financial transactions.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync Xero, QuickBooks, Stripe for payments, and your plumbing job management software via Zapier or API.",
+      "title": "Configure Your Plumbing Services",
+      "desc": "Set up your service categories, pricing structures, and GST settings so Sophiie understands how to invoice different types of plumbing work.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat for instant quote requests on your site.",
+      "title": "Track Job Expenses",
+      "desc": "Log materials, parts, and labour costs against each plumbing job as your team completes the work, either manually or via integration with your [Job Management Software for Plumbers](/industries-why-sophiies/job-management-software-for-plumbers).",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Quotes, invoices, payment reminders, expense logging, and financial reporting all run seamlessly in sync.",
+      "title": "Automate Financial Workflows",
+      "desc": "Let Sophiie handle invoice generation, payment reminders, expense categorisation, and financial reporting so you can focus on running your plumbing business.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this plumbers accounting software work with Xero or QuickBooks?",
-      "a": "Yes. Two-way sync with Xero and QuickBooks keeps your bookkeeping accurate, automatically matching payments to invoices and updating your general ledger."
+      "q": "Does this accounting software integrate with Xero for Australian plumbers?",
+      "a": "Yes. Sophiie offers seamless two-way integration with Xero, automatically syncing invoices, payments, and expenses to keep your plumbing business books accurate and ATO-compliant."
     },
     {
-      "q": "Can Sophiie handle progress billing for large plumbing jobs?",
-      "a": "Yes. Set up milestone-based invoicing for renovations or commercial projects. Sophiie tracks completion stages and sends progress invoices automatically."
+      "q": "Can I track materials and parts against specific plumbing jobs?",
+      "a": "Yes. Sophiie allows you to log van stock usage, parts purchases, and subcontractor costs against individual jobs for precise job costing and profit margin analysis."
     },
     {
-      "q": "Does the software track materials and job costing for tax purposes?",
-      "a": "Yes. Capture materials, labour, and subbie costs against each job. Sophiie syncs these to your accounting software, supporting ATO substantiation requirements and giving you real-time profit margins."
+      "q": "How does the software handle GST calculations for plumbing services?",
+      "a": "Sophiie automatically calculates GST on all invoices based on your configured rates and provides detailed tax reporting that integrates with your accounting software for BAS preparation."
     },
     {
-      "q": "Can Sophiie take payments over the phone or send payment links?",
-      "a": "Yes. Sophiie can securely capture credit card details over the phone or send SMS payment links for outstanding invoices, updating your accounts automatically when paid."
+      "q": "Can I automate payment reminders for overdue plumbing invoices?",
+      "a": "Yes. Sophiie sends scheduled SMS reminders for outstanding invoices using proven messaging frameworks that improve payment rates while maintaining professional customer relationships. This complements your broader financial management through [Management Software for Plumbers](/industries-why-sophiies/management-software-for-plumbers)."
     }
   ],
   "otherTrades": [

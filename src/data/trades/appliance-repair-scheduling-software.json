@@ -1,81 +1,81 @@
 {
   "slug": "appliance-repair-scheduling-software",
   "pageTitle": "Appliance Repair Scheduling Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your appliance repair business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules technicians, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's scheduling software for appliance repair businesses books, reschedules, and optimises every job so your technicians always arrive on time, without the admin.",
   "heroTitle": "Appliance Repair Scheduling Software",
-  "heroSubtitle": "24/7 AI Office Manager for Appliance Repair Companies",
-  "featuresHeading": "Why choose appliance repair scheduling software?",
+  "heroSubtitle": "Automated scheduling for Australian appliance repair businesses",
+  "featuresHeading": "Why choose Sophiie's appliance repair scheduling software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Appliance Repair",
-      "desc": "Sophiie answers 24/7, qualifies jobs (refrigeration, washing machines, ovens, dishwashers, emergency breakdowns), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automatic Technician Matching",
+      "desc": "Every repair enquiry is matched to the best available technician based on their certifications, service suburbs, and existing bookings \u2014 no manual diary juggling required.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
     },
     {
-      "title": "Smart Scheduling & Dispatch for Appliance Technicians",
-      "desc": "Sophiie checks technician certifications (e.g., refrigeration handling), availability, travel time and parts stock to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Reschedule Handling",
+      "desc": "When a technician runs over or a customer needs to reschedule, Sophiie rebooks the job into the next compatible slot and notifies both sides by SMS automatically. This works seamlessly with a full [Appliance Repair Business Software](/industries-why-sophiies/appliance-repair-business-software) suite.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Appliance Repair Companies",
-      "desc": "Capture details at first contact and keep assignments, warranty records, parts used, appliance serial numbers and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Aware Time Blocks",
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs, ensuring back-to-back appliance repairs never clash or leave your technicians stranded in traffic.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Appliance Repair Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, technician ETAs and parts-delay notices auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Parts Availability Checking",
+      "desc": "Sophiie checks for parts availability at the time of booking, preventing technicians from being scheduled for jobs where critical components are out of stock.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Appliance Repair Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about repairs, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Automated Customer Confirmations",
+      "desc": "Sophiie automatically sends SMS confirmations and reminders to customers before their appointment, reducing no-shows and keeping your schedule running smoothly.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (refrigeration, laundry appliances, cooking appliances, small appliances), pricing, technician skills and service regions so she understands your business.",
+      "title": "Train Sophiie on your team",
+      "desc": "Load each technician's certifications, service suburbs, and working hours so Sophiie knows exactly who can take which repair job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other appliance repair software via Zapier or API.",
+      "title": "Capture every repair enquiry",
+      "desc": "Incoming calls, SMS, and web forms are qualified 24/7 and routed into the scheduling engine with no manual triage.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-slot into the calendar",
+      "desc": "Sophiie matches the job to the best available technician and books it into their diary with travel-aware buffers and parts availability checks.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, dispatch, quotes, invoices, warranty tracking and follow-ups all run seamlessly in sync.",
+      "title": "Confirm and remind",
+      "desc": "Customers get an SMS confirmation and reminder before the appointment, with a self-service reschedule link if plans change.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this appliance repair software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your appliance repair business."
+      "q": "Can the scheduler match repair jobs to the right technician?",
+      "a": "Yes. Sophiie's scheduling software checks each technician's certifications, service suburbs, and existing bookings to match jobs to the right person automatically."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and service activities to your CRM or existing appliance repair software."
+      "q": "Will customers get confirmation of their scheduled repair?",
+      "a": "Yes. As soon as a job is scheduled, the customer receives an SMS with the technician's name, appointment time window, and a self-service reschedule link. This same link is used by [Appliance Repair Booking Software](/industries-why-sophiies/appliance-repair-booking-software)."
     },
     {
-      "q": "Does the software handle after-hours appliance emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent breakdowns like refrigeration failures or flooding washing machines."
+      "q": "Does the software account for travel time between repair jobs?",
+      "a": "Yes. Sophiie automatically checks travel times between suburbs and builds realistic travel buffers into the schedule, preventing back-to-back jobs from clashing across your service area."
     },
     {
-      "q": "Can Sophiie book repairs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, technician certifications and travel time are checked so jobs are assigned to the right person."
+      "q": "Will this scheduling software sync with my technicians' calendars?",
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and popular field service apps like ServiceM8, ensuring your technicians' calendars are always up to date and preventing double-bookings. For complete business management, consider [Appliance Repair Management Software](/industries-why-sophiies/appliance-repair-management-software)."
     }
   ],
   "otherTrades": [

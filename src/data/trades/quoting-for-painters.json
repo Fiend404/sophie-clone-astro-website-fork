@@ -1,0 +1,125 @@
+{
+  "slug": "quoting-for-painters",
+  "pageTitle": "AI Quoting Software for Painting | Sophiie AI",
+  "metaDescription": "Sophiie's AI quoting software for painting captures every enquiry, calculates precise paint and labour costs, and delivers professional quotes 24/7 to win more painting jobs.",
+  "heroTitle": "AI Quoting Software for Painting",
+  "heroSubtitle": "Automated, accurate quotes for Australian painting contractors",
+  "featuresHeading": "Why choose Sophiie's AI quoting software for painting?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/painters/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/painters/ai-office.jpg",
+  "features": [
+    {
+      "title": "Precise Paint & Materials Calculation",
+      "desc": "Sophiie calculates precise paint and materials requirements based on room dimensions, surface types, and prep work needed, then generates accurate quotes with your labour rates applied automatically.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/content-5.jpg"
+    },
+    {
+      "title": "Instant Quote Generation",
+      "desc": "Enquiries captured via phone, SMS, or web forms are instantly qualified and turned into professional quotes while the customer is still engaged, eliminating quote delays that lose painting jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/content-3.jpg"
+    },
+    {
+      "title": "Customised Rate Cards",
+      "desc": "Sophiie stores your pricing for different paint brands, surface treatments, and labour rates, then automatically applies the correct rates to each quote based on job specifications, similar to how [AI Quoting Software for Carpentry](/industries-why-sophiies/quoting-for-carpenters) handles timber and joinery pricing.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/ai-office.jpg"
+    },
+    {
+      "title": "Secure Payment Integration",
+      "desc": "Every quote includes a secure payment link so customers can accept and pay a deposit immediately, turning enquiries into scheduled painting jobs without manual follow-up.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/ai-msg.jpg"
+    },
+    {
+      "title": "Quote Tracking & Management",
+      "desc": "Sophiie tracks all quote versions and customer communications in one place, providing full visibility of your painting pipeline from enquiry to acceptance, much like [AI Quoting Software for Plastering](/industries-why-sophiies/quoting-for-plasterers) manages plastering quotes.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Painting Rates",
+      "desc": "Load your paint pricing, labour rates, and service areas so Sophiie knows exactly how to calculate quotes for different painting jobs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture Every Painting Enquiry",
+      "desc": "Sophiie captures every enquiry 24/7 via phone, SMS, and web forms, qualifying job details like room sizes, surface types, and paint preferences.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Generate Accurate Quotes",
+      "desc": "The AI calculates paint coverage, materials, and labour based on your rates, then generates a professional quote with a clear cost breakdown.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Send & Secure Payments",
+      "desc": "Customers receive their quote instantly with a secure payment link to accept and book the painting job, turning enquiries into scheduled work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the software calculate paint coverage and labour for quotes?",
+      "a": "Yes. Sophiie calculates paint coverage based on room dimensions, surface types, and prep work needed, then applies your labour rates and material costs to generate accurate quotes instantly."
+    },
+    {
+      "q": "Can Sophiie handle after-hours enquiries for painting quotes?",
+      "a": "Yes. Sophiie captures every enquiry 24/7 via phone, SMS, and web forms, qualifies the job details, and generates a quote while the customer is still engaged, just like [AI Quoting Software for Builders](/industries-why-sophiies/quoting-for-builders) does for construction clients."
+    },
+    {
+      "q": "Will the quoting software remember my pricing for different paint jobs?",
+      "a": "Yes. Sophiie stores your pricing for different paint brands, surface treatments, and labour rates, then automatically applies the correct rates to each quote based on the job specifications."
+    },
+    {
+      "q": "Do customers receive professional painting quotes they can accept on the spot?",
+      "a": "Yes. Customers receive a professional quote via SMS or email with a clear breakdown of materials, labour, and total cost, plus a secure payment link to accept the job immediately."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/invoicing-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Painting",
+      "title": "AI Invoice Generator for Painting",
+      "description": "24/7 AI Office Manager for Painting"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI CRM Management for Painting",
+      "title": "AI CRM Management for Painting",
+      "description": "24/7 AI Office Manager for Painting"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-roofers",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI Quoting Software for Roofing",
+      "title": "AI Quoting Software for Roofing",
+      "description": "24/7 AI Office Manager for Roofing"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Quoting Software for Solar",
+      "title": "AI Quoting Software for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/professional-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Office Manager for Painting",
+      "title": "AI Office Manager for Painting",
+      "description": "24/7 AI Office Manager for Painting Businesses"
+    },
+    {
+      "href": "/quoting",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Quoting Software",
+      "title": "AI Quoting Software",
+      "description": "Sophiie's AI Quoting Software for Australian trade businesses"
+    }
+  ]
+}

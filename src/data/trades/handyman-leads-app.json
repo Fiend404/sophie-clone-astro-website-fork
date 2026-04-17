@@ -1,81 +1,81 @@
 {
   "slug": "handyman-leads-app",
   "pageTitle": "Handyman Leads App | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your handyman business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's handyman leads app captures and qualifies enquiries 24/7 from phone, web chat and SMS, turning every opportunity into a sales-ready job for your team.",
   "heroTitle": "Handyman Leads App",
-  "heroSubtitle": "24/7 AI Office Manager for Handyman Services",
+  "heroSubtitle": "Capture and qualify more handyman jobs with AI lead generation",
   "featuresHeading": "Why choose a handyman leads app?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/handyman/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Handyman Services",
-      "desc": "Sophiie answers 24/7, qualifies jobs (repairs, maintenance, installations, furniture assembly), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "24/7 Lead Qualification",
+      "desc": "Sophiie answers your business line 24/7, asking key questions about job type, location, urgency and budget to qualify every enquiry as a sales-ready lead for your handyman team.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/content-5.jpg"
     },
     {
-      "title": "Handyman Leads App with Smart Scheduling",
-      "desc": "Sophiie checks your availability, travel time and job duration to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Website Chat Lead Capture",
+      "desc": "Every website visitor gets instant responses through an AI chatbot that understands handyman services, captures contact details, and books qualified leads directly into your calendar.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Handyman Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, job photos, material lists and status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Smart Lead Scoring",
+      "desc": "Sophiie scores incoming leads based on your criteria like job value, location match and urgency, prioritising high-quality opportunities so you focus on the most promising jobs first.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Handyman Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, arrival times and job updates auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Multi-Channel Lead Consolidation",
+      "desc": "All captured leads\u2014from phone, web chat, SMS and forms\u2014are consolidated into a single dashboard with complete enquiry details, contact information and qualification notes.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Handyman Services",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Automated Lead Routing",
+      "desc": "Once qualified, leads are automatically routed to the right handyman based on skills, location and availability, with seamless handoff to [Handyman Scheduling Software](/industries-why-sophiies/handyman-scheduling-software).",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (general repairs, maintenance, installations, furniture assembly, odd jobs), pricing, and service regions so she understands your business.",
+      "title": "Set your lead criteria",
+      "desc": "Configure Sophiie with your service areas, job types, pricing and qualification criteria so she knows exactly what makes a quality handyman lead.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, AroFlo or other handyman software via Zapier or API.",
+      "title": "Connect enquiry channels",
+      "desc": "Connect your business phone line, embed the web chat widget on your site, and sync your online forms to capture enquiries from every channel.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Automate lead qualification",
+      "desc": "Sophiie qualifies every incoming enquiry by asking key questions about the job, then scores and prioritises leads based on your business rules.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, follow-ups and recurring maintenance reminders all run seamlessly in sync.",
+      "title": "Route and follow up",
+      "desc": "Qualified leads are routed to the right handyman with all details, while automated SMS responses keep potential customers engaged until you follow up.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this handyman leads app work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your handyman business."
+      "q": "Does the app qualify leads before they reach me?",
+      "a": "Yes. Sophiie qualifies every lead by asking about job type, location, urgency and budget, then scores them based on your service criteria so you only follow up on quality opportunities."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing handyman software."
+      "q": "Can Sophiie capture leads from multiple channels?",
+      "a": "Yes. Sophiie captures leads from your website chat, phone calls, SMS and online forms, then consolidates them into a single dashboard with all enquiry details and contact information."
     },
     {
-      "q": "Does the software handle after-hours emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent repairs, lockouts or safety issues."
+      "q": "Will this leads app work with my existing handyman software?",
+      "a": "Yes. Sophiie integrates with [Handyman Management Software](/industries-why-sophiies/handyman-management-software) to automatically push qualified leads into your existing workflow for scheduling and follow-up."
     },
     {
-      "q": "Can Sophiie book jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and job type are checked so appointments are scheduled accurately."
+      "q": "Do customers get immediate responses to their enquiries?",
+      "a": "Yes. Sophiie sends instant SMS responses to every enquiry with a personalised message and estimated timeframe, keeping potential customers engaged while you review the lead details."
     }
   ],
   "otherTrades": [

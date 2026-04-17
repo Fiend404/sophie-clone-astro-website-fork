@@ -1,0 +1,125 @@
+{
+  "slug": "ai-text-messaging-for-electricians",
+  "pageTitle": "AI Text Messaging for Electrical | Sophiie AI",
+  "metaDescription": "Sophiie's AI text messaging for electricians instantly replies, qualifies, and books every SMS enquiry so your sparkies never miss a job while on-site.",
+  "heroTitle": "AI Text Messaging for Electrical",
+  "heroSubtitle": "24/7 AI text messaging that captures and books every electrical job",
+  "featuresHeading": "Why choose AI text messaging for electrical contractors?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg",
+  "features": [
+    {
+      "title": "Instant SMS Response",
+      "desc": "Sophiie instantly replies to every SMS enquiry with a friendly, professional greeting and starts qualifying the electrical job type, location, and urgency.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
+    },
+    {
+      "title": "Smart Electrical Job Qualification",
+      "desc": "The AI asks smart questions to determine if the job requires a licensed electrician, specific qualifications, or emergency response before routing to your team.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
+    },
+    {
+      "title": "Auto-Booking via Text",
+      "desc": "Sophiie automatically books qualified electrical jobs into your scheduling system via SMS, sending customers a confirmed time slot and electrician details.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
+    },
+    {
+      "title": "Appointment Reminders & Rescheduling",
+      "desc": "Customers receive SMS reminders before their electrical appointment and can reschedule via text reply, reducing no-shows and last-minute cancellations.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
+    },
+    {
+      "title": "Post-Job Follow-up Texts",
+      "desc": "Sophiie sends follow-up texts after electrical work is completed to request reviews, schedule maintenance, or quote for additional jobs, similar to [AI Text Messaging for HVAC](/industries-why-sophiies/ai-text-messaging-for-hvac) businesses.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect Your Electrical Business",
+      "desc": "Connect your business phone number and set up your electrical service areas, licence requirements, and standard job questions for Sophiie to use.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture Every SMS Enquiry",
+      "desc": "Sophiie starts answering every incoming SMS 24/7, greeting customers and asking qualifying questions about their electrical needs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Qualify & Route Electrical Jobs",
+      "desc": "The AI determines job urgency, required electrician qualifications, and location before routing qualified leads to your scheduling system.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm & Follow Up via Text",
+      "desc": "Sophiie sends SMS confirmations, reminders, and follow-ups throughout the job lifecycle, keeping customers informed via text.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the AI understand electrical job enquiries over text?",
+      "a": "Yes. Sophiie qualifies every SMS enquiry to confirm the electrical job type, location, and urgency before passing it to your team, just like our [AI Text Messaging for Fire Services](/industries-why-sophiies/ai-text-messaging-for-fire-services) does for emergency callouts."
+    },
+    {
+      "q": "Will customers get SMS confirmations and reminders?",
+      "a": "Yes. Sophiie sends SMS confirmations, appointment reminders, and follow-up texts after every electrical job, keeping customers informed at every stage."
+    },
+    {
+      "q": "Can the AI handle multiple text conversations at once?",
+      "a": "Yes. Sophiie can handle multiple concurrent SMS conversations with different customers, ensuring no electrical enquiry gets missed while your team is on-site."
+    },
+    {
+      "q": "Does it work with our existing electrical business software?",
+      "a": "Yes. Sophiie integrates with your existing electrical business systems to sync customer details and job notes, maintaining continuity across all communications."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-chatbot-for-electricians",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "AI Chat Bot for Electrical",
+      "title": "AI Chat Bot for Electrical",
+      "description": "24/7 AI Office Manager for Electrical"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-electricians",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "AI Email Responder for Electrical",
+      "title": "AI Email Responder for Electrical",
+      "description": "24/7 AI Office Manager for Electrical"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "AI Text Messaging for Fencing",
+      "title": "AI Text Messaging for Fencing",
+      "description": "24/7 AI Office Manager for Fencing"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-fire-services",
+      "img": "https://sophie-trade-images.b-cdn.net/fire-services/trade-banner.jpg",
+      "alt": "AI Text Messaging for Fire Services",
+      "title": "AI Text Messaging for Fire Services",
+      "description": "24/7 AI Office Manager for Fire Services"
+    },
+    {
+      "href": "/industries-why-sophiies/electricians",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "AI Office Manager for Electrical",
+      "title": "AI Office Manager for Electrical",
+      "description": "24/7 AI Office Manager for Electrical Businesses"
+    },
+    {
+      "href": "/ai-text-messaging",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "AI Text Messaging",
+      "title": "AI Text Messaging",
+      "description": "Sophiie's AI Text Messaging for Australian trade businesses"
+    }
+  ]
+}

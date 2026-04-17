@@ -1,81 +1,81 @@
 {
   "slug": "pest-control-billing-software",
   "pageTitle": "Pest Control Billing Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Automate invoicing and payments for your pest control business. Sophiie generates quotes, sends invoices, processes payments, and chases overdue accounts while you focus on treatments.",
+  "metaDescription": "Sophiie's pest control billing software automates invoicing, payment processing and account chasing so your business gets paid faster without manual paperwork.",
   "heroTitle": "Pest Control Billing Software",
-  "heroSubtitle": "24/7 AI Office Manager for Pest Control Invoicing & Payments",
-  "featuresHeading": "Why choose pest control billing software?",
+  "heroSubtitle": "Automated invoicing and payment collection for Australian pest control businesses",
+  "featuresHeading": "Why choose Sophiie's pest control billing software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Pest Control",
-      "desc": "Sophiie answers 24/7, captures billing enquiries, takes payment details over the phone and logs every transaction. With 61% of Australians using apps for voice calls in 2024 and phone scams rising, having a trusted AI handle sensitive billing information protects your business reputation while ensuring no payment query goes unanswered.",
+      "title": "Automatic Invoice Generation",
+      "desc": "Sophiie generates branded invoices automatically when pest control jobs are marked complete, with accurate GST calculations and payment terms that sync directly to your accounting software.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
     },
     {
-      "title": "Automated Invoicing for Pest Control Services",
-      "desc": "Generate branded invoices instantly when jobs complete. Sophiie syncs with Xero and other accounting software to ensure GST, payment terms and customer details are always accurate\u2014meeting ATO electronic record-keeping requirements without manual data entry.",
+      "title": "Recurring Billing for Contracts",
+      "desc": "Set up recurring billing for regular pest control contracts, with automated payment processing and failed payment retry logic to ensure consistent cash flow without manual follow-up.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
     },
     {
-      "title": "Quote-to-Cash Management for Pest Control",
-      "desc": "Convert quotes to invoices automatically once customers approve. Track payment status, send reminders for overdue accounts and maintain a complete financial timeline from first enquiry to paid invoice in one centralised system that supports smoother cash flow management.",
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends automated payment reminders via SMS and email, with escalating follow-ups for overdue accounts to reduce time spent chasing unpaid pest control service fees.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Billing & Payments",
-      "desc": "Send automated payment reminders, invoice confirmations and receipt notifications via SMS and email. Centralised messaging threads keep billing conversations organised and reduce time spent chasing unpaid pest control service fees, matching how Australians now prefer to communicate.",
+      "title": "Secure Payment Processing",
+      "desc": "Securely capture credit card details during calls and process payments instantly, with automatic reconciliation back to your accounting software and customer records.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Billing Queries",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. It answers enquiries about invoice status, pricing and payment options 24/7, turning billing questions into settled accounts without interrupting your field work.",
+      "title": "Complete Payment Tracking",
+      "desc": "Track every invoice from creation to payment, with real-time visibility into outstanding amounts and ageing reports to manage your pest control business cash flow effectively.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your pest control services, pricing tiers, payment terms and accepted payment methods so she understands your billing workflow.",
+      "title": "Train Sophiie on your services",
+      "desc": "Add your pest control services, pricing tiers, payment terms and accepted payment methods so Sophiie understands your complete billing workflow.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync Xero, QuickBooks, Stripe or other accounting and payment processors via Zapier or API for seamless invoice generation.",
+      "title": "Connect accounting & payments",
+      "desc": "Sync your accounting software like Xero or QuickBooks and connect payment processors for seamless invoice generation and automatic reconciliation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or payment portals on your site for instant billing support.",
+      "title": "Handle billing enquiries 24/7",
+      "desc": "Route billing enquiries to Sophiie who handles invoice queries, payment details and account updates 24/7 without interrupting your field work.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Quotes, invoices, payment reminders, receipt confirmations and overdue account follow-ups all run seamlessly in sync.",
+      "title": "Automate invoicing & reconciliation",
+      "desc": "Invoices generate automatically from completed jobs, with payment reminders sent and accounts reconciled in your accounting software without manual intervention.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this pest control billing software work with our current accounting system?",
-      "a": "Yes. Two-way sync with Xero, QuickBooks and MYOB ensures your pest control invoices, payments and GST records stay accurate without double-entry."
+      "q": "Will this billing software work with our current accounting system?",
+      "a": "Yes. Sophiie integrates with Xero, QuickBooks and MYOB for two-way sync, ensuring your pest control invoices, payments and GST records stay accurate without manual data entry."
     },
     {
       "q": "Can Sophiie take credit card payments over the phone?",
-      "a": "Yes. Sophiie securely captures payment information during calls and can process credit card payments or send instant payment links via SMS to customers."
+      "a": "Yes. Sophiie securely captures payment details during calls and can process credit card payments or send instant payment links via SMS, with automatic reconciliation back to your accounts."
     },
     {
       "q": "Does the software handle recurring billing for regular pest treatments?",
-      "a": "Yes. Set up automated recurring invoices for monthly or quarterly pest control contracts with automatic payment processing and failed payment retry logic."
+      "a": "Yes. Set up automated recurring invoices for regular pest control contracts, with automatic payment processing and failed payment retry logic to ensure consistent cash flow."
     },
     {
       "q": "Can customers view and pay invoices online?",
-      "a": "Yes. Sophiie sends branded invoices with integrated payment links allowing customers to pay immediately by credit card or bank transfer, with automatic reconciliation back to your accounting software."
+      "a": "Yes. Sophiie sends branded invoices with integrated payment links allowing customers to pay immediately online, with automatic reconciliation back to your accounting software like [Pest Control Invoicing Software](/industries-why-sophiies/pest-control-invoices)."
     }
   ],
   "otherTrades": [

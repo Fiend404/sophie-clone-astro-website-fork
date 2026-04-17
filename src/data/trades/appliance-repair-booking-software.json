@@ -1,81 +1,81 @@
 {
   "slug": "appliance-repair-booking-software",
   "pageTitle": "Appliance Repair Booking Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Booking software built for appliance repair businesses. Sophiie captures enquiries, qualifies jobs, schedules technicians, sends confirmations and keeps your calendar full without lifting a finger.",
+  "metaDescription": "Sophiie's booking software for appliance repair businesses captures enquiries 24/7, qualifies repair jobs, schedules technicians and sends confirmations so your calendar stays full.",
   "heroTitle": "Appliance Repair Booking Software",
-  "heroSubtitle": "24/7 AI Office Manager for Appliance Repair Companies",
+  "heroSubtitle": "Self-service booking for appliance repair call-outs",
   "featuresHeading": "Why choose appliance repair booking software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
   "features": [
     {
-      "title": "Online Booking for Appliance Repair Jobs",
-      "desc": "Sophiie takes bookings around the clock via phone, web chat and SMS, qualifying the appliance type (fridge, washer, dryer, oven, dishwasher), fault description and preferred time before writing the job directly into your calendar. No missed calls, no back-and-forth \u2014 the repair is booked before a competitor picks up.",
+      "title": "24/7 Online Repair Booking",
+      "desc": "Customers book fridge, washer, oven and other appliance repairs anytime via phone, web chat or SMS. Sophiie qualifies the appliance type, fault description and preferred time before writing the job directly into your calendar.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
     },
     {
-      "title": "Technician Scheduling & Dispatch",
-      "desc": "Sophiie checks technician availability, travel time between jobs and appliance specialisations to assign the right person to the right repair. Optimal routing reduces windscreen time and fits more jobs into each day without overloading your team.",
+      "title": "Technician Availability Matching",
+      "desc": "Sophiie checks each technician's schedule, specialisations and travel time to assign the right repair expert to every booking. This ensures optimal routing and prevents double-booking, working seamlessly with [Appliance Repair Dispatch Software](/industries-why-sophiies/appliance-repair-dispatch-software).",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
     },
     {
-      "title": "Booking Confirmations & Appointment Reminders",
-      "desc": "Branded confirmations send automatically at booking and reminders follow at intervals you set before the appointment. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, keeping your technicians on the road and your revenue consistent.",
+      "title": "Automated Booking Confirmations",
+      "desc": "Branded SMS confirmations send instantly when a repair is booked, with appointment reminders following at intervals you set. This reduces missed appointments and keeps technicians productive.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
     },
     {
-      "title": "Parts Availability & Rescheduling",
-      "desc": "When a repair requires a part that isn't in stock, Sophiie notifies the customer, holds the booking and sends an automatic follow-up to confirm the return visit once the part arrives. Customers stay informed and jobs don't fall through the cracks during waiting periods.",
+      "title": "Parts-Aware Rescheduling",
+      "desc": "When a repair requires unavailable parts, Sophiie notifies the customer, holds the booking and automatically follows up once parts arrive to schedule the return visit without manual chasing.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
     },
     {
-      "title": "Warranty & Repeat Repair Booking",
-      "desc": "Sophiie logs warranty periods against completed repairs and sends proactive service reminders when they approach expiry. Returning customers can rebook in seconds via SMS link, keeping your calendar full with repeat and warranty work without manual outreach.",
+      "title": "Warranty & Repeat Booking",
+      "desc": "Sophiie tracks warranty periods and sends proactive service reminders when they approach expiry. Returning customers can rebook instantly via SMS link, keeping your schedule full with repeat business. Customer histories are managed in your [Appliance Repair CRM](/industries-why-sophiies/appliance-repair-crm).",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (fridge repair, washing machine repair, dryer repair, oven repair, dishwasher repair), pricing, service regions and technician availability so she books jobs correctly.",
+      "title": "Train Sophiie on your services",
+      "desc": "Add your repair specialisations (fridge, washer, dryer, oven), pricing, service areas and technician availability so Sophiie books jobs correctly.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Calendar & Tools",
-      "desc": "Sync Google Calendar, Outlook, ServiceM8 or Simpro so bookings, reschedules and cancellations update in real time across your whole team.",
+      "title": "Connect your calendars",
+      "desc": "Sync Google Calendar, Outlook or field service apps so bookings, reschedules and cancellations update in real time across your whole team.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or a booking form on your site so every enquiry channel feeds into one scheduler.",
+      "title": "Route enquiries to Sophiie",
+      "desc": "Forward your business line and embed web chat or booking forms so every enquiry channel feeds into one centralised booking system.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Confirmations & Follow-Ups",
-      "desc": "Booking confirmations, appointment reminders, parts-arrival notices and warranty service reminders all send automatically without any manual effort.",
+      "title": "Automate confirmations",
+      "desc": "Booking confirmations, appointment reminders and parts-arrival notifications all send automatically without manual effort.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
       "q": "Can Sophiie book appliance repairs directly into our technicians' calendars?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, ServiceM8 and Simpro, checking availability and travel time before confirming a slot \u2014 so no double-bookings and no gaps."
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and field service apps, checking availability and travel time before confirming a slot \u2014 so no double-bookings and no gaps."
     },
     {
       "q": "Does the booking software send appointment reminders automatically?",
-      "a": "Yes. Sophiie sends branded SMS and email reminders at intervals you set, which have been shown to reduce missed appointments by around 32%."
+      "a": "Yes. Sophiie sends branded SMS reminders at intervals you set, reducing missed appointments and keeping technicians productive on the road."
     },
     {
       "q": "What happens when a repair needs a part that isn't in stock?",
-      "a": "Sophiie notifies the customer, holds the booking and sends an automatic follow-up once the part arrives to lock in the return visit without any manual chasing."
+      "a": "Sophiie notifies the customer, holds the booking and sends an automatic follow-up once the part arrives to lock in the return visit without manual chasing."
     },
     {
       "q": "Can customers rebook or reschedule without calling the office?",
-      "a": "Yes. Customers receive a self-service booking link by SMS or email so they can reschedule or confirm their appointment at any time, reducing inbound calls to your team."
+      "a": "Yes. Customers receive a self-service booking link by SMS so they can reschedule anytime, reducing inbound calls. This integrates with [Appliance Repair Scheduling App](/industries-why-sophiies/appliance-repair-scheduling-app) for mobile convenience."
     }
   ],
   "otherTrades": [

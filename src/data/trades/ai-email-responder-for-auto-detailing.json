@@ -1,0 +1,125 @@
+{
+  "slug": "ai-email-responder-for-auto-detailing",
+  "pageTitle": "AI Email Responder for Auto Detailing | Sophiie AI",
+  "metaDescription": "Sophiie's AI email responder for auto detailing reads, understands, and replies to every enquiry instantly, turning email leads into confirmed bookings 24/7.",
+  "heroTitle": "AI Email Responder for Auto Detailing",
+  "heroSubtitle": "24/7 AI email responses that convert detailing enquiries into booked appointments",
+  "featuresHeading": "Why choose Sophiie's AI email responder for auto detailing?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg",
+  "features": [
+    {
+      "title": "Instant Enquiry Reading & Reply",
+      "desc": "Sophiie instantly reads every email enquiry for ceramic coating, paint correction, or interior detailing requests and replies with your next available booking slots, 24/7.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
+    },
+    {
+      "title": "Vehicle & Service Type Detection",
+      "desc": "The AI understands vehicle make/model, service type, and preferred timeframe from customer emails, ensuring replies are accurate and relevant to each detailing job.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
+    },
+    {
+      "title": "Automated Booking Slot Inclusion",
+      "desc": "Sophiie automatically includes your available booking slots in every reply, with direct calendar links so customers can confirm their detailing appointment instantly.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
+    },
+    {
+      "title": "Automated Follow-up Sequences",
+      "desc": "If a customer doesn't confirm their slot, Sophiie sends gentle follow-up emails to recover the booking, maximising your conversion from email enquiries to booked jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
+    },
+    {
+      "title": "Custom Service Menu Training",
+      "desc": "Sophiie learns your specific detailing packages, pricing, and add-ons, ensuring every email reply accurately represents your services, just like [AI Email Responder for Plumbing](/industries-why-sophiies/ai-email-responder-for-plumbers) handles plumbing job quotes.",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your services",
+      "desc": "Teach Sophiie your detailing service menu, pricing tiers, available booking slots, and typical enquiry questions so it replies accurately every time.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every email enquiry",
+      "desc": "Sophiie monitors your business email inbox 24/7, instantly reading every new enquiry for ceramic coating, paint correction, or interior detailing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Analyse & draft personalised reply",
+      "desc": "The AI analyses the email for vehicle details, service type, and preferred timeframe, then drafts a personalised reply with your next available booking slots.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Send reply & follow up",
+      "desc": "Sophiie sends the reply instantly with calendar links for confirmation, then follows up automatically if the customer doesn't book to recover the appointment.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will Sophiie understand what type of detailing service a customer needs?",
+      "a": "Yes. Sophiie reads every enquiry for service type (ceramic coating, paint correction, interior detailing), vehicle make/model, and preferred timeframe, then replies instantly with your next available booking slots and a link to confirm."
+    },
+    {
+      "q": "How quickly does the AI email responder reply to detailing enquiries?",
+      "a": "Absolutely. Sophiie replies within minutes, 24/7, including after-hours and weekends when most detailing enquiries arrive, ensuring no potential booking slips through the cracks."
+    },
+    {
+      "q": "Can the AI be trained on our specific detailing packages and pricing?",
+      "a": "Yes. Sophiie can be trained on your exact service menu, pricing tiers, and add-ons, so every reply accurately reflects your offerings without manual oversight, similar to how [AI Email Responder for Electrical](/industries-why-sophiies/ai-email-responder-for-electricians) handles electrical job quotes."
+    },
+    {
+      "q": "Does Sophiie follow up if a customer doesn't book after the initial reply?",
+      "a": "Yes. Sophiie sends automated follow-up emails if a customer doesn't confirm their booking slot, gently nudging them to secure their appointment and recover potentially lost revenue."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Auto Detailing",
+      "title": "AI Scheduling Assistant for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Quoting Software for Auto Detailing",
+      "title": "AI Quoting Software for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-bricklayers",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Email Responder for Bricklaying",
+      "title": "AI Email Responder for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Email Responder for Builders",
+      "title": "AI Email Responder for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Office Manager for Auto Detailing",
+      "title": "AI Office Manager for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing Businesses"
+    },
+    {
+      "href": "/ai-email-responder",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Email Responder",
+      "title": "AI Email Responder",
+      "description": "Sophiie's AI Email Responder for Australian trade businesses"
+    }
+  ]
+}

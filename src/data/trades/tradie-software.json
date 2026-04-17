@@ -1,81 +1,81 @@
 {
   "slug": "tradie-software",
   "pageTitle": "Tradie Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your tradie business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules work, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's tradie software centralises job booking, scheduling, and field management for Australian trade businesses, keeping every job organised from enquiry to completion.",
   "heroTitle": "Tradie Software",
-  "heroSubtitle": "24/7 AI Office Manager for Tradies",
-  "featuresHeading": "Why choose tradie software?",
+  "heroSubtitle": "Complete business management software for Australian trade businesses",
+  "featuresHeading": "Why choose Sophiie's tradie software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/tradies/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/tradies/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Tradies",
-      "desc": "Sophiie answers 24/7, qualifies jobs (plumbing, electrical, carpentry, roofing, general maintenance), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Centralised Job Booking",
+      "desc": "Sophiie captures every enquiry across phone, SMS, and web forms, then automatically books jobs into your tradies' calendars based on location, trade type, and availability. This creates a single source of truth for all incoming work, eliminating double-bookings and missed opportunities.",
       "img": "https://sophie-trade-images.b-cdn.net/tradies/content-5.jpg"
     },
     {
-      "title": "Tradie Scheduling Software",
-      "desc": "Sophiie checks your availability, travel time and job locations to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Trade Scheduling",
+      "desc": "Jobs are intelligently assigned to the right tradie based on trade specialisation, licence requirements, and service suburbs, with realistic travel buffers between appointments. This works seamlessly with [Tradie Jobs Software](/industries-why-sophiies/tradie-jobs) to ensure efficient job allocation across your team.",
       "img": "https://sophie-trade-images.b-cdn.net/tradies/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Tradies",
-      "desc": "Capture details at first contact and keep assignments, site notes, job photos, materials used and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Field Management Integration",
+      "desc": "All job details captured during booking flow directly to your tradies in the field, including customer contact information, job specifications, and site notes. This eliminates double data entry and ensures technicians have everything they need on-site.",
       "img": "https://sophie-trade-images.b-cdn.net/tradies/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Tradie Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, arrival ETAs and follow-ups auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Automated Customer Communications",
+      "desc": "From booking confirmations to arrival ETAs and follow-up messages, Sophiie handles all customer communications automatically. This keeps clients informed while freeing up your tradies to focus on the job at hand.",
       "img": "https://sophie-trade-images.b-cdn.net/tradies/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Tradies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Multi-Trade Business Management",
+      "desc": "Sophiie supports plumbing, electrical, carpentry, roofing, and general maintenance businesses within a single platform, making it ideal for multi-trade operations or businesses expanding into new service areas. Manage diverse trade teams efficiently with [Plumber Software](/industries-why-sophiies/plumber-software) and [HVAC Software](/industries-why-sophiies/hvac-software) integrations available.",
       "img": "https://sophie-trade-images.b-cdn.net/tradies/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your trade services (plumbing, electrical, carpentry, roofing, general handyman), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Trade Services",
+      "desc": "Set up your trade specialisations, service suburbs, licence requirements, and pricing so Sophiie understands exactly what services your business offers.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other tradie software via Zapier or API.",
+      "title": "Connect Your Business Tools",
+      "desc": "Integrate with your existing calendar system, accounting software, and field management tools to create a seamless workflow across your entire operation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Route All Customer Enquiries",
+      "desc": "Forward your business calls to Sophiie and embed web forms on your site so every enquiry is captured and qualified automatically, day or night.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, job reminders and follow-ups all run seamlessly in sync.",
+      "title": "Automate Job Management",
+      "desc": "Let Sophiie handle booking confirmations, technician assignments, job tracking, and customer communications while you focus on delivering quality trade work.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this tradie software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your tradie business."
+      "q": "Does this software work for multiple different trade businesses?",
+      "a": "Yes. Sophiie's tradie software is designed to handle plumbing, electrical, carpentry, roofing, and general maintenance businesses within a single platform, making it ideal for multi-trade operations or businesses expanding into new service areas."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing tradie software."
+      "q": "Can Sophiie match jobs to tradies with the right qualifications?",
+      "a": "Yes. Once you configure each tradie's licence class, trade specialisation, and service suburbs, Sophiie only assigns jobs to qualified technicians who are available in the customer's area."
     },
     {
-      "q": "Does the software handle after-hours emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call tradies for urgent call-outs."
+      "q": "How does the software handle scheduling across different trade types?",
+      "a": "Sophiie intelligently schedules jobs based on trade specialisation, ensuring plumbing jobs go to plumbers and electrical work goes to electricians. This works seamlessly with specialised tools like [HVAC Work Order Software](/industries-why-sophiies/hvac-work-order-software) for heating and cooling contractors."
     },
     {
-      "q": "Can Sophiie book jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and job types are checked so work is assigned to the right tradie."
+      "q": "Can we manage both field work and office administration in one system?",
+      "a": "Yes. Sophiie centralises both field management and office administration, keeping job details, customer communications, and scheduling all in one organised platform that's accessible to both office staff and technicians in the field."
     }
   ],
   "otherTrades": [

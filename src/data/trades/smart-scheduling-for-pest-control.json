@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-pest-control",
+  "pageTitle": "AI Scheduling Assistant for Pest Control | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for pest control books, reschedules, and optimises every rodent treatment and termite inspection so your licensed technicians arrive on time without admin.",
+  "heroTitle": "AI Scheduling Assistant for Pest Control",
+  "heroSubtitle": "Smarter scheduling for Australian pest control businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for pest control?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg",
+  "features": [
+    {
+      "title": "Licence-Based Job Matching",
+      "desc": "Every enquiry for rodent control, termite inspections, or general pest treatments is automatically matched to the first available licensed technician based on their service suburbs and qualifications.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
+    },
+    {
+      "title": "Smart Appointment Rescheduling",
+      "desc": "Sophiie rebooks appointments into the next compatible slot when a job runs over or a customer needs to change their time, then notifies both parties via SMS to minimise disruptions.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
+    },
+    {
+      "title": "Travel-Aware Service Windows",
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs, ensuring back-to-back pest treatments never clash and your technicians can move efficiently between properties.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
+    },
+    {
+      "title": "Repeat Customer Recognition",
+      "desc": "Sophiie automatically identifies repeat customers and schedules their regular pest treatments, pulling property details and history to skip repetitive questions and ensure consistent service. This complements our [AI Quoting Software for Pest Control](/industries-why-sophiies/quoting-for-pest-control) for initial customer capture.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
+    },
+    {
+      "title": "Automated Customer Confirmations",
+      "desc": "Customers receive SMS confirmations with their scheduled time window and a self-service reschedule link, reducing no-shows and giving them control over their appointment details.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your team",
+      "desc": "Load each pest controller's licence type, certified treatment areas, and working hours so Sophiie knows exactly who can handle which rodent, termite, or general pest job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every pest enquiry",
+      "desc": "Incoming calls, SMS, and web form enquiries for pest treatments are qualified 24/7 and routed into the scheduling engine with no manual triage required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-slot into the calendar",
+      "desc": "Sophiie matches the pest control job to the best available licensed technician and books it into their diary with appropriate travel buffers between suburbs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and remind customers",
+      "desc": "Customers get an SMS confirmation and reminder before their service, with a self-service reschedule link if their plans change, keeping them informed and reducing no-shows.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the scheduler assign jobs to the right licensed pest controller?",
+      "a": "Yes. Sophiie automatically assigns pest control jobs to technicians based on their licence type, service suburbs, and availability, ensuring every rodent treatment or termite inspection goes to the right specialist. For managing the full job lifecycle after scheduling, explore our [AI Jobs Manager for Tradies](/industries-why-sophiies/jobs-manager-for-pest-control)."
+    },
+    {
+      "q": "Will customers receive a confirmation of their scheduled service?",
+      "a": "Yes. Customers receive an SMS confirmation with the technician's name, scheduled service window, and a self-service link to reschedule if needed, giving them flexibility and reducing your admin load."
+    },
+    {
+      "q": "Can the system recognise and schedule repeat customers?",
+      "a": "Yes. Sophiie automatically identifies and flags repeat customers, pulling their property details and treatment history from your [AI CRM Management for Pest Control](/industries-why-sophiies/customer-crm-for-pest-control) to schedule follow-up services without repeating the same questions."
+    },
+    {
+      "q": "What happens if a customer needs to reschedule their pest treatment?",
+      "a": "Yes. Sophiie can rebook appointments into the next suitable slot based on technician qualifications and availability, then automatically notify both the customer and the technician via SMS to keep everyone informed."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Quoting Software for Pest Control",
+      "title": "AI Quoting Software for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Pest Control",
+      "title": "AI Invoice Generator for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-plasterers",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Plastering",
+      "title": "AI Scheduling Assistant for Plastering",
+      "description": "24/7 AI Office Manager for Plastering"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Plumbing",
+      "title": "AI Scheduling Assistant for Plumbing",
+      "description": "24/7 AI Office Manager for Plumbing"
+    },
+    {
+      "href": "/industries-why-sophiies/pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Office Manager for Pest Control",
+      "title": "AI Office Manager for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

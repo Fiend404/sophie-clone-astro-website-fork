@@ -1,81 +1,81 @@
 {
   "slug": "retail-flooring-software",
   "pageTitle": "Retail Flooring Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your flooring retail business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules installations, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's retail flooring software schedules measure appointments, coordinates installer availability, and manages job timelines so your flooring business books more installations with less admin.",
   "heroTitle": "Retail Flooring Software",
-  "heroSubtitle": "24/7 AI Office Manager for Flooring Companies",
-  "featuresHeading": "Why choose retail flooring software?",
+  "heroSubtitle": "Streamlined scheduling and job management for Australian flooring retailers",
+  "featuresHeading": "Why choose Sophiie's retail flooring software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Retail Flooring",
-      "desc": "Sophiie answers 24/7, qualifies jobs (carpet, timber, tile, vinyl, laminate, commercial and residential), books measure appointments into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Measure Appointment Booking",
+      "desc": "Sophiie books measure appointments directly into your team's calendar based on location, product type, and installer availability \u2014 no double-booking or manual diary entries. This integrates seamlessly with your [Flooring Business Software](/industries-why-sophiies/flooring-software) for complete workflow management.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg"
     },
     {
-      "title": "Flooring Scheduling Software",
-      "desc": "Sophiie checks installer availability, travel time and stock delivery dates to propose ideal measure and installation slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Installer Availability Coordination",
+      "desc": "The software checks each installer's schedule, specialisation (carpet, timber, tile), and travel time to assign jobs efficiently, minimising downtime between flooring installations.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Flooring Companies",
-      "desc": "Capture site details at first contact and keep measure notes, product selections, installation photos and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between sales and install crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Product-Specific Job Matching",
+      "desc": "Sophiie matches flooring enquiries to installers qualified for that material type, ensuring vinyl specialists handle vinyl jobs and timber experts take timber installations.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Retail Flooring Business",
-      "desc": "Centralise SMS and email so quotes, installation confirmations, care instructions and installer ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Timeline Management for Flooring Projects",
+      "desc": "Track every job from measure appointment through product ordering to installation day, with automated reminders keeping customers informed at each stage of their flooring project.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Flooring Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about carpet types, timber pricing, stock availability and booking measures, turning casual browsing into booked appointments.",
+      "title": "Stock Availability Integration",
+      "desc": "The software checks product lead times when scheduling installations, ensuring jobs are booked only when materials are available or will arrive on time, preventing scheduling conflicts.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your products (carpet, timber, tile, vinyl, laminate, hybrid flooring), pricing structure, service regions and measure-to-install workflows so she understands your business.",
+      "title": "Configure Your Flooring Products",
+      "desc": "Set up your carpet, timber, tile, vinyl, and laminate offerings with typical installation times and specialist installer requirements.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, Floorsoft, RFMS, Simpro or other flooring software via Zapier or API.",
+      "title": "Sync Installer Calendars",
+      "desc": "Connect each flooring installer's schedule so Sophiie knows exactly who's available for measure appointments and installations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Capture Flooring Enquiries",
+      "desc": "Incoming calls, web forms, and messages are automatically qualified and entered into the retail flooring software for scheduling.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Measure bookings, quotes, invoices, installation reminders and follow-ups all run seamlessly in sync.",
+      "title": "Automate Job Assignment",
+      "desc": "Sophiie matches each flooring job to the right installer based on product type, location, and availability, then books the entire timeline from measure to installation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this retail flooring software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your flooring business."
+      "q": "Can the software handle different flooring product types?",
+      "a": "Yes. Once you configure your carpet, timber, tile, vinyl, and laminate products, Sophiie matches each enquiry to installers qualified for that specific material type."
     },
     {
-      "q": "Can we keep using our existing flooring CRM or inventory software?",
-      "a": "Yes. Use Zapier or API to push contacts, quotes and job activities to your existing retail flooring software or CRM."
+      "q": "Does it check installer availability before booking?",
+      "a": "Yes. The software syncs with each installer's calendar and only schedules jobs when they're available, factoring in travel time between flooring installations."
     },
     {
-      "q": "Does the software handle after-hours flooring enquiries?",
-      "a": "Yes. AI phone answering runs 24/7 to capture evening and weekend enquiries about stock availability, pricing and booking measures."
+      "q": "Can Sophiie coordinate measure-to-installation timelines?",
+      "a": "Yes. The software manages the complete workflow from measure appointment through product ordering to installation day, with automated customer updates at each stage. This complements specialised [Retail Flooring Estimating Software](/industries-why-sophiies/retail-flooring-estimating-software) for accurate quoting."
     },
     {
-      "q": "Can Sophiie book measure appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and flooring-specific systems. Availability, travel time and installer skills are checked so appointments are assigned to the right person."
+      "q": "Will it integrate with our existing flooring systems?",
+      "a": "Yes. Sophiie connects with popular flooring software via Zapier or API, ensuring your scheduling data flows seamlessly into your existing business management tools."
     }
   ],
   "otherTrades": [

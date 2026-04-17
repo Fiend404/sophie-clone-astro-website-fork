@@ -1,81 +1,81 @@
 {
   "slug": "pest-control-invoice-software",
   "pageTitle": "Pest Control Invoice Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Automate billing for your pest control business with AI invoice software. Sophiie generates quotes, creates invoices, sends payment reminders, and syncs with Xero\u2014so you get paid faster without the admin.",
+  "metaDescription": "Sophiie's pest control invoice software automates billing, sends instant invoices, tracks payments, and syncs with accounting software so you get paid faster without manual paperwork.",
   "heroTitle": "Pest Control Invoice Software",
-  "heroSubtitle": "24/7 AI Office Manager for Pest Control Billing & Invoicing",
-  "featuresHeading": "Why choose pest control invoice software?",
+  "heroSubtitle": "Automated invoicing and payment processing for Australian pest control businesses",
+  "featuresHeading": "Why choose Sophiie's pest control invoice software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Pest Control Billing",
-      "desc": "Sophiie answers billing enquiries 24/7, captures payment details securely, processes card payments over the phone, and stores transaction transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Invoice Generation",
+      "desc": "Sophiie automatically generates professional invoices from completed pest control jobs, calculating treatment costs, materials, and GST with Australian tax compliance built-in.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
     },
     {
-      "title": "Pest Control Invoicing Software with Instant Billing",
-      "desc": "Generate professional invoices immediately after job completion, with automatic calculation of treatment costs, materials, and taxes. Sophiie syncs with your accounting software to eliminate double-entry. Electronic invoicing aligns with ATO guidance that digital records help businesses meet their obligations and reduces the payment delays common with manual billing.",
+      "title": "Instant Delivery & Payment Tracking",
+      "desc": "Invoices are sent instantly via SMS or email with secure payment links, and Sophiie tracks open invoices while sending automated reminders to reduce overdue accounts.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
     },
     {
-      "title": "Field Invoicing Software for Pest Control",
-      "desc": "Create and send invoices directly from the field as soon as treatment is complete. Capture digital signatures, process mobile payments, and update job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between technicians and administrators and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Seamless Accounting Integration",
+      "desc": "Every invoice syncs with your accounting software, reconciling payments automatically and providing real-time cash flow visibility for your pest control business.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Payment Reminders",
-      "desc": "Centralise SMS and email to automate invoice delivery, payment reminders, and payment confirmations while replies thread back to the customer record. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines. Timely automated reminders significantly reduce overdue accounts and improve cash flow.",
+      "title": "Mobile Field Invoicing",
+      "desc": "Technicians can create and send invoices from the field with mobile payment processing, digital signatures, and job completion photos attached for transparency.",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Quotes & Pricing",
-      "desc": "Give your website visitors immediate pricing support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about treatment costs, provides instant quotes based on property details, and converts pricing discussions into booked jobs with prepared invoice templates.",
+      "title": "Complex Treatment Billing",
+      "desc": "Sophiie handles complex billing scenarios like termite treatment contracts, commercial service agreements, and recurring maintenance plans with automated invoicing schedules. This complements broader business tools like [Pest Control Management Software](/industries-why-sophiies/pest-control-management-software).",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your service menu, pricing tiers, treatment costs, and payment terms so she understands your billing structure and can generate accurate invoices.",
+      "title": "Set up your billing rules",
+      "desc": "Configure your pest control service menu, pricing tiers, treatment costs, and payment terms so Sophiie understands your billing structure.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync Xero, QuickBooks, MYOB or Stripe via Zapier or API for seamless accounting reconciliation and payment processing.",
+      "title": "Sync your accounting software",
+      "desc": "Connect Xero, QuickBooks, or MYOB for automatic invoice reconciliation and payment tracking without manual data entry.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms to capture billing enquiries and payment details 24/7.",
+      "title": "Generate invoices from completed jobs",
+      "desc": "Complete pest control treatments trigger automatic invoice generation with accurate calculations for materials, labour, and GST.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Quotes convert to invoices automatically upon job completion, payment reminders send on schedule, and cash flow updates in real-time across your pest control business.",
+      "title": "Automate delivery and follow-up",
+      "desc": "Invoices are delivered instantly, payment reminders are sent automatically, and all transactions sync to your accounting platform in real-time.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this pest control invoice software work with our current accounting system?",
-      "a": "Yes. Two-way sync with Xero, QuickBooks, MYOB and other accounting platforms keeps your books balanced automatically and eliminates double data entry."
+      "q": "Will this invoice software integrate with our accounting system?",
+      "a": "Yes. Sophiie syncs with Xero, QuickBooks, and MYOB to automatically reconcile invoices and payments, eliminating manual data entry and keeping your pest control books accurate."
     },
     {
-      "q": "Can we take deposits or progress payments for large commercial pest control jobs?",
-      "a": "Yes. Sophiie handles deposit collection, milestone billing, and final invoice generation for complex commercial contracts and termite treatments."
+      "q": "Can we invoice for different pest control treatments and service types?",
+      "a": "Yes. Sophiie can generate invoices for termite treatments, commercial contracts, and recurring services, with automated payment reminders sent via SMS and email to keep cash flowing."
     },
     {
-      "q": "Does the software support mobile payment processing in the field?",
-      "a": "Yes. Technicians can generate invoices, process card payments via mobile, and email receipts immediately after treatment completion, reducing the delay between job done and payment received."
+      "q": "Can our pest control technicians invoice on-site after treatments?",
+      "a": "Yes. Technicians can create and send invoices from the field using the mobile app, with integrated payment processing and digital signatures to get paid before leaving the property."
     },
     {
-      "q": "Can Sophiie handle overdue payment follow-ups?",
-      "a": "Yes. Automated payment reminders escalate politely through SMS and email sequences, reducing the administrative burden of chasing late payments while maintaining positive customer relationships."
+      "q": "Does the software handle overdue payment follow-ups automatically?",
+      "a": "Yes. Sophiie automatically sends polite payment reminders and escalates overdue accounts, reducing manual follow-up while maintaining professional customer relationships. For broader business management, consider [Pest Control Business Software](/industries-why-sophiies/pest-control-business-software)."
     }
   ],
   "otherTrades": [

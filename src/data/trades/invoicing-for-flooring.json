@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-flooring",
+  "pageTitle": "AI Invoice Generator for Flooring | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for flooring businesses creates professional invoices automatically from job details, saving floor layers hours of admin each week.",
+  "heroTitle": "AI Invoice Generator for Flooring",
+  "heroSubtitle": "24/7 AI Invoice Generator for Flooring Businesses",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for flooring?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg",
+  "features": [
+    {
+      "title": "Flooring-Specific Invoice Templates",
+      "desc": "Pre-built templates include line items for timber, carpet, vinyl, underlay, and installation labour with correct Australian tax codes. Similar specialised templates are used by [AI Invoice Generator for Carpentry](/industries-why-sophiies/invoicing-for-carpenters) for joinery work.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg"
+    },
+    {
+      "title": "Automatic Materials Calculation",
+      "desc": "Sophiie converts room measurements into material quantities and costs based on your supplier pricing, eliminating manual calculations for flooring estimates and invoices.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg"
+    },
+    {
+      "title": "Progress Payment Invoicing",
+      "desc": "Set up milestone payments for large flooring projects, with automatic invoice generation when each stage completes and deposits hit your account.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg"
+    },
+    {
+      "title": "Client-Specific Pricing Rules",
+      "desc": "Apply custom pricing tiers for commercial clients, repeat customers, or volume discounts directly within the invoice generation workflow.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
+    },
+    {
+      "title": "Integrated Payment Tracking",
+      "desc": "Every generated invoice includes payment status tracking and automated reminders for overdue amounts, keeping your flooring business cashflow healthy.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Flooring Services",
+      "desc": "Set up your standard flooring materials, labour rates, and installation packages so Sophiie knows exactly what to include on invoices.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture Job Details",
+      "desc": "As flooring jobs are booked or completed, Sophiie automatically gathers room measurements, material selections, and labour hours needed for invoicing.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Review Auto-Generated Draft",
+      "desc": "Sophiie creates a complete invoice draft with correct calculations, GST, and payment terms ready for your quick approval.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Send and Track Payments",
+      "desc": "With one click, invoices go to clients via email or SMS with integrated payment links, while Sophiie tracks what's paid and what's overdue.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the invoice generator handle different flooring materials and rates?",
+      "a": "Yes. You configure timber, carpet, vinyl, laminate, and underlay with their respective costs per square metre, and Sophiie automatically calculates totals based on room measurements."
+    },
+    {
+      "q": "Does it include Australian GST and tax requirements?",
+      "a": "Yes. All invoices are generated with correct GST calculations, ABN display, and tax invoice formatting required for Australian flooring businesses."
+    },
+    {
+      "q": "Can I create invoices for progress payments on large projects?",
+      "a": "Yes. Set up milestone payments for flooring installations, and Sophiie will generate invoices automatically when each phase completes, similar to how [AI Invoice Generator for Builders](/industries-why-sophiies/invoicing-for-builders) handles construction progress billing."
+    },
+    {
+      "q": "Will clients receive payment reminders automatically?",
+      "a": "Yes. Sophiie sends polite payment reminders for overdue invoices and updates payment status automatically when clients pay through integrated payment links."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI CRM Management for Flooring",
+      "title": "AI CRM Management for Flooring",
+      "description": "24/7 AI Office Manager for Flooring"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Flooring",
+      "title": "AI Jobs Manager for Tradies for Flooring",
+      "description": "24/7 AI Office Manager for Flooring"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-handyman",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Handyman",
+      "title": "AI Invoice Generator for Handyman",
+      "description": "24/7 AI Office Manager for Handyman"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-junk-removal",
+      "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Junk Removal",
+      "title": "AI Invoice Generator for Junk Removal",
+      "description": "24/7 AI Office Manager for Junk Removal"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Office Manager for Flooring",
+      "title": "AI Office Manager for Flooring",
+      "description": "24/7 AI Office Manager for Flooring Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

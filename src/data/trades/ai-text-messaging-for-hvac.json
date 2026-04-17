@@ -1,0 +1,125 @@
+{
+  "slug": "ai-text-messaging-for-hvac",
+  "pageTitle": "AI Text Messaging for HVAC | Sophiie AI",
+  "metaDescription": "Sophiie's AI text messaging for HVAC businesses captures, qualifies, and schedules every service enquiry via SMS so your technicians stay booked without manual admin.",
+  "heroTitle": "AI Text Messaging for HVAC",
+  "heroSubtitle": "24/7 AI text messaging that captures and qualifies every HVAC service enquiry",
+  "featuresHeading": "Why choose Sophiie's AI text messaging for HVAC?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg",
+  "features": [
+    {
+      "title": "HVAC-Specific Conversation AI",
+      "desc": "Sophiie's AI understands HVAC-specific terminology like split-systems, ducted heating, and refrigerant leaks, asking relevant questions to qualify every text enquiry without manual intervention.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg"
+    },
+    {
+      "title": "Automatic Enquiry Qualification",
+      "desc": "Every SMS enquiry is automatically qualified for urgency, system type, and preferred time window, then routed to the appropriate HVAC technician or scheduled for a callback.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
+    },
+    {
+      "title": "Automated Customer Updates",
+      "desc": "Sophiie sends SMS appointment confirmations, service reminders, and follow-up messages to keep HVAC customers informed at every stage of their job. It integrates with the same platform used by [AI Text Messaging for Electrical](/industries-why-sophiies/ai-text-messaging-for-electricians) businesses.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg"
+    },
+    {
+      "title": "Two-Way Text Conversations",
+      "desc": "Customers can reply to any Sophiie SMS to reschedule appointments, ask follow-up questions, or request additional HVAC services, with all conversations logged in your job management system.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg"
+    },
+    {
+      "title": "24/7 Enquiry Capture",
+      "desc": "Sophiie handles after-hours and weekend text enquiries for emergency HVAC calls, capturing all details and scheduling callbacks so you never miss potential business. This 24/7 capability is also available for [AI Text Messaging for Solar](/industries-why-sophiies/ai-text-messaging-for-solar-installers) businesses.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your HVAC services",
+      "desc": "Teach Sophiie about your HVAC services, technician specialties, and common customer enquiries so it can have relevant conversations.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every text enquiry",
+      "desc": "Sophiie answers every incoming SMS enquiry 24/7, asking the right questions about system type, symptoms, and preferred time windows.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Qualify and route HVAC jobs",
+      "desc": "Based on the conversation, Sophiie qualifies the job, determines urgency, and either schedules it immediately or books a technician callback.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and remind via SMS",
+      "desc": "Customers receive SMS confirmations with technician details and appointment times, plus automated reminders before the service visit.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the AI understand specific HVAC problems like split-system faults or gas heater issues?",
+      "a": "Yes. Sophiie's AI understands common HVAC issues like split-system faults, gas heater servicing, and ducted air conditioning repairs, and asks the right questions to determine urgency and required technician type."
+    },
+    {
+      "q": "Will customers get SMS confirmations and reminders for their HVAC appointments?",
+      "a": "Yes. Sophiie sends SMS confirmations with technician details, scheduled time windows, and service reminders. Customers can reply directly to the same thread for follow-up questions or rescheduling."
+    },
+    {
+      "q": "How does the AI qualify HVAC service enquiries over text?",
+      "a": "Sophiie qualifies every text enquiry by asking about the HVAC system type, symptoms, and preferred time windows, then routes qualified leads directly to your booking system. It works seamlessly alongside [AI Text Messaging for Plumbing](/industries-why-sophiies/ai-text-messaging-for-plumbers) for businesses offering both services."
+    },
+    {
+      "q": "Does the text messaging work outside business hours for emergency HVAC calls?",
+      "a": "Yes. Sophiie handles after-hours and weekend text enquiries, capturing details and scheduling callbacks for the next business day so you never miss a potential HVAC job."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-chatbot-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Chat Bot for HVAC",
+      "title": "AI Chat Bot for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Email Responder for HVAC",
+      "title": "AI Email Responder for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Text Messaging for Appliance Repair",
+      "title": "AI Text Messaging for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-text-messaging-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Text Messaging for Arborist & Tree Services",
+      "title": "AI Text Messaging for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/air-conditioning-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Office Manager for HVAC",
+      "title": "AI Office Manager for HVAC",
+      "description": "24/7 AI Office Manager for HVAC Businesses"
+    },
+    {
+      "href": "/ai-text-messaging",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Text Messaging",
+      "title": "AI Text Messaging",
+      "description": "Sophiie's AI Text Messaging for Australian trade businesses"
+    }
+  ]
+}

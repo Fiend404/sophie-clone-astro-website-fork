@@ -1,81 +1,81 @@
 {
   "slug": "flooring-estimating-software",
   "pageTitle": "Flooring Estimating Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your flooring business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules measure-ups, sends estimates and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's flooring estimating software calculates exact material quantities, labour costs, and supplier pricing to generate professional estimates instantly for Australian flooring businesses.",
   "heroTitle": "Flooring Estimating Software",
-  "heroSubtitle": "24/7 AI Office Manager for Flooring Contractors",
-  "featuresHeading": "Why choose flooring estimating software?",
+  "heroSubtitle": "Accurate estimating software for Australian flooring contractors",
+  "featuresHeading": "Why choose Sophiie's flooring estimating software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Flooring Contractors",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential, commercial, carpet, tile, hardwood, vinyl), books measure-up appointments into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Material Calculations",
+      "desc": "Sophiie calculates exact material quantities from room dimensions, factors in industry-standard waste percentages, and generates accurate flooring estimates instantly for carpet, timber, tiles, and vinyl.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg"
     },
     {
-      "title": "Flooring Estimating Software with Smart Takeoffs",
-      "desc": "Sophiie captures square footage, room dimensions and material requirements to generate accurate estimates on the spot. She factors waste calculations, subfloor prep and installation complexity so your quotes reflect true job costs. Behaviourally framed SMS reminders for measure-up appointments have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Labour Cost Estimation",
+      "desc": "Every estimate includes correct labour hours based on flooring type and installation complexity, with rates automatically applied based on your crew's skill levels and service regions.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Flooring Companies",
-      "desc": "Capture details at first contact and keep site measurements, subfloor photos, material selections, installation notes and job status in one timeline from estimate to paid. Centralised digital records support smoother hand-offs between estimators and installation crews, and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Supplier Pricing Integration",
+      "desc": "Sophiie pulls current supplier pricing for flooring materials and accessories, ensuring your estimates always reflect true material costs and protecting your profit margins.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Flooring Business",
-      "desc": "Centralise SMS and email so estimates, confirmations, material delivery ETAs and installation scheduling auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Professional Quote Generation",
+      "desc": "Generate professional, branded estimates with itemised costs, preparation requirements, and installation timelines that can be sent directly to customers with one click.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Flooring Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about flooring types, pricing and availability, turning casual browsing into booked measure-ups.",
+      "title": "Estimate Tracking & Follow-up",
+      "desc": "All estimates are stored in your [Flooring CRM](/industries-why-sophiies/flooring-crm) with customer details and follow-up reminders, creating a complete history for every flooring job.",
       "img": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (carpet, tile, hardwood, vinyl, laminate, epoxy), pricing structures, and service regions so she understands your flooring business.",
+      "title": "Configure Your Pricing",
+      "desc": "Configure your flooring material libraries, labour rates, service regions, and supplier pricing so Sophiie understands your specific estimating requirements.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, FloorPLAN, RFMS, Measure Square or other flooring software via Zapier or API.",
+      "title": "Capture Job Requirements",
+      "desc": "Sophiie captures room dimensions and flooring requirements from customer enquiries to calculate exact material quantities and waste percentages.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-calculate Costs",
+      "desc": "The system automatically calculates material costs, labour hours, and preparation requirements to generate a comprehensive flooring estimate.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Estimates, quotes, invoices, material orders, installation scheduling and follow-ups all run seamlessly in sync.",
+      "title": "Deliver Professional Quote",
+      "desc": "Sophiie sends the professional estimate to the customer via SMS or email and schedules follow-up reminders for quote acceptance.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this flooring estimating software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your flooring business."
+      "q": "Can the estimating software integrate with our existing flooring product database?",
+      "a": "Yes, Sophiie can import existing flooring product libraries and pricing from [Flooring Inventory Software](/industries-why-sophiies/flooring-inventory-software) to ensure material costs are always current in every estimate."
     },
     {
-      "q": "Can we keep using our existing flooring estimating or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, estimates and job activities to your existing flooring software or CRM."
+      "q": "How accurate are the material and labour calculations in the flooring estimates?",
+      "a": "Yes, Sophiie automatically calculates material quantities from room dimensions, includes industry-standard waste percentages, and factors in labour rates to generate accurate flooring estimates."
     },
     {
-      "q": "Does the software handle after-hours flooring enquiries?",
-      "a": "Yes. AI phone answering runs 24/7 with smart routing to on-call estimators for urgent commercial flooring requests or water damage assessments."
+      "q": "Can the software handle commercial flooring projects with multiple suppliers?",
+      "a": "Yes, Sophiie can create detailed commercial flooring quotes with supplier pricing integration and project-specific requirements, working alongside [Commercial Flooring Estimating Software](/industries-why-sophiies/commercial-flooring-estimating-software) for complex projects."
     },
     {
-      "q": "Can Sophiie book measure-up appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. She checks estimator availability and travel time between sites to propose ideal slots for site visits."
+      "q": "Will the estimates look professional enough to send directly to customers?",
+      "a": "Yes, Sophiie generates professional, branded estimates with itemised material, labour, and preparation costs that can be sent directly to customers via SMS or email."
     }
   ],
   "otherTrades": [

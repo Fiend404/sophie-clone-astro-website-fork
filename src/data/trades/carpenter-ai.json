@@ -1,81 +1,81 @@
 {
   "slug": "carpenter-ai",
   "pageTitle": "Carpenter AI | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Transform your carpentry business with AI. Sophiie answers calls 24/7, qualifies jobs, schedules appointments, sends quotes and manages customer communications for carpenters.",
+  "metaDescription": "Sophiie's Carpenter AI automates scheduling for carpentry businesses, matching jobs to the right carpenter, managing calendars, and handling client communications 24/7.",
   "heroTitle": "Carpenter AI",
-  "heroSubtitle": "24/7 AI Office Manager for Carpentry Businesses",
-  "featuresHeading": "Why choose AI for your carpentry business?",
+  "heroSubtitle": "24/7 AI Office Manager that schedules and manages your carpentry team",
+  "featuresHeading": "Why choose Carpenter AI for your carpentry business?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/carpenters/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Carpenters",
-      "desc": "Sophiie answers 24/7, qualifies jobs (framing, decking, renovations, finish carpentry, custom builds), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Smart Carpenter Matching",
+      "desc": "Sophiie's AI learns each carpenter's specialities, service suburbs, and working hours to automatically match incoming jobs to the right team member based on skills and location.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/content-5.jpg"
     },
     {
-      "title": "Carpentry Scheduling Software",
-      "desc": "Sophiie checks your availability, travel time and project duration to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Automated Job Scheduling",
+      "desc": "Every qualified enquiry is slotted into the first available carpenter's calendar with realistic travel buffers between job sites, ensuring efficient scheduling across your team.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Carpentry Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, material lists, progress photos and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Intelligent Rescheduling",
+      "desc": "When plans change, Sophiie automatically finds the next compatible time slot from qualified carpenters and updates the client via SMS, keeping your schedule optimised.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Carpentry Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, material delivery updates and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Client Communication & Reminders",
+      "desc": "Sophiie sends branded SMS confirmations and reminders before each appointment, reducing no-shows and keeping clients informed of their carpenter's arrival time.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Carpentry Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Calendar & Tool Integration",
+      "desc": "Sophiie syncs with your existing calendars and field management tools to maintain a single source of truth for all carpentry appointments and job details.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (framing, decking, renovations, built-ins, finish carpentry), pricing, and service regions so she understands your business.",
+      "title": "Train Sophiie on your team",
+      "desc": "Teach Sophiie about each carpenter's specialities, service areas, and availability so she understands who can handle which type of carpentry work.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other carpentry software via Zapier or API.",
+      "title": "Capture every carpentry enquiry",
+      "desc": "Incoming calls, SMS, and web enquiries are qualified 24/7 to determine project scope and match with appropriate carpenters.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-schedule carpentry jobs",
+      "desc": "Sophiie automatically books qualified jobs into the right carpenter's calendar with travel time buffers between sites.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, project reminders and follow-ups all run seamlessly in sync.",
+      "title": "Confirm and dispatch schedules",
+      "desc": "Clients receive SMS confirmations and reminders, while your team gets daily schedules and job details sent directly to their phones.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this carpenter AI work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your carpentry business."
+      "q": "How does the AI understand what type of carpentry work we do?",
+      "a": "Sophiie's AI learns your carpentry specialities and service areas, then qualifies every enquiry to match the right carpenter with the right job based on skills, location, and availability."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing carpentry software."
+      "q": "Can Sophiie schedule jobs directly into our carpenters' calendars?",
+      "a": "Yes. Sophiie syncs with your team's calendars to check real-time availability, then books jobs directly into the appropriate carpenter's diary with travel buffers between sites. For more advanced quoting needs, consider [Carpentry Quoting Software](/industries-why-sophiies/carpentry-quoting-software)."
     },
     {
-      "q": "Does the AI handle after-hours emergency calls?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call carpenters for urgent repair jobs or structural issues."
+      "q": "Does the AI handle rescheduling if a job runs over or plans change?",
+      "a": "Yes. When a job runs over or a client needs to reschedule, Sophiie automatically finds the next available slot from a qualified carpenter and updates both parties via SMS."
     },
     {
-      "q": "Can Sophiie book carpentry jobs directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and project scope are checked so jobs are scheduled appropriately."
+      "q": "How does the AI qualify incoming carpentry enquiries before scheduling?",
+      "a": "Sophiie qualifies every enquiry 24/7, asking the right questions about project scope, materials, and timelines to ensure only qualified leads are scheduled for your carpenters. This works seamlessly with broader [Carpentry Software](/industries-why-sophiies/carpentry-software) for end-to-end business management."
     }
   ],
   "otherTrades": [

@@ -1,81 +1,81 @@
 {
   "slug": "appliance-repair-dispatch-software",
   "pageTitle": "Appliance Repair Dispatch Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Dispatch software built for appliance repair companies. Sophiie assigns the right technician to every job, optimises routing, tracks job status in real time and keeps customers updated from booking to completion.",
+  "metaDescription": "Sophiie's dispatch software for appliance repair businesses assigns the right technician, optimises daily routes, and tracks every job in real time so repairs run smoothly from booking to completion.",
   "heroTitle": "Appliance Repair Dispatch Software",
-  "heroSubtitle": "24/7 AI Office Manager for Appliance Repair Companies",
-  "featuresHeading": "Why choose appliance repair dispatch software?",
+  "heroSubtitle": "Smart technician dispatch for Australian appliance repair companies",
+  "featuresHeading": "Why choose Sophiie's appliance repair dispatch software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
   "features": [
     {
-      "title": "Smart Technician Dispatch for Appliance Repair",
-      "desc": "Sophiie checks technician availability, trade skills, parts on hand and travel time to assign the right tech to every refrigerator, washing machine, oven, dishwasher or emergency repair job. Automated assignment cuts response times and ensures urgent call-outs are prioritised without dispatcher bottlenecks.",
+      "title": "Smart Technician Assignment",
+      "desc": "Sophiie matches each appliance repair job to the right technician based on their skills, current location, and parts availability \u2014 ensuring fridge, washing machine and oven repairs go to specialists who can fix them first visit.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
     },
     {
-      "title": "Real-Time Job Tracking & Status Updates",
-      "desc": "Every job moves through a live dispatch board from assigned through en-route, on-site, awaiting parts and completed. Dispatchers see the full field picture at a glance, reassign jobs instantly when a tech runs late, and customers receive automatic ETAs and status updates by SMS without a single manual call.",
+      "title": "Live Dispatch Board Tracking",
+      "desc": "Watch every job move from assigned to en-route, on-site, awaiting parts and completed on a real-time dashboard. Reassign jobs instantly when technicians run late and keep customers updated automatically.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
     },
     {
-      "title": "Route Optimisation for Appliance Repair Teams",
-      "desc": "Sophiie sequences daily job runs by location, urgency and technician skill set so your team covers more jobs with less drive time. Optimised routing reduces fuel costs and enables tighter appointment windows, a key competitive advantage when customers are weighing multiple repair quotes.",
+      "title": "Route Optimisation for Repair Teams",
+      "desc": "Sophiie sequences daily job runs by suburb, urgency and technician specialisation so your team covers more repairs with less drive time between appointments. Works seamlessly with [Appliance Repair Scheduling Software](/industries-why-sophiies/appliance-repair-scheduling-software) to maximise daily productivity.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
     },
     {
-      "title": "Parts Management & Dispatch Coordination",
-      "desc": "Log parts required at quoting, check stock before dispatch and flag jobs waiting on back-ordered parts so techs arrive ready to complete the repair on first visit. First-visit completion rates directly reduce re-dispatch costs and lift customer satisfaction scores.",
+      "title": "Parts-Aware Dispatch Decisions",
+      "desc": "Check required parts against van stock before dispatching technicians, flagging jobs waiting on back-ordered components so you only send techs who can complete the repair on first visit.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
     },
     {
-      "title": "Customer Communication from Dispatch to Completion",
-      "desc": "Booking confirmations, technician ETAs, on-my-way alerts, job completion notices and follow-up care instructions auto-send by SMS or email at each dispatch milestone. Behaviourally framed reminders have shown ~32% fewer missed appointments, protecting your daily schedule from late cancellations.",
+      "title": "Automated Customer Updates",
+      "desc": "From booking confirmation to technician ETA, on-site arrival and job completion, customers receive automatic SMS updates at each dispatch milestone without manual calls from your office.",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Set Up Your Team & Services",
-      "desc": "Add your technicians, their skills (refrigeration, washing machines, ovens, dishwashers, emergency call-outs), service regions and working hours so Sophiie dispatches jobs correctly from day one.",
+      "title": "Configure Your Technician Profiles",
+      "desc": "Add each technician's skills, service suburbs, van parts inventory and working hours so Sophiie dispatches appliance repair jobs to the right person every time.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Calendars & Job Management Tools",
-      "desc": "Sync your calendar, ServiceM8, Simpro or existing appliance repair software via Zapier or API so dispatch and scheduling stay in one place.",
+      "title": "Connect Your Field Service Tools",
+      "desc": "Sync with your existing [Appliance Repair Field Service Software](/industries-why-sophiies/appliance-repair-field-service-software) or job management system so dispatch data flows seamlessly into technician workflows.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Take Bookings & Assign Jobs",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site so every enquiry flows straight into the dispatch queue.",
+      "title": "Route Enquiries to Dispatch Queue",
+      "desc": "Sophiie captures every repair enquiry 24/7, qualifies the appliance type and urgency, then adds qualified jobs directly to the dispatch board for technician assignment.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Dispatch Workflow",
-      "desc": "Job assignment, routing, customer notifications, parts alerts and completion follow-ups all run in sync so your dispatcher spends time on exceptions, not routine coordination.",
+      "title": "Automate Dispatch Workflows",
+      "desc": "Job assignment, route optimisation, parts checking and customer notifications run automatically so your dispatcher focuses on exceptions rather than routine coordination.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Can Sophiie dispatch jobs directly to technicians based on their skills?",
-      "a": "Yes. Sophiie matches each job to the right technician by skill set, availability and location, then notifies them by SMS or email with full job details and customer information."
+      "q": "Can Sophiie dispatch based on technician specialisation?",
+      "a": "Yes. Once you configure each technician's skills (refrigeration, washing machines, ovens, etc.), Sophiie matches appliance repair jobs to the right specialist based on their expertise and current location."
     },
     {
-      "q": "Does the dispatch software handle after-hours appliance emergencies?",
-      "a": "Yes. Sophiie runs 24/7 and routes urgent call-outs to on-call technicians for refrigeration failures or safety-critical repairs outside business hours."
+      "q": "Does the dispatch software handle after-hours emergencies?",
+      "a": "Yes. Sophiie runs 24/7 and routes urgent breakdowns to on-call technicians for refrigeration failures or safety-critical appliance repairs outside business hours."
     },
     {
-      "q": "Can we reassign or reschedule jobs on the fly when a tech runs late?",
-      "a": "Yes. The live dispatch board lets you drag and reassign jobs in real time, automatically notifying the new technician and the customer of the updated ETA."
+      "q": "Can we reassign jobs when a technician runs late?",
+      "a": "Yes. The live dispatch board lets you drag jobs to another available technician in real time, automatically updating the customer's ETA and notifying both parties by SMS."
     },
     {
-      "q": "Will this integrate with our existing job management software?",
-      "a": "Yes. Sophiie connects to ServiceM8, Simpro, Xero and most appliance repair tools via Zapier or API so dispatch data flows into your existing workflow without double entry."
+      "q": "Will this integrate with our customer management system?",
+      "a": "Yes. Sophiie connects to [Appliance Repair CRM](/industries-why-sophiies/appliance-repair-crm) and most field service tools via API so dispatch information flows into customer records without double entry."
     }
   ],
   "otherTrades": [

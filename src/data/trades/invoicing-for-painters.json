@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-painters",
+  "pageTitle": "AI Invoice Generator for Painting | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for painting contractors creates compliant Australian tax invoices automatically from completed jobs, with branded templates and payment chasing.",
+  "heroTitle": "AI Invoice Generator for Painting",
+  "heroSubtitle": "Automated invoicing for Australian painting contractors, from job notes to payment",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for painting?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/painters/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/painters/ai-office.jpg",
+  "features": [
+    {
+      "title": "Instant Invoice Generation",
+      "desc": "Sophiie automatically converts your painting job notes into professional Australian tax invoices with GST calculations and line items for labour, materials, and prep work.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/content-5.jpg"
+    },
+    {
+      "title": "Branded Template Library",
+      "desc": "Create custom invoice templates with your painting company branding, colours, and logo for professional, credible documentation that matches your business identity.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/content-3.jpg"
+    },
+    {
+      "title": "Automated Payment Chasing",
+      "desc": "Sophiie automatically chases overdue painting invoices with SMS and email payment reminders, reducing your unpaid work and improving cash flow.",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/ai-office.jpg"
+    },
+    {
+      "title": "Job-to-Invoice Automation",
+      "desc": "Extract all necessary details from your job notes, quotes, and client records to populate invoices automatically without manual data entry - similar functionality to [AI Invoice Generator for Plastering](/industries-why-sophiies/invoicing-for-plasterers).",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/ai-msg.jpg"
+    },
+    {
+      "title": "Accounting Integration",
+      "desc": "Generate BAS-ready reports and sync invoices directly with Australian accounting software like Xero and MYOB for streamlined financial management, just like [AI Invoice Generator for Bricklaying](/industries-why-sophiies/invoicing-for-bricklayers).",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your Branding",
+      "desc": "Connect Sophiie to your existing tools and upload your painting business logo and invoice preferences for customised templates.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture Job Details",
+      "desc": "Sophiie automatically extracts all details from completed painting jobs including hours, materials, surfaces, and client information.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Generate Compliant Invoices",
+      "desc": "Sophiie generates professional Australian tax invoices with GST calculations, line items, and your branding applied automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Send and Chase Payments",
+      "desc": "Invoices are sent to clients via email or SMS, with automatic payment reminders for overdue accounts to improve your cash flow.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the painter invoice generator handle GST and Australian tax requirements?",
+      "a": "Yes, Sophiie automatically applies GST to Australian painting invoices based on your ABN and calculates the correct tax amount for each line item. It also handles BAS-ready reporting like [AI Invoice Generator for Builders](/industries-why-sophiies/invoicing-for-builders)."
+    },
+    {
+      "q": "Can I customise the invoice template with my painting business branding?",
+      "a": "Yes, you can upload your painting company logo and select from professional templates with your brand colours. The generated invoices look polished and credible to customers."
+    },
+    {
+      "q": "Do I need to manually enter all painting job details for each invoice?",
+      "a": "No manual entry needed. Sophiie extracts all required details from your job notes including hours, materials, quotes, and client information to create complete invoices automatically."
+    },
+    {
+      "q": "Will the system chase overdue payments from painting clients?",
+      "a": "Yes. Sophiie automatically sends payment reminders via SMS and email to overdue accounts, ensuring you get paid faster without awkward chasing - similar to how [AI Invoice Generator for Electricians](/industries-why-sophiies/invoicing-for-electricians) manages electrical contractor payments."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI CRM Management for Painting",
+      "title": "AI CRM Management for Painting",
+      "description": "24/7 AI Office Manager for Painting"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Painting",
+      "title": "AI Jobs Manager for Tradies for Painting",
+      "description": "24/7 AI Office Manager for Painting"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-roofers",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Roofing",
+      "title": "AI Invoice Generator for Roofing",
+      "description": "24/7 AI Office Manager for Roofing"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-solar-installers",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Solar",
+      "title": "AI Invoice Generator for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/industries-why-sophiies/professional-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Office Manager for Painting",
+      "title": "AI Office Manager for Painting",
+      "description": "24/7 AI Office Manager for Painting Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

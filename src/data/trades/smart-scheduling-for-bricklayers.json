@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-bricklayers",
+  "pageTitle": "AI Scheduling Assistant for Bricklaying | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for bricklayers books, reschedules, and optimises every job so your crew always turns up on time without admin.",
+  "heroTitle": "AI Scheduling Assistant for Bricklaying",
+  "heroSubtitle": "Smarter scheduling for Australian bricklaying businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for bricklaying?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/bricklayers/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/bricklayers/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Job Scheduling",
+      "desc": "Sophiie automatically slots every bricklaying job into the first available bricklayer's calendar based on their location, service suburbs, and existing bookings, factoring in realistic travel time between sites.",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/content-5.jpg"
+    },
+    {
+      "title": "Smart Reschedule Handling",
+      "desc": "When a bricklayer runs over or weather delays a job, Sophiie reschedules it into the next compatible slot and notifies both the bricklayer and customer by SMS, ensuring minimal disruption to your workflow.",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/content-3.jpg"
+    },
+    {
+      "title": "Travel-Aware Time Blocks",
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs so back-to-back bricklaying jobs never clash or leave your team stranded across town.",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/ai-office.jpg"
+    },
+    {
+      "title": "AI-Powered Job Qualification",
+      "desc": "Sophiie qualifies each enquiry to determine the scope, required bricklayer skills, and site location before scheduling, ensuring the right bricklayer is matched to each job.",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/ai-msg.jpg"
+    },
+    {
+      "title": "Automated Customer Confirmations",
+      "desc": "Customers receive SMS confirmations and reminders before each appointment, with a self-service reschedule link if plans change, reducing no-shows and last-minute cancellations for your bricklaying crew.",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your crew",
+      "desc": "Load each bricklayer's service suburbs, working hours, and specialisations so Sophiie knows exactly who can take which job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every enquiry",
+      "desc": "Incoming calls, SMS, and web forms are qualified 24/7 and routed into the scheduling engine with no manual triage.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-slot into the calendar",
+      "desc": "Sophiie matches the job to the best available bricklayer and books it into their diary with travel-aware buffers between sites.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and remind",
+      "desc": "Customers get an SMS confirmation and reminder before the appointment, with a self-service reschedule link if plans change.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the AI assistant automatically schedule jobs to available bricklayers?",
+      "a": "Yes, Sophiie automatically slots every bricklaying job into the first available bricklayer's calendar based on their location, service suburbs, and existing bookings, factoring in realistic travel time between sites."
+    },
+    {
+      "q": "How does the scheduler handle rescheduling when a job runs over or weather delays work?",
+      "a": "Yes, when a bricklayer runs over or weather delays a job, Sophiie reschedules it into the next compatible slot and notifies both the bricklayer and customer by SMS, ensuring minimal disruption to your workflow."
+    },
+    {
+      "q": "Will customers get confirmation of their scheduled bricklaying appointment?",
+      "a": "Yes, customers receive an SMS confirmation with the bricklayer's name, scheduled time window, and a self-service link to reschedule if needed, just like our [AI Scheduling Assistant for Builders](/industries-why-sophiies/smart-scheduling-for-builders)."
+    },
+    {
+      "q": "How does the AI know which bricklayer to assign to each job?",
+      "a": "Sophiie qualifies each enquiry to determine the scope, required bricklayer skills, and site location before scheduling, ensuring the right bricklayer is matched to each job, similar to how [AI Scheduling Assistant for Carpentry](/industries-why-sophiies/smart-scheduling-for-carpenters) operates."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-bricklayers",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Quoting Software for Bricklaying",
+      "title": "AI Quoting Software for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-bricklayers",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Bricklaying",
+      "title": "AI Invoice Generator for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Builders",
+      "title": "AI Scheduling Assistant for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Carpentry",
+      "title": "AI Scheduling Assistant for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry"
+    },
+    {
+      "href": "/industries-why-sophiies/bricklaying",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Office Manager for Bricklaying",
+      "title": "AI Office Manager for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

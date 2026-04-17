@@ -1,81 +1,81 @@
 {
   "slug": "handyman-estimating-software",
   "pageTitle": "Handyman Estimating Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your handyman business on autopilot. Sophiie captures calls and enquiries, creates instant estimates, schedules jobs, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's handyman estimating software creates accurate job quotes instantly based on materials, labour, and travel costs so your handyman business wins more jobs with less admin.",
   "heroTitle": "Handyman Estimating Software",
-  "heroSubtitle": "24/7 AI Office Manager for Handyman Businesses",
-  "featuresHeading": "Why choose handyman estimating software?",
+  "heroSubtitle": "Instant, accurate estimating for Australian handyman businesses",
+  "featuresHeading": "Why choose Sophiie's handyman estimating software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/handyman/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Handyman",
-      "desc": "Sophiie answers 24/7, qualifies jobs (repairs, maintenance, installations, odd jobs), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Instant Quote Generation",
+      "desc": "Sophiie builds handyman estimates on-the-fly using your preset labour rates, material costs, and travel fees, sending professional quotes within minutes of enquiry. Integrates seamlessly with [Handyman Quoting Software](/industries-why-sophiies/handyman-quoting-software) for complete workflow coverage.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/content-5.jpg"
     },
     {
-      "title": "Handyman Estimating Software with Smart Scheduling",
-      "desc": "Sophiie checks your availability, travel time and job scope to propose ideal slots, then sends branded confirmations and instant estimates to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Material Cost Calculation",
+      "desc": "The software automatically calculates material requirements for common handyman jobs like deck repairs, fence installations, or painting, adding current supplier pricing to ensure quotes stay profitable.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Handyman Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, job photos, material lists and status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Labour Time Estimation",
+      "desc": "Sophiie references your historical job data to predict how long specific repairs or installations will take, ensuring labour hours are accurately priced into every estimate.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Handyman Business",
-      "desc": "Centralise SMS and email so estimates, quotes, confirmations and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Travel & Access Analysis",
+      "desc": "Estimates factor in travel time between suburbs, parking constraints, and site accessibility challenges unique to handyman work, preventing underquoting on difficult-to-reach jobs.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Handyman Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Scope-Based Pricing",
+      "desc": "Sophiie breaks down complex handyman requests into component tasks with individual pricing, giving customers transparent line-item estimates while ensuring you capture all billable work.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (repairs, maintenance, installations, furniture assembly), pricing rates, and service regions so she understands your handyman business.",
+      "title": "Set your pricing rules",
+      "desc": "Configure your labour rates per skill type, material markups, and travel fees so Sophiie knows exactly how to price every handyman job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other handyman software via Zapier or API.",
+      "title": "Capture job details",
+      "desc": "Sophiie qualifies incoming enquiries 24/7, asking the right questions about scope, materials needed, and site access to gather accurate estimating data.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate instant estimate",
+      "desc": "The software calculates total costs based on your rules and sends a professional, branded quote directly to the customer with clear breakdowns.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, estimates, quotes, invoices, job reminders and follow-ups all run seamlessly in sync.",
+      "title": "Convert to scheduled work",
+      "desc": "Once the estimate is accepted, Sophiie automatically schedules the job using [Handyman Scheduling Software](/industries-why-sophiies/handyman-scheduling-software) and sends booking confirmations.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this handyman estimating software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your handyman business."
+      "q": "Can the estimating software handle complex handyman jobs with multiple components?",
+      "a": "Yes. Sophiie breaks down multi-part jobs like bathroom renovations or deck repairs into individual tasks, pricing each component separately to ensure nothing is missed in the quote."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing handyman software."
+      "q": "How does the software calculate travel costs for handyman jobs?",
+      "a": "Sophiie uses your configured travel rates per kilometre and factors in travel time between suburbs, ensuring travel expenses are accurately included in every estimate."
     },
     {
-      "q": "Does the software handle after-hours emergency repairs?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent repair calls."
+      "q": "Can we adjust material prices when supplier costs change?",
+      "a": "Yes. You can update material pricing in your settings at any time, and Sophiie will apply the new rates to all future estimates automatically."
     },
     {
-      "q": "Can Sophiie create estimates and quotes automatically?",
-      "a": "Yes. Sophiie calculates estimates based on your predefined rates, materials and labour, then emails professional quotes to customers instantly."
+      "q": "Does the estimating software integrate with our broader handyman management system?",
+      "a": "Yes. Once estimates are accepted, they flow directly into your job management workflow through [Handyman Management Software](/industries-why-sophiies/handyman-management-software) for seamless execution."
     }
   ],
   "otherTrades": [

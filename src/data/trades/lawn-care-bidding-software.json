@@ -1,81 +1,81 @@
 {
   "slug": "lawn-care-bidding-software",
   "pageTitle": "Lawn Care Bidding Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your lawn care bidding on autopilot. Sophiie captures calls and enquiries, qualifies projects, generates instant estimates, sends professional quotes, and keeps every bid request in one place.",
+  "metaDescription": "Sophiie's lawn care bidding software generates instant quotes, qualifies bid requests, and tracks opportunities so your landscaping business wins more work without manual admin.",
   "heroTitle": "Lawn Care Bidding Software",
-  "heroSubtitle": "24/7 AI Office Manager for Lawn Care Companies",
-  "featuresHeading": "Why choose lawn care bidding software?",
+  "heroSubtitle": "AI-powered bidding software for Australian lawn care businesses",
+  "featuresHeading": "Why choose Sophiie's lawn care bidding software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Lawn Care",
-      "desc": "Sophiie answers 24/7, qualifies bid requests (residential, commercial, strata), captures property details and service requirements, then schedules site visits or sends instant quotes. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Instant Quote Generation",
+      "desc": "Sophiie calculates lawn care bids automatically based on property size, service selection, and your pricing rules, delivering professional quotes within seconds of enquiry. This integrates seamlessly with [Lawn Care Pricing Software](/industries-why-sophiies/lawn-care-pricing-software) for accurate rate calculations.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg"
     },
     {
-      "title": "Instant Lawn Care Quoting Software",
-      "desc": "Generate accurate bids in seconds based on property size, service selection (mowing, fertilisation, weed control) and your pricing rules. Sophiie creates professional branded quotes and sends them immediately, cutting response time from hours to minutes. Fast quoting correlates with higher win rates in competitive landscaping markets.",
+      "title": "Bid Qualification & Scoping",
+      "desc": "Every enquiry is assessed for lawn size, service requirements, and property type, ensuring commercial projects get flagged for site visits while residential jobs move straight to quoting.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg"
     },
     {
-      "title": "Field Management for Lawn Care Estimators",
-      "desc": "Capture site assessment notes, photos, measurements and access details in one timeline from initial enquiry to signed contract. Track bid status (draft, sent, accepted, lost) and automatically convert won bids into scheduled jobs. Centralised digital records support smoother hand-offs between estimators and crews.",
+      "title": "Opportunity Tracking Dashboard",
+      "desc": "Monitor every bid from initial enquiry through to acceptance, with clear status updates for draft, sent, pending, and won opportunities across all your lawn care services.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Quote Follow-ups",
-      "desc": "Centralise SMS and email so quotes, estimate confirmations and bid follow-ups auto-send while replies thread back to the opportunity. Automated follow-up sequences nurture pending bids without manual chasing. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Automated Bid Follow-ups",
+      "desc": "Sophiie sends scheduled reminders and check-ins on pending quotes via SMS and email, nurturing prospects without manual chasing to improve your lawn care conversion rates.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Lawn Care Bids",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it qualifies bid requests, collects property details and service preferences, turning casual browsing into qualified opportunities for your lawn care business.",
+      "title": "Site Visit Coordination",
+      "desc": "For complex commercial bids, Sophiie schedules assessment appointments with customers and syncs them to your team's calendars, ensuring estimators arrive prepared with all job details.",
       "img": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (mowing, edging, fertilisation, weed control), pricing rules for instant estimates, and service regions so she understands your bidding workflow.",
+      "title": "Set Your Pricing Rules",
+      "desc": "Configure your lawn care service rates, property size calculations, and travel zones so Sophiie can generate accurate instant quotes.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars for estimate appointments, Xero for quote-to-invoice workflow, or other lawn care bidding software via Zapier or API.",
+      "title": "Capture Bid Enquiries",
+      "desc": "Sophiie answers calls, website chats, and forms 24/7, qualifying each lawn care opportunity with property details and service requirements.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or bidding forms on your site to capture enquiries 24/7.",
+      "title": "Generate & Send Quotes",
+      "desc": "Instant quotes are created with your branding and sent automatically, with follow-up sequences triggered for pending bids to maximise conversions.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bid requests, instant quotes, site visit scheduling, follow-ups and won-job conversion all run seamlessly in sync.",
+      "title": "Track & Convert Opportunities",
+      "desc": "Monitor bid status in real-time and automatically convert won quotes into scheduled jobs within your [Lawn Care System](/industries-why-sophiies/lawn-care-system).",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this lawn care bidding software work with our current accounting?",
-      "a": "Yes. Two-way sync with Xero and other accounting platforms means quotes convert seamlessly to invoices when accepted, keeping your books accurate."
+      "q": "Can Sophiie calculate lawn care bids automatically?",
+      "a": "Yes. Once you set your pricing rules for different services and property sizes, Sophiie generates instant quotes automatically, though you can always review and adjust before sending to customers."
     },
     {
-      "q": "Can we use this alongside our existing field management or CRM system?",
-      "a": "Yes. Use Zapier or API to push bid opportunities, contact details and job activities to your existing lawn care software or CRM."
+      "q": "Does the software handle both residential and commercial bidding?",
+      "a": "Yes. Sophiie qualifies each enquiry, routing simple residential mowing jobs to instant quoting while flagging complex commercial projects for site visits and detailed estimates."
     },
     {
-      "q": "Does the software handle both residential and commercial bidding workflows?",
-      "a": "Yes. Sophiie qualifies job type and size, routing simple residential bids to instant quoting while flagging complex commercial projects for site visits."
+      "q": "How does Sophiie track pending bids?",
+      "a": "Every quote is tracked with status updates, and Sophiie sends automated follow-ups to keep your lawn care business top of mind with potential customers."
     },
     {
-      "q": "Can Sophiie calculate bids automatically or do we need to price manually?",
-      "a": "Yes. Sophiie calculates estimates automatically based on your pre-set pricing rules (per sqm, per service, travel zones), though you can always review and adjust before sending."
+      "q": "Can won bids convert directly into scheduled work?",
+      "a": "Yes. Accepted quotes automatically create jobs in your scheduling system, with all property details and service requirements carried through from the original bid enquiry."
     }
   ],
   "otherTrades": [

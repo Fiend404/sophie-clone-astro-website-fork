@@ -1,81 +1,81 @@
 {
   "slug": "ai-customer-support-for-electricians",
   "pageTitle": "AI Customer Support for Electricians | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Provide 24/7 AI customer support for your electrical business. Sophiie answers calls, responds to enquiries, qualifies jobs, books appointments and keeps every customer interaction in one place.",
+  "metaDescription": "Sophiie's AI customer support for electricians answers calls 24/7, handles website enquiries, and manages all customer communications so your electrical business never misses a message.",
   "heroTitle": "AI Customer Support for Electricians",
-  "heroSubtitle": "24/7 AI Office Manager for Electrical Contractors",
+  "heroSubtitle": "24/7 AI customer support built for Australian electrical contractors",
   "featuresHeading": "Why choose AI customer support for electricians?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
-      "title": "24/7 AI Phone Answering for Electricians",
-      "desc": "Sophiie answers every call around the clock, qualifies the job type (emergency call-out, switchboard upgrade, EV charger install, safety inspection), books into your calendar and stores full transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "24/7 Electrical Call Answering",
+      "desc": "Sophiie answers every call day and night, qualifies job types like switchboard upgrades or emergency faults, and books qualified electricians directly into your calendar. This works alongside [Conversational AI for Electricians](/industries-why-sophiies/conversational-ai-for-electricians) to provide seamless voice support.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
     },
     {
-      "title": "Live Chat & Website Enquiry Handling",
-      "desc": "Sophiie's AI chatbot sits on your website and answers questions about services, pricing, availability and licensing instantly, turning browsing visitors into booked jobs before they check a competitor. Enquiries outside business hours are captured and actioned automatically so no lead goes cold overnight.",
+      "title": "Website Enquiry Qualification",
+      "desc": "Live chat on your electrical website answers questions about services, pricing, and availability instantly, turning website visitors into booked jobs before they contact competitors.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
     },
     {
-      "title": "Automated SMS & Email Responses",
-      "desc": "Centralise SMS and email so quote follow-ups, booking confirmations, safety compliance reminders and payment nudges auto-send while replies thread back to the customer record. This matches how Australians now communicate, with messaging apps increasingly preferred over traditional phone lines.",
+      "title": "Automated Message Management",
+      "desc": "Centralise SMS and email so booking confirmations, safety reminders, and payment nudges auto-send while customer replies thread back to their job record for consistent support.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
     },
     {
-      "title": "Customer History & Job Timeline",
-      "desc": "Every call, message, quote, safety certificate and payment status sits in one customer timeline from first enquiry to job completion. Centralised digital records support smoother hand-offs between office and field, and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Customer Communication History",
+      "desc": "Every call transcript, message, and enquiry sits in one timeline per customer, giving your electricians full context on past electrical work and communications.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
     },
     {
-      "title": "After-Hours Emergency Dispatch",
-      "desc": "Sophiie recognises urgent fault descriptions \u2014 power outages, switchboard faults, safety hazards \u2014 and routes them to your on-call electrician immediately, with a customer-facing ETA sent by SMS. Non-urgent after-hours enquiries are logged and scheduled for the next available time slot.",
+      "title": "Emergency Response Routing",
+      "desc": "Sophiie recognises urgent electrical fault descriptions and routes them to your on-call electrician immediately, with ETA confirmations sent to customers via SMS.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency repairs, switchboard upgrades, EV charger installation, safety inspections), pricing, service regions and escalation rules so she handles customer support the way you would.",
+      "title": "Configure your electrical services",
+      "desc": "Set up your service types, pricing, and response rules so Sophiie handles customer enquiries exactly as your electrical business would.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other electrical software via Zapier or API so bookings and customer records stay in one place.",
+      "title": "Connect your business tools",
+      "desc": "Sync your electrical calendars and job management software so bookings and customer records stay unified across all your support channels.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Route calls and messages",
+      "desc": "Forward your business line to Sophiie and embed web chat on your electrical website to capture every customer enquiry automatically.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Customer Support",
-      "desc": "Enquiries, bookings, emergency dispatch, quote follow-ups and appointment reminders all run seamlessly so your customers always get a fast, professional response.",
+      "title": "Automate customer communications",
+      "desc": "Enquiries, booking confirmations, emergency routing, and follow-ups all run seamlessly so customers always get fast, professional responses.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this AI customer support work with our current electrical business software?",
-      "a": "Yes. Sophiie integrates with ServiceM8, Simpro, Xero and most field service tools via Zapier or API, keeping customer records and job data in sync."
+      "q": "Will Sophiie work with our existing electrical business software?",
+      "a": "Yes. Sophiie integrates with electrical tools like ServiceM8 and Simpro via Zapier or API, keeping customer records and job data synchronised across systems."
     },
     {
       "q": "Can Sophiie handle after-hours electrical emergencies?",
-      "a": "Yes. Sophiie runs 24/7, identifies urgent fault descriptions and routes them straight to your on-call electrician, with an ETA confirmation sent to the customer by SMS."
+      "a": "Yes. Sophiie runs 24/7, identifies urgent fault descriptions like power outages or safety hazards, and routes them straight to your on-call electrician with SMS confirmations."
     },
     {
-      "q": "How does Sophiie respond to website enquiries and live chat?",
-      "a": "Yes. Sophiie answers questions about your services, pricing and availability in real time from your website, captures lead details and books appointments without any manual follow-up."
+      "q": "How does Sophiie respond to website enquiries?",
+      "a": "Sophiie answers questions about your electrical services, pricing, and availability in real time from your website, capturing lead details and booking appointments without manual follow-up."
     },
     {
-      "q": "Can Sophiie respond to customer emails and SMS automatically?",
-      "a": "Yes. Sophiie reads incoming messages, sends contextual replies and escalates anything urgent to you, so customers get a response immediately at any hour."
+      "q": "Can Sophiie manage customer emails and SMS?",
+      "a": "Yes. Sophiie reads incoming messages, sends contextual replies, and escalates urgent matters, ensuring customers get immediate responses at any hour. This complements broader [Management Software for Electricians](/industries-why-sophiies/management-software-for-electricians) that handles your entire workflow."
     }
   ],
   "otherTrades": [

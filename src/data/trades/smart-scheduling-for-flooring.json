@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-flooring",
+  "pageTitle": "AI Scheduling Assistant for Flooring | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for flooring businesses books, sequences, and manages every installation job so your installers always show up prepared and on schedule.",
+  "heroTitle": "AI Scheduling Assistant for Flooring",
+  "heroSubtitle": "Smarter scheduling for Australian flooring installers",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for flooring?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/flooring/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg",
+  "features": [
+    {
+      "title": "Specialised Installer Matching",
+      "desc": "Sophiie automatically matches each flooring enquiry to the right installer based on their specialisation (timber, carpet, vinyl, tiling) and current workload, eliminating manual diary juggling.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/content-5.jpg"
+    },
+    {
+      "title": "Flooring-Specific Time Buffers",
+      "desc": "The assistant builds realistic time buffers for material delivery, subfloor prep, and post-installation clean-up into every scheduled appointment, ensuring your flooring crew isn't rushed between jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/content-3.jpg"
+    },
+    {
+      "title": "Multi-Phase Project Sequencing",
+      "desc": "Sophiie automatically sequences multi-phase flooring projects, scheduling layers with appropriate drying or curing time between them and coordinating with related trades like [AI Scheduling Assistant for Painting](/industries-why-sophiies/smart-scheduling-for-painters) for finishing work.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-office.jpg"
+    },
+    {
+      "title": "Instant Reschedule Handling",
+      "desc": "When customers need to reschedule, Sophiie instantly finds the next available installer with the right specialisation and updates both parties by SMS, minimising disruption to your flooring schedule.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/ai-msg.jpg"
+    },
+    {
+      "title": "Smart Job Qualification",
+      "desc": "Sophiie qualifies every flooring enquiry to understand room sizes, flooring type, and access requirements before booking, ensuring only ready-to-install jobs reach your team's calendar.",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your team",
+      "desc": "Configure each installer's specialisation (timber, carpet, vinyl, tiling), service areas, and typical job durations so Sophiie knows exactly who can handle which flooring project.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every flooring enquiry",
+      "desc": "Incoming calls, SMS, and web enquiries about flooring installations are qualified 24/7 and routed directly into the scheduling system with no manual triage required.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-schedule with realistic buffers",
+      "desc": "Sophiie matches the job to the right specialised installer and books it into their diary with appropriate prep, installation, and clean-up time blocks.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and track installations",
+      "desc": "Customers receive SMS confirmations with their installer's details, scheduled time window, and a self-service link to reschedule if their plans change.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the assistant understand different flooring job types?",
+      "a": "Yes. Sophiie qualifies every flooring enquiry to understand the job type (timber, carpet, vinyl, tiling), room sizes, and access requirements before slotting it into the right installer's calendar based on their specialisation and availability."
+    },
+    {
+      "q": "Will it schedule jobs that aren't ready for installation?",
+      "a": "No. Sophiie qualifies each enquiry first, asking about room sizes, flooring type, and preparation needs, then schedules only qualified jobs to installers with the right skills and materials."
+    },
+    {
+      "q": "Does it handle multi-phase flooring projects?",
+      "a": "Yes. Sophiie automatically blocks out appropriate drying or curing time between flooring layers and sends SMS updates to customers about when the next phase will begin, keeping projects moving smoothly."
+    },
+    {
+      "q": "Can it account for flooring-specific prep and clean-up time?",
+      "a": "Yes. Sophiie builds realistic time buffers for material unload, site prep, and clean-up into every scheduled appointment, ensuring your flooring crew isn't rushing between jobs. It works with related trades like [AI Scheduling Assistant for Carpentry](/industries-why-sophiies/smart-scheduling-for-carpenters) for subfloor prep coordination."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Quoting Software for Flooring",
+      "title": "AI Quoting Software for Flooring",
+      "description": "24/7 AI Office Manager for Flooring"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Flooring",
+      "title": "AI Invoice Generator for Flooring",
+      "description": "24/7 AI Office Manager for Flooring"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-handyman",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Handyman",
+      "title": "AI Scheduling Assistant for Handyman",
+      "description": "24/7 AI Office Manager for Handyman"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-junk-removal",
+      "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Junk Removal",
+      "title": "AI Scheduling Assistant for Junk Removal",
+      "description": "24/7 AI Office Manager for Junk Removal"
+    },
+    {
+      "href": "/industries-why-sophiies/flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Office Manager for Flooring",
+      "title": "AI Office Manager for Flooring",
+      "description": "24/7 AI Office Manager for Flooring Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

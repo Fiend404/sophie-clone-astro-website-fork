@@ -1,81 +1,81 @@
 {
   "slug": "fence-contractor-time-and-expense-tracking-app",
   "pageTitle": "Fence Contractor Time and Expense Tracking App | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your fencing business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, tracks time and expenses, schedules crews, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's time and expense tracking app for fence contractors logs crew hours, material costs, and site expenses against every job for accurate payroll and job costing.",
   "heroTitle": "Fence Contractor Time and Expense Tracking App",
-  "heroSubtitle": "24/7 AI Office Manager for Fence Contractors",
-  "featuresHeading": "Why choose fence contractor time tracking software?",
+  "heroSubtitle": "Track crew hours and job expenses for Australian fencing contractors",
+  "featuresHeading": "Why choose Sophiie's fence contractor time and expense tracking app?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/fencing/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Fence Contractors",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential fencing, commercial fencing, repairs, gate installation), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Mobile Site Time Tracking",
+      "desc": "Crews clock in and out directly from the fencing site using their phones, with hours automatically allocated to the correct job for precise payroll and client billing.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/content-5.jpg"
     },
     {
-      "title": "Fence Contractor Time Tracking Software",
-      "desc": "Sophiie checks crew availability, travel time and job durations to propose ideal slots, then tracks hours against each fencing job for accurate payroll and billing. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Job-Specific Expense Capture",
+      "desc": "Every material purchase, tool hire, and site expense is logged against specific fencing jobs, giving you a clear picture of each project's true cost for accurate quoting.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Fence Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, materials used, time logs, expense receipts and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Seamless Accounting Integration",
+      "desc": "Tracked hours and expenses sync directly with Xero and other accounting platforms, ensuring payroll and invoicing are always accurate without manual data entry.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Fencing Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, material delivery updates and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "ATO-Compliant Digital Records",
+      "desc": "Sophiie maintains ATO-compliant digital records of all time and expense entries, organised by job and date for easy auditing and financial reporting. This detailed tracking supports broader business management through [Fencing Business Software](/industries-why-sophiies/fencing-software).",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Fence Contractors",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about fencing types, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Real-Time Job Cost Visibility",
+      "desc": "See real-time labour and material costs against each fencing project's budget, helping you identify overruns early and maintain healthy profit margins on every job.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (residential fencing, commercial fencing, repairs, gate installation), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Crews",
+      "desc": "Set up your fencing crews, service areas, and hourly rates so Sophiie knows who's working where and at what cost.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other fencing software via Zapier or API.",
+      "title": "Clock In On-Site",
+      "desc": "Crews clock in and out at each fencing site using their mobile phones, with hours automatically allocated to the correct job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Capture Job Expenses",
+      "desc": "Log material purchases, tool hire, and other expenses against specific fencing jobs using photos or receipts from the field.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, time tracking, expense logging and follow-ups all run seamlessly in sync.",
+      "title": "Sync to Accounting",
+      "desc": "Tracked hours and expenses sync directly to your accounting software for accurate payroll, invoicing, and job cost reporting.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this fence contractor software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your fencing business."
-    },
-    {
       "q": "Can we track time and expenses for each fencing job?",
-      "a": "Yes. Sophiie logs crew hours and expenses against specific jobs, making payroll and job costing straightforward while maintaining ATO-compliant records."
+      "a": "Yes. Sophiie logs crew hours and expenses against each fencing job, making payroll and job costing straightforward while maintaining ATO-compliant records. This focused time and expense tracking complements broader management tools like [Fence Contractor Software](/industries-why-sophiies/fence-contractor-software)."
     },
     {
-      "q": "Does the software handle after-hours emergency fencing calls?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call contractors for urgent repairs or security fencing needs."
+      "q": "Do our crews need to manually enter hours or can they clock in on-site?",
+      "a": "Yes. Crews can clock in and out directly from the job site using their phones, with hours automatically allocated to the correct fencing project for accurate payroll and client billing."
     },
     {
-      "q": "Can Sophiie schedule fence installations directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and job management tools. Availability, travel time and crew skills are checked so jobs are assigned to the right team."
+      "q": "Can we track material costs and other expenses against specific jobs?",
+      "a": "Yes. Material purchases, tool hire, and site expenses are logged against specific jobs, giving you a clear picture of each fencing project's true cost for accurate quoting and profitability analysis."
+    },
+    {
+      "q": "Will the tracked time and expenses sync with our accounting software?",
+      "a": "Yes. Sophiie syncs with Xero and other accounting platforms, ensuring tracked hours and expenses flow directly into invoices and payroll without double data entry. This seamless integration works alongside specialised billing tools like [Fence Contractor Invoicing Software](/industries-why-sophiies/fence-contractor-invoicing-software)."
     }
   ],
   "otherTrades": [

@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-hvac",
+  "pageTitle": "AI Invoice Generator for HVAC | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for HVAC creates accurate, professional invoices for every service call, repair, and installation with automatic parts tracking and payment links.",
+  "heroTitle": "AI Invoice Generator for HVAC",
+  "heroSubtitle": "Automated invoicing for Australian HVAC technicians and installers",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for HVAC?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic HVAC Invoice Creation",
+      "desc": "Sophiie automatically creates professional invoices for every HVAC service call, repair, and installation with accurate labour rates, materials, and GST calculations. It's designed specifically for trade businesses, just like our [AI Invoice Generator for Electrical](/industries-why-sophiies/invoicing-for-electricians).",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg"
+    },
+    {
+      "title": "Detailed Parts & Labour Breakdown",
+      "desc": "Every invoice includes detailed line items for parts used, labour hours, travel time, and any emergency call-out fees specific to HVAC work. No more forgetting to charge for refrigerant or ducting materials.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
+    },
+    {
+      "title": "Instant Delivery & Payment Tracking",
+      "desc": "Invoices are sent instantly via SMS or email with secure payment links, and Sophiie tracks which customers have paid. Automated reminders follow up on overdue accounts without manual chasing.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg"
+    },
+    {
+      "title": "Smart Template & Customer Integration",
+      "desc": "Sophiie pulls customer details, job history, and pricing templates automatically so you can generate accurate invoices in seconds. The system learns your common HVAC services and applies the correct rates every time.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg"
+    },
+    {
+      "title": "Secure Storage & Financial Reporting",
+      "desc": "All invoices are stored securely with easy search and filter options. Generate financial reports by week, month, or job type to track your HVAC business's profitability. Sophiie works alongside other trade solutions like [AI Invoice Generator for Solar](/industries-why-sophiies/invoicing-for-solar-installers) for comprehensive business management.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure Your Business Profile",
+      "desc": "Set up your HVAC business details, including ABN, payment terms, and standard labour rates for installations, repairs, and maintenance calls.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Build Your Service Templates",
+      "desc": "Create invoice templates for common HVAC services like air conditioner installation, duct cleaning, refrigerant top-ups, and emergency repairs.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Generate & Send Invoices",
+      "desc": "After each job, Sophiie generates a detailed invoice with parts, labour, travel, and GST, then sends it to the customer via their preferred channel.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track Payments & Reminders",
+      "desc": "Track payments, send automated reminders for overdue accounts, and reconcile everything with your accounting software for complete financial visibility.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the invoice generator use correct rates for HVAC work?",
+      "a": "Yes. Sophiie pulls the right labour rates, materials, and GST for every job type, so your HVAC invoices are always compliant and accurate. It works seamlessly with other trade solutions like [AI Invoice Generator for Plumbing](/industries-why-sophiies/invoicing-for-plumbers) for businesses that handle both trades."
+    },
+    {
+      "q": "Can Sophiie create invoices for both residential and commercial HVAC jobs?",
+      "a": "Absolutely. Sophiie captures every service call, repair, and installation, then creates a detailed invoice with line items for labour, parts, and travel. Customers receive it instantly via SMS or email with a secure payment link."
+    },
+    {
+      "q": "Does the system include parts and materials on invoices?",
+      "a": "Yes. Sophiie automatically tracks parts used on each job and adds them to the invoice with your marked-up pricing. This eliminates manual data entry and ensures you never miss charging for materials."
+    },
+    {
+      "q": "Will Sophiie help with payment tracking and reminders?",
+      "a": "Yes. Sophiie sends automatic payment reminders and reconciles payments against invoices, giving you real-time visibility into your HVAC business's cash flow. It integrates with popular Australian accounting platforms for seamless bookkeeping."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI CRM Management for HVAC",
+      "title": "AI CRM Management for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for HVAC",
+      "title": "AI Jobs Manager for Tradies for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Appliance Repair",
+      "title": "AI Invoice Generator for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Arborist & Tree Services",
+      "title": "AI Invoice Generator for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/air-conditioning-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Office Manager for HVAC",
+      "title": "AI Office Manager for HVAC",
+      "description": "24/7 AI Office Manager for HVAC Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

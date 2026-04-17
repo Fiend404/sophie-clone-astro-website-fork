@@ -1,81 +1,81 @@
 {
   "slug": "auto-detailing-software-payroll",
   "pageTitle": "Auto Detailing Software Payroll | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your auto detailing business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, handles scheduling, payroll and invoicing, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's auto detailing payroll software tracks technician hours, calculates commissions, and syncs with accounting software for accurate, compliant payroll processing.",
   "heroTitle": "Auto Detailing Software Payroll",
-  "heroSubtitle": "24/7 AI Office Manager for Auto Detailing Companies",
-  "featuresHeading": "Why choose auto detailing software with payroll?",
+  "heroSubtitle": "Payroll software built for Australian auto detailing businesses",
+  "featuresHeading": "Why choose Sophiie's auto detailing payroll software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Auto Detailing",
-      "desc": "Sophiie answers 24/7, qualifies jobs (interior detailing, ceramic coating, paint correction, mobile detailing), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Time Tracking",
+      "desc": "Sophiie automatically tracks hours worked by each detailing technician on every job, from interior detailing to ceramic coating, ensuring accurate time capture for payroll calculations.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
     },
     {
-      "title": "Auto Detailing Payroll & Invoicing Software",
-      "desc": "Sophiie generates branded quotes, converts them to invoices, and tracks technician hours and commissions for payroll. Automated payment reminders and direct integrations with Xero and QuickBooks keep cash flow healthy while reducing admin time.",
+      "title": "Commission & Bonus Calculation",
+      "desc": "Set up commission structures for upselling services or bonuses for mobile detailing efficiency, with Sophiie calculating earnings automatically as jobs are completed.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Auto Detailing Companies",
-      "desc": "Capture details at first contact and keep assignments, vehicle photos, service notes, product usage and job status in one timeline from enquiry to paid. Centralised digital records support payroll accuracy and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Direct Accounting Software Sync",
+      "desc": "Sophiie syncs payroll data directly to Xero or QuickBooks, streamlining your auto detailing business's financial workflow from job completion to payment. This works alongside broader business management in [Auto Detailing Business Software](/industries-why-sophiies/auto-detailing-software).",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Auto Detailing Business",
-      "desc": "Centralise SMS and email so quotes, invoices, appointment confirmations and mobile detailing ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Payroll Reporting & Compliance",
+      "desc": "Generate detailed payroll reports showing hours, earnings, and job allocations for your detailing team, with data ready for BAS and end-of-year processing.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Auto Detailing Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about detailing packages, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Job Costing Integration",
+      "desc": "Sophiie allocates labour costs to specific detailing jobs, helping you understand the true profitability of each service, from basic washes to premium paint correction. This cost data integrates with the broader financial picture in [Accounting Software for Auto Detailing](/industries-why-sophiies/accounting-software-for-auto-detailing).",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (interior detailing, ceramic coating, paint correction, mobile detailing), pricing, and service regions so she understands your business.",
+      "title": "Set Up Payroll Rules",
+      "desc": "Configure your detailing technicians' pay rates, commission structures for different services, and sync settings with your accounting software.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, QuickBooks, or other payroll and accounting software via Zapier or API.",
+      "title": "Track Job Hours Automatically",
+      "desc": "As technicians complete detailing jobs, Sophiie automatically records their hours and any service upsells that affect their earnings.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Calculate Earnings & Commissions",
+      "desc": "Sophiie calculates each technician's pay based on hours worked, job rates, and commission structures, then prepares the data for payroll processing.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, payroll tracking and payment reminders all run seamlessly in sync.",
+      "title": "Export to Accounting Software",
+      "desc": "Sync payroll-ready data directly to your accounting software and generate compliance reports for your auto detailing business.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this auto detailing software work with our current payroll and accounting systems?",
-      "a": "Yes. Sophiie integrates with Xero, QuickBooks and other accounting software to sync invoices, track technician hours for payroll, and keep financial records accurate."
+      "q": "Does the software track hours and commissions for detailing technicians?",
+      "a": "Yes. Sophiie tracks every detailing job's hours, job rates, and any commissions or bonuses, then syncs the data to your accounting software for accurate payroll processing. This complements the invoicing workflow in the [Auto Detailing Invoice App](/industries-why-sophiies/auto-detailing-invoice-app)."
     },
     {
-      "q": "Can we process payments and send invoices through the software?",
-      "a": "Yes. Generate branded quotes, convert to invoices, accept payments, and send automated reminders. Integration with payment gateways and accounting software ensures seamless cash flow management."
+      "q": "Can Sophiie integrate with our existing accounting software?",
+      "a": "Yes. Sophiie integrates with Xero and QuickBooks to sync payroll-ready data, ensuring your auto detailing business meets Australian payroll obligations without manual data entry."
     },
     {
-      "q": "Does the software handle mobile detailing operations?",
-      "a": "Yes. Sophiie factors travel time, routes mobile crews efficiently, and manages on-site payment collection while syncing all job details back to your central system."
+      "q": "Will the software help with job costing for our detailing services?",
+      "a": "Yes. The software accurately allocates labour costs to specific detailing jobs, helping you understand profitability for services like ceramic coating or paint correction for better business decisions."
     },
     {
-      "q": "Can Sophiie calculate commissions and wages for detailing technicians?",
-      "a": "Yes. Track job assignments, hours worked, and service upsells to calculate commissions and payroll data, then export to your existing payroll software for processing."
+      "q": "How does the software handle payroll record-keeping for compliance?",
+      "a": "Sophiie maintains detailed electronic records of all hours worked, job assignments, and pay rates, supporting your auto detailing business in meeting ATO record-keeping requirements for payroll."
     }
   ],
   "otherTrades": [

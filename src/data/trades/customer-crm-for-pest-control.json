@@ -1,0 +1,125 @@
+{
+  "slug": "customer-crm-for-pest-control",
+  "pageTitle": "AI CRM Management for Pest Control | Sophiie AI",
+  "metaDescription": "Sophiie's AI CRM management for pest control businesses keeps customer records organised, tracks treatment history, and manages service reminders so your technicians always know what's needed.",
+  "heroTitle": "AI CRM Management for Pest Control",
+  "heroSubtitle": "24/7 AI CRM Management for Australian pest control businesses",
+  "featuresHeading": "Why choose Sophiie's AI CRM management for pest control?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg",
+  "features": [
+    {
+      "title": "Customer Treatment History Tracking",
+      "desc": "Every rodent treatment, termite inspection, and general pest control visit is logged against the customer's property with dates, chemicals used, and technician notes for future reference.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
+    },
+    {
+      "title": "Automated Service Reminders",
+      "desc": "Sophiie automatically schedules follow-up treatments based on chemical expiry dates and sends SMS reminders to customers when annual inspections are due.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
+    },
+    {
+      "title": "Property-Specific Risk Profiles",
+      "desc": "Create detailed risk profiles for each property noting previous infestations, vulnerable areas, and recommended treatment schedules that technicians can access on-site.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
+    },
+    {
+      "title": "Integrated Customer Communication",
+      "desc": "All customer interactions from phone calls to emails are automatically logged in their CRM record, giving technicians full context before every visit.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
+    },
+    {
+      "title": "Warranty and Guarantee Tracking",
+      "desc": "Sophiie tracks warranty periods for treatments and automatically flags when guarantees are about to expire, helping you manage renewals proactively. This works seamlessly with [AI Quoting Software for Pest Control](/industries-why-sophiies/quoting-for-pest-control) for creating renewal quotes.",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Import existing customer data",
+      "desc": "Upload your current customer lists, treatment histories, and property details so Sophiie builds a complete CRM foundation.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Set up treatment schedules",
+      "desc": "Configure recurring service intervals for different pest types and chemicals based on Australian regulatory requirements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Train Sophiie on your processes",
+      "desc": "Teach Sophiie your standard operating procedures for different pest scenarios so it can manage customer records consistently.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Connect to field technicians",
+      "desc": "Link your technicians' mobile devices so they can update CRM records in real-time from job sites and access customer history on the go.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the CRM track different treatment types separately?",
+      "a": "Yes. Sophiie's pest control CRM categorises treatments by pest type (rodents, termites, general pests), chemical used, and property type, with separate scheduling for each category."
+    },
+    {
+      "q": "Will my technicians see customer history in the field?",
+      "a": "Yes. Technicians can access complete customer treatment history, previous chemical applications, and property-specific notes from their mobile devices before arriving at each job."
+    },
+    {
+      "q": "How does Sophiie handle warranty tracking for treatments?",
+      "a": "Sophiie automatically calculates warranty expiry dates based on treatment type and chemical used, then sends alerts when warranties need renewal. This integrates with [AI Scheduling Assistant for Pest Control](/industries-why-sophiies/smart-scheduling-for-pest-control) to book follow-up appointments."
+    },
+    {
+      "q": "Can the CRM manage recurring annual inspections?",
+      "a": "Yes. Once you set the inspection intervals for different property types, Sophiie automatically schedules annual inspections and sends customer reminders 30 days before they're due."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Pest Control",
+      "title": "AI Jobs Manager for Tradies for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-phone-answering-for-pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Phone Answering for Pest Control",
+      "title": "AI Phone Answering for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-plasterers",
+      "img": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
+      "alt": "AI CRM Management for Plastering",
+      "title": "AI CRM Management for Plastering",
+      "description": "24/7 AI Office Manager for Plastering"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-plumbers",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI CRM Management for Plumbing",
+      "title": "AI CRM Management for Plumbing",
+      "description": "24/7 AI Office Manager for Plumbing"
+    },
+    {
+      "href": "/industries-why-sophiies/pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI Office Manager for Pest Control",
+      "title": "AI Office Manager for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control Businesses"
+    },
+    {
+      "href": "/customer-crm",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI CRM Management",
+      "title": "AI CRM Management",
+      "description": "Sophiie's AI CRM Management for Australian trade businesses"
+    }
+  ]
+}

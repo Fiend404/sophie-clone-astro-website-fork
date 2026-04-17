@@ -1,0 +1,125 @@
+{
+  "slug": "quoting-for-concrete-paving",
+  "pageTitle": "AI Quoting Software for Concrete & Paving | Sophiie AI",
+  "metaDescription": "Sophiie's AI quoting software for concrete and paving contractors creates accurate, detailed quotes 24/7 from customer enquiries, factoring in materials, labour, and site conditions.",
+  "heroTitle": "AI Quoting Software for Concrete & Paving",
+  "heroSubtitle": "24/7 AI quoting for Australian concrete and paving contractors",
+  "featuresHeading": "Why choose Sophiie's AI quoting software for concrete and paving?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/concrete-paving/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/concrete-paving/ai-office.jpg",
+  "features": [
+    {
+      "title": "Concrete Mix & Material Calculations",
+      "desc": "Automatically calculates concrete volumes, reinforcement needs, and paving materials based on site dimensions and project type, eliminating manual measurement errors.",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/content-5.jpg"
+    },
+    {
+      "title": "Labour & Equipment Costing",
+      "desc": "Factors in crew hours, machinery hire, and site preparation time to produce quotes that reflect true project costs for concrete pours and paving jobs.",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/content-3.jpg"
+    },
+    {
+      "title": "Site Condition Adjustments",
+      "desc": "Adjusts quote pricing for difficult access, sloping ground, or poor soil conditions that impact concrete and paving installation complexity.",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/ai-office.jpg"
+    },
+    {
+      "title": "Template-Based Quote Generation",
+      "desc": "Uses pre-built templates for common concrete and paving jobs like driveways, footpaths, and patios to deliver consistent, professional quotes instantly. Once quoted, jobs can be scheduled using [AI Scheduling Assistant for Concrete & Paving](/industries-why-sophiies/smart-scheduling-for-concrete-paving).",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/ai-msg.jpg"
+    },
+    {
+      "title": "Customer History Integration",
+      "desc": "Pulls previous job details and customer preferences from your [AI CRM Management for Concrete & Paving](/industries-why-sophiies/customer-crm-for-concrete-paving) to personalise quotes for repeat clients.",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Configure your pricing templates",
+      "desc": "Set up your standard rates for concrete mixes, paving materials, labour hours, and equipment to create a consistent quoting foundation.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture customer requirements",
+      "desc": "Sophiie qualifies every enquiry 24/7, gathering site dimensions, project scope, and customer preferences through calls, SMS, or web forms.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Generate detailed quotes",
+      "desc": "The AI calculates material quantities, labour costs, and site-specific adjustments to produce comprehensive quotes with breakdowns for concrete or paving work.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Deliver and track quotes",
+      "desc": "Quotes are sent instantly via SMS or email with professional formatting, and Sophiie tracks follow-ups and conversions automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the software handle complex concrete volume calculations?",
+      "a": "Yes. Sophiie calculates concrete volumes for slabs, footings, and driveways based on site dimensions, factoring in formwork, reinforcement, and wastage percentages."
+    },
+    {
+      "q": "Does it adjust quotes for difficult site access?",
+      "a": "Yes. The software automatically factors in additional costs for sloping ground, poor soil conditions, or limited access that affect concrete pouring and paving installation complexity."
+    },
+    {
+      "q": "How quickly can customers get a quote?",
+      "a": "Sophiie generates detailed quotes instantly once customer requirements are captured, sending them via SMS or email within minutes of the initial enquiry."
+    },
+    {
+      "q": "Can I use my existing pricing templates?",
+      "a": "Yes. You can upload your current concrete and paving pricing templates, which Sophiie will adapt and apply to new enquiries while maintaining your brand consistency."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/invoicing-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Concrete & Paving",
+      "title": "AI Invoice Generator for Concrete & Paving",
+      "description": "24/7 AI Office Manager for Concrete & Paving"
+    },
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI CRM Management for Concrete & Paving",
+      "title": "AI CRM Management for Concrete & Paving",
+      "description": "24/7 AI Office Manager for Concrete & Paving"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-electricians",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "AI Quoting Software for Electrical",
+      "title": "AI Quoting Software for Electrical",
+      "description": "24/7 AI Office Manager for Electrical"
+    },
+    {
+      "href": "/industries-why-sophiies/quoting-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "AI Quoting Software for Fencing",
+      "title": "AI Quoting Software for Fencing",
+      "description": "24/7 AI Office Manager for Fencing"
+    },
+    {
+      "href": "/industries-why-sophiies/concreting",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI Office Manager for Concrete & Paving",
+      "title": "AI Office Manager for Concrete & Paving",
+      "description": "24/7 AI Office Manager for Concrete & Paving Businesses"
+    },
+    {
+      "href": "/quoting",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI Quoting Software",
+      "title": "AI Quoting Software",
+      "description": "Sophiie's AI Quoting Software for Australian trade businesses"
+    }
+  ]
+}

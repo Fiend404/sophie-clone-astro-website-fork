@@ -1,0 +1,125 @@
+{
+  "slug": "ai-chatbot-for-lawn-care",
+  "pageTitle": "AI Chat Bot for Lawn Care | Sophiie AI",
+  "metaDescription": "Sophiie's AI chat bot for lawn care businesses captures, qualifies and books every mowing, edging and fertilising enquiry 24/7 without missing a customer.",
+  "heroTitle": "AI Chat Bot for Lawn Care",
+  "heroSubtitle": "24/7 AI Chat Bot for Australian lawn care businesses",
+  "featuresHeading": "Why choose Sophiie's AI chat bot for lawn care?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/lawn-care/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg",
+  "features": [
+    {
+      "title": "24/7 Lawn Care Enquiry Capture",
+      "desc": "Every web chat, SMS and phone call about mowing, edging or fertilising is answered instantly, day or night, so you never miss a booking. The same reliable capture used by [AI Chat Bot for Landscaping](/industries-why-sophiies/ai-chatbot-for-landscapers) ensures no job slips through.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-5.jpg"
+    },
+    {
+      "title": "Smart Lawn Service Qualification",
+      "desc": "Sophiie asks the right questions about lawn size, grass type, slope and frequency to match each enquiry with your team's capabilities and availability.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/content-3.jpg"
+    },
+    {
+      "title": "Automatic Booking & Scheduling",
+      "desc": "Qualified lawn care jobs are instantly booked into your team's calendar with precise time estimates based on property size and service complexity.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-office.jpg"
+    },
+    {
+      "title": "Instant Customer Communication",
+      "desc": "Every customer receives immediate SMS confirmations with service details, arrival windows and self-service rescheduling links if plans change.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/ai-msg.jpg"
+    },
+    {
+      "title": "Lawn Care Knowledge Base",
+      "desc": "Sophiie learns your specific lawn treatments, seasonal fertiliser programs and equipment requirements to answer customer questions accurately 24/7.",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your services",
+      "desc": "Configure your lawn care offerings, team availability and service suburbs so Sophiie understands exactly what jobs you can handle.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every lawn enquiry",
+      "desc": "Incoming web chats, SMS messages and phone calls are answered instantly by Sophiie, qualifying each customer's lawn care needs automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-book qualified jobs",
+      "desc": "Sophiie matches each qualified enquiry to available team members and schedules it directly into your calendar with appropriate time buffers.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and manage bookings",
+      "desc": "Customers receive instant SMS confirmations with service details and self-service links to reschedule, just like [AI Chat Bot for Handyman](/industries-why-sophiies/ai-chatbot-for-handyman) businesses use.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the chat bot handle complex lawn care questions?",
+      "a": "Yes. Once trained on your specific lawn treatments, mowing patterns and fertiliser programs, Sophiie answers customer questions about grass types, seasonal care and service inclusions accurately."
+    },
+    {
+      "q": "Will the bot book appointments outside our service hours?",
+      "a": "No. Sophiie only schedules jobs within your configured working hours and service suburbs, ensuring every booking matches your team's availability and location coverage."
+    },
+    {
+      "q": "How quickly do customers get confirmation of their booking?",
+      "a": "Immediately. As soon as Sophiie qualifies and books a lawn care job, the customer receives an SMS with service details, scheduled time and a self-service reschedule link."
+    },
+    {
+      "q": "Can the chat bot integrate with our existing lawn care software?",
+      "a": "Sophiie works alongside most lawn care management systems, capturing enquiries and bookings that sync directly with your existing scheduling platform."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/ai-email-responder-for-lawn-care",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI Email Responder for Lawn Care",
+      "title": "AI Email Responder for Lawn Care",
+      "description": "24/7 AI Office Manager for Lawn Care"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-lawn-care",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Lawn Care",
+      "title": "AI Scheduling Assistant for Lawn Care",
+      "description": "24/7 AI Office Manager for Lawn Care"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-chatbot-for-locksmiths",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI Chat Bot for Locksmith",
+      "title": "AI Chat Bot for Locksmith",
+      "description": "24/7 AI Office Manager for Locksmith"
+    },
+    {
+      "href": "/industries-why-sophiies/ai-chatbot-for-mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-water-damage/trade-banner.jpg",
+      "alt": "AI Chat Bot for Mold & Water Damage Restoration",
+      "title": "AI Chat Bot for Mold & Water Damage Restoration",
+      "description": "24/7 AI Office Manager for Mold & Water Damage Restoration"
+    },
+    {
+      "href": "/industries-why-sophiies/lawn-care",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI Office Manager for Lawn Care",
+      "title": "AI Office Manager for Lawn Care",
+      "description": "24/7 AI Office Manager for Lawn Care Businesses"
+    },
+    {
+      "href": "/ai-chatbot",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI Chat Bot",
+      "title": "AI Chat Bot",
+      "description": "Sophiie's AI Chat Bot for Australian trade businesses"
+    }
+  ]
+}

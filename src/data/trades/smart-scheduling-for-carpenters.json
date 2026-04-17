@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-carpenters",
+  "pageTitle": "AI Scheduling Assistant for Carpentry | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for carpenters books, reschedules and optimises every job so your crew always turns up on time without manual diary juggling.",
+  "heroTitle": "AI Scheduling Assistant for Carpentry",
+  "heroSubtitle": "Smart scheduling for Australian carpentry businesses",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for carpenters?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/carpenters/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/carpenters/ai-office.jpg",
+  "features": [
+    {
+      "title": "Skill-Based Job Matching",
+      "desc": "Every carpentry enquiry is matched to the right carpenter based on their specific skills \u2014 cabinet makers get cabinetry jobs, framers get framing jobs, and site carpenters get site work.",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/content-5.jpg"
+    },
+    {
+      "title": "Travel-Aware Scheduling",
+      "desc": "Jobs are scheduled with realistic travel buffers between suburbs so carpenters aren't rushing between sites and can focus on quality craftsmanship.",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/content-3.jpg"
+    },
+    {
+      "title": "Material Availability Checks",
+      "desc": "Sophiie checks your inventory before scheduling jobs, ensuring carpenters only get booked when materials are available \u2014 no wasted trips to suppliers mid-job.",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/ai-office.jpg"
+    },
+    {
+      "title": "Smart Reschedule Handling",
+      "desc": "When weather delays a job or a customer needs a new time, Sophiie automatically finds the next available slot and notifies both sides by SMS.",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/ai-msg.jpg"
+    },
+    {
+      "title": "Multi-Crew Coordination",
+      "desc": "Schedule jobs across multiple carpentry crews with different specialisations, ensuring the right team handles each phase of complex projects. Works seamlessly with other trades like [AI Scheduling Assistant for Builders](/industries-why-sophiies/smart-scheduling-for-builders) on larger sites.",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Load your carpentry crew",
+      "desc": "Set up each carpenter's skills, service suburbs, working hours and vehicle capacity so Sophiie knows exactly who can take which job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every enquiry",
+      "desc": "Incoming calls, SMS and web forms are qualified 24/7 and routed into the scheduling engine with no manual triage needed.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-match and schedule",
+      "desc": "Sophiie matches the job to the best available carpenter based on skills, location and availability, then books it into their diary.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm with customers",
+      "desc": "Customers get SMS confirmation with the carpenter's name, scheduled time window and a self-service reschedule link if plans change.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the scheduler match jobs to carpenters with the right skills?",
+      "a": "Yes. Once each carpenter's skills (cabinet making, framing, site work, etc.) are set, Sophiie only schedules jobs to carpenters who are qualified for that specific type of work."
+    },
+    {
+      "q": "How does it handle weather delays on outdoor carpentry jobs?",
+      "a": "Sophiie automatically reschedules weather-affected jobs to the next available dry day and notifies both the carpenter and customer by SMS, keeping your diary organised."
+    },
+    {
+      "q": "Can it coordinate with other trades on the same site?",
+      "a": "Yes. Sophiie can schedule carpentry work around other trades' timelines, ensuring smooth handovers. This works particularly well with [AI Scheduling Assistant for Electricians](/industries-why-sophiies/smart-scheduling-for-electricians) for first-fix electrical work coordination."
+    },
+    {
+      "q": "Will customers get reminders before their carpentry appointment?",
+      "a": "Yes. Customers receive an SMS reminder 24 hours before the scheduled time with the carpenter's name and a link to reschedule if needed."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Quoting Software for Carpentry",
+      "title": "AI Quoting Software for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Carpentry",
+      "title": "AI Invoice Generator for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-cleaning-services",
+      "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Cleaning Services",
+      "title": "AI Scheduling Assistant for Cleaning Services",
+      "description": "24/7 AI Office Manager for Cleaning Services"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Concrete & Paving",
+      "title": "AI Scheduling Assistant for Concrete & Paving",
+      "description": "24/7 AI Office Manager for Concrete & Paving"
+    },
+    {
+      "href": "/industries-why-sophiies/carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Office Manager for Carpentry",
+      "title": "AI Office Manager for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

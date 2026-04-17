@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-builders",
+  "pageTitle": "AI Scheduling Assistant for Builders | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for builders automatically books, reschedules, and optimises every job so your trade crews always turn up on time without admin headaches.",
+  "heroTitle": "AI Scheduling Assistant for Builders",
+  "heroSubtitle": "Smarter scheduling for Australian building contractors and trade crews",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for builders?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/builders/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/builders/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Trade Crew Scheduling",
+      "desc": "Sophiie automatically slots every building enquiry into the first available builder's calendar based on trade specialisation, location, and existing site commitments \u2014 no manual diary juggling required.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/content-5.jpg"
+    },
+    {
+      "title": "Smart Reschedule Management",
+      "desc": "When a builder runs over on site or a client needs a new time, the AI reschedules the job into the next compatible slot and notifies both parties by SMS with updated details.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/content-3.jpg"
+    },
+    {
+      "title": "Site-Aware Time Blocks",
+      "desc": "Scheduled jobs include realistic buffers for travel between suburbs, material deliveries, and subcontractor coordination so back-to-back building projects never clash. The same intelligent scheduling powers specialised trades like [AI Scheduling Assistant for Roofing](/industries-why-sophiies/smart-scheduling-for-roofers).",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/ai-office.jpg"
+    },
+    {
+      "title": "24/7 Enquiry Capture & Qualification",
+      "desc": "Sophiie qualifies every incoming call, SMS, and web form 24/7, extracting key details like job type, location, and urgency before routing it to the scheduling engine with no manual triage.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/ai-msg.jpg"
+    },
+    {
+      "title": "Automated Client Confirmations",
+      "desc": "The system automatically sends SMS confirmations to clients with the builder's name, scheduled time window, and a self-service reschedule link, reducing no-shows and admin follow-ups.",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your trade crew",
+      "desc": "Load each builder's trade specialisation, licence class, service suburbs, and working hours so Sophiie knows exactly who can take which type of building job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every building enquiry",
+      "desc": "Incoming calls, SMS, and web forms are qualified 24/7 for job type, location, and urgency, then routed into the scheduling engine with no manual triage.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Auto-slot into the calendar",
+      "desc": "Sophiie matches the job to the best available builder or subcontractor and books it into their diary with site-aware buffers for travel and materials.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and remind clients",
+      "desc": "Clients receive an SMS confirmation and reminder before the appointment, with a self-service reschedule link if their plans change.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the AI scheduling assistant assign jobs to the right trade crew?",
+      "a": "Yes. Sophiie matches each enquiry to the right trade crew based on their licence class, specialisation, and current workload, ensuring the job goes to the most suitable builder or subcontractor."
+    },
+    {
+      "q": "Will my builders and clients get automatic confirmations?",
+      "a": "Yes. Builders and clients receive automated SMS confirmations with the scheduled date, time window, and a self-service reschedule link if plans change. The same workflow powers scheduling for specialised trades like [AI Scheduling Assistant for Carpentry](/industries-why-sophiies/smart-scheduling-for-carpenters)."
+    },
+    {
+      "q": "How does the system handle last-minute reschedules or delays?",
+      "a": "Sophiie automatically reschedules jobs into the next available slot that fits the required trade skills and location, then notifies both the builder and client by SMS with updated details."
+    },
+    {
+      "q": "Can the scheduler account for travel time and material deliveries?",
+      "a": "Yes. Sophiie accounts for travel time between sites, material delivery windows, and subcontractor availability when scheduling back-to-back jobs, just as it does for other trades like [AI Scheduling Assistant for Plumbing](/industries-why-sophiies/smart-scheduling-for-plumbers)."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Quoting Software for Builders",
+      "title": "AI Quoting Software for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-builders",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Builders",
+      "title": "AI Invoice Generator for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Carpentry",
+      "title": "AI Scheduling Assistant for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-cleaning-services",
+      "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Cleaning Services",
+      "title": "AI Scheduling Assistant for Cleaning Services",
+      "description": "24/7 AI Office Manager for Cleaning Services"
+    },
+    {
+      "href": "/industries-why-sophiies/builders-job",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Office Manager for Builders",
+      "title": "AI Office Manager for Builders",
+      "description": "24/7 AI Office Manager for Builders Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

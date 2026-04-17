@@ -1,81 +1,81 @@
 {
   "slug": "hvac-crm",
   "pageTitle": "HVAC CRM Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Manage HVAC customers effortlessly with Sophiie AI CRM. Track leads, automate follow-ups, schedule jobs, and keep every interaction in one place\u2014from split system installs to commercial maintenance contracts.",
+  "metaDescription": "Sophiie's HVAC CRM software organises every customer interaction from first enquiry to ongoing maintenance, keeping split system installs and commercial contracts all in one place.",
   "heroTitle": "HVAC CRM Software",
-  "heroSubtitle": "24/7 AI Office Manager for HVAC Companies",
+  "heroSubtitle": "Customer relationship management built for Australian HVAC contractors",
   "featuresHeading": "Why choose HVAC CRM software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for HVAC",
-      "desc": "Sophiie answers 24/7, qualifies jobs (installations, repairs, maintenance agreements, commercial contracts), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Unified Customer Timeline",
+      "desc": "Track every enquiry, quote, service call, and maintenance visit in a single timeline for each HVAC customer, from split system installs to commercial maintenance contracts.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg"
     },
     {
-      "title": "HVAC CRM with Smart Scheduling",
-      "desc": "Sophiie checks technician availability, travel time and service windows to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Equipment History Tracking",
+      "desc": "Log every air conditioner, heat pump, and ventilation unit with model numbers, installation dates, service history, and warranty details alongside customer records.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
     },
     {
-      "title": "Field Management Software for HVAC Companies",
-      "desc": "Capture details at first contact and keep customer history, equipment records, service notes, warranty info and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Maintenance Agreement Management",
+      "desc": "Automatically track annual service schedules, send renewal reminders, and schedule preventive maintenance visits directly from customer records. This integrates seamlessly with [HVAC Scheduling Software](/industries-why-sophiies/hvac-scheduling-software) for technician dispatch.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for HVAC Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, maintenance reminders and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Quote-to-Job Conversion",
+      "desc": "Convert approved quotes directly into scheduled jobs with all customer details, equipment specs, and pricing carried over automatically to the work order.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for HVAC Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about systems, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Commercial Client Portals",
+      "desc": "Provide building managers and facility teams with branded portals to view service history, submit new requests, and track ongoing HVAC maintenance across multiple sites.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (split systems, ducted, repairs, maintenance agreements), pricing, and service regions so she understands your business.",
+      "title": "Import Customer Database",
+      "desc": "Upload your existing HVAC customer list with equipment details, service history, and contact information to build your centralised CRM foundation.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other HVAC software via Zapier or API.",
+      "title": "Configure Service Types",
+      "desc": "Set up your HVAC service categories including installations, repairs, maintenance agreements, and commercial contracts with pricing and technician requirements.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Connect Communication Channels",
+      "desc": "Sync phone calls, SMS conversations, and email threads so every customer interaction automatically logs against their HVAC customer profile.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, recurring maintenance reminders and follow-ups all run seamlessly in sync.",
+      "title": "Automate Follow-ups",
+      "desc": "Configure automated reminders for annual maintenance, filter replacements, and warranty expirations based on equipment installation dates and service intervals.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this HVAC CRM software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your HVAC business."
+      "q": "Can the CRM track different HVAC equipment for each customer?",
+      "a": "Yes. Sophiie's HVAC CRM stores detailed equipment records including make, model, installation date, service history, and warranty information for every split system, ducted unit, or commercial installation."
     },
     {
-      "q": "Can we keep using our existing field management or HVAC software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing HVAC software."
+      "q": "Does it handle maintenance agreement renewals automatically?",
+      "a": "Yes. The system tracks annual service schedules and sends automated renewal reminders 60 days before expiry, then schedules the next maintenance visit through integrated [HVAC Booking Software](/industries-why-sophiies/hvac-booking-software)."
     },
     {
-      "q": "Does the software handle after-hours HVAC emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent breakdowns or commercial call-outs."
+      "q": "Can we manage commercial clients with multiple sites?",
+      "a": "Yes. Create commercial client profiles with multiple service locations, each with their own equipment lists and service histories, all accessible through branded client portals."
     },
     {
-      "q": "Can Sophiie book service calls directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and technician skills are checked so jobs are assigned to the right person."
+      "q": "Will our technicians see customer history on-site?",
+      "a": "Yes. Technician mobile access shows complete customer timelines including past service notes, equipment details, and warranty information before they arrive at the job."
     }
   ],
   "otherTrades": [

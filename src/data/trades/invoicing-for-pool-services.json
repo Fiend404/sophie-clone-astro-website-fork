@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-pool-services",
+  "pageTitle": "AI Invoice Generator for Pool Service | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for pool service creates compliant Australian tax invoices automatically from completed jobs, with branded templates and payment reminders.",
+  "heroTitle": "AI Invoice Generator for Pool Service",
+  "heroSubtitle": "Automated invoicing for Australian pool service businesses, from job completion to payment",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for pool service?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/pool-services/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pool-services/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Invoice Creation",
+      "desc": "Sophiie automatically creates compliant Australian tax invoices from completed pool service job notes, calculating GST, labour, and chemical costs with no manual typing.",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/content-5.jpg"
+    },
+    {
+      "title": "Branded Invoice Templates",
+      "desc": "Every invoice carries your pool service company's logo, colours, and contact details, maintaining brand consistency across chemical sales, filter cleans, and repair work.",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/content-3.jpg"
+    },
+    {
+      "title": "Instant Delivery & Payment Reminders",
+      "desc": "Invoices are sent instantly via email or SMS after generation, with automated payment reminders to reduce chasing time for monthly maintenance contracts and one-off repairs.",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/ai-office.jpg"
+    },
+    {
+      "title": "Accounting Software Integration",
+      "desc": "Sophiie integrates with popular Australian accounting platforms, syncing invoices and payments directly to your ledger without double-handling data.",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/ai-msg.jpg"
+    },
+    {
+      "title": "Detailed Line Item Breakdown",
+      "desc": "For complex billing like chemical packages or equipment installations, Sophiie can create detailed line items with descriptions, quantities, and unit pricing pulled from your [AI Quoting Software for Pool Service](/industries-why-sophiies/quoting-for-pool-services).",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture Job Details",
+      "desc": "Sophiie reviews completed pool service job notes, extracting service details, chemicals used, labour hours, and parts to build the invoice foundation.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Calculate & Format Invoice",
+      "desc": "The system calculates totals with GST, applies your branded template, and adds payment terms specific to your pool maintenance or repair business.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Deliver to Customer",
+      "desc": "Invoices are sent instantly via the customer's preferred channel (email or SMS) with a secure payment link for credit card or bank transfer.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Automate Payment Follow-ups",
+      "desc": "Sophiie tracks unpaid invoices and sends automated payment reminders on your schedule, reducing manual follow-up for monthly maintenance contracts.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the invoice generator handle Australian GST and tax compliance?",
+      "a": "Yes. Sophiie automatically calculates GST, adds your ABN, and includes all required fields for Australian tax invoices, ensuring every invoice is compliant with ATO requirements."
+    },
+    {
+      "q": "Can I customise invoices with my pool service branding?",
+      "a": "Yes. Sophiie creates branded invoices with your pool service company logo, colours, and contact details, maintaining a professional appearance for every customer."
+    },
+    {
+      "q": "Will Sophiie create invoices from completed pool service jobs automatically?",
+      "a": "Yes. Sophiie automatically generates invoices from completed job notes in your [AI Jobs Manager for Tradies for Pool Service](/industries-why-sophiies/jobs-manager-for-pool-services), pulling service details, parts used, and labour hours without manual data entry."
+    },
+    {
+      "q": "Does the system send invoices and chase payments automatically?",
+      "a": "Yes. Sophiie sends invoices via email or SMS immediately after generation and can follow up with payment reminders on your schedule, helping you get paid faster for chemical deliveries, filter cleans, and repairs."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-pool-services",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+      "alt": "AI CRM Management for Pool Service",
+      "title": "AI CRM Management for Pool Service",
+      "description": "24/7 AI Office Manager for Pool Service"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-pool-services",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Pool Service",
+      "title": "AI Jobs Manager for Tradies for Pool Service",
+      "description": "24/7 AI Office Manager for Pool Service"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Pressure Washing",
+      "title": "AI Invoice Generator for Pressure Washing",
+      "description": "24/7 AI Office Manager for Pressure Washing"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Painting",
+      "title": "AI Invoice Generator for Painting",
+      "description": "24/7 AI Office Manager for Painting"
+    },
+    {
+      "href": "/industries-why-sophiies/pool-maintenance",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+      "alt": "AI Office Manager for Pool Service",
+      "title": "AI Office Manager for Pool Service",
+      "description": "24/7 AI Office Manager for Pool Service Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

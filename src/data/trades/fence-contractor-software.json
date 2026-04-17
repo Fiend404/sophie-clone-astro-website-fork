@@ -1,81 +1,81 @@
 {
   "slug": "fence-contractor-software",
   "pageTitle": "Fence Contractor Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your fence contracting business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules installations, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's fence contractor software manages crew scheduling, site visits, and installation timelines so your fencing business runs smoothly from enquiry to completion.",
   "heroTitle": "Fence Contractor Software",
-  "heroSubtitle": "24/7 AI Office Manager for Fence Contractors",
+  "heroSubtitle": "Complete scheduling and crew management for Australian fencing contractors",
   "featuresHeading": "Why choose fence contractor software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/fencing/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Fence Contractors",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential fencing, colorbond, timber, pool compliance, gates, repairs), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Crew Availability Matching",
+      "desc": "Sophiie automatically matches fencing jobs to available crews based on location, skill set, and current workload, ensuring the right team is assigned every time. This scheduling intelligence complements [Fence Contractor Invoicing Software](/industries-why-sophiies/fence-contractor-invoicing-software) for complete job lifecycle management.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/content-5.jpg"
     },
     {
-      "title": "Fence Contractor Scheduling Software",
-      "desc": "Sophiie checks crew availability, travel time and site visit windows to propose ideal slots for measurements and installations, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Site Visit Coordination",
+      "desc": "Schedule measurement visits, council inspections, and material delivery windows with realistic travel buffers between suburbs, preventing scheduling clashes across your fencing territory.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Fence Contractors",
-      "desc": "Capture details at first contact and keep assignments, site measurements, boundary photos, material specifications, permit status and job progress in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between sales and installation crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Installation Timeline Planning",
+      "desc": "Plan multi-day fencing projects with sequenced tasks, coordinating post-hole digging, panel installation, and gate fitting across your crew's calendar for efficient project completion.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Fence Contracting Business",
-      "desc": "Centralise SMS and email so quotes, material estimates, permit updates, installation confirmations and crew ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Material Delivery Synchronisation",
+      "desc": "Coordinate material deliveries with scheduled installation dates, ensuring posts, panels, and hardware arrive on-site before your crews start work, minimising downtime.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Fence Contractors",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about fencing types, pool compliance, pricing and availability, turning casual browsing into booked site visits.",
+      "title": "Subcontractor Scheduling",
+      "desc": "Manage specialist subcontractors for pool compliance inspections, concrete footings, or electrical gate installations alongside your core fencing crew schedule.",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (residential fencing, colorbond, timber, pool fencing, gates, repairs), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Crew Profiles",
+      "desc": "Set up each fencing team's skills, service suburbs, and availability so Sophiie knows which crews can handle timber, colorbond, or pool fencing jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, simPRO or other fence contractor software via Zapier or API.",
+      "title": "Capture Fencing Enquiries",
+      "desc": "Incoming calls, SMS, and web enquiries are automatically qualified and routed into the scheduling system with job details, location, and urgency level.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-Assign to Available Crews",
+      "desc": "Sophiie matches each fencing job to the most suitable available crew and books site visits, measurements, and installation dates into their calendar.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, installation reminders and warranty follow-ups all run seamlessly in sync.",
+      "title": "Coordinate Site Logistics",
+      "desc": "Schedule material deliveries, council inspections, and subcontractor visits around your crew's installation timeline, with automatic customer notifications at each stage.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this fence contractor software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your fence contracting business."
+      "q": "Can the software handle different fencing types and crew specialisations?",
+      "a": "Yes. Once you configure each crew's capabilities\u2014whether they specialise in timber, colorbond, pool fencing, or repairs\u2014Sophiie only schedules jobs to appropriately qualified teams."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing fence contractor software."
+      "q": "Does it coordinate material deliveries with installation dates?",
+      "a": "Yes. The scheduling system can synchronise material delivery windows with your crew's installation timeline, ensuring posts, panels, and hardware arrive before work begins."
     },
     {
-      "q": "Does the software handle after-hours fencing emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call teams for urgent security breaches or storm damage requiring temporary fencing."
+      "q": "How does it handle multi-day fencing projects?",
+      "a": "Sophiie sequences tasks across days, scheduling post-hole digging, panel installation, and gate fitting in logical order while accounting for weather delays and crew availability."
     },
     {
-      "q": "Can Sophiie book site visits and installations directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and crew skills are checked so site measurements and installations are assigned to the right team."
+      "q": "Can we schedule subcontractors alongside our own crews?",
+      "a": "Yes. The software manages specialist subcontractors for concrete footings or electrical gate installations alongside your core fencing schedule, ensuring all trades coordinate smoothly on-site. This integrated approach mirrors the coordination benefits of [Fence Contractor Time and Expense Tracking App](/industries-why-sophiies/fence-contractor-time-and-expense-tracking-app) for complete project oversight."
     }
   ],
   "otherTrades": [

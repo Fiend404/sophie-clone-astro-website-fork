@@ -1,81 +1,81 @@
 {
   "slug": "roofer-quotes",
   "pageTitle": "Roofer Quotes | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Generate accurate roofer quotes on autopilot. Sophiie answers calls 24/7, qualifies roofing jobs, schedules inspections, sends detailed quotes and follows up automatically.",
+  "metaDescription": "Sophiie's roofer quoting software generates accurate estimates instantly, captures roof details, sends professional quotes, and follows up automatically\u2014turning enquiries into booked jobs faster.",
   "heroTitle": "Roofer Quotes",
-  "heroSubtitle": "24/7 AI Office Manager for Roofing Companies",
-  "featuresHeading": "Why choose automated roofer quotes?",
+  "heroSubtitle": "AI-powered quoting software for Australian roofing companies",
+  "featuresHeading": "Why choose Sophiie's roofer quotes software?",
   "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
   "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Roofers",
-      "desc": "Sophiie answers 24/7, qualifies quote requests (repairs, replacements, gutters, inspections), books site visits into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Instant Roof Assessment Quotes",
+      "desc": "Sophiie captures roof type, materials, size and access requirements during initial enquiries to generate preliminary estimates before site visits.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
     },
     {
-      "title": "Roofing Quoting Software",
-      "desc": "Sophiie captures roof type, size, access requirements and materials to prepare detailed estimates instantly. Automated quote follow-ups nurture leads while you focus on the roof. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Material-Based Pricing Calculations",
+      "desc": "Quotes automatically calculate costs based on your pricing for tiles, metal roofing, guttering materials and labour rates for different roof styles.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
     },
     {
-      "title": "Field Management Software for Roofing Companies",
-      "desc": "Capture job details at first contact and keep assignments, roof measurements, material lists, photos and quote status in one timeline from enquiry to contract signed. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Branded Quote Generation",
+      "desc": "Every estimate is formatted with your logo, company details and professional layout, ready to send directly to customers via SMS or email.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Roofing Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, inspection reminders and material delivery updates auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Automated Quote Follow-ups",
+      "desc": "Sophiie tracks sent quotes and automatically follows up with customers who haven't responded, keeping your roofing jobs moving forward without manual chasing.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Roofing Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about roofing services, provides instant ballpark quotes and converts browsers into booked inspections.",
+      "title": "Integration with Field Management",
+      "desc": "Approved quotes seamlessly convert into scheduled jobs within your [Roofer App](/industries-why-sophiies/roofer-app), with all details ready for your crews.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (tile roof repairs, metal roofing, guttering, inspections), pricing structures and service regions so she understands your quoting process.",
+      "title": "Configure Your Pricing",
+      "desc": "Set up your material costs, labour rates, and service packages so Sophiie knows exactly how to calculate quotes for different roofing jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other roofing software via Zapier or API.",
+      "title": "Capture Enquiry Details",
+      "desc": "Sophiie qualifies incoming calls, messages and web forms to gather roof type, measurements, issues and customer requirements for accurate quoting.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or quote request forms on your site.",
+      "title": "Generate Professional Quotes",
+      "desc": "The system builds itemised estimates with your branding and sends them instantly to customers with clear pricing breakdowns.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Quote requests, site bookings, invoice generation and follow-ups all run seamlessly in sync.",
+      "title": "Track and Follow Up",
+      "desc": "Sophiie monitors quote status and automatically follows up with customers, converting approvals into booked roofing jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this roofer quotes software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your roofing business."
+      "q": "How accurate are quotes without a physical inspection?",
+      "a": "Sophiie generates preliminary estimates based on detailed qualification criteria captured during enquiries. For final pricing, the system schedules site inspections through [Roofers Answering Service](/industries-why-sophiies/roofers-answering-service) to confirm measurements before work begins."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and quote activities to your CRM or existing roofing software."
+      "q": "Can we customise quote templates with our branding?",
+      "a": "Yes. Sophiie's quoting software applies your logo, company details and preferred layout to every estimate sent, maintaining professional consistency across all customer communications."
     },
     {
-      "q": "Does the software handle emergency roofing call-outs?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call roofers for urgent leaks or storm damage."
+      "q": "Does the software handle different roofing materials and styles?",
+      "a": "Yes. You configure pricing for tile, metal, concrete, slate and other roofing materials, along with labour rates for repairs, replacements and new installations."
     },
     {
-      "q": "Can Sophiie generate accurate roofing quotes without seeing the roof?",
-      "a": "Sophiie captures detailed qualification criteria (roof type, age, issues, access) to prepare preliminary estimates instantly, then schedules site inspections for final measurements when needed."
+      "q": "How does quote follow-up work?",
+      "a": "Sophiie automatically sends friendly reminders to customers who haven't responded to quotes, increasing conversion rates without manual effort from your team."
     }
   ],
   "otherTrades": [

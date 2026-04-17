@@ -1,81 +1,81 @@
 {
   "slug": "water-damage-restoration-dispatch",
   "pageTitle": "Water Damage Restoration Dispatch Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your water damage restoration dispatch on autopilot. Sophiie answers emergency calls 24/7, dispatches crews, schedules mitigation jobs, manages equipment tracking, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's dispatch software for water damage restoration businesses automatically assigns the closest qualified crew to every emergency, optimises travel routes, and handles real-time schedule changes 24/7.",
   "heroTitle": "Water Damage Restoration Dispatch Software",
-  "heroSubtitle": "24/7 AI Office Manager for Water Damage Restoration Companies",
-  "featuresHeading": "Why choose water damage restoration dispatch software?",
+  "heroSubtitle": "Intelligent emergency crew dispatch for Australian water damage restoration companies",
+  "featuresHeading": "Why choose Sophiie's water damage restoration dispatch software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Water Damage Restoration",
-      "desc": "Sophiie answers emergency calls 24/7, qualifies severity (Category 1, 2, 3 water damage), dispatches the nearest available crew, and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Emergency Priority Dispatch",
+      "desc": "Sophiie automatically dispatches the nearest available crew with the right equipment based on water damage severity, location proximity, and technician certifications \u2014 no manual crew assignment required.",
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/content-5.jpg"
     },
     {
-      "title": "Emergency Dispatch & Scheduling Software",
-      "desc": "Sophiie checks technician availability, location proximity and equipment load-out to dispatch the right crew immediately, then sends branded confirmations with ETAs. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Dynamic Crew Reassignment",
+      "desc": "When a crew completes a job early or runs over, Sophiie dynamically reassigns them to the next highest-priority water damage call in their service area to maximise daily response capacity.",
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Restoration Companies",
-      "desc": "Capture loss details at first contact and keep moisture readings, drying logs, equipment placement photos and job status in one timeline from emergency call to certificate of completion. Centralised digital records support smoother hand-offs between shifts and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Equipment-Aware Dispatch",
+      "desc": "Sophiie tracks all drying equipment, air movers, and dehumidifiers across your fleet, ensuring dispatched crews arrive with exactly what they need for each water damage scenario.",
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Water Damage Restoration",
-      "desc": "Centralise SMS and email so emergency confirmations, crew ETAs, moisture update reports and documentation links auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Traffic-Optimised Routing",
+      "desc": "Dispatched crews receive turn-by-turn navigation with traffic-aware routing to emergency sites, while customers get automated SMS updates with accurate ETAs and crew details.",
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Water Damage Restoration",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers emergency enquiries about response times, services and availability, turning panicked browsing into dispatched crews.",
+      "title": "Complete Dispatch Documentation",
+      "desc": "Sophiie maintains a complete dispatch log with timestamps, crew assignments, and equipment used for each water damage job, creating the documentation trail needed for insurance claims and compliance reporting. This data integrates seamlessly with your [Water Damage Restoration Tools](/industries-why-sophiies/water-damage-restoration-tools).",
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency water extraction, structural drying, mould remediation, carpet restoration), pricing, and service regions so she understands your dispatch protocols.",
+      "title": "Train Sophiie on your crew",
+      "desc": "Load each technician's certifications, service suburbs, and available equipment so Sophiie knows exactly which crew can handle specific water damage emergencies.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, DASH, ServiceM8, Simpro or other restoration software via Zapier or API.",
+      "title": "Capture every emergency call",
+      "desc": "Sophiie qualifies incoming emergency calls 24/7, assessing water damage severity and location to determine dispatch priority and crew requirements.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your emergency line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-dispatch the right crew",
+      "desc": "Sophiie matches the emergency to the nearest available crew with the right equipment and dispatches them with traffic-optimised routing and customer ETAs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Emergency dispatch, drying logs, equipment tracking, insurance documentation and invoicing all run seamlessly in sync.",
+      "title": "Confirm and update customers",
+      "desc": "Customers receive SMS confirmations with crew details and ETA, plus real-time updates if traffic or previous jobs affect arrival time.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this water damage restoration software work with our current dispatch system?",
-      "a": "Yes. Two-way calendar sync and integrations with restoration platforms like DASH keep scheduling and dispatch accurate across your water damage restoration company."
+      "q": "Does your dispatch software prioritise emergency water damage calls?",
+      "a": "Yes. Sophiie's dispatch software automatically routes Category 1 emergencies to the nearest available crew with the right equipment, prioritising jobs based on water damage severity and location proximity."
     },
     {
-      "q": "Can Sophiie handle after-hours emergency calls and dispatch?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians based on proximity, availability and equipment readiness."
+      "q": "Can the software match the right crew to each water damage job?",
+      "a": "Yes. Sophiie checks technician certifications, equipment load-outs, and current location to dispatch the most qualified crew for each specific water damage restoration job."
     },
     {
-      "q": "Does the software track equipment and drying logs?",
-      "a": "Yes. Sophiie logs dehumidifiers, air movers and moisture readings against each job, maintaining the documentation trail required for insurance assessments."
+      "q": "Will customers get accurate ETAs for dispatched crews?",
+      "a": "Yes. Sophiie's dispatch software tracks crew locations and traffic conditions in real-time, providing accurate ETAs to customers and updating them automatically if delays occur."
     },
     {
-      "q": "Can Sophiie dispatch multiple crews for large losses?",
-      "a": "Yes. Sophiie checks availability across your entire team and can schedule multiple crews simultaneously for commercial flooding or large-scale water damage events."
+      "q": "Can the system handle dispatch for large-scale flooding events?",
+      "a": "Yes. Sophiie can dispatch multiple drying teams simultaneously for large commercial losses, coordinating equipment allocation and crew assignments across your entire operation. This complements the broader capabilities of [Water Damage Restoration Software](/industries-why-sophiies/water-damage-restoration-software)."
     }
   ],
   "otherTrades": [

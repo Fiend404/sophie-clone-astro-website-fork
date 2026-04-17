@@ -1,81 +1,81 @@
 {
   "slug": "junk-removal-logistics-software",
   "pageTitle": "Junk Removal Logistics Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your junk removal business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules hauls, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's logistics software for junk removal companies optimises truck allocation, multi-stop routes and real-time scheduling so your crews haul more with less driving.",
   "heroTitle": "Junk Removal Logistics Software",
-  "heroSubtitle": "24/7 AI Office Manager for Junk Removal Companies",
-  "featuresHeading": "Why choose junk removal logistics software?",
+  "heroSubtitle": "Optimised truck routing and scheduling for Australian junk removal companies",
+  "featuresHeading": "Why choose Sophiie's junk removal logistics software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/junk-removal/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Junk Removal",
-      "desc": "Sophiie answers 24/7, qualifies jobs (residential hauls, commercial cleanouts, appliance removal, construction debris), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Intelligent Truck Allocation",
+      "desc": "Sophiie automatically assigns each removal job to the nearest available truck based on current location, load capacity and disposal site requirements, minimising empty running time.",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/content-5.jpg"
     },
     {
-      "title": "Junk Removal Scheduling Software with Smart Routing",
-      "desc": "Sophiie checks truck availability, travel time and disposal site locations to propose efficient routes and ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Multi-Stop Route Optimisation",
+      "desc": "Routes are optimised for multiple pickups in the same suburb, factoring in traffic patterns, disposal site operating hours and bulky item handling requirements.",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Junk Removal Companies",
-      "desc": "Capture details at first contact and keep assignments, site photos, item inventories, disposal receipts and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between dispatch and crews and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Live Fleet Visibility",
+      "desc": "Real-time tracking shows each truck's location and job status, allowing dispatchers to adjust schedules instantly when delays occur or urgent jobs come in.",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Junk Removal Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, arrival ETAs and disposal updates auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Dynamic Schedule Adjustments",
+      "desc": "Sophiie automatically reschedules jobs when trucks break down or disposal sites close, finding the next available slot and notifying customers via SMS.",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Junk Removal Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about pricing, accepted items and availability, turning casual browsing into booked hauls.",
+      "title": "Seamless Job Data Flow",
+      "desc": "Integrates with [Junk Removal Business Software](/industries-why-sophiies/junk-removal-business-software) to ensure every scheduled job includes accurate customer details, service history and special instructions for crews.",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (furniture removal, appliance pickup, estate cleanouts, construction debris, yard waste), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Fleet",
+      "desc": "Define your truck fleet details including load capacities, disposal site access, and service suburbs so Sophiie knows which vehicles can handle each job type.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other junk removal software via Zapier or API.",
+      "title": "Sync Crew Availability",
+      "desc": "Connect Sophiie to your crew calendars and field apps so real-time availability and location data feeds into the logistics engine.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-Assign Optimal Routes",
+      "desc": "Incoming removal jobs are automatically assigned to the optimal truck and scheduled with travel-aware time blocks between suburbs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, disposal confirmations and follow-ups all run seamlessly in sync.",
+      "title": "Monitor and Adjust Live",
+      "desc": "Dispatchers monitor live progress on a map dashboard and can manually override assignments when urgent priority jobs require immediate attention.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this junk removal logistics software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your junk removal business."
+      "q": "Can the logistics software schedule jobs directly into our crew calendars?",
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and field apps to check truck availability, disposal site hours and travel times before booking any removal job."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and disposal records to your CRM or existing junk removal software."
+      "q": "Does the software optimise routes for multiple removal jobs in a day?",
+      "a": "Yes. Sophiie automatically creates optimised routes based on job locations, truck capacity and disposal site proximity, then updates ETAs if traffic or delays occur."
     },
     {
-      "q": "Does the software handle after-hours emergency removals?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call crews for urgent commercial cleanouts or same-day hauls."
+      "q": "Will the system allocate jobs based on truck capacity and waste type?",
+      "a": "Yes. Sophiie tracks each truck's load capacity and disposal site requirements, ensuring bulky items and hazardous waste are assigned to appropriate vehicles with proper permits."
     },
     {
-      "q": "Can Sophiie book removals directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, truck capacity and disposal site hours are checked so jobs are scheduled efficiently."
+      "q": "Can we track job progress and adjust schedules in real-time?",
+      "a": "Yes. Sophiie integrates with [Junk Removal Dispatch Software](/industries-why-sophiies/junk-removal-dispatch-software) to provide real-time job updates and route adjustments as crews complete pickups throughout the day."
     }
   ],
   "otherTrades": [

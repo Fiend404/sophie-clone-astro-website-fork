@@ -1,81 +1,81 @@
 {
   "slug": "software-for-painters",
   "pageTitle": "Software for Painters | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your painting business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's software for painters automates job scheduling, crew management and customer communications, keeping your painting projects organised and on track.",
   "heroTitle": "Software for Painters",
-  "heroSubtitle": "24/7 AI Office Manager for Painting Companies",
-  "featuresHeading": "Why choose software for painters?",
+  "heroSubtitle": "Smart scheduling and management software for Australian painting businesses",
+  "featuresHeading": "Why choose Sophiie's software for painters?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/painters/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Painters",
-      "desc": "Sophiie answers 24/7, qualifies jobs (interior, exterior, residential, commercial, colour consultations), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Job Booking",
+      "desc": "Sophiie qualifies every painting enquiry (interior, exterior, commercial, residential) and automatically slots jobs into the first available crew's calendar based on location, project type and existing bookings. This eliminates manual diary juggling and missed opportunities.",
       "img": "https://sophie-trade-images.b-cdn.net/painters/content-5.jpg"
     },
     {
-      "title": "Painters Software with Smart Scheduling",
-      "desc": "Sophiie checks availability, travel time and project duration to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Smart Reschedule Management",
+      "desc": "When a painting job runs over or a customer needs to reschedule, Sophiie finds the next compatible slot and automatically rebooks the job, notifying both the crew and customer by SMS with updated details.",
       "img": "https://sophie-trade-images.b-cdn.net/painters/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Painters",
-      "desc": "Capture details at first contact and keep assignments, site notes, colour selections, paint specifications, progress photos and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between crew members and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Aware Crew Allocation",
+      "desc": "Scheduled painting jobs include realistic travel buffers between suburbs and project duration calculations so back-to-back residential and commercial jobs never clash. Crew assignments consider specialties like spray painting or wallpapering.",
       "img": "https://sophie-trade-images.b-cdn.net/painters/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Painting Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, preparation instructions and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Automated Customer Confirmations",
+      "desc": "Sophiie automatically sends branded SMS confirmations with crew details, scheduled time windows and preparation instructions, then follows up with reminder messages before each painting appointment. This integrates with broader project oversight in [Project Management Software for Painters](/industries-why-sophiies/project-management-software-for-painters).",
       "img": "https://sophie-trade-images.b-cdn.net/painters/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Painting Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Centralised Job Timeline",
+      "desc": "Sophiie maintains a centralised timeline for every painting job from enquiry through to completion, keeping site notes, colour selections, paint specifications and scheduling history in one organised place for your crew.",
       "img": "https://sophie-trade-images.b-cdn.net/painters/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (interior painting, exterior painting, commercial projects, colour consultations, wallpapering), pricing, and service regions so she understands your business.",
+      "title": "Train Sophiie on your painting crew",
+      "desc": "Load each painting crew's service suburbs, specialties (interior, exterior, spray painting, wallpapering) and working hours so Sophiie knows exactly who can take which job.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other painters software via Zapier or API.",
+      "title": "Capture every painting enquiry",
+      "desc": "Incoming calls, SMS and web form enquiries are qualified 24/7 and routed into the scheduling engine with no manual triage required.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-schedule into crew calendars",
+      "desc": "Sophiie matches the painting job to the best available crew based on location, project type and existing commitments, then books it into their diary with travel-aware buffers.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, paint delivery reminders and follow-ups all run seamlessly in sync.",
+      "title": "Confirm and remind automatically",
+      "desc": "Customers receive SMS confirmations with crew details and scheduled time windows, plus reminder messages before their painting appointment with self-service reschedule options.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this software for painters work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your painting business."
+      "q": "Can Sophiie book appointments directly into our painting business calendar?",
+      "a": "Yes, Sophiie syncs with Google Calendar, Outlook and ServiceM8, automatically checking availability, travel time and project scope to schedule each painting job with the right crew."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing painters software."
+      "q": "Does the software handle after-hours painting enquiries and scheduling?",
+      "a": "Sophiie handles all painting enquiries 24/7, qualifying interior, exterior, commercial and residential jobs before scheduling them into your diary. This works hand-in-hand with [Painter App](/industries-why-sophiies/painter-app) to manage crews in the field."
     },
     {
-      "q": "Does the software handle after-hours painting enquiries?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call team members for urgent commercial or insurance jobs."
+      "q": "Will this painting software work with our current calendar and field management systems?",
+      "a": "Yes, Sophiie integrates with your existing tools via Zapier or API, ensuring your scheduling data flows seamlessly into your current setup. This complements broader business management capabilities found in [Painter Business Software](/industries-why-sophiies/tools-for-painters)."
     },
     {
-      "q": "Can Sophiie book appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and ServiceM8. Availability, travel time and project scope are checked so jobs are assigned to the right crew."
+      "q": "Does the software automatically schedule painting jobs when enquiries come in?",
+      "a": "Yes, Sophiie automatically books painting jobs into the first available crew's calendar based on service suburbs, project type and existing commitments, then sends SMS confirmations with all job details."
     }
   ],
   "otherTrades": [

@@ -1,81 +1,81 @@
 {
   "slug": "pest-control-accounting",
   "pageTitle": "Pest Control Accounting Software | AI Invoicing & Billing | Sophiie AI",
-  "metaDescription": "Automate your pest control accounting with Sophiie. Generate invoices from completed jobs, sync with Xero, send payment reminders, and keep your books accurate without the admin overhead.",
+  "metaDescription": "Sophiie automates pest control accounting from job completion to payment reconciliation. Generate invoices, sync with Xero, track expenses, and keep your books accurate without manual data entry.",
   "heroTitle": "Pest Control Accounting Software",
-  "heroSubtitle": "AI-Powered Invoicing & Accounting for Pest Control Companies",
-  "featuresHeading": "Why choose pest control accounting software?",
+  "heroSubtitle": "Automated accounting software built for Australian pest control businesses",
+  "featuresHeading": "Why choose Sophiie's pest control accounting software?",
   "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
   "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
   "features": [
     {
-      "title": "AI Invoicing Software for Pest Control",
-      "desc": "Sophiie auto-generates invoices from completed treatments, capturing chemical usage, labor hours and call-out fees directly from field notes. This eliminates double-entry and ensures every job is billed accurately, supporting ATO requirements for complete and accurate electronic records.",
+      "title": "Job-to-Invoice Automation",
+      "desc": "Completed pest treatments automatically trigger invoice generation, capturing chemical usage, labour hours, and call-out fees directly from field notes to eliminate manual billing.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
     },
     {
-      "title": "Invoice & Quoting Software",
-      "desc": "Convert approved quotes to invoices with one click, track payment status in real-time, and automatically calculate GST for compliance. Digital invoicing reduces paperwork and provides audit trails that align with Australian tax office guidance on electronic record-keeping.",
+      "title": "GST-Compliant Tax Calculations",
+      "desc": "Every invoice automatically calculates GST according to Australian tax requirements, ensuring your pest control accounting remains compliant without manual oversight.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
     },
     {
-      "title": "AI Billing & Payment Reminders",
-      "desc": "Automate payment collection with branded invoices sent via SMS or email, plus smart follow-up reminders that reduce overdue accounts. Behaviourally framed payment reminders have shown significant improvement in collection rates across service industries.",
+      "title": "Accounting Platform Integration",
+      "desc": "Two-way sync with Xero, QuickBooks, and MYOB ensures invoices, payments, and expenses flow directly into your accounting software, keeping your pest control books always reconciled.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
     },
     {
-      "title": "Accounting Software Integration",
-      "desc": "Sync invoices, payments and expenses directly with Xero, QuickBooks or MYOB. Two-way integration ensures your pest control business accounts stay reconciled without manual data entry, meeting compliance standards for accurate financial reporting.",
+      "title": "Automated Payment Collections",
+      "desc": "Branded invoices sent via SMS or email with smart payment reminders reduce debtor days and improve cash flow for your pest control business. This complements the broader service management capabilities of [Pest Control Service Software](/industries-why-sophiies/pest-control-service-software).",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
     },
     {
-      "title": "Field-to-Office Financial Management",
-      "desc": "Capture job costs, material expenses and technician time in the field so every dollar is tracked from quote to paid invoice. Centralised financial records support tax time preparation and give you real-time visibility into profitability per job or contract.",
+      "title": "Field Expense Tracking",
+      "desc": "Capture chemical costs, equipment purchases, and technician wages directly from job sites, ensuring every dollar is tracked from treatment to paid invoice for complete financial visibility.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your pest control services, pricing tiers, chemical costs and accounting codes so she understands your billing structure.",
+      "title": "Set up your billing structure",
+      "desc": "Configure your pest control services, pricing tiers, chemical costs, and accounting codes so Sophiie understands your unique billing requirements.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Accounting",
-      "desc": "Sync with Xero, QuickBooks or MYOB via API to ensure invoices, payments and expenses flow directly into your books.",
+      "title": "Connect your accounting software",
+      "desc": "Sync with Xero, QuickBooks, or MYOB via API to establish two-way data flow between your pest control operations and financial records.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Automate Billing",
-      "desc": "Set up automatic invoice generation from completed jobs and configure payment reminder schedules to reduce overdue accounts.",
+      "title": "Automate invoice generation",
+      "desc": "Sophiie creates invoices from completed jobs and sends them to customers automatically, while also managing your invoicing workflow alongside [Invoicing Software for Pest Control](/industries-why-sophiies/invoicing-software-for-pest-control).",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Reconcile & Report",
-      "desc": "Monitor cash flow, track outstanding invoices and generate financial reports that keep your pest control business compliant and profitable.",
+      "title": "Monitor financial performance",
+      "desc": "Track cash flow, outstanding invoices, and job profitability through real-time dashboards that give you complete visibility into your pest control business finances.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
       "q": "Will this integrate with our existing Xero or QuickBooks account?",
-      "a": "Yes. Sophiie offers two-way sync with Xero, QuickBooks and MYOB, so invoices and payments automatically update your accounting software without manual entry."
+      "a": "Yes. Sophiie offers seamless two-way integration with Xero, QuickBooks, and MYOB, ensuring all pest control invoices and payments automatically update your accounting software."
     },
     {
       "q": "Can Sophiie handle GST calculations for pest control services?",
-      "a": "Yes. Sophiie automatically calculates GST on invoices and quotes according to Australian tax requirements, ensuring your pest control accounting remains compliant."
+      "a": "Absolutely. The software automatically calculates GST on all invoices and quotes according to Australian tax office requirements, keeping your pest control accounting fully compliant."
     },
     {
-      "q": "Does the software track expenses as well as income?",
-      "a": "Yes. Capture chemical costs, equipment purchases and technician wages in the field so your expense tracking is as automated as your invoicing."
+      "q": "Does the software track field expenses like chemical costs?",
+      "a": "Yes. Sophiie captures chemical usage, equipment purchases, and technician time directly from job sites, ensuring complete expense tracking alongside your income records."
     },
     {
-      "q": "Can we set up automatic payment reminders for overdue accounts?",
-      "a": "Yes. Sophiie sends branded SMS and email payment reminders at intervals you configure, helping reduce your debtor days without awkward phone calls."
+      "q": "Can we automate payment reminders for overdue pest control invoices?",
+      "a": "Yes. Sophiie sends branded payment reminders via SMS or email at configured intervals, helping reduce debtor days without manual follow-up calls."
     }
   ],
   "otherTrades": [

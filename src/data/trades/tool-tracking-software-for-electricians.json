@@ -1,81 +1,81 @@
 {
   "slug": "tool-tracking-software-for-electricians",
   "pageTitle": "Tool Tracking Software for Electricians | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Track your electrical tools and equipment on autopilot. Sophiie answers calls, manages your tool inventory, tracks calibration dates, schedules jobs, and keeps every asset accounted for from van to site.",
+  "metaDescription": "Sophiie's tool tracking software for electricians monitors every power tool, test equipment and specialised gear in real-time so Australian sparkies never arrive on site without the right equipment.",
   "heroTitle": "Tool Tracking Software for Electricians",
-  "heroSubtitle": "24/7 AI Office Manager for Electricians",
-  "featuresHeading": "Why choose tool tracking software for electricians?",
+  "heroSubtitle": "Track every electrical tool across vans and job sites without manual counts",
+  "featuresHeading": "Why choose Sophiie's tool tracking software for electricians?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Electricians",
-      "desc": "Sophiie answers 24/7, qualifies electrical jobs (domestic, commercial, emergency call-outs), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Real-Time Tool Location Tracking",
+      "desc": "Track every power tool, test equipment, and specialised gear across vans and warehouses with real-time location updates, so your sparkies never arrive on site without the right equipment.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
     },
     {
-      "title": "Electrician Tool Tracking Software",
-      "desc": "Track test and tag equipment, power tools, and specialised gear across vehicles and job sites. Sophiie logs asset locations, calibration due dates, and maintenance schedules so you never arrive on site without the right equipment. Digital asset records support compliance with electrical safety standards and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Automated Calibration Alerts",
+      "desc": "Monitor calibration schedules for your test and tag gear, sending automatic alerts before expiry dates to ensure compliance with Australian electrical safety standards.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Electricians",
-      "desc": "Capture job details at first contact and keep assignments, site access notes, tool requirements and job status in one timeline from enquiry to paid. When your team knows exactly which tools are allocated to which van or site, hand-offs become seamless and billable hours are protected.",
+      "title": "Digital Checkout & Return Logs",
+      "desc": "Record every tool checkout and return with technician sign-offs, creating a complete audit trail for asset accountability and loss prevention across your electrical business.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Electricians",
-      "desc": "Centralise SMS and email so quotes, confirmations, tool pickup reminders and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Usage-Based Maintenance Scheduling",
+      "desc": "Track tool usage hours and maintenance schedules, predicting when equipment needs servicing or replacement to avoid unexpected breakdowns during critical electrical work.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Electrical Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, emergency response times and capabilities, turning casual browsing into booked jobs.",
+      "title": "Seamless Electrical Business Integration",
+      "desc": "Integrate tool tracking data with your broader electrical operations through [Management Software for Electricians](/industries-why-sophiies/management-software-for-electricians) for complete business visibility.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (domestic wiring, commercial fit-outs, solar, emergency repairs), tool inventory categories, pricing, and service regions so she understands your business.",
+      "title": "Load Your Tool Inventory",
+      "desc": "Load your complete electrical tool inventory including power tools, test equipment, calibration dates, and assigned vehicles into Sophiie's tracking system.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, simPRO or other electrician software via Zapier or API. Tool tracking data flows into your existing workflows.",
+      "title": "Tag and Scan Equipment",
+      "desc": "Tag each tool with QR codes or asset IDs and train your team to scan items when checking out equipment for electrical jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Track Tool Movements",
+      "desc": "Monitor tool movements in real-time as equipment moves between vans, warehouses, and job sites with automatic location updates.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, tool maintenance reminders and calibration alerts all run seamlessly in sync.",
+      "title": "Automate Compliance Alerts",
+      "desc": "Receive automated alerts for calibration due dates, maintenance schedules, and low stock levels to keep your electrical tools operational and compliant.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this tool tracking software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate while tool tracking data stays updated across your electrical business."
+      "q": "Can we track which tools are in which van or on which job site?",
+      "a": "Yes. Sophiie logs every tool movement between vans, warehouses, and job sites, so you always know exactly where each piece of electrical equipment is located."
     },
     {
-      "q": "Can we track calibration dates for our test equipment?",
-      "a": "Yes. Sophiie monitors calibration schedules for your test and tag gear, sending alerts before expiry so you remain compliant with electrical safety standards."
+      "q": "Does the software track calibration dates for our electrical testing equipment?",
+      "a": "Yes. Sophiie tracks calibration due dates for your test and tag equipment, sending alerts before expiry so you remain compliant with Australian electrical safety standards."
     },
     {
-      "q": "Does the software handle after-hours electrical emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call electricians for urgent faults or power outages."
+      "q": "Can the software alert us when tools need maintenance or replacement?",
+      "a": "Yes. Sophiie monitors tool usage patterns and maintenance schedules, alerting you when equipment needs servicing or replacement to avoid breakdowns on the job."
     },
     {
-      "q": "Can Sophiie help us know which tools are in which van?",
-      "a": "Yes. Field management features let you assign tool kits to vehicles and technicians, so you always know where your assets are located."
+      "q": "Will tool tracking integrate with our existing job management system?",
+      "a": "Yes. Sophiie's tool tracking integrates with [Job Tracking Software for Electricians](/industries-why-sophiies/job-tracking-software-for-electricians) to ensure the right tools are allocated to each electrical job automatically."
     }
   ],
   "otherTrades": [

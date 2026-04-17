@@ -1,81 +1,81 @@
 {
   "slug": "carpentry-takeoff-software",
   "pageTitle": "Carpentry Takeoff Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your carpentry business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, creates takeoffs and quotes, schedules installations, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's carpentry takeoff software measures materials, calculates quantities and generates accurate project estimates so Australian carpenters win more jobs with less manual work.",
   "heroTitle": "Carpentry Takeoff Software",
   "heroSubtitle": "24/7 AI Office Manager for Carpenters",
-  "featuresHeading": "Why choose carpentry takeoff software?",
+  "featuresHeading": "Why choose Sophiie's carpentry takeoff software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/carpenters/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Carpentry",
-      "desc": "Sophiie answers 24/7, qualifies jobs (framing, cabinetry, decking, renovations, commercial fit-outs), books site visits into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Material Measurement",
+      "desc": "Sophiie extracts room dimensions, project areas and material requirements from customer enquiries to calculate timber, board and hardware quantities automatically.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/content-5.jpg"
     },
     {
-      "title": "Carpentry Takeoff & Estimating Software",
-      "desc": "Sophiie captures project scope, measurements and material requirements during initial enquiries, then helps organise takeoff calculations and quote delivery to win jobs faster. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Digital Blueprint Analysis",
+      "desc": "Upload floor plans or sketches and Sophiie identifies wall lengths, ceiling heights and openings to generate precise framing and joinery takeoffs.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Carpenters",
-      "desc": "Keep site plans, measurements, material deliveries, progress photos and job status in one timeline from enquiry to final invoice. Centralised digital records support smoother hand-offs between site and office and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Material Waste Calculation",
+      "desc": "The software accounts for standard carpentry waste percentages on sheet goods and timber, ensuring estimates include realistic material buffers for complex projects.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Carpentry Business",
-      "desc": "Centralise SMS and email so quotes, material delay notices, installation confirmations and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Real-Time Pricing Integration",
+      "desc": "Sophiie pulls current timber, hardware and sheet material prices from your suppliers to generate accurate cost estimates that reflect market fluctuations.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Carpentry Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about projects, takeoff estimates and availability, turning casual browsing into booked jobs.",
+      "title": "Multi-Project Comparison",
+      "desc": "Run side-by-side takeoffs for different design options or material selections to help clients visualise cost differences between standard and premium specifications.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (framing, joinery, decking, renovations, commercial fit-outs), pricing structures, and service regions so she understands your carpentry business.",
+      "title": "Upload Project Plans",
+      "desc": "Provide blueprints, sketches or room measurements so Sophiie can analyse the carpentry scope and identify all required materials.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, Buildxact, simPRO or other carpentry estimating software via Zapier or API.",
+      "title": "Define Material Specifications",
+      "desc": "Select timber grades, sheet materials and hardware preferences to ensure takeoff calculations match your carpentry standards and supplier pricing.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Quantity Takeoffs",
+      "desc": "Sophiie processes measurements to calculate linear metres of timber, square metres of sheet goods and hardware counts for each project component.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Enquiries, takeoffs, quotes, invoices and project follow-ups all run seamlessly in sync.",
+      "title": "Review and Adjust Estimates",
+      "desc": "Fine-tune material quantities, add waste allowances and adjust for site-specific factors before generating final takeoff reports for quoting.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this carpentry takeoff software work with our current estimating tools?",
-      "a": "Yes. Sophiie integrates with popular construction estimating tools and accounting software via Zapier or API to streamline your takeoff workflow."
+      "q": "Can the software handle complex joinery and cabinetry takeoffs?",
+      "a": "Yes. Sophiie's carpentry takeoff software specialises in detailed joinery projects, calculating sheet materials, hardware and timber for custom cabinetry, built-ins and commercial fit-outs."
     },
     {
-      "q": "Can we keep using our existing project management software?",
-      "a": "Yes. Use Zapier or API to push contacts, job details and project activities to your existing carpentry software or CRM."
+      "q": "Does it integrate with our existing carpentry estimating workflow?",
+      "a": "Yes. Sophiie exports takeoff data directly to your preferred [Carpentry Estimating Software](/industries-why-sophiies/carpentry-estimating-software) for seamless quote generation and project costing."
     },
     {
-      "q": "Does the software handle complex custom carpentry enquiries?",
-      "a": "Yes. Sophiie qualifies project types (residential, commercial, custom joinery), captures initial measurements and scope, and routes detailed enquiries to the right estimator."
+      "q": "Can Sophiie measure from photos or site visit notes?",
+      "a": "Yes. The software processes site photos, measurement notes and rough sketches to create preliminary takeoffs before detailed plans are available, speeding up initial estimates."
     },
     {
-      "q": "Can Sophiie book site visits directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook and industry tools. Availability, site locations and project types are checked so visits are assigned to the right carpenter or estimator."
+      "q": "Will it track material price changes for accurate estimates?",
+      "a": "Yes. Sophiie integrates with supplier databases to ensure your takeoffs reflect current timber and hardware pricing, protecting your margins against market fluctuations."
     }
   ],
   "otherTrades": [

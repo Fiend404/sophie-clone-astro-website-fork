@@ -1,81 +1,81 @@
 {
   "slug": "mobile-auto-detailing-scheduling",
   "pageTitle": "Mobile Auto Detailing Business Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your mobile auto detailing business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules detailing appointments, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's mobile auto detailing scheduling software books appointments, optimises travel routes between locations, and manages your mobile detailing crew's calendar automatically.",
   "heroTitle": "Mobile Auto Detailing Business Software",
-  "heroSubtitle": "24/7 AI Office Manager for Mobile Auto Detailers",
-  "featuresHeading": "Why choose mobile auto detailing business software?",
+  "heroSubtitle": "Smart scheduling software for Australian mobile auto detailing businesses",
+  "featuresHeading": "Why choose mobile auto detailing scheduling software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Mobile Auto Detailing",
-      "desc": "Sophiie answers 24/7, qualifies jobs (interior detailing, exterior wash, paint correction, ceramic coating), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Travel-Optimised Appointment Booking",
+      "desc": "Sophiie schedules detailing jobs based on van location, travel time between suburbs, and service areas to minimise downtime between mobile appointments.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
     },
     {
-      "title": "Mobile Auto Detailing Scheduling Software with Route Optimisation",
-      "desc": "Sophiie checks van availability, travel time between locations and service areas to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Mobile Crew Availability Matching",
+      "desc": "Automatically assigns jobs to available detailers based on their skill set, current location, and service preferences to ensure the right specialist handles each vehicle.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Mobile Detailers",
-      "desc": "Capture vehicle details at first contact and keep assignments, condition photos, service notes and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Dynamic Schedule Adjustments",
+      "desc": "When jobs run long or customers need to reschedule, Sophiie finds the next compatible slot and rebooks while preserving travel efficiency between locations.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Mobile Auto Detailing Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, ETAs and before/after photo links auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Service-Specific Time Blocking",
+      "desc": "Allocates appropriate time blocks for different detailing services\u2014from express washes to multi-day ceramic coatings\u2014ensuring realistic scheduling for your mobile operation. This complements broader business management features in [Mobile Auto Detailing Software](/industries-why-sophiies/mobile-auto-detailing-software).",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Mobile Auto Detailing Services",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about detailing packages, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Customer Self-Service Rescheduling",
+      "desc": "Clients receive SMS links to reschedule their mobile detailing appointments online, with Sophiie adjusting the crew's route and timing automatically.",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (interior detailing, exterior wash, paint correction, ceramic coating), pricing, and mobile service regions so she understands your business.",
+      "title": "Configure Your Mobile Service Areas",
+      "desc": "Set up your detailing vans' service suburbs, travel buffers, and crew specialisations so Sophiie knows where and when you can take jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Jobber or other detailing business software via Zapier or API.",
+      "title": "Capture Detailing Enquiries",
+      "desc": "Incoming calls, SMS, and web forms are qualified 24/7 for vehicle type, service needed, and location, then routed directly to the scheduling engine.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-Assign to Available Crew",
+      "desc": "Sophiie matches each job to the nearest available detailer with the right skills and books it into their diary with travel-aware time blocks.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, maintenance reminders and follow-ups all run seamlessly in sync.",
+      "title": "Send Route-Optimised Confirmations",
+      "desc": "Customers receive SMS confirmations with arrival windows, while your crew gets optimised daily routes that minimise travel time between mobile detailing appointments.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this mobile auto detailing software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your mobile detailing business."
+      "q": "Does the scheduling software optimise travel routes between jobs?",
+      "a": "Yes. Sophiie factors travel time between suburbs and service areas when booking appointments, creating efficient daily routes that minimise fuel costs and downtime for your mobile detailing vans."
     },
     {
-      "q": "Is this software suitable for a one-person mobile detailing operation?",
-      "a": "Yes. Sophiie scales with you \u2014 whether you're a solo detailer or running multiple vans, there's no minimum team size."
+      "q": "Can it handle different detailing service durations?",
+      "a": "Yes. The software allocates appropriate time blocks for each service type\u2014from quick exterior washes to full-day paint corrections\u2014ensuring realistic scheduling for your mobile operation."
     },
     {
-      "q": "Does the software handle route optimisation and travel time between jobs?",
-      "a": "Yes. Sophiie factors travel time and service areas when booking appointments to minimise downtime and fuel costs between mobile detailing locations."
+      "q": "How does it match jobs to the right detailer?",
+      "a": "Sophiie assigns jobs based on each detailer's skill set, current location, and service preferences, ensuring specialised work like ceramic coating goes to trained technicians."
     },
     {
-      "q": "Can Sophiie capture vehicle condition photos and service notes?",
-      "a": "Yes. The field management features store before/after photos, damage documentation and service notes in a timeline linked to each customer and vehicle."
+      "q": "Can customers reschedule their mobile detailing appointments?",
+      "a": "Yes. Customers receive SMS links to reschedule online, and Sophiie automatically adjusts the crew's route and timing. This self-service booking functionality works similarly to features in [Auto Detailing Business Software](/industries-why-sophiies/software-for-auto-detailing) for stationary operations."
     }
   ],
   "otherTrades": [

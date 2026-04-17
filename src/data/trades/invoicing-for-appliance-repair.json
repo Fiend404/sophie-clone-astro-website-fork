@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-appliance-repair",
+  "pageTitle": "AI Invoice Generator for Appliance Repair | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for appliance repair businesses creates, sends and tracks invoices automatically after every service call, so you get paid faster.",
+  "heroTitle": "AI Invoice Generator for Appliance Repair",
+  "heroSubtitle": "24/7 AI invoice generation for Australian appliance repair businesses",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for appliance repair?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg",
+  "features": [
+    {
+      "title": "Automatic Invoice Creation",
+      "desc": "After every service job is completed, Sophiie automatically generates invoices with line items for parts, labour, and call-out fees based on the job details captured by your [AI Jobs Manager for Tradies for Appliance Repair](/industries-why-sophiies/jobs-manager-for-appliance-repair).",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
+    },
+    {
+      "title": "Parts Database Integration",
+      "desc": "Sophiie pulls pricing from your appliance parts database to ensure accurate invoice line items for every refrigerator, washing machine, or oven component replaced.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
+    },
+    {
+      "title": "Professional Branded Templates",
+      "desc": "Every invoice carries your business logo, ABN, and contact details in a clean, professional format that builds trust with customers.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
+    },
+    {
+      "title": "Automated Payment Reminders",
+      "desc": "Sophiie sends follow-up payment reminders to customers who haven't paid within your terms, reducing chasing time and improving cash flow.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
+    },
+    {
+      "title": "Real-Time Invoice Tracking",
+      "desc": "Track every invoice's status from sent to paid in real-time, with overdue alerts that help you prioritise follow-up calls.",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Capture job completion details",
+      "desc": "When your technician marks a job as completed in Sophiie, all service details including parts used and labour hours are logged automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Generate invoice automatically",
+      "desc": "Sophiie creates a professional invoice with your branding, line items for parts and labour, and GST calculations based on the job data.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Send to customer instantly",
+      "desc": "Invoices are emailed or SMS'd to customers immediately after generation, with payment links included for faster settlement.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track payment status",
+      "desc": "Monitor which invoices are paid, pending, or overdue in your dashboard, with automated reminders sent for outstanding payments.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the invoice generator handle GST calculations for appliance repair?",
+      "a": "Yes. Sophiie automatically calculates GST based on your ABN registration status and includes it as a separate line item on every invoice for appliance repair services."
+    },
+    {
+      "q": "Does it integrate with my parts pricing database?",
+      "a": "Yes. Sophiie connects to your parts database to pull accurate pricing for common appliance components, ensuring invoices reflect correct replacement costs. This pricing data syncs with your [AI Quoting Software for Appliance Repair](/industries-why-sophiies/quoting-for-appliance-repair) for consistency across quotes and invoices."
+    },
+    {
+      "q": "Can customers pay invoices directly from the invoice?",
+      "a": "Yes. Every invoice includes secure payment links so customers can pay instantly via credit card or bank transfer, reducing payment delays."
+    },
+    {
+      "q": "Will the invoice generator work with my existing customer records?",
+      "a": "Yes. Sophiie pulls customer details from your existing database to ensure invoices go to the right person with correct contact information, working seamlessly with your [AI CRM Management for Appliance Repair](/industries-why-sophiies/customer-crm-for-appliance-repair)."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI CRM Management for Appliance Repair",
+      "title": "AI CRM Management for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Appliance Repair",
+      "title": "AI Jobs Manager for Tradies for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Arborist & Tree Services",
+      "title": "AI Invoice Generator for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Auto Detailing",
+      "title": "AI Invoice Generator for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/industries-why-sophiies/appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Office Manager for Appliance Repair",
+      "title": "AI Office Manager for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

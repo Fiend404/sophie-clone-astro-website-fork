@@ -1,81 +1,81 @@
 {
   "slug": "hvac-estimating-software",
   "pageTitle": "HVAC Estimating Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your HVAC estimating on autopilot. Sophiie captures calls and enquiries, qualifies jobs, builds estimates, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's HVAC estimating software automatically builds accurate quotes for split systems, ducted AC and commercial installations from customer enquiries.",
   "heroTitle": "HVAC Estimating Software",
-  "heroSubtitle": "24/7 AI Office Manager for HVAC Contractors",
+  "heroSubtitle": "Accurate estimating software for Australian HVAC contractors",
   "featuresHeading": "Why choose HVAC estimating software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for HVAC",
-      "desc": "Sophiie answers 24/7, qualifies jobs (split systems, ducted, commercial, maintenance), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Instant Quote Generation",
+      "desc": "Sophiie builds detailed estimates for split systems, ducted air conditioning and commercial HVAC jobs directly from customer phone enquiries or web forms.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg"
     },
     {
-      "title": "HVAC Estimating & Scheduling Software",
-      "desc": "Sophiie checks technician availability, travel time and equipment requirements to propose ideal slots, then sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Load Calculation Integration",
+      "desc": "Estimates automatically factor in Manual J load calculations, duct sizing and equipment specifications for accurate heating and cooling system quotes.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
     },
     {
-      "title": "Field Management Software for HVAC Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, equipment specs, load calculations and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Parts & Labour Costing",
+      "desc": "Sophiie pulls current pricing for compressors, evaporators, ductwork and refrigerant lines from your inventory to create precise labour-and-materials estimates. These detailed estimates feed directly into your [HVAC Job Costing Software](/industries-why-sophiies/hvac-job-costing-software) for tracking profitability.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for HVAC Business",
-      "desc": "Centralise SMS and email so estimates, quotes, confirmations, pre-installation checklists and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Branded Proposal Templates",
+      "desc": "Every estimate is formatted as a professional HVAC proposal with your logo, terms and system specifications ready for customer approval.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for HVAC Contractors",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about estimates, system sizing and availability, turning casual browsing into booked jobs.",
+      "title": "Estimate-to-Booking Flow",
+      "desc": "Once a quote is accepted, Sophiie automatically schedules the installation or service call using your [HVAC Scheduling Software](/industries-why-sophiies/hvac-scheduling-software) to ensure seamless handover.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (split systems, ducted air conditioning, commercial HVAC, maintenance), pricing, and service regions so she understands your business.",
+      "title": "Configure Your Pricing Rules",
+      "desc": "Set up your labour rates, markups on parts, and pricing structures for different HVAC system types and installation complexities.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other HVAC software via Zapier or API.",
+      "title": "Capture Customer Requirements",
+      "desc": "Sophiie qualifies each enquiry 24/7, gathering details about property size, existing systems, and specific heating or cooling needs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Detailed Estimates",
+      "desc": "The software automatically calculates materials, labour hours, travel time and equipment costs to produce accurate HVAC quotes.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, estimates, quotes, invoices, maintenance reminders and follow-ups all run seamlessly in sync.",
+      "title": "Send & Track Proposals",
+      "desc": "Branded estimates are delivered via email or SMS with follow-up reminders and conversion tracking to monitor your quoting success rate.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this HVAC estimating software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your HVAC business."
+      "q": "Can the software handle complex commercial HVAC estimates?",
+      "a": "Yes. Sophiie's estimating software factors in multi-zone systems, VRF installations, ductwork specifications and load calculations for commercial projects."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing HVAC software."
+      "q": "Will estimates include Australian-specific components and pricing?",
+      "a": "Yes. The software uses Australian HVAC parts databases and local labour rates to ensure quotes reflect current market pricing for split systems, ducted AC and heat pumps."
     },
     {
-      "q": "Does the software handle after-hours HVAC emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent breakdowns or climate control failures."
+      "q": "Can estimates be customised for different customer types?",
+      "a": "Yes. You can configure different pricing tiers for residential, commercial and maintenance customers, with the system automatically applying the correct rates based on enquiry details."
     },
     {
-      "q": "Can Sophiie build estimates directly from customer calls?",
-      "a": "Yes. Sophiie captures job details, calculates rough estimates based on your pricing rules, and sends professional quotes via email or SMS while the conversation is fresh."
+      "q": "How does estimating integrate with our existing workflow?",
+      "a": "Accepted estimates automatically create jobs in your [HVAC Project Management Software](/industries-why-sophiies/hvac-project-management-software) and schedule technicians for installation dates."
     }
   ],
   "otherTrades": [

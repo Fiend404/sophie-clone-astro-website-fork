@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-concrete-paving",
+  "pageTitle": "AI Invoice Generator for Concrete & Paving | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for concrete & paving contractors creates professional invoices automatically from job data, saving hours on admin every week.",
+  "heroTitle": "AI Invoice Generator for Concrete & Paving",
+  "heroSubtitle": "24/7 AI invoice generation for Australian concrete and paving contractors",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for concrete & paving?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/concrete-paving/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/concrete-paving/ai-office.jpg",
+  "features": [
+    {
+      "title": "Job-to-Invoice Automation",
+      "desc": "Completed paving and concrete jobs automatically generate invoices with materials, labour, and GST calculated \u2014 no manual data entry required. Works seamlessly with [AI Jobs Manager for Tradies for Concrete & Paving](/industries-why-sophiies/jobs-manager-for-concrete-paving) to track job completion.",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/content-5.jpg"
+    },
+    {
+      "title": "Trade-Specific Line Items",
+      "desc": "Invoices include concrete-specific items like cubic metres poured, formwork, finishing, curing compounds, and paving materials with accurate Australian trade codes for easy reconciliation.",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/content-3.jpg"
+    },
+    {
+      "title": "Progress Payment Invoicing",
+      "desc": "Set up milestone payments for large concrete pours or paving projects, with automated invoicing triggered when each stage is signed off by supervisors.",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/ai-office.jpg"
+    },
+    {
+      "title": "Client-Specific Payment Terms",
+      "desc": "Store payment terms for each commercial client or residential customer, applying 7-day, 14-day, or 30-day terms automatically based on client history in [AI CRM Management for Concrete & Paving](/industries-why-sophiies/customer-crm-for-concrete-paving).",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/ai-msg.jpg"
+    },
+    {
+      "title": "Instant Digital Delivery",
+      "desc": "Generated invoices are emailed or SMS'd to clients immediately with payment links, and copies stored against the job for easy tracking and follow-up.",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Connect your job data",
+      "desc": "Sophiie links to your completed concrete and paving jobs, pulling materials, labour hours, and client details automatically.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Set your invoice templates",
+      "desc": "Configure your company branding, payment terms, and trade-specific line items for concrete pours, paving installations, and related services.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Review and approve",
+      "desc": "Sophiie presents draft invoices for each completed job, letting you verify amounts and add notes before finalising.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Send and track",
+      "desc": "Approved invoices are delivered digitally to clients with payment reminders automatically scheduled based on your terms.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the invoice generator handle GST for concrete and paving work?",
+      "a": "Yes. Sophiie automatically calculates GST at 10% for taxable supplies, includes ABN details, and generates tax invoices compliant with Australian requirements for concrete and paving contractors."
+    },
+    {
+      "q": "Can I customise invoices with my company branding?",
+      "a": "Absolutely. Upload your logo, set your payment terms, and configure trade-specific line items for concrete pours, paving materials, and installation services \u2014 all templates are branded consistently."
+    },
+    {
+      "q": "How does Sophiie know what to charge for each job?",
+      "a": "Sophiie pulls materials, labour hours, and agreed rates from your completed job records, automatically calculating totals based on your pricing structure. For quoting new work, consider [AI Quoting Software for Concrete & Paving](/industries-why-sophiies/quoting-for-concrete-paving)."
+    },
+    {
+      "q": "Will clients receive payment reminders automatically?",
+      "a": "Yes. Once invoices are sent, Sophiie tracks due dates and sends polite payment reminders via email or SMS based on your configured payment terms, reducing follow-up admin."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI CRM Management for Concrete & Paving",
+      "title": "AI CRM Management for Concrete & Paving",
+      "description": "24/7 AI Office Manager for Concrete & Paving"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-concrete-paving",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Concrete & Paving",
+      "title": "AI Jobs Manager for Tradies for Concrete & Paving",
+      "description": "24/7 AI Office Manager for Concrete & Paving"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-electricians",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Electrical",
+      "title": "AI Invoice Generator for Electrical",
+      "description": "24/7 AI Office Manager for Electrical"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Fencing",
+      "title": "AI Invoice Generator for Fencing",
+      "description": "24/7 AI Office Manager for Fencing"
+    },
+    {
+      "href": "/industries-why-sophiies/concreting",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI Office Manager for Concrete & Paving",
+      "title": "AI Office Manager for Concrete & Paving",
+      "description": "24/7 AI Office Manager for Concrete & Paving Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

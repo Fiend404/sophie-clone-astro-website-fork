@@ -1,0 +1,125 @@
+{
+  "slug": "invoicing-for-fire-services",
+  "pageTitle": "AI Invoice Generator for Fire Services | Sophiie AI",
+  "metaDescription": "Sophiie's AI invoice generator for fire services creates accurate, compliant invoices automatically after every job, saving fire technicians hours of admin paperwork.",
+  "heroTitle": "AI Invoice Generator for Fire Services",
+  "heroSubtitle": "AI invoice generation for fire protection and maintenance businesses",
+  "featuresHeading": "Why choose Sophiie's AI invoice generator for fire services?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/fire-services/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/fire-services/ai-office.jpg",
+  "features": [
+    {
+      "title": "Compliance-Ready Invoice Templates",
+      "desc": "Pre-configured templates include all required Australian fire service documentation \u2014 service reports, compliance certificates, and GST breakdowns \u2014 ready for immediate dispatch.",
+      "img": "https://sophie-trade-images.b-cdn.net/fire-services/content-5.jpg"
+    },
+    {
+      "title": "Automatic Job-to-Invoice Conversion",
+      "desc": "Every completed fire service job automatically generates an invoice with correct line items, labour hours, and parts used, eliminating manual data entry errors.",
+      "img": "https://sophie-trade-images.b-cdn.net/fire-services/content-3.jpg"
+    },
+    {
+      "title": "Parts Inventory Integration",
+      "desc": "Sophiie links directly to your fire service parts inventory, automatically adding extinguisher refills, alarm batteries, and sprinkler components at current pricing.",
+      "img": "https://sophie-trade-images.b-cdn.net/fire-services/ai-office.jpg"
+    },
+    {
+      "title": "Multi-Site Billing Management",
+      "desc": "Generate consolidated invoices for commercial clients with multiple fire service locations, just like [AI Invoice Generator for Cleaning Services](/industries-why-sophiies/invoicing-for-cleaning-services) handles multi-site cleaning contracts.",
+      "img": "https://sophie-trade-images.b-cdn.net/fire-services/ai-msg.jpg"
+    },
+    {
+      "title": "Payment Tracking & Reminders",
+      "desc": "Track invoice status across all fire service clients with automated payment reminders and overdue notifications to maintain healthy cash flow.",
+      "img": "https://sophie-trade-images.b-cdn.net/fire-services/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Complete fire service job",
+      "desc": "After finishing fire alarm testing, extinguisher servicing, or sprinkler maintenance, mark the job as complete in your system.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Review auto-generated invoice",
+      "desc": "Sophiie instantly creates a detailed invoice with labour, parts, compliance documentation, and client-specific billing requirements.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Approve and dispatch",
+      "desc": "Review the accuracy, make any necessary adjustments, then approve for automatic email or SMS delivery to the client.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Track payment status",
+      "desc": "Monitor which fire service invoices are paid, overdue, or pending, with automated follow-ups sent to maintain cash flow.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the invoice generator include fire service compliance documentation?",
+      "a": "Yes. Every invoice automatically includes required compliance certificates, service reports, and Australian standards documentation specific to fire protection work."
+    },
+    {
+      "q": "Can I customise invoice templates for different fire service clients?",
+      "a": "Absolutely. Create multiple templates for commercial, residential, or government fire service contracts, each with their specific billing requirements and compliance needs."
+    },
+    {
+      "q": "How does the system handle parts pricing for fire service components?",
+      "a": "Sophiie integrates with your inventory system, pulling current pricing for extinguisher refills, alarm batteries, sprinkler heads, and other fire service parts, similar to how [AI Invoice Generator for Plumbing](/industries-why-sophiies/invoicing-for-plumbers) handles plumbing supplies."
+    },
+    {
+      "q": "Will clients receive invoices automatically after service completion?",
+      "a": "Yes. Once you approve the invoice, it's automatically emailed or SMS'd to the client with secure payment links, just like [AI Invoice Generator for Electrical](/industries-why-sophiies/invoicing-for-electricians) handles electrical service billing."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/customer-crm-for-fire-services",
+      "img": "https://sophie-trade-images.b-cdn.net/fire-services/trade-banner.jpg",
+      "alt": "AI CRM Management for Fire Services",
+      "title": "AI CRM Management for Fire Services",
+      "description": "24/7 AI Office Manager for Fire Services"
+    },
+    {
+      "href": "/industries-why-sophiies/jobs-manager-for-fire-services",
+      "img": "https://sophie-trade-images.b-cdn.net/fire-services/trade-banner.jpg",
+      "alt": "AI Jobs Manager for Tradies for Fire Services",
+      "title": "AI Jobs Manager for Tradies for Fire Services",
+      "description": "24/7 AI Office Manager for Fire Services"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Flooring",
+      "title": "AI Invoice Generator for Flooring",
+      "description": "24/7 AI Office Manager for Flooring"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-handyman",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "AI Invoice Generator for Handyman",
+      "title": "AI Invoice Generator for Handyman",
+      "description": "24/7 AI Office Manager for Handyman"
+    },
+    {
+      "href": "/industries-why-sophiies/fire-services",
+      "img": "https://sophie-trade-images.b-cdn.net/fire-services/trade-banner.jpg",
+      "alt": "AI Office Manager for Fire Services",
+      "title": "AI Office Manager for Fire Services",
+      "description": "24/7 AI Office Manager for Fire Services Businesses"
+    },
+    {
+      "href": "/invoicing",
+      "img": "https://sophie-trade-images.b-cdn.net/fire-services/trade-banner.jpg",
+      "alt": "AI Invoice Generator",
+      "title": "AI Invoice Generator",
+      "description": "Sophiie's AI Invoice Generator for Australian trade businesses"
+    }
+  ]
+}

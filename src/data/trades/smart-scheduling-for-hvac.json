@@ -1,0 +1,125 @@
+{
+  "slug": "smart-scheduling-for-hvac",
+  "pageTitle": "AI Scheduling Assistant for HVAC | Sophiie AI",
+  "metaDescription": "Sophiie's AI scheduling assistant for HVAC businesses books, optimises and manages every heating and cooling job so your technicians stay on schedule without admin.",
+  "heroTitle": "AI Scheduling Assistant for HVAC",
+  "heroSubtitle": "Smart scheduling for Australian HVAC technicians and installers",
+  "featuresHeading": "Why choose Sophiie's AI scheduling assistant for HVAC?",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg",
+  "features": [
+    {
+      "title": "24/7 Emergency Call Booking",
+      "desc": "After-hours heating failures and cooling emergencies are automatically scheduled to the nearest available HVAC technician based on their skillset and location. This same intelligent scheduling approach powers [AI Scheduling Assistant for Plumbing](/industries-why-sophiies/smart-scheduling-for-plumbers) businesses handling urgent callouts.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/content-5.jpg"
+    },
+    {
+      "title": "Skill-Matching for HVAC Specialists",
+      "desc": "Sophiie routes complex jobs like ducted AC installation to qualified technicians while sending routine filter changes to general HVAC crew, ensuring every job gets the right expertise.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
+    },
+    {
+      "title": "Seasonal Workload Balancing",
+      "desc": "During summer peaks, Sophiie spreads air conditioning repairs across your team based on availability and travel time, preventing burnout and missed appointments.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-office.jpg"
+    },
+    {
+      "title": "Multi-Site Job Coordination",
+      "desc": "For commercial HVAC work across multiple locations, Sophiie sequences appointments logically to minimise travel between sites and maximise daily productivity.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/ai-msg.jpg"
+    },
+    {
+      "title": "Weather-Aware Rescheduling",
+      "desc": "When extreme heat or storms delay outdoor HVAC work, Sophiie automatically reschedules affected jobs and notifies customers with new time slots.",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/improve-customer.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Train Sophiie on your team",
+      "desc": "Load each HVAC technician's qualifications, service areas, and working hours so Sophiie knows exactly who can handle which heating or cooling job.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Capture every enquiry",
+      "desc": "Incoming calls, SMS, and web forms about AC repairs or installations are qualified 24/7 and routed into the scheduling engine with no manual triage.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Match jobs to technicians",
+      "desc": "Sophiie pairs each HVAC job with the best available technician based on skills, location, and current workload, then books it into their diary.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Confirm and track progress",
+      "desc": "Customers receive SMS confirmations with technician details and ETA, plus real-time updates if the schedule changes due to traffic or job complexity.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the scheduler handle emergency HVAC callouts after hours?",
+      "a": "Yes. Sophiie books emergency heating and cooling jobs 24/7, matching them to technicians based on proximity, qualifications, and availability \u2014 similar to how [AI Scheduling Assistant for Electricians](/industries-why-sophiies/smart-scheduling-for-electricians) handles urgent electrical work."
+    },
+    {
+      "q": "Will it match complex jobs to specialised HVAC technicians?",
+      "a": "Absolutely. Once you specify each technician's certifications (refrigeration, ducted systems, commercial HVAC), Sophiie routes specialised installations to qualified crew while sending routine maintenance to general technicians."
+    },
+    {
+      "q": "Can customers reschedule their HVAC appointments easily?",
+      "a": "Yes. Every confirmation includes a self-service reschedule link that shows available alternative time slots with qualified technicians, reducing no-shows and last-minute cancellations."
+    },
+    {
+      "q": "Does it account for travel time between HVAC jobs?",
+      "a": "Yes. Sophiie includes realistic travel buffers between suburbs and commercial sites so technicians can complete back-to-back air conditioning repairs without rushing or arriving late."
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/industries-why-sophiies/quoting-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Quoting Software for HVAC",
+      "title": "AI Quoting Software for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/invoicing-for-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Invoice Generator for HVAC",
+      "title": "AI Invoice Generator for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Appliance Repair",
+      "title": "AI Scheduling Assistant for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/industries-why-sophiies/smart-scheduling-for-arborists",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant for Arborist & Tree Services",
+      "title": "AI Scheduling Assistant for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/industries-why-sophiies/air-conditioning-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Office Manager for HVAC",
+      "title": "AI Office Manager for HVAC",
+      "description": "24/7 AI Office Manager for HVAC Businesses"
+    },
+    {
+      "href": "/smart-scheduling",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI Scheduling Assistant",
+      "title": "AI Scheduling Assistant",
+      "description": "Sophiie's AI Scheduling Assistant for Australian trade businesses"
+    }
+  ]
+}

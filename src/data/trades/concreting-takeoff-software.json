@@ -1,81 +1,81 @@
 {
   "slug": "concreting-takeoff-software",
   "pageTitle": "Concreting Takeoff Software | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your concreting business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules pours, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's concreting takeoff software captures site dimensions, calculates concrete volumes and generates accurate material lists so Australian concreters win more jobs with less manual measuring.",
   "heroTitle": "Concreting Takeoff Software",
-  "heroSubtitle": "24/7 AI Office Manager for Concreting Companies",
-  "featuresHeading": "Why choose concreting takeoff software?",
+  "heroSubtitle": "Automated quantity takeoffs for Australian concrete contractors",
+  "featuresHeading": "Why choose Sophiie's concreting takeoff software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/concreting/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/concreting/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Concreting",
-      "desc": "Sophiie answers 24/7, qualifies jobs (driveways, slabs, footings, decorative concrete, commercial), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Automated Site Dimension Capture",
+      "desc": "Sophiie captures site dimensions, access constraints, and material specifications during every enquiry, organising them into a structured takeoff that eliminates manual measuring from scribbled notes.",
       "img": "https://sophie-trade-images.b-cdn.net/concreting/content-5.jpg"
     },
     {
-      "title": "Concreting Takeoff Software with Smart Estimating",
-      "desc": "Sophiie captures job details, surface areas, access constraints and material specs to help you build accurate quotes fast. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Instant Concrete Volume Calculations",
+      "desc": "Every captured dimension is automatically calculated into concrete volume, formwork area, and reinforcement quantities using standard industry formulas, giving you accurate material lists instantly.",
       "img": "https://sophie-trade-images.b-cdn.net/concreting/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Concreting Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, pour photos, mix specs and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Seamless Quote Integration",
+      "desc": "Takeoff data flows directly into your quoting workflow, populating line items with measured quantities to build accurate, defensible estimates faster. Works seamlessly with [Concrete Contractor Software](/industries-why-sophiies/concrete-contractor-software) for complete project management.",
       "img": "https://sophie-trade-images.b-cdn.net/concreting/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Concreting Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, pre-pour site prep and ETAs auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Centralised Digital Takeoff Records",
+      "desc": "Sophiie stores all takeoff measurements, site photos, and access notes in a central job timeline, creating a permanent digital record for future reference, variations, and compliance.",
       "img": "https://sophie-trade-images.b-cdn.net/concreting/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Concreting Companies",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about finishes, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "Waste-Aware Quantity Adjustments",
+      "desc": "The system accounts for waste factors, pump requirements, and crew travel when calculating material quantities, ensuring your takeoffs reflect real-world pour conditions and logistics. This planning dovetails with [Concrete Contractor Scheduling Software](/industries-why-sophiies/concrete-contractor-scheduling-software) for efficient resource allocation.",
       "img": "https://sophie-trade-images.b-cdn.net/concreting/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (driveways, slabs, foundations, decorative concrete, cutting), pricing, and service regions so she understands your business.",
+      "title": "Train on your concreting services",
+      "desc": "Train Sophiie on your concreting services, typical site dimensions, and material specifications so she knows what measurements to capture during every enquiry.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other concreting software via Zapier or API.",
+      "title": "Capture every site enquiry",
+      "desc": "Sophiie captures site dimensions, access details, and material requirements from incoming calls, SMS, and web forms, organising them into a structured digital takeoff.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Auto-calculate material quantities",
+      "desc": "The system automatically calculates concrete volume, formwork area, and reinforcement quantities based on captured dimensions, applying standard industry formulas and waste factors.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, pour reminders and follow-ups all run seamlessly in sync.",
+      "title": "Generate accurate quotes",
+      "desc": "Takeoff measurements flow directly into your quoting system, populating line items with accurate quantities for fast, defensible estimates.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this concreting takeoff software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your concreting business."
+      "q": "Can the software handle material quantity takeoffs for concrete jobs?",
+      "a": "Yes. Sophiie captures site dimensions, access constraints, and material specifications during the enquiry, organising them for faster quantity takeoffs and reducing manual data entry. This data can flow directly into your [Concrete Contractor Estimating Software](/industries-why-sophiies/concrete-contractor-estimating-software) for accurate quotes."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, deals and job activities to your CRM or existing concreting software."
+      "q": "Does the takeoff software work with our existing scheduling calendar?",
+      "a": "Yes. Sophiie integrates with popular calendar apps to sync crew availability and pour schedules, ensuring takeoff measurements align with realistic booking windows and resource planning."
     },
     {
-      "q": "Does the software handle after-hours emergency call-outs?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call crews for urgent slab pours or commercial call-outs."
+      "q": "Will the takeoff data integrate with our quoting process?",
+      "a": "Yes. Sophiie captures all site details and specifications during the initial enquiry, organising them into a structured takeoff that flows directly into your estimating workflow, eliminating double-handling."
     },
     {
-      "q": "Can Sophiie help with material quantity takeoffs?",
-      "a": "Yes. Sophiie captures site dimensions, access details and specifications during the enquiry, organising them for faster estimating and reducing manual data entry."
+      "q": "Can we customise the takeoff for different types of concrete work?",
+      "a": "Yes. Sophiie can be trained on your specific concreting services (driveways, slabs, footings, decorative) to capture relevant dimensions and site conditions during every enquiry, ensuring takeoffs are tailored to your business."
     }
   ],
   "otherTrades": [

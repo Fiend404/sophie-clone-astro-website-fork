@@ -1,81 +1,81 @@
 {
   "slug": "locksmith-estimates",
   "pageTitle": "Locksmith Estimates | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Automate quoting and estimates for your locksmith business. Sophiie captures calls and enquiries, generates accurate quotes for lockouts and installations, schedules jobs, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's locksmith estimates software generates instant, accurate quotes for emergency lockouts, rekeying and installations so your security business wins more jobs with less admin.",
   "heroTitle": "Locksmith Estimates",
-  "heroSubtitle": "24/7 AI Office Manager for Locksmiths",
-  "featuresHeading": "Why automate locksmith estimates with Sophiie?",
+  "heroSubtitle": "24/7 AI estimates for Australian locksmith businesses",
+  "featuresHeading": "Why choose Sophiie's locksmith estimates software?",
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/locksmiths/sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Locksmiths",
-      "desc": "Sophiie answers 24/7, qualifies jobs (emergency lockouts, rekeying, lock installations, security upgrades), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Instant Emergency Quote Generation",
+      "desc": "Sophiie creates professional estimates for lockouts, rekeying and installations while the customer is on the phone, factoring in after-hours rates and travel time to win urgent jobs faster.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-5.jpg"
     },
     {
-      "title": "Instant Locksmith Quoting Software",
-      "desc": "Generate accurate estimates on the spot based on job type, lock grade, after-hours rates and travel distance. Sophiie sends branded quotes via SMS or email and follows up automatically to convert enquiries into booked jobs.",
+      "title": "Accurate Pricing Based on Lock Type",
+      "desc": "Estimates automatically adjust for different lock grades, security requirements and access challenges, ensuring quotes reflect the actual work involved for residential and commercial jobs.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg"
     },
     {
-      "title": "Field Management Software for Locksmith Companies",
-      "desc": "Capture job details at first contact and keep assignments, site notes, security requirements, quote history and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Tiered Quote Options",
+      "desc": "Present customers with multiple service levels and pricing options for complex security jobs, helping them choose the right solution while maximising your average job value.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Locksmith Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, ETA updates and invoice reminders auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Branded Quote Delivery",
+      "desc": "Professional estimates sent instantly via SMS or email with your locksmith business branding, creating a polished first impression that builds trust and converts enquiries.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Locksmiths",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, provides ballpark estimates and checks availability, turning casual browsing into booked jobs.",
+      "title": "Quote Follow-up Automation",
+      "desc": "Sophiie automatically follows up on sent estimates with gentle reminders and booking links, turning quote recipients into scheduled jobs without manual chasing. This works seamlessly alongside [Locksmith Quotes](/industries-why-sophiies/locksmith-quotes) for comprehensive quoting workflow.",
       "img": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency lockouts, residential rekeying, commercial master keys, smart lock installations), pricing tiers and service regions so she understands your locksmith business.",
+      "title": "Configure Your Pricing Rules",
+      "desc": "Set your rates for emergency callouts, standard rekeying, lock installations and commercial security work so Sophiie can generate accurate estimates instantly.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other locksmith software via Zapier or API.",
+      "title": "Capture Every Enquiry",
+      "desc": "Sophiie answers calls, SMS and web enquiries 24/7, qualifies lockout situations and security needs, then prepares estimate details automatically.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Generate Professional Estimates",
+      "desc": "Sophiie creates branded quotes with clear breakdowns of labour, parts and travel costs, ready for immediate customer approval.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, quotes, invoices, follow-ups and recurring maintenance reminders all run seamlessly in sync.",
+      "title": "Convert Quotes to Booked Jobs",
+      "desc": "Once a quote is accepted, Sophiie schedules the job with your available technicians and sends confirmation details, completing the estimate-to-workflow handoff.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this locksmith quoting software work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your locksmith business."
+      "q": "How accurate are the estimates without seeing the lock?",
+      "a": "Sophiie uses detailed questioning about lock type, situation and access requirements to generate tiered estimates based on your pricing rules, flagging variables that may affect final pricing for transparency."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, quotes and job activities to your CRM or existing locksmith software."
+      "q": "Can we customise quote templates for different job types?",
+      "a": "Yes. Create branded templates for emergency lockouts, residential rekeying, commercial master keys and smart lock installations with your specific pricing structures and terms."
     },
     {
-      "q": "Does the software handle emergency after-hours lockout calls?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call technicians for urgent lockouts, applying appropriate after-hours rates automatically."
+      "q": "Does the software handle after-hours emergency pricing?",
+      "a": "Yes. Sophiie automatically applies appropriate after-hours rates for lockout emergencies and includes travel time calculations based on your service areas, just like [Locksmith Dispatch Software](/industries-why-sophiies/locksmith-dispatch-software) handles urgent callouts."
     },
     {
-      "q": "Can Sophiie provide accurate estimates without seeing the lock?",
-      "a": "Yes. Sophiie captures details over the phone or chat (lock type, situation, access requirements) and generates tiered estimates based on your pricing rules, flagging variables that may affect final pricing."
+      "q": "Can customers accept quotes and book jobs directly?",
+      "a": "Yes. Each quote includes a secure booking link that lets customers approve the estimate and schedule the job immediately, converting quotes to booked work without manual follow-up."
     }
   ],
   "otherTrades": [

@@ -1,81 +1,81 @@
 {
   "slug": "plumber-dispatch-app",
   "pageTitle": "Plumber Dispatch App | 24/7 AI Office Manager | Sophiie AI",
-  "metaDescription": "Run your plumbing business on autopilot with intelligent dispatch. Sophiie answers calls 24/7, qualifies emergencies, dispatches the right plumber, schedules jobs, sends quotes and invoices, and keeps every customer message in one place.",
+  "metaDescription": "Sophiie's plumber dispatch app automatically assigns the closest available technician to every job, optimises travel routes, and handles emergency plumbing call-outs 24/7.",
   "heroTitle": "Plumber Dispatch App",
-  "heroSubtitle": "24/7 AI Office Manager for Plumbing Companies",
-  "featuresHeading": "Why choose a plumber dispatch app?",
+  "heroSubtitle": "Intelligent technician dispatch for Australian plumbing businesses",
+  "featuresHeading": "Why choose Sophiie's plumber dispatch app?",
   "heroSideImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
   "phoneSectionImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg",
   "features": [
     {
-      "title": "AI Phone Answering for Plumbers",
-      "desc": "Sophiie answers 24/7, qualifies jobs (emergency leaks, blocked drains, gas fitting, maintenance), books into your calendar and stores transcripts. Call-screening is rising amid phone-based scams (about one in three reported scams start by phone), and 61% of Australians used apps for voice calls in 2024 while landline use fell to 15%.",
+      "title": "Real-Time Technician Matching",
+      "desc": "Sophiie checks each plumber's current location, licence class, and availability to dispatch the closest qualified technician to every emergency or routine job. This ensures urgent plumbing issues like burst pipes get the fastest possible response.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
     },
     {
-      "title": "Plumber Dispatch App & Scheduling Software",
-      "desc": "Sophiie checks plumber availability, location and skill set to dispatch the right technician to urgent calls, optimises travel routes and sends branded confirmations to cut no-shows. Behaviourally framed SMS reminders have shown ~32% fewer missed appointments, a result replicated in NSW hospital settings.",
+      "title": "Emergency Priority Routing",
+      "desc": "Critical plumbing emergencies are automatically flagged and routed to on-call technicians with the right skills, bypassing standard scheduling queues for gas leaks and water damage situations.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
     },
     {
-      "title": "Field Management Software for Plumbing Companies",
-      "desc": "Capture details at first contact and keep assignments, site notes, compliance certificates, photos and job status in one timeline from enquiry to paid. Centralised digital records support smoother hand-offs between office and field teams and meet ATO guidance that electronic records help businesses meet their obligations.",
+      "title": "Travel-Optimised Job Allocation",
+      "desc": "Dispatch decisions include real-time traffic awareness and travel buffers between suburbs, preventing plumbers from getting stuck in traffic between back-to-back call-outs. Once dispatched, jobs are tracked through [Plumbers Job Management App](/industries-why-sophiies/plumbers-job-management-app) for complete visibility.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ab3f4d0f9f05b988210_ai-office.jpg"
     },
     {
-      "title": "AI Messaging for Plumbing Business",
-      "desc": "Centralise SMS and email so quotes, confirmations, dispatch updates with plumber ETAs and arrival notices auto-send while replies thread back to the job. This matches how Australians now communicate, with messaging and calling apps increasingly preferred over traditional phone lines.",
+      "title": "Skill-Based Assignment Logic",
+      "desc": "Sophiie matches each plumbing job to technicians with the appropriate licences and certifications, ensuring gas fitting jobs go to licensed gasfitters and drainage work goes to drain specialists.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245ae372c17db4e4e15597_ai-msg.jpg"
     },
     {
-      "title": "AI Website Chatbot for Plumbers",
-      "desc": "Give your website visitors immediate support using Sophiie, a smart AI Chatbot solution. Designed for effortless integration, it answers enquiries about services, pricing and availability, turning casual browsing into booked jobs.",
+      "title": "24/7 Dispatch Automation",
+      "desc": "After-hours plumbing enquiries are automatically qualified and dispatched to available on-call plumbers, with SMS notifications sent to both technicians and customers about emergency response times.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69245b3d4a3e70b543a42279_improve%20customer.jpg"
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Train Sophiie",
-      "desc": "Add your services (emergency plumbing, drain clearing, gas fitting, maintenance), pricing, and service regions so she understands your business.",
+      "title": "Configure technician profiles",
+      "desc": "Set each plumber's service suburbs, licence classes, working hours, and vehicle equipment so Sophiie knows exactly who can handle which jobs.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
     },
     {
       "num": "02",
-      "title": "Connect Your Tools",
-      "desc": "Sync calendars, Xero, ServiceM8, Simpro or other plumbing software via Zapier or API.",
+      "title": "Receive and qualify jobs",
+      "desc": "Sophiie captures plumbing enquiries 24/7, determines urgency, and identifies required skills before any dispatch decisions are made.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
       "num": "03",
-      "title": "Forward Calls & Messages",
-      "desc": "Route your business line to Sophiie and embed web chat or booking forms on your site.",
+      "title": "Match to available plumbers",
+      "desc": "The dispatch engine finds the closest available technician with the right qualifications and assigns the job with optimised travel routing.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
       "num": "04",
-      "title": "Automate Your Workflow",
-      "desc": "Bookings, dispatch, quotes, invoices, and follow-ups all run seamlessly in sync.",
+      "title": "Notify and track dispatches",
+      "desc": "Both the assigned plumber and customer receive instant SMS notifications with job details, ETAs, and tracking links for ongoing status updates.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
     }
   ],
   "faqs": [
     {
-      "q": "Will this plumber dispatch app work with our current calendar and accounting?",
-      "a": "Yes. Two-way calendar sync and Xero integration keep scheduling and billing accurate across your plumbing business."
+      "q": "How does the dispatch app decide which plumber gets which job?",
+      "a": "Sophiie considers real-time location, current availability, licence qualifications, and travel time to assign the closest suitable technician to each plumbing job."
     },
     {
-      "q": "Can we keep using our existing CRM or field management software?",
-      "a": "Yes. Use Zapier or API to push contacts, jobs and dispatch activities to your CRM or existing plumbing software."
+      "q": "Can it handle after-hours emergency plumbing dispatches?",
+      "a": "Yes. The dispatch app operates 24/7 and automatically routes emergency call-outs like burst pipes and gas leaks to on-call plumbers with the required emergency response skills."
     },
     {
-      "q": "Does the dispatch software handle after-hours plumbing emergencies?",
-      "a": "Yes. AI phone answering runs 24/7 with emergency routing to on-call plumbers for burst pipes, gas leaks and urgent call-outs."
+      "q": "Does it integrate with our existing plumbing scheduling software?",
+      "a": "Yes. Sophiie's dispatch app works alongside your current [Scheduling Software for Plumbers](/industries-why-sophiies/scheduling-software-for-plumbers) to ensure seamless job allocation and calendar management."
     },
     {
-      "q": "Can Sophiie dispatch jobs directly to our plumbers in the field?",
-      "a": "Yes. Sophiie checks real-time availability, location and technician skills to assign the right plumber to each job, updating your field team instantly."
+      "q": "How are plumbers notified when they're dispatched to a job?",
+      "a": "Assigned technicians receive instant SMS notifications with customer details, job location, required skills, and estimated travel time, with the option to accept or request reassignment."
     }
   ],
   "otherTrades": [
