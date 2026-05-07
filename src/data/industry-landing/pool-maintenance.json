@@ -68,28 +68,28 @@
   ],
   "faqs": [
     {
-      "q": "Does Sophiie integrate with pool service software like Skimmer or PoolCare?",
-      "a": "Yes. Two-way sync with ServiceM8, AroFlo, Tradify, Simpro and Xero keeps jobs, invoices and customer records aligned with your existing pool management stack."
+      "q": "Can we keep using our existing CRM?",
+      "a": "Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency."
     },
     {
-      "q": "Can Sophiie tell a chemical delivery from a repair call?",
-      "a": "Sophiie is trained on your intake script and triages calls accordingly. Chemical-only requests are routed to your delivery schedule, while equipment failures and green pools are dispatched to technicians with repair expertise."
+      "q": "How does pricing work for pool service businesses?",
+      "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo pool service operators, growing service teams, and multi-crew contractors only pay for what they need."
     },
     {
-      "q": "How does she handle the spring opening rush?",
-      "a": "Sophiie scales instantly to handle high call volumes during seasonal peaks, qualifying opening and closing requests, booking them into available slots, and flagging upsell opportunities like filter changes or heater checks."
+      "q": "What is the process to integrate Sophiie into my pool service business?",
+      "a": "Sign up, connect your existing calendar and Xero, add your pool service services and rates, import client contacts, and switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup."
     },
     {
-      "q": "Can she manage multiple crew routes?",
-      "a": "Sophiie checks technician locations and workload by zone, booking new stops into the most efficient route to minimise drive time and maintain tight service windows."
+      "q": "Will it work with our current calendar?",
+      "a": "Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your pool service scheduling accurate, and Zapier integration can support other data synchronisation."
     },
     {
-      "q": "What happens when a customer has a green pool emergency?",
-      "a": "Algae and equipment failure calls are flagged as urgent and dispatched immediately to your on-call technician, with full context and photos requested via SMS so the tech arrives prepared."
+      "q": "Is 24/7 after-hours support included?",
+      "a": "Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance."
     },
     {
-      "q": "How fast can a pool service business go live?",
-      "a": "Most pool service companies are live within 48 hours. We import your service areas, pricing tiers, chemical offerings and route structure, connect your calendar, and forward your existing business line."
+      "q": "Can Sophiie book appointments directly into our calendar?",
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and pool service jobs can be assigned directly to the right technician."
     }
   ],
   "ctaTitle": "Ready to stop losing pool service jobs to voicemail?",
@@ -99,7 +99,257 @@
     "pool-service-crm",
     "pool-service-software",
     "pool-service-invoice",
-    "pool-service-accounting-software",
-    "pool-service-app"
+    "pool-service-accounting-software"
+  ],
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+  "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
+  "features": [
+    {
+      "title": "Never Miss a Customer Call Again",
+      "desc": "With 24/7 AI call handling, Sophiie filters pool service repairs, installs, and service requests instantly. Each booking drops into your calendar while urgent jobs get escalated to your on-call team — no missed jobs, no missed revenue.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-5.jpg"
+    },
+    {
+      "title": "Easy AI Scheduling for Pool Service",
+      "desc": "Sophiie analyses your schedules, notes site addresses and job duration to optimise pool service bookings. Confirmations and behaviourally framed reminders drive punctuality and cut no-shows.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
+    },
+    {
+      "title": "Smart Office Manager for Pool Service",
+      "desc": "Keep every pool service job in a single timeline from first call to final payment — assignments, notes, site photos, status. Centralised digital records support compliance audits.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-office.jpg"
+    },
+    {
+      "title": "AI Messaging for Pool Service",
+      "desc": "Unify SMS and email so quotes, confirmations and \"on-the-way\" ETAs send automatically, with replies linked to the pool service job. This mirrors how Australians communicate.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/ai-msg.jpg"
+    },
+    {
+      "title": "Implement an AI Chatbot for Website",
+      "desc": "Revolutionise your site's visitor experience with Sophiie, a cutting-edge AI Chatbot. Perfectly integrated, it provides instant, accurate pool service information, enhancing engagement and trust.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
+    },
+    {
+      "title": "Personalise Your AI with Sophiie's Training",
+      "desc": "Get an AI that thinks and speaks like you. Our advanced Train Sophiie capability allows you to imbue your AI assistant with your business's unique voice and knowledge.",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/content-3.jpg"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Set Up Your AI Engine",
+      "desc": "Configure Sophiie's AI core by defining your service matrix, pricing rules, and operational regions for intelligent job qualification.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+    },
+    {
+      "num": "02",
+      "title": "Sync with Accounting & CRM",
+      "desc": "Ensure real-time data synchronisation by connecting your accounting software (Xero) and existing field service management tools (e.g., ServiceM8) instantly.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+    },
+    {
+      "num": "03",
+      "title": "Unify Communication Channels",
+      "desc": "Consolidate all incoming inquiries. Route phone calls, web chat messages, and form submissions into Sophiie's system for instant, centralised management.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+    },
+    {
+      "num": "04",
+      "title": "Activate Job Lifecycle Management",
+      "desc": "Take control of the full process. Automated call answering, job bookings, and messaging run concurrently, managing the entire job lifecycle with minimal admin input.",
+      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+    }
+  ],
+  "otherTrades": [
+    {
+      "href": "/trade/air-conditioning-hvac",
+      "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+      "alt": "AI for HVAC",
+      "title": "AI for HVAC",
+      "description": "24/7 AI Office Manager for HVAC"
+    },
+    {
+      "href": "/trade/appliance-repair",
+      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
+      "alt": "AI for Appliance Repair",
+      "title": "AI for Appliance Repair",
+      "description": "24/7 AI Office Manager for Appliance Repair"
+    },
+    {
+      "href": "/trade/arborist",
+      "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
+      "alt": "AI for Arborist & Tree Services",
+      "title": "AI for Arborist & Tree Services",
+      "description": "24/7 AI Office Manager for Arborist & Tree Services"
+    },
+    {
+      "href": "/trade/auto-detailing",
+      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
+      "alt": "AI for Auto Detailing",
+      "title": "AI for Auto Detailing",
+      "description": "24/7 AI Office Manager for Auto Detailing"
+    },
+    {
+      "href": "/trade/bricklaying",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255ae4c797f749c232061f_image%20-%202025-11-25T125933.237.jpg",
+      "alt": "AI for Bricklaying",
+      "title": "AI for Bricklaying",
+      "description": "24/7 AI Office Manager for Bricklaying"
+    },
+    {
+      "href": "/trade/builders-job",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255e14f449e04a623a42c4_image%20-%202025-11-25T131242.057.jpg",
+      "alt": "AI for Builders",
+      "title": "AI for Builders",
+      "description": "24/7 AI Office Manager for Builders"
+    },
+    {
+      "href": "/trade/carpenters",
+      "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+      "alt": "AI for Carpentry",
+      "title": "AI for Carpentry",
+      "description": "24/7 AI Office Manager for Carpentry"
+    },
+    {
+      "href": "/trade/cleaners",
+      "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
+      "alt": "AI for Cleaning Services",
+      "title": "AI for Cleaning Services",
+      "description": "24/7 AI Office Manager for Cleaning Services"
+    },
+    {
+      "href": "/trade/concreting",
+      "img": "https://sophie-trade-images.b-cdn.net/concreting/trade-banner.jpg",
+      "alt": "AI for Concrete & Paving",
+      "title": "AI for Concrete & Paving",
+      "description": "24/7 AI Office Manager for Concrete & Paving"
+    },
+    {
+      "href": "/trade/electricians",
+      "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+      "alt": "AI for Electrical",
+      "title": "AI for Electrical",
+      "description": "24/7 AI Office Manager for Electrical"
+    },
+    {
+      "href": "/trade/fencing",
+      "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
+      "alt": "AI for Fencing",
+      "title": "AI for Fencing",
+      "description": "24/7 AI Office Manager for Fencing"
+    },
+    {
+      "href": "/trade/fire-services",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925773f4abf5eccfa8847d9_image%20-%202025-11-25T150034.599.jpg",
+      "alt": "AI for Fire Services",
+      "title": "AI for Fire Services",
+      "description": "24/7 AI Office Manager for Fire Services"
+    },
+    {
+      "href": "/trade/flooring",
+      "img": "https://sophie-trade-images.b-cdn.net/flooring/trade-banner.jpg",
+      "alt": "AI for Flooring",
+      "title": "AI for Flooring",
+      "description": "24/7 AI Office Manager for Flooring"
+    },
+    {
+      "href": "/trade/handyman-property-maintenance",
+      "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
+      "alt": "AI for Handyman",
+      "title": "AI for Handyman",
+      "description": "24/7 AI Office Manager for Handyman"
+    },
+    {
+      "href": "/trade/junk-removal",
+      "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
+      "alt": "AI for Junk Removal",
+      "title": "AI for Junk Removal",
+      "description": "24/7 AI Office Manager for Junk Removal"
+    },
+    {
+      "href": "/trade/landscaping",
+      "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
+      "alt": "AI for Landscaping",
+      "title": "AI for Landscaping",
+      "description": "24/7 AI Office Manager for Landscaping"
+    },
+    {
+      "href": "/trade/lawn-care",
+      "img": "https://sophie-trade-images.b-cdn.net/lawn-care/trade-banner.jpg",
+      "alt": "AI for Lawn Care",
+      "title": "AI for Lawn Care",
+      "description": "24/7 AI Office Manager for Lawn Care"
+    },
+    {
+      "href": "/trade/locksmith",
+      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
+      "alt": "AI for Locksmith",
+      "title": "AI for Locksmith",
+      "description": "24/7 AI Office Manager for Locksmith"
+    },
+    {
+      "href": "/trade/mold-water-damage",
+      "img": "https://sophie-trade-images.b-cdn.net/mold-remediation/trade-banner.jpg",
+      "alt": "AI for Mold & Water Damage Restoration",
+      "title": "AI for Mold & Water Damage Restoration",
+      "description": "24/7 AI Office Manager for Mold & Water Damage Restoration"
+    },
+    {
+      "href": "/trade/pest-control",
+      "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
+      "alt": "AI for Pest Control",
+      "title": "AI for Pest Control",
+      "description": "24/7 AI Office Manager for Pest Control"
+    },
+    {
+      "href": "/trade/plastering",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258504e86301a387ba48f6_image%20-%202025-11-25T155918.380.jpg",
+      "alt": "AI for Plastering",
+      "title": "AI for Plastering",
+      "description": "24/7 AI Office Manager for Plastering"
+    },
+    {
+      "href": "/trade/plumber",
+      "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+      "alt": "AI for Plumbing",
+      "title": "AI for Plumbing",
+      "description": "24/7 AI Office Manager for Plumbing"
+    },
+    {
+      "href": "/trade/pressure-washing",
+      "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
+      "alt": "AI for Pressure Washing",
+      "title": "AI for Pressure Washing",
+      "description": "24/7 AI Office Manager for Pressure Washing"
+    },
+    {
+      "href": "/trade/professional-painters",
+      "img": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+      "alt": "AI for Painting",
+      "title": "AI for Painting",
+      "description": "24/7 AI Office Manager for Painting"
+    },
+    {
+      "href": "/trade/roofing",
+      "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+      "alt": "AI for Roofing",
+      "title": "AI for Roofing",
+      "description": "24/7 AI Office Manager for Roofing"
+    },
+    {
+      "href": "/trade/solar",
+      "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
+      "alt": "AI for Solar",
+      "title": "AI for Solar",
+      "description": "24/7 AI Office Manager for Solar"
+    },
+    {
+      "href": "/trade/window-cleaning",
+      "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
+      "alt": "AI for Window Cleaning",
+      "title": "AI for Window Cleaning",
+      "description": "24/7 AI Office Manager for Window Cleaning"
+    }
   ]
 }
