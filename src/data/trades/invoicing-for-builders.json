@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Job-to-Invoice Automation",
-      "desc": "When a construction job is marked complete, Sophiie automatically generates a detailed invoice with materials, labour hours, and GST breakdown \u2014 no manual data entry required.",
+      "desc": "When a construction job is marked complete, Sophiie automatically generates a detailed invoice with materials, labour hours, and GST breakdown — no manual data entry required.",
       "img": "https://sophie-trade-images.b-cdn.net/builders/content-5.jpg"
     },
     {
@@ -108,14 +108,14 @@
       "description": "24/7 AI Office Manager for Cleaning Services"
     },
     {
-      "href": "/industries-why-sophiies/builders-job",
+      "href": "/trade/builders-job",
       "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
       "alt": "AI Office Manager for Builders",
       "title": "AI Office Manager for Builders",
       "description": "24/7 AI Office Manager for Builders Businesses"
     },
     {
-      "href": "/invoicing",
+      "href": "/services/invoicing",
       "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
       "alt": "AI Invoice Generator",
       "title": "AI Invoice Generator",

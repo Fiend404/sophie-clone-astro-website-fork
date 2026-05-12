@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Automatic Roofing Job Scheduling",
-      "desc": "Every roofing enquiry is automatically slotted into the first available crew's calendar based on their trade specialisation, service suburbs, and existing bookings\u2014no manual diary juggling required.",
+      "desc": "Every roofing enquiry is automatically slotted into the first available crew's calendar based on their trade specialisation, service suburbs, and existing bookings—no manual diary juggling required.",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/content-5.jpg"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "title": "Automated Customer & Crew Comms",
-      "desc": "Customers receive SMS confirmations with scheduled times and self-service reschedule links, while crews get daily run sheets optimised for efficiency\u2014similar to the system used by [AI Scheduling Assistant for Carpenters](/industries-why-sophiies/smart-scheduling-for-carpenters).",
+      "desc": "Customers receive SMS confirmations with scheduled times and self-service reschedule links, while crews get daily run sheets optimised for efficiency—similar to the system used by [AI Scheduling Assistant for Carpenters](/industries-why-sophiies/smart-scheduling-for-carpenters).",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/improve-customer.jpg"
     }
   ],
@@ -63,7 +63,7 @@
   "faqs": [
     {
       "q": "Will the scheduler match roofing jobs to the right crew?",
-      "a": "Yes. Sophiie's scheduling assistant automatically matches each roofing job to the right crew based on their trade specialisation (tiling, metal, flat roofs), service suburbs, and current workload\u2014no manual allocation needed."
+      "a": "Yes. Sophiie's scheduling assistant automatically matches each roofing job to the right crew based on their trade specialisation (tiling, metal, flat roofs), service suburbs, and current workload—no manual allocation needed."
     },
     {
       "q": "Does the scheduler account for travel time between jobs?",
@@ -75,7 +75,7 @@
     },
     {
       "q": "Do customers get confirmation of their scheduled roofing appointment?",
-      "a": "Yes. Sophiie sends SMS confirmations with the scheduled date, time window, and crew details, plus a self-service link to reschedule if needed\u2014just like the system used by [AI Scheduling Assistant for Solar Installers](/industries-why-sophiies/smart-scheduling-for-solar-installers) for their installation bookings."
+      "a": "Yes. Sophiie sends SMS confirmations with the scheduled date, time window, and crew details, plus a self-service link to reschedule if needed—just like the system used by [AI Scheduling Assistant for Solar Installers](/industries-why-sophiies/smart-scheduling-for-solar-installers) for their installation bookings."
     }
   ],
   "otherTrades": [
@@ -108,14 +108,14 @@
       "description": "24/7 AI Office Manager for Window Cleaning"
     },
     {
-      "href": "/industries-why-sophiies/roofing",
+      "href": "/trade/roofing",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
       "alt": "AI Office Manager for Roofing",
       "title": "AI Office Manager for Roofing",
       "description": "24/7 AI Office Manager for Roofing Businesses"
     },
     {
-      "href": "/smart-scheduling",
+      "href": "/services/smart-scheduling",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
       "alt": "AI Scheduling Assistant",
       "title": "AI Scheduling Assistant",

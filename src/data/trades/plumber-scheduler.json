@@ -15,7 +15,7 @@
     },
     {
       "title": "Skill-Based Technician Matching",
-      "desc": "Sophiie matches each plumbing job to technicians with the right licences and specialisations\u2014gas fitting, roofing, drain cleaning\u2014so only qualified plumbers attend.",
+      "desc": "Sophiie matches each plumbing job to technicians with the right licences and specialisations—gas fitting, roofing, drain cleaning—so only qualified plumbers attend.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6926918e77663275de05690e_Content%203.jpg"
     },
     {
@@ -80,17 +80,10 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/plumber-app",
+      "href": "/industries-why-sophiies/plumber-software",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
       "alt": "Plumber App",
       "title": "Plumber App",
-      "description": "24/7 AI Office Manager for Plumbing Companies"
-    },
-    {
-      "href": "/industries-why-sophiies/plumber-software",
-      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
-      "alt": "Plumber Software",
-      "title": "Plumber Software",
       "description": "24/7 AI Office Manager for Plumbing Companies"
     },
     {
@@ -141,20 +134,6 @@
       "alt": "Plumber Invoicing Software",
       "title": "Plumber Invoicing Software",
       "description": "24/7 AI Office Manager for Plumbing Billing & Invoicing"
-    },
-    {
-      "href": "/industries-why-sophiies/after-hours-plumber",
-      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
-      "alt": "After Hours Plumber",
-      "title": "After Hours Plumber",
-      "description": "24/7 AI Receptionist for Emergency Plumbing Services"
-    },
-    {
-      "href": "/industries-why-sophiies/plumber-website-builder",
-      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
-      "alt": "Plumber Website Builder",
-      "title": "Plumber Website Builder",
-      "description": "24/7 AI Office Manager for Plumbing Companies"
     }
   ]
 }

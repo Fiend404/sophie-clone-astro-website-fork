@@ -20,7 +20,7 @@
     },
     {
       "title": "Layered Quote Building",
-      "desc": "Complex bricklaying quotes can be built in layers \u2014 foundations, brickwork, pointing, and cleanup \u2014 with each trade component priced separately.",
+      "desc": "Complex bricklaying quotes can be built in layers — foundations, brickwork, pointing, and cleanup — with each trade component priced separately.",
       "img": "https://sophie-trade-images.b-cdn.net/bricklayers/ai-office.jpg"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "title": "Quote History & Variations",
-      "desc": "Sophiie stores all quote details with customer information for easy retrieval, making follow-ups and variations simple \u2014 similar to systems used by [AI Quoting Software for Carpentry](/industries-why-sophiies/quoting-for-carpenters).",
+      "desc": "Sophiie stores all quote details with customer information for easy retrieval, making follow-ups and variations simple — similar to systems used by [AI Quoting Software for Carpentry](/industries-why-sophiies/quoting-for-carpenters).",
       "img": "https://sophie-trade-images.b-cdn.net/bricklayers/improve-customer.jpg"
     }
   ],
@@ -63,7 +63,7 @@
   "faqs": [
     {
       "q": "Does the AI actually understand bricklaying jobs?",
-      "a": "Yes. Sophiie asks the same questions a bricklayer would \u2014 project size, brick type, mortar requirements, access constraints, and ground conditions \u2014 then builds a tailored quote from your pricing database."
+      "a": "Yes. Sophiie asks the same questions a bricklayer would — project size, brick type, mortar requirements, access constraints, and ground conditions — then builds a tailored quote from your pricing database."
     },
     {
       "q": "Can I keep a record of quotes sent?",
@@ -75,7 +75,7 @@
     },
     {
       "q": "Can customers get quotes after hours?",
-      "a": "Yes. Sophiie qualifies every enquiry 24/7, captures all required details, and sends the quote via SMS or email \u2014 just like the process used by [AI Quoting Software for Plastering](/industries-why-sophiies/quoting-for-plasterers)."
+      "a": "Yes. Sophiie qualifies every enquiry 24/7, captures all required details, and sends the quote via SMS or email — just like the process used by [AI Quoting Software for Plastering](/industries-why-sophiies/quoting-for-plasterers)."
     }
   ],
   "otherTrades": [
@@ -108,14 +108,14 @@
       "description": "24/7 AI Office Manager for Carpentry"
     },
     {
-      "href": "/industries-why-sophiies/bricklaying",
+      "href": "/trade/bricklaying",
       "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
       "alt": "AI Office Manager for Bricklaying",
       "title": "AI Office Manager for Bricklaying",
       "description": "24/7 AI Office Manager for Bricklaying Businesses"
     },
     {
-      "href": "/quoting",
+      "href": "/services/quoting",
       "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
       "alt": "AI Quoting Software",
       "title": "AI Quoting Software",

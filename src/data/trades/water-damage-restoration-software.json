@@ -10,16 +10,16 @@
   "features": [
     {
       "title": "Emergency Job Dispatch",
-      "desc": "Every emergency call is instantly matched to the nearest available restoration technician based on their location, equipment, and current job schedule \u2014 no manual phone calls or diary checks.",
+      "desc": "Every emergency call is instantly matched to the nearest available restoration technician based on their location, equipment, and current job schedule — no manual phone calls or diary checks.",
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/content-5.jpg"
     },
     {
-      "title": "Multi\u2011Stage Restoration Scheduling",
+      "title": "Multi‑Stage Restoration Scheduling",
       "desc": "Sophiie books the initial assessment, structural drying, and any follow-up mould remediation as separate, time-blocked appointments in the same job file, ensuring continuity. This scheduling logic is powered by the same engine used in [Water Damage Restoration Dispatch Software](/industries-why-sophiies/water-damage-restoration-dispatch).",
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/content-3.jpg"
     },
     {
-      "title": "Travel\u2011Aware Time Blocks",
+      "title": "Travel‑Aware Time Blocks",
       "desc": "Scheduled jobs include realistic travel buffers between suburbs and automatically adjust timelines if a technician runs over on a previous water extraction.",
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/ai-office.jpg"
     },
@@ -29,7 +29,7 @@
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/ai-msg.jpg"
     },
     {
-      "title": "Customer\u2011Aware Job Booking",
+      "title": "Customer‑Aware Job Booking",
       "desc": "Sophiie pulls customer history and property details from your connected systems to schedule repeat visits efficiently, avoiding duplicate data entry for follow-up drying checks.",
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/improve-customer.jpg"
     }
@@ -49,7 +49,7 @@
     },
     {
       "num": "03",
-      "title": "Auto\u2011dispatch to the calendar",
+      "title": "Auto‑dispatch to the calendar",
       "desc": "Sophiie matches the job to the best available technician, books it into their calendar with travel buffers, and reserves the required equipment.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
@@ -91,20 +91,6 @@
       "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/trade-banner.jpg",
       "alt": "Water Damage Restoration Dispatch Software",
       "title": "Water Damage Restoration Dispatch Software",
-      "description": "24/7 AI Office Manager for Water Damage Restoration Companies"
-    },
-    {
-      "href": "/industries-why-sophiies/water-damage-restoration-marketing",
-      "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/trade-banner.jpg",
-      "alt": "Water Damage Restoration Marketing",
-      "title": "Water Damage Restoration Marketing",
-      "description": "24/7 AI Office Manager for Water Damage Restoration Companies"
-    },
-    {
-      "href": "/industries-why-sophiies/water-damage-restoration-training",
-      "img": "https://sophie-trade-images.b-cdn.net/water-damage-restoration/trade-banner.jpg",
-      "alt": "Water Damage Restoration Training",
-      "title": "Water Damage Restoration Training",
       "description": "24/7 AI Office Manager for Water Damage Restoration Companies"
     }
   ]

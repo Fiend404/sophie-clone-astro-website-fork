@@ -15,7 +15,7 @@
     },
     {
       "title": "Smart Trade Scheduling",
-      "desc": "Jobs are intelligently assigned to the right tradie based on trade specialisation, licence requirements, and service suburbs, with realistic travel buffers between appointments. This works seamlessly with [Tradie Jobs Software](/industries-why-sophiies/tradie-jobs) to ensure efficient job allocation across your team.",
+      "desc": "Jobs are intelligently assigned to the right tradie based on trade specialisation, licence requirements, and service suburbs, with realistic travel buffers between appointments. This works seamlessly with Tradie Jobs Software to ensure efficient job allocation across your team.",
       "img": "https://sophie-trade-images.b-cdn.net/tradies/content-3.jpg"
     },
     {
@@ -78,13 +78,5 @@
       "a": "Yes. Sophiie centralises both field management and office administration, keeping job details, customer communications, and scheduling all in one organised platform that's accessible to both office staff and technicians in the field."
     }
   ],
-  "otherTrades": [
-    {
-      "href": "/industries-why-sophiies/tradie-jobs",
-      "img": "https://sophie-trade-images.b-cdn.net/tradies/trade-banner.jpg",
-      "alt": "Tradie Jobs Software",
-      "title": "Tradie Jobs Software",
-      "description": "24/7 AI Office Manager for Trade Businesses"
-    }
-  ]
+  "otherTrades": []
 }

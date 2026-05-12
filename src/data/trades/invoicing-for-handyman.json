@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Auto-Generated Job Invoices",
-      "desc": "Every completed handyman job automatically triggers a detailed invoice with labour hours, materials used, and GST calculation \u2014 no manual data entry required.",
+      "desc": "Every completed handyman job automatically triggers a detailed invoice with labour hours, materials used, and GST calculation — no manual data entry required.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/content-5.jpg"
     },
     {
@@ -63,7 +63,7 @@
   "faqs": [
     {
       "q": "Can the invoice generator handle different handyman services?",
-      "a": "Yes. Sophiie creates customised invoices for any handyman service \u2014 from small repairs to larger maintenance jobs \u2014 with appropriate line items and descriptions."
+      "a": "Yes. Sophiie creates customised invoices for any handyman service — from small repairs to larger maintenance jobs — with appropriate line items and descriptions."
     },
     {
       "q": "Does it automatically add GST to invoices?",
@@ -108,14 +108,14 @@
       "description": "24/7 AI Office Manager for Landscaping"
     },
     {
-      "href": "/industries-why-sophiies/handyman-property-maintenance",
+      "href": "/trade/handyman-property-maintenance",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
       "alt": "AI Office Manager for Handyman",
       "title": "AI Office Manager for Handyman",
       "description": "24/7 AI Office Manager for Handyman Businesses"
     },
     {
-      "href": "/invoicing",
+      "href": "/services/invoicing",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
       "alt": "AI Invoice Generator",
       "title": "AI Invoice Generator",

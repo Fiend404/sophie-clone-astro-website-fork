@@ -67,7 +67,7 @@
     },
     {
       "q": "Will customers get confirmation of their scheduled removal time?",
-      "a": "Yes. Once scheduled, customers receive SMS confirmations with the crew's arrival window and a self-service link to reschedule if needed. This feature is also available as part of [Junk Removal App](/industries-why-sophiies/junk-removal-app) for mobile-first customers."
+      "a": "Yes. Once scheduled, customers receive SMS confirmations with the crew's arrival window and a self-service link to reschedule if needed. This feature is also available as part of [Junk Removal App](/industries-why-sophiies/junk-removal-business-software) for mobile-first customers."
     },
     {
       "q": "Can the software handle recurring commercial junk removal schedules?",
@@ -75,29 +75,15 @@
     },
     {
       "q": "Does the scheduling account for travel time between different suburbs?",
-      "a": "Yes. Sophiie factors in travel time between suburbs when scheduling back-to-back jobs, preventing crews from getting stuck in traffic and ensuring realistic arrival windows for customers. For complex multi-stop scheduling, [Junk Removal Route Software](/industries-why-sophiies/junk-removal-route-software) provides advanced optimisation."
+      "a": "Yes. Sophiie factors in travel time between suburbs when scheduling back-to-back jobs, preventing crews from getting stuck in traffic and ensuring realistic arrival windows for customers. For complex multi-stop scheduling, [Junk Removal Route Software](/industries-why-sophiies/ai-chatbot-for-junk-removal) provides advanced optimisation."
     }
   ],
   "otherTrades": [
-    {
-      "href": "/industries-why-sophiies/junk-removal-app",
-      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
-      "alt": "Junk Removal App",
-      "title": "Junk Removal App",
-      "description": "24/7 AI Office Manager for Junk Removal Companies"
-    },
     {
       "href": "/industries-why-sophiies/junk-removal-software",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
       "alt": "Junk Removal Software",
       "title": "Junk Removal Software",
-      "description": "24/7 AI Office Manager for Junk Removal Companies"
-    },
-    {
-      "href": "/industries-why-sophiies/junk-removal-calculator",
-      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
-      "alt": "Junk Removal Calculator & Business Software",
-      "title": "Junk Removal Calculator & Business Software",
       "description": "24/7 AI Office Manager for Junk Removal Companies"
     },
     {
@@ -150,17 +136,10 @@
       "description": "24/7 AI Office Manager for Junk Removal Companies"
     },
     {
-      "href": "/industries-why-sophiies/junk-removal-quotes",
+      "href": "/industries-why-sophiies/ai-chatbot-for-junk-removal",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg",
       "alt": "Junk Removal Business Software",
       "title": "Junk Removal Business Software",
-      "description": "24/7 AI Office Manager for Junk Removal Companies"
-    },
-    {
-      "href": "/industries-why-sophiies/junk-removal-route-software",
-      "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
-      "alt": "Junk Removal Route Software",
-      "title": "Junk Removal Route Software",
       "description": "24/7 AI Office Manager for Junk Removal Companies"
     }
   ]

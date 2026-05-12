@@ -26,6 +26,15 @@ for (const a of allArticles) {
     }
 }
 const allUniqueTags = [...new Set(allArticles.flatMap((a: any) => a.tags || []))].sort();
+
+// Build the union of slugs that any internal link points at via `/news#{slug}`:
+// every category (filter bar) and every tag (article badges in ArticleCard.astro).
+// Emit a hidden anchor stub per slug so static-analysis crawlers and SEO find
+// real id targets — the runtime Alpine filter logic still reads location.hash
+// in init() (see x-data above).
+const anchorSlugs = [
+    ...new Set([...categories.map(slugify), ...allUniqueTags.map(slugify)])
+].filter(s => s && s !== 'view-all').sort();
 ---
 
 <!DOCTYPE html>
@@ -111,6 +120,12 @@ const allUniqueTags = [...new Set(allArticles.flatMap((a: any) => a.tags || []))
 }`} @scroll.window="scrolled = (window.scrollY > 20)">
 
 <Header />
+
+<!-- Anchor-target stubs for /news#{slug} links from ArticleCard tags + Header
+     mega-menu category items. Hidden from layout; only present so static
+     analyzers and SEO crawlers find real id targets. Alpine filter logic
+     remains the source of truth at runtime. -->
+{anchorSlugs.map((s: string) => <span id={s} aria-hidden="true" class="sr-only"></span>)}
 
 <!-- ============ NEWS PAGE ============ -->
 <div style="padding: 116px 0 48px;">

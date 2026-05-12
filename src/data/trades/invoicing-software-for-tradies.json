@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Instant Invoice Generation",
-      "desc": "Completed jobs automatically convert to professional invoices with your trade business branding, itemised labour, materials, and GST calculations already included. This seamless workflow integrates with your [Tradie Jobs Software](/industries-why-sophiies/tradie-jobs) to ensure every completed job becomes billable.",
+      "desc": "Completed jobs automatically convert to professional invoices with your trade business branding, itemised labour, materials, and GST calculations already included. This seamless workflow integrates with your Tradie Jobs Software to ensure every completed job becomes billable.",
       "img": "https://sophie-trade-images.b-cdn.net/tradies/content-5.jpg"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "title": "Multi-Trade Rate Management",
-      "desc": "Set different hourly rates and material markups for each trade service you offer\u2014plumbing, electrical, carpentry, or handyman work\u2014so every invoice reflects the correct pricing structure.",
+      "desc": "Set different hourly rates and material markups for each trade service you offer—plumbing, electrical, carpentry, or handyman work—so every invoice reflects the correct pricing structure.",
       "img": "https://sophie-trade-images.b-cdn.net/tradies/ai-msg.jpg"
     },
     {
@@ -44,7 +44,7 @@
     {
       "num": "02",
       "title": "Capture Job Completion",
-      "desc": "When a tradie marks a job as finished, Sophiie automatically gathers all billable details\u2014hours worked, materials used, and any additional charges.",
+      "desc": "When a tradie marks a job as finished, Sophiie automatically gathers all billable details—hours worked, materials used, and any additional charges.",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
     },
     {
@@ -79,13 +79,6 @@
     }
   ],
   "otherTrades": [
-    {
-      "href": "/industries-why-sophiies/tradies-app",
-      "img": "https://sophie-trade-images.b-cdn.net/tradies/trade-banner.jpg",
-      "alt": "Tradies App",
-      "title": "Tradies App",
-      "description": "24/7 AI Office Manager for Trade Businesses"
-    },
     {
       "href": "/industries-why-sophiies/carpenter-invoicing-software",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
