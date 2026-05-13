@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Automatic Invoice Creation",
-      "desc": "After every service job is completed, Sophiie automatically generates invoices with line items for parts, labour, and call-out fees based on the job details captured by your [AI Jobs Manager for Tradies for Appliance Repair](/industries-why-sophiies/jobs-manager-for-appliance-repair).",
+      "desc": "After every service job is completed, Sophiie automatically generates invoices with line items for parts, labour, and call-out fees based on the job details captured by your [AI Jobs Manager for Tradies for Appliance Repair](/trade/jobs-manager-for-appliance-repair).",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "q": "Does it integrate with my parts pricing database?",
-      "a": "Yes. Sophiie connects to your parts database to pull accurate pricing for common appliance components, ensuring invoices reflect correct replacement costs. This pricing data syncs with your [AI Quoting Software for Appliance Repair](/industries-why-sophiies/quoting-for-appliance-repair) for consistency across quotes and invoices."
+      "a": "Yes. Sophiie connects to your parts database to pull accurate pricing for common appliance components, ensuring invoices reflect correct replacement costs. This pricing data syncs with your [AI Quoting Software for Appliance Repair](/trade/quoting-for-appliance-repair) for consistency across quotes and invoices."
     },
     {
       "q": "Can customers pay invoices directly from the invoice?",
@@ -75,33 +75,33 @@
     },
     {
       "q": "Will the invoice generator work with my existing customer records?",
-      "a": "Yes. Sophiie pulls customer details from your existing database to ensure invoices go to the right person with correct contact information, working seamlessly with your [AI CRM Management for Appliance Repair](/industries-why-sophiies/customer-crm-for-appliance-repair)."
+      "a": "Yes. Sophiie pulls customer details from your existing database to ensure invoices go to the right person with correct contact information, working seamlessly with your [AI CRM Management for Appliance Repair](/trade/customer-crm-for-appliance-repair)."
     }
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/customer-crm-for-appliance-repair",
+      "href": "/trade/customer-crm-for-appliance-repair",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
       "alt": "AI CRM Management for Appliance Repair",
       "title": "AI CRM Management for Appliance Repair",
       "description": "24/7 AI Office Manager for Appliance Repair"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-appliance-repair",
+      "href": "/trade/jobs-manager-for-appliance-repair",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Appliance Repair",
       "title": "AI Jobs Manager for Tradies for Appliance Repair",
       "description": "24/7 AI Office Manager for Appliance Repair"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-arborists",
+      "href": "/trade/invoicing-for-arborists",
       "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
       "alt": "AI Invoice Generator for Arborist & Tree Services",
       "title": "AI Invoice Generator for Arborist & Tree Services",
       "description": "24/7 AI Office Manager for Arborist & Tree Services"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-auto-detailing",
+      "href": "/trade/invoicing-for-auto-detailing",
       "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
       "alt": "AI Invoice Generator for Auto Detailing",
       "title": "AI Invoice Generator for Auto Detailing",

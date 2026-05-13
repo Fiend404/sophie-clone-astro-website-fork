@@ -30,7 +30,7 @@
     },
     {
       "title": "Multi-Crew Coordination",
-      "desc": "Schedule jobs across multiple carpentry crews with different specialisations, ensuring the right team handles each phase of complex projects. Works seamlessly with other trades like [AI Scheduling Assistant for Builders](/industries-why-sophiies/smart-scheduling-for-builders) on larger sites.",
+      "desc": "Schedule jobs across multiple carpentry crews with different specialisations, ensuring the right team handles each phase of complex projects. Works seamlessly with other trades like [AI Scheduling Assistant for Builders](/trade/smart-scheduling-for-builders) on larger sites.",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/improve-customer.jpg"
     }
   ],
@@ -71,7 +71,7 @@
     },
     {
       "q": "Can it coordinate with other trades on the same site?",
-      "a": "Yes. Sophiie can schedule carpentry work around other trades' timelines, ensuring smooth handovers. This works particularly well with [AI Scheduling Assistant for Electricians](/industries-why-sophiies/smart-scheduling-for-electricians) for first-fix electrical work coordination."
+      "a": "Yes. Sophiie can schedule carpentry work around other trades' timelines, ensuring smooth handovers. This works particularly well with [AI Scheduling Assistant for Electricians](/trade/smart-scheduling-for-electricians) for first-fix electrical work coordination."
     },
     {
       "q": "Will customers get reminders before their carpentry appointment?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/quoting-for-carpenters",
+      "href": "/trade/quoting-for-carpenters",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
       "alt": "AI Quoting Software for Carpentry",
       "title": "AI Quoting Software for Carpentry",
       "description": "24/7 AI Office Manager for Carpentry"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-carpenters",
+      "href": "/trade/invoicing-for-carpenters",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
       "alt": "AI Invoice Generator for Carpentry",
       "title": "AI Invoice Generator for Carpentry",
       "description": "24/7 AI Office Manager for Carpentry"
     },
     {
-      "href": "/industries-why-sophiies/smart-scheduling-for-cleaning-services",
+      "href": "/trade/smart-scheduling-for-cleaning-services",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
       "alt": "AI Scheduling Assistant for Cleaning Services",
       "title": "AI Scheduling Assistant for Cleaning Services",
       "description": "24/7 AI Office Manager for Cleaning Services"
     },
     {
-      "href": "/industries-why-sophiies/smart-scheduling-for-concrete-paving",
+      "href": "/trade/smart-scheduling-for-concrete-paving",
       "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
       "alt": "AI Scheduling Assistant for Concrete & Paving",
       "title": "AI Scheduling Assistant for Concrete & Paving",

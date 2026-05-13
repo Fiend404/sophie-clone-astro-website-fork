@@ -15,7 +15,7 @@
     },
     {
       "title": "Builder-Specific Line Items",
-      "desc": "Invoices include trade-specific line items like concrete pours, framing labour, and council permit fees that builders actually charge, similar to [AI Invoice Generator for Carpentry](/industries-why-sophiies/invoicing-for-carpenters) for other construction trades.",
+      "desc": "Invoices include trade-specific line items like concrete pours, framing labour, and council permit fees that builders actually charge, similar to [AI Invoice Generator for Carpentry](/trade/invoicing-for-carpenters) for other construction trades.",
       "img": "https://sophie-trade-images.b-cdn.net/builders/content-3.jpg"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "title": "Multi-Site Billing",
-      "desc": "Generate consolidated invoices for builders working across multiple sites, with separate line items for each location and job type, just like [AI Invoice Generator for Roofing](/industries-why-sophiies/invoicing-for-roofers) handles for roofing contractors.",
+      "desc": "Generate consolidated invoices for builders working across multiple sites, with separate line items for each location and job type, just like [AI Invoice Generator for Roofing](/trade/invoicing-for-roofers) handles for roofing contractors.",
       "img": "https://sophie-trade-images.b-cdn.net/builders/improve-customer.jpg"
     }
   ],
@@ -75,33 +75,33 @@
     },
     {
       "q": "Will the system integrate with my existing builder software?",
-      "a": "Yes, Sophiie connects with common construction management platforms to pull job completion data, similar to how [AI Invoice Generator for Plumbing](/industries-why-sophiies/invoicing-for-plumbers) integrates with plumbing business systems."
+      "a": "Yes, Sophiie connects with common construction management platforms to pull job completion data, similar to how [AI Invoice Generator for Plumbing](/trade/invoicing-for-plumbers) integrates with plumbing business systems."
     }
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/customer-crm-for-builders",
+      "href": "/trade/customer-crm-for-builders",
       "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
       "alt": "AI CRM Management for Builders",
       "title": "AI CRM Management for Builders",
       "description": "24/7 AI Office Manager for Builders"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-builders",
+      "href": "/trade/jobs-manager-for-builders",
       "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Builders",
       "title": "AI Jobs Manager for Tradies for Builders",
       "description": "24/7 AI Office Manager for Builders"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-carpenters",
+      "href": "/trade/invoicing-for-carpenters",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
       "alt": "AI Invoice Generator for Carpentry",
       "title": "AI Invoice Generator for Carpentry",
       "description": "24/7 AI Office Manager for Carpentry"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-cleaning-services",
+      "href": "/trade/invoicing-for-cleaning-services",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
       "alt": "AI Invoice Generator for Cleaning Services",
       "title": "AI Invoice Generator for Cleaning Services",

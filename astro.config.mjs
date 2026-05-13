@@ -7,7 +7,10 @@ import cmsSubdomain from './vite-plugin-cms.mjs';
 // https://astro.build/config
 export default defineConfig({
     site: 'https://www.sophiie.ai',
-    integrations: [sitemap(), bunnyDeployIntegration()],
+    integrations: [
+        sitemap({ filter: (page) => !page.includes('/industries-why-sophiies/') }),
+        bunnyDeployIntegration(),
+    ],
     server: { port: 4321 },
     vite: {
         plugins: [cmsSubdomain()],

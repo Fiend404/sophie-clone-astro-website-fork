@@ -14,11 +14,31 @@ export function getStaticPaths() {
 }
 
 const { solution } = Astro.props;
-const { pageTitle, metaDescription, heroTitle, heroSubtitle, meetTitle, meetDesc, featuresTitle, features, whyChooseTitle, whyChoose, faqs, ctaTitle, ctaDesc } = solution;
+const {
+    pageTitle, metaDescription,
+    heroTitle, heroSubtitle, heroDescription, heroImg, heroButtonText, heroButtonHref,
+    meetTitle, meetDesc, meetImg,
+    featuresTitle, featuresSubtitle, features,
+    darkCta,
+    whyChooseTitle, whyChooseSubtitle, whyChoose,
+    blogTitle, blogPosts,
+    faqTitle, faqSubtitle, faqs,
+    bottomCta,
+} = solution;
+
+// Sensible defaults so any per-slug omission still renders cleanly.
+const _heroButtonText = heroButtonText || 'Learn More';
+const _heroButtonHref = heroButtonHref || '/free-demo-alt';
+const _faqSubtitle = faqSubtitle || 'Find quick answers to common questions about how Sophiie AI works';
+const _bottomCtaButtonText = (bottomCta && bottomCta.buttonText) || 'Learn More';
+const _bottomCtaButtonHref = (bottomCta && bottomCta.buttonHref) || '/free-demo-alt';
+const _darkCtaButtonText = (darkCta && darkCta.buttonText) || 'Learn More';
+const _darkCtaButtonHref = (darkCta && darkCta.buttonHref) || '/free-demo-alt';
+const _darkCtaImage = darkCta && darkCta.image;
 ---
 
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -50,92 +70,226 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, meetTitle, meetDesc
         .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
         .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
         .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
+
+        /* Hero: blue-tinted full-bleed background, with rounded blue card on the right */
+        .solution-banner-sec {
+            background: linear-gradient(180deg, #d9efff 0%, #eaf5ff 55%, #f6fbff 100%);
+        }
+        .solution-bnr-rgt-card {
+            background: linear-gradient(135deg, #cfe7ff 0%, #b9dbff 100%);
+            border-radius: 28px;
+            position: relative;
+            overflow: hidden;
+        }
+        .solution-bnr-rgt-card::before,
+        .solution-bnr-rgt-card::after {
+            content: "";
+            position: absolute;
+            border-radius: 999px;
+            background: rgba(255,255,255,0.45);
+            filter: blur(40px);
+        }
+        .solution-bnr-rgt-card::before { width: 260px; height: 260px; top: -60px; right: -60px; }
+        .solution-bnr-rgt-card::after  { width: 220px; height: 220px; bottom: -80px; left: -60px; background: rgba(54,165,225,0.18); }
+
+        /* Light-gradient CTA card (Elevate Your Business) */
+        .combine-slun-sec-upper-card {
+            background: linear-gradient(135deg, #d9efff 0%, #cfe7ff 50%, #b9dbff 100%);
+            border-radius: 32px;
+            position: relative;
+            overflow: hidden;
+        }
+        .combine-slun-sec-upper-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 20% 100%, rgba(255,255,255,0.55), transparent 50%),
+                        radial-gradient(circle at 90% 10%, rgba(255,255,255,0.45), transparent 50%);
+            pointer-events: none;
+        }
+
+        /* Blog cards */
+        .news-card { display: block; }
+        .news-card:hover .news-card-arrow-img { transform: translate(2px, -2px); }
+        .news-card-arrow-img { transition: transform 0.2s ease; }
     </style>
 </head>
 <body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false, activeFaq: null }" @scroll.window="scrolled = (window.scrollY > 20)">
 
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[9999] focus:bg-white focus:text-[#1f2937] focus:px-4 focus:py-2 focus:rounded focus:shadow-lg">Skip to main content</a>
+
 <Header />
 
-<!-- ============ HERO ============ -->
-<section style="padding: 140px 0 80px; background: linear-gradient(135deg, #f7fbff 0%, #eef5ff 100%);">
-    <div class="max-w-[860px] mx-auto px-3 text-center">
-        <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-4">Solutions</span>
-        <h1 class="text-[48px] font-semibold text-[#182230] leading-[1.15] tracking-[-0.02em] mb-5" style="font-family: Geist, sans-serif;">{heroTitle}</h1>
-        <p class="text-xl text-[#4b5563] leading-[32px] max-w-2xl mx-auto mb-8">{heroSubtitle}</p>
-        <div class="flex gap-4 justify-center">
-            <a href="/free-demo-alt" class="inline-flex items-center px-6 py-3.5 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-[#206387] transition-all text-base">Book a free demo</a>
-            <a href="/contact-us" class="inline-flex items-center px-6 py-3.5 border border-gray-200 text-[#1f2937] font-semibold rounded-[10px] hover:bg-gray-50 transition-all text-base">Contact us</a>
-        </div>
-    </div>
-</section>
+<main id="main">
 
-<!-- ============ MEET SOPHIIE ============ -->
-<section style="padding: 96px 0;">
-    <div class="max-w-[860px] mx-auto px-3 text-center">
-        <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2] mb-6">{meetTitle}</h2>
-        <p class="text-lg text-[#4b5563] leading-[30px]">{meetDesc}</p>
-    </div>
-</section>
-
-<!-- ============ FEATURES ============ -->
-<section style="padding: 80px 0; background: #f9fafb;">
-    <div class="max-w-[1140px] mx-auto px-3">
-        <div class="text-center mb-12">
-            <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Features</span>
-            <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2]">{featuresTitle}</h2>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {features.map((f: any) => (
-                <div class="bg-white rounded-2xl border border-gray-100 p-8 shadow-[0_1px_2px_rgba(15,25,51,0.04),0_1px_3px_rgba(15,25,51,0.06)]">
-                    <div class="w-12 h-12 rounded-[10px] border border-gray-200 shadow-[inset_0_-2px_2px_rgba(0,0,0,0.08)] flex items-center justify-center mb-5 bg-white">
-                        <svg class="w-[22px] h-[22px] text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-                    </div>
-                    <h3 class="text-[20px] font-semibold text-[#1f2937] leading-[26px] mb-3">{f.title}</h3>
-                    <p class="text-base text-[#4b5563] leading-[26px]">{f.desc}</p>
+<!-- ============ HERO (.solution-banner-sec) ============ -->
+<section class="solution-banner-sec relative overflow-hidden" style="padding: 140px 0 80px;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center gap-10 row solution-bnr-row">
+            <div class="lg:w-[55%] w-full solution-bnr-lft-clm">
+                <h1 class="text-[44px] md:text-[55px] font-semibold text-[#1f2937] leading-[1.12] tracking-[-0.015em] mb-5" style="font-family: Geist, sans-serif;">{heroTitle}</h1>
+                <h2 class="font-medium text-[#1f2937] mb-4" style="font-family: Geist, sans-serif; font-size: 24px; line-height: 32px;">{heroSubtitle}</h2>
+                {heroDescription && (
+                    <p class="text-[#475467] mb-7 max-w-[520px]" style="font-family: Geist, sans-serif; font-size: 17px; line-height: 28px;">{heroDescription}</p>
+                )}
+                <div class="flex flex-wrap gap-3">
+                    <a href={_heroButtonHref} aria-label={_heroButtonText} class="inline-flex items-center px-6 py-3.5 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-[#206387] transition-all text-base">
+                        {_heroButtonText}
+                        <svg class="w-4 h-4 ml-2" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
                 </div>
-            ))}
-        </div>
-    </div>
-</section>
-
-<!-- ============ WHY CHOOSE ============ -->
-<section style="padding: 96px 0;">
-    <div class="max-w-[1140px] mx-auto px-3">
-        <div class="text-center mb-12">
-            <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Benefits</span>
-            <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2]">{whyChooseTitle}</h2>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {whyChoose.map((w: any) => (
-                <div class="text-center p-6">
-                    <div class="w-14 h-14 rounded-full bg-brand-50 flex items-center justify-center mx-auto mb-5">
-                        <svg class="w-6 h-6 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                    </div>
-                    <h3 class="text-[18px] font-semibold text-[#1f2937] leading-[24px] mb-2">{w.title}</h3>
-                    <p class="text-sm text-[#4b5563] leading-[22px]">{w.desc}</p>
-                </div>
-            ))}
-        </div>
-    </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section style="padding: 80px 0; background: #f9fafb;">
-    <div class="max-w-[1140px] mx-auto px-3">
-        <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
-            <div class="lg:w-[40%]">
-                <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">FAQ</span>
-                <h2 class="text-[36px] font-semibold text-[#182230] leading-[43.2px] mb-4">Frequently asked questions</h2>
-                <p class="text-base text-[#4b5563] leading-[24px]">Quick answers to common questions about this solution.</p>
             </div>
-            <div class="lg:w-[60%] space-y-3">
+            <div class="lg:w-[45%] w-full solution-bnr-rgt-clm">
+                <div class="solution-bnr-rgt-card w-full" style="aspect-ratio: 5/4;">
+                    {heroImg && (
+                        <img src={heroImg} alt={heroTitle} class="w-full h-full object-cover block solution-bnr-main-img relative z-10 mix-blend-multiply" loading="eager"/>
+                    )}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ MEET (.industries-about-wpr) ============ -->
+<section class="industries-about-wpr" style="padding: 96px 0;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center gap-12 row industries-abt-row">
+            <div class="lg:w-[48%] w-full industries-abt-lft-clm">
+                {meetImg && (
+                    <div class="w-full overflow-hidden rounded-[24px]" style="aspect-ratio: 5/4;">
+                        <img src={meetImg} alt={meetTitle} class="w-full h-full object-cover block" loading="lazy"/>
+                    </div>
+                )}
+            </div>
+            <div class="lg:w-[52%] w-full industries-abt-rgt-clm industries-abt-rgt-txt">
+                <h2 class="font-medium text-[#1f2937] mb-5" style="font-family: Geist, sans-serif; font-size: 36px; line-height: 43.92px;">{meetTitle}</h2>
+                <p style="font-size: 16px; line-height: 24.96px; color: #4b5563;">{meetDesc}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FEATURES (.sec-head.suprt-industrs + .support-industries-row × 4) ============ -->
+<section class="support-industries-sec" style="padding: 80px 0; background: #f7fbff;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="text-center mb-14 max-w-[820px] mx-auto sec-head text-center suprt-industrs">
+            <h2 class="font-medium text-[#1f2937]" style="font-family: Geist, sans-serif; font-size: 36px; line-height: 43.92px; margin-bottom: 16px;">{featuresTitle}</h2>
+            {featuresSubtitle && <p class="text-[#4b5563]" style="font-size: 16px; line-height: 24.96px;">{featuresSubtitle}</p>}
+        </div>
+        <div class="space-y-16">
+            {features.map((f: any, idx: number) => (
+                <div class={`flex flex-col items-center gap-8 md:gap-14 row support-industries-row ${idx % 2 === 0 ? 'md:flex-row-reverse' : 'md:flex-row'}`}>
+                    <div class="md:w-[500px] flex-shrink-0 w-full" style="border-radius: 24px; overflow: hidden;">
+                        {f.img && <img src={f.img} alt={f.title} class="w-full block" style="aspect-ratio: 500/320; object-fit: cover;" loading="lazy"/>}
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="font-medium text-[#1f2937] mb-4" style="font-family: Geist, sans-serif; font-size: 28px; line-height: 34px;">{f.title}</h3>
+                        <p style="font-size: 16px; line-height: 24.96px; color: #4b5563;">{f.desc}</p>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
+
+<!-- ============ ELEVATE CTA — LIGHT GRADIENT ROUNDED CARD ============ -->
+<section class="work-smarter-sec combine-solution-sec" style="padding: 80px 0; background: #ffffff;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="combine-slun-sec-upper-card p-8 md:p-12">
+            <div class="relative z-10 flex flex-col lg:flex-row items-center gap-8 row combine-upr-wpr-row">
+                <div class="lg:w-[48%] w-full combine-upr-lft">
+                    <h2 class="font-semibold text-[#0f1933] mb-5" style="font-family: Geist, sans-serif; font-size: 38px; line-height: 46px;">{darkCta.title}</h2>
+                    <p class="text-[#334155] mb-7" style="font-size: 17px; line-height: 28px;">{darkCta.text}</p>
+                    <a href={_darkCtaButtonHref} aria-label={_darkCtaButtonText} class="inline-flex items-center px-6 py-3.5 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-[#206387] transition-all text-base">
+                        {_darkCtaButtonText}
+                        <svg class="w-4 h-4 ml-2" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
+                <div class="lg:w-[52%] w-full combine-upr-rgt">
+                    {_darkCtaImage && (
+                        <div class="w-full overflow-hidden rounded-[20px] shadow-[0_24px_60px_-24px_rgba(15,25,51,0.30)]">
+                            <img src={_darkCtaImage} alt={darkCta.title} class="w-full block" loading="lazy"/>
+                        </div>
+                    )}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ WHY CHOOSE / BENEFITS (.bnft-indust-card × 4) ============ -->
+<section class="benefits-industries-sec" style="padding: 80px 0;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="text-center mb-12 max-w-[820px] mx-auto combine-lower-sec-hd">
+            <h2 class="font-medium text-[#1f2937]" style="font-family: Geist, sans-serif; font-size: 36px; line-height: 43.92px; margin-bottom: 16px;">{whyChooseTitle}</h2>
+            {whyChooseSubtitle && <p class="text-[#4b5563]" style="font-size: 16px; line-height: 24.96px;">{whyChooseSubtitle}</p>}
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+            {whyChoose.map((w: any) => (
+                <div class="bnft-indust-card bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04)]">
+                    {w.icon && (
+                        <div class="w-14 h-14 mb-5 flex items-center justify-center">
+                            <img src={w.icon} alt={w.title} class="w-full h-full object-contain" loading="lazy"/>
+                        </div>
+                    )}
+                    <h3 class="font-semibold text-[#1f2937] mb-3" style="font-family: Geist, sans-serif; font-size: 20px; line-height: 26px;">{w.title}</h3>
+                    <p style="font-size: 14px; line-height: 22px; color: #4b5563;">{w.desc}</p>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
+
+<!-- ============ LATEST BLOG (.solution-blog-sec) ============ -->
+{blogPosts && blogPosts.length > 0 && (
+    <section class="solution-blog-sec" style="padding: 60px 0 80px;">
+        <div class="max-w-[1140px] mx-auto px-4">
+            <div class="solution-blog-head mb-8">
+                <h2 class="font-medium text-[#1f2937]" style="font-family: Geist, sans-serif; font-size: 32px; line-height: 40px;">{blogTitle || 'Latest Blog'}</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 row news-card-row">
+                {blogPosts.slice(0, 9).map((post: any) => (
+                    <a href={post.href} class="news-card group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-[0_1px_2px_rgba(15,25,51,0.04)] hover:shadow-[0_8px_24px_-8px_rgba(15,25,51,0.18)] transition-all">
+                        <div class="news-card-img-wpr overflow-hidden bg-[#eef4fb]" style="height: 200px;">
+                            {post.img && <img src={post.img} alt={post.title} class="news-card-img w-full h-full object-cover group-hover:scale-[1.02] transition-transform" loading="lazy" style="display: block;"/>}
+                        </div>
+                        <div class="news-card-txt-wpr p-5">
+                            {post.category && (
+                                <div class="news-card-category-outer mb-3">
+                                    <span class="inline-flex items-center px-3 py-1 bg-[#eef8ff] text-[#2b84b4] text-xs font-medium rounded-full news-card-ctgry-itm-txt">{post.category}</span>
+                                </div>
+                            )}
+                            <div class="news-card-title-wpr flex items-start justify-between gap-3 mb-2">
+                                <h3 class="news-card-title font-semibold text-[#1f2937] text-base leading-snug" style="font-family: Geist, sans-serif;">{post.title}</h3>
+                                <svg class="news-card-arrow-img w-4 h-4 mt-1 text-[#2b84b4] flex-shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11l6-6m0 0H6m5 0v5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </div>
+                            {post.desc && (
+                                <p class="news-card-para text-[#4b5563]" style="font-size: 13px; line-height: 20px;">{post.desc}</p>
+                            )}
+                        </div>
+                    </a>
+                ))}
+            </div>
+        </div>
+    </section>
+)}
+
+<!-- ============ FAQ (.faq-accordian-item × 6) ============ -->
+<section class="faq-sec faq-lft-wpr industries" style="padding: 96px 0; background: #f7fbff;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="flex flex-col lg:flex-row gap-10">
+            <div class="lg:w-[42%]">
+                <h2 class="font-medium text-[#182230] mb-4" style="font-family: Geist, sans-serif; font-size: 36px; line-height: 43.92px;">{faqTitle}</h2>
+                <p class="text-[#4b5563]" style="font-size: 16px; line-height: 24.96px;">{_faqSubtitle}</p>
+            </div>
+            <div class="lg:w-[58%] space-y-3">
                 {faqs.map((faq: any, idx: number) => (
-                    <div class="bg-white border border-gray-100 rounded-xl overflow-hidden">
-                        <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} class="w-full flex justify-between items-center p-5 text-left">
-                            <span class="font-medium text-[#111827] text-lg leading-[28px] pr-4">{faq.q}</span>
-                            <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    <div class="bg-white border border-gray-100 rounded-xl overflow-hidden faq-accordian-item">
+                        <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} :aria-expanded={`activeFaq === ${idx}`} aria-controls={`faq-panel-${idx}`} class="w-full flex justify-between items-center p-5 text-left faq-accordian-head">
+                            <span class="font-medium text-[#111827] text-base md:text-lg leading-[24px] pr-4">{faq.q}</span>
+                            <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                         </button>
-                        <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="px-5 pb-5 text-gray-500 text-sm leading-relaxed">{faq.a}</div>
+                        <div id={`faq-panel-${idx}`} x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="px-5 pb-5 text-[#4b5563] faq-accordian-body" style="font-size: 14px; line-height: 22px;" set:html={faq.a}></div>
                     </div>
                 ))}
             </div>
@@ -143,14 +297,19 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, meetTitle, meetDesc
     </div>
 </section>
 
-<!-- ============ CTA ============ -->
-<section style="padding: 100px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
-    <div class="max-w-[860px] mx-auto px-3 text-center">
-        <h2 class="text-[40px] font-semibold text-white leading-[1.2] mb-5">{ctaTitle}</h2>
-        <p class="text-lg text-gray-300 leading-[28px] mb-8">{ctaDesc}</p>
-        <a href="/free-demo-alt" class="inline-flex items-center px-8 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Book your free demo</a>
+<!-- ============ BOTTOM CTA (.ready-to-meet-sophiie) ============ -->
+<section class="ready-to-meet-sophiie" style="padding: 80px 0; background: linear-gradient(to right, #7dd3ff 0%, #4aa9ff 100%);">
+    <div class="max-w-[920px] mx-auto px-4 text-center">
+        <h2 class="font-medium text-white mb-5" style="font-family: Geist, sans-serif; font-size: 40px; line-height: 48px;">{bottomCta.title}</h2>
+        <p class="text-white/90 mb-8 max-w-[720px] mx-auto" style="font-size: 18px; line-height: 28px;">{bottomCta.text}</p>
+        <a href={_bottomCtaButtonHref} aria-label={_bottomCtaButtonText} class="inline-flex items-center px-8 py-4 bg-white text-[#2b84b4] font-semibold rounded-[10px] hover:bg-gray-50 transition-all text-base">
+            {_bottomCtaButtonText}
+            <svg class="w-4 h-4 ml-2" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
     </div>
 </section>
+
+</main>
 
 <Footer />
 </body>

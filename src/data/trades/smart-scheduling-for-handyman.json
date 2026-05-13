@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Multi-Skill Job Matching",
-      "desc": "Every enquiry is matched to handymen based on their specific trade skills, location availability and existing bookings — no manual juggling of different trades within your crew. Sophiie handles diverse jobs just like [AI Scheduling Assistant for Plumbing](/industries-why-sophiies/smart-scheduling-for-plumbers) manages specialised plumbing work.",
+      "desc": "Every enquiry is matched to handymen based on their specific trade skills, location availability and existing bookings — no manual juggling of different trades within your crew. Sophiie handles diverse jobs just like [AI Scheduling Assistant for Plumbing](/trade/smart-scheduling-for-plumbers) manages specialised plumbing work.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/content-5.jpg"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "q": "Will customers get confirmation of their scheduled appointment?",
-      "a": "Yes. As soon as Sophiie books the job, the customer receives an SMS with the handyman's name, scheduled time window and a self-service link to reschedule if needed. This works similarly to how [AI Scheduling Assistant for Carpentry](/industries-why-sophiies/smart-scheduling-for-carpenters) handles confirmations for specialised carpentry work."
+      "a": "Yes. As soon as Sophiie books the job, the customer receives an SMS with the handyman's name, scheduled time window and a self-service link to reschedule if needed. This works similarly to how [AI Scheduling Assistant for Carpentry](/trade/smart-scheduling-for-carpenters) handles confirmations for specialised carpentry work."
     },
     {
       "q": "Can Sophiie schedule back-to-back jobs across different suburbs?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/quoting-for-handyman",
+      "href": "/trade/quoting-for-handyman",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
       "alt": "AI Quoting Software for Handyman",
       "title": "AI Quoting Software for Handyman",
       "description": "24/7 AI Office Manager for Handyman"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-handyman",
+      "href": "/trade/invoicing-for-handyman",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
       "alt": "AI Invoice Generator for Handyman",
       "title": "AI Invoice Generator for Handyman",
       "description": "24/7 AI Office Manager for Handyman"
     },
     {
-      "href": "/industries-why-sophiies/smart-scheduling-for-junk-removal",
+      "href": "/trade/smart-scheduling-for-junk-removal",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
       "alt": "AI Scheduling Assistant for Junk Removal",
       "title": "AI Scheduling Assistant for Junk Removal",
       "description": "24/7 AI Office Manager for Junk Removal"
     },
     {
-      "href": "/industries-why-sophiies/smart-scheduling-for-landscapers",
+      "href": "/trade/smart-scheduling-for-landscapers",
       "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
       "alt": "AI Scheduling Assistant for Landscaping",
       "title": "AI Scheduling Assistant for Landscaping",

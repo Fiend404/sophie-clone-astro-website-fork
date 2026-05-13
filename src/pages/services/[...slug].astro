@@ -4,18 +4,30 @@ import Footer from '../../components/Footer.astro';
 import IndustryCard from '../../components/IndustryCard.astro';
 import SEO from '../../components/SEO.astro';
 import Tracking from '../../components/Tracking.astro';
+import { getRelatedIndustryPillars } from '../../lib/industry-groups';
 
 export function getStaticPaths() {
-    const files = import.meta.glob('../../data/trades/*.json', { eager: true });
-    const allData = Object.values(files).map((m: any) => m.default);
-    return allData.filter(i => i.slug.includes('/')).map(i => ({
+    const tradeFiles = import.meta.glob('../../data/trades/*.json', { eager: true });
+    const landingFiles = import.meta.glob('../../data/industry-landing/*.json', { eager: true });
+    const allTrades = Object.values(tradeFiles).map((m: any) => m.default);
+    const landingsBySlug: Record<string, any> = {};
+    for (const m of Object.values(landingFiles)) {
+        const l: any = (m as any).default;
+        if (l?.slug) landingsBySlug[l.slug] = l;
+    }
+
+    return allTrades.filter(i => i.slug.includes('/')).map(i => ({
         params: { slug: i.slug },
-        props: { trade: i },
+        props: { trade: i, allLandings: landingsBySlug },
     }));
 }
 
-const { trade } = Astro.props;
+const { trade, allLandings } = Astro.props;
 const { pageTitle, metaDescription, heroTitle, heroSubtitle, features, steps, faqs, otherTrades, heroSideImg, phoneSectionImg, faqTitle, featuresHeading } = trade;
+
+// "Other Industries We Serve" — pillar pages of related-but-different industries.
+// Inferred from the last slug segment (e.g. "plumbing" from "ai-chatbot/plumbing").
+const relatedTrades = getRelatedIndustryPillars(trade.slug, allLandings);
 
 const serviceType = trade.slug.split('/')[0];
 const FEATURE_LOTTIES: Record<string, string[]> = {
@@ -133,6 +145,28 @@ const featureLotties = FEATURE_LOTTIES[serviceType] || FEATURE_LOTTIES["ai-chatb
         .hide-scrollbar::-webkit-scrollbar { display: none; }
         .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
         .industry-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 50%; background: linear-gradient(transparent 0%, rgba(0,0,0,0.6) 100%); pointer-events: none; }
+
+        /* Other Industries carousel — edge peek/fade gradients */
+        .carousel-edge-fade { position: relative; }
+        .carousel-edge-fade::before,
+        .carousel-edge-fade::after {
+            content: ""; position: absolute; top: 0; bottom: 0; width: 64px;
+            pointer-events: none; z-index: 2;
+            transition: opacity 0.2s ease;
+        }
+        .carousel-edge-fade::before {
+            left: 0;
+            background: linear-gradient(to right, #ffffff 0%, rgba(255,255,255,0) 100%);
+            opacity: 0;
+        }
+        .carousel-edge-fade::after {
+            right: 0;
+            background: linear-gradient(to left, #ffffff 0%, rgba(255,255,255,0) 100%);
+            opacity: 1;
+        }
+        .carousel-edge-fade[data-at-start="false"]::before { opacity: 1; }
+        .carousel-edge-fade[data-at-end="true"]::after { opacity: 0; }
+        .carousel-edge-fade:focus-visible { outline: 2px solid #2b84b4; outline-offset: 6px; border-radius: 8px; }
 
         /* Inline content links */
         .feature-desc a, .faq-answer a {
@@ -383,29 +417,109 @@ const featureLotties = FEATURE_LOTTIES[serviceType] || FEATURE_LOTTIES["ai-chatb
     </div>
 </section>
 
-<!-- ============ OTHER BUSINESSES ============ -->
-<section style="padding: 96px 0;" x-data="{ scrollTrade(dir) { var el = $refs.tradeSlider; el.scrollBy({ left: dir * 383, behavior: 'smooth' }); } }">
+<!-- ============ OTHER INDUSTRIES WE SERVE ============ -->
+{relatedTrades.length > 0 && (
+<section
+    style="padding: 96px 0;"
+    x-data="{
+        atStart: true,
+        atEnd: false,
+        page: 0,
+        pages: 1,
+        update() {
+            const el = this.$refs.tradeSlider;
+            if (!el) return;
+            const visible = el.clientWidth;
+            const total = el.scrollWidth;
+            const left = el.scrollLeft;
+            this.atStart = left < 4;
+            this.atEnd = left + visible >= total - 4;
+            this.pages = Math.max(1, Math.ceil(total / Math.max(1, visible)));
+            this.page = Math.min(this.pages - 1, Math.round(left / Math.max(1, visible)));
+        },
+        scrollDir(dir) {
+            const el = this.$refs.tradeSlider;
+            if (!el) return;
+            el.scrollBy({ left: dir * el.clientWidth * 0.9, behavior: 'smooth' });
+        },
+        goPage(i) {
+            const el = this.$refs.tradeSlider;
+            if (!el) return;
+            el.scrollTo({ left: i * el.clientWidth, behavior: 'smooth' });
+        },
+        init() {
+            const el = this.$refs.tradeSlider;
+            if (!el) return;
+            requestAnimationFrame(() => this.update());
+            el.addEventListener('scroll', () => this.update(), { passive: true });
+            window.addEventListener('resize', () => this.update());
+        }
+    }"
+>
     <div class="max-w-[1140px] mx-auto px-3">
-        <div class="flex items-center justify-between mb-16">
-            <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[52.8px]">Other Businesses We Serve</h2>
-            <div class="flex gap-5 flex-shrink-0">
-                <button @click="scrollTrade(-1)" class="w-14 h-14 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-50 transition">
-                    <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
-                </button>
-                <button @click="scrollTrade(1)" class="w-14 h-14 rounded-full border border-gray-200 flex items-center justify-center hover:bg-gray-50 transition">
-                    <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                </button>
-            </div>
+        <div class="mb-10 md:mb-12">
+            <h2 class="text-[32px] md:text-[48px] font-semibold text-[#1f2937] leading-[1.1]">Other Industries We Serve</h2>
         </div>
-        <div class="overflow-hidden">
-            <div x-ref="tradeSlider" class="flex gap-8 overflow-x-auto hide-scrollbar" style="scroll-snap-type: x mandatory;">
-                {otherTrades.map(t => (
+
+        <div
+            class="relative carousel-edge-fade"
+            :data-at-start="atStart"
+            :data-at-end="atEnd"
+            tabindex="0"
+            role="region"
+            aria-label="Other industries carousel"
+            @keydown.left.prevent="scrollDir(-1)"
+            @keydown.right.prevent="scrollDir(1)"
+            @keydown.home.prevent="goPage(0)"
+            @keydown.end.prevent="goPage(pages - 1)"
+        >
+            <button
+                @click="scrollDir(-1)"
+                :disabled="atStart"
+                :aria-disabled="atStart"
+                aria-label="Previous industries"
+                class="carousel-arrow carousel-arrow--left absolute left-2 md:left-4 top-1/2 -translate-y-1/2 z-10 w-14 h-14 rounded-full bg-white border border-gray-200 shadow-[0_2px_8px_rgba(15,25,51,0.12)] flex items-center justify-center transition-all"
+                :class="atStart ? 'opacity-40 cursor-not-allowed' : 'hover:bg-gray-50 hover:border-gray-300 hover:shadow-[0_4px_12px_rgba(15,25,51,0.18)] active:bg-gray-100'"
+            >
+                <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <button
+                @click="scrollDir(1)"
+                :disabled="atEnd"
+                :aria-disabled="atEnd"
+                aria-label="Next industries"
+                class="carousel-arrow carousel-arrow--right absolute right-2 md:right-4 top-1/2 -translate-y-1/2 z-10 w-14 h-14 rounded-full bg-white border border-gray-200 shadow-[0_2px_8px_rgba(15,25,51,0.12)] flex items-center justify-center transition-all"
+                :class="atEnd ? 'opacity-40 cursor-not-allowed' : 'hover:bg-gray-50 hover:border-gray-300 hover:shadow-[0_4px_12px_rgba(15,25,51,0.18)] active:bg-gray-100'"
+            >
+                <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </button>
+
+            <div
+                x-ref="tradeSlider"
+                class="flex gap-8 overflow-x-auto hide-scrollbar pb-1 focus:outline-none"
+                style="scroll-snap-type: x mandatory; scroll-padding: 0 8px;"
+            >
+                {relatedTrades.map(t => (
                     <IndustryCard href={t.href} img={t.img} alt={t.alt} title={t.title} description={t.description} />
                 ))}
             </div>
         </div>
+
+        <div class="flex justify-center gap-2 mt-8" x-show="pages > 1" x-cloak>
+            <template x-for="i in pages" :key="i">
+                <button
+                    type="button"
+                    @click="goPage(i - 1)"
+                    :aria-label="'Go to page ' + i"
+                    :aria-current="page === i - 1 ? 'true' : 'false'"
+                    class="h-2.5 rounded-full transition-all"
+                    :class="page === i - 1 ? 'w-8 bg-[#2b84b4]' : 'w-2.5 bg-gray-300 hover:bg-gray-400'"
+                ></button>
+            </template>
+        </div>
     </div>
 </section>
+)}
 
 <!-- ============ FAQ ============ -->
 <section style="padding: 80px 0;" x-data="{ activeFaq: null }">

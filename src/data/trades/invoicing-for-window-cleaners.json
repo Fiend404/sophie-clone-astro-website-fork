@@ -30,7 +30,7 @@
     },
     {
       "title": "Seamless Job Management Integration",
-      "desc": "Sophiie integrates with your existing window cleaning job management system, pulling completed job details to create accurate invoices. This works seamlessly with [AI Scheduling Assistant for Window Cleaning](/industries-why-sophiies/smart-scheduling-for-window-cleaners) to ensure every scheduled job flows through to invoicing automatically.",
+      "desc": "Sophiie integrates with your existing window cleaning job management system, pulling completed job details to create accurate invoices. This works seamlessly with [AI Scheduling Assistant for Window Cleaning](/trade/smart-scheduling-for-window-cleaners) to ensure every scheduled job flows through to invoicing automatically.",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/improve-customer.jpg"
     }
   ],
@@ -71,37 +71,37 @@
     },
     {
       "q": "Can the system integrate with my existing window cleaning job management?",
-      "a": "Absolutely. Sophiie's invoice generator integrates with your existing job management system, pulling completed job details including window counts, building types, and service notes to create accurate invoices with minimal manual input. This works alongside [AI Jobs Manager for Tradies for Window Cleaning](/industries-why-sophiies/jobs-manager-for-window-cleaners) to streamline your entire workflow."
+      "a": "Absolutely. Sophiie's invoice generator integrates with your existing job management system, pulling completed job details including window counts, building types, and service notes to create accurate invoices with minimal manual input. This works alongside [AI Jobs Manager for Tradies for Window Cleaning](/trade/jobs-manager-for-window-cleaners) to streamline your entire workflow."
     },
     {
       "q": "Does it handle both one-off and recurring window cleaning contracts?",
-      "a": "Yes. Sophiie generates invoices for both one-off residential window cleaning jobs and ongoing commercial contracts, automatically applying contract rates and frequency discounts where applicable. Repeat customer details from [AI CRM Management for Window Cleaning](/industries-why-sophiies/customer-crm-for-window-cleaners) ensure consistent billing information across all their properties."
+      "a": "Yes. Sophiie generates invoices for both one-off residential window cleaning jobs and ongoing commercial contracts, automatically applying contract rates and frequency discounts where applicable. Repeat customer details from [AI CRM Management for Window Cleaning](/trade/customer-crm-for-window-cleaners) ensure consistent billing information across all their properties."
     }
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/customer-crm-for-window-cleaners",
+      "href": "/trade/customer-crm-for-window-cleaners",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
       "alt": "AI CRM Management for Window Cleaning",
       "title": "AI CRM Management for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-window-cleaners",
+      "href": "/trade/jobs-manager-for-window-cleaners",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Window Cleaning",
       "title": "AI Jobs Manager for Tradies for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-hvac",
+      "href": "/trade/invoicing-for-hvac",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
       "alt": "AI Invoice Generator for HVAC",
       "title": "AI Invoice Generator for HVAC",
       "description": "24/7 AI Office Manager for HVAC"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-appliance-repair",
+      "href": "/trade/invoicing-for-appliance-repair",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
       "alt": "AI Invoice Generator for Appliance Repair",
       "title": "AI Invoice Generator for Appliance Repair",

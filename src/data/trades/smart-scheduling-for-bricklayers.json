@@ -71,37 +71,37 @@
     },
     {
       "q": "Will customers get confirmation of their scheduled bricklaying appointment?",
-      "a": "Yes, customers receive an SMS confirmation with the bricklayer's name, scheduled time window, and a self-service link to reschedule if needed, just like our [AI Scheduling Assistant for Builders](/industries-why-sophiies/smart-scheduling-for-builders)."
+      "a": "Yes, customers receive an SMS confirmation with the bricklayer's name, scheduled time window, and a self-service link to reschedule if needed, just like our [AI Scheduling Assistant for Builders](/trade/smart-scheduling-for-builders)."
     },
     {
       "q": "How does the AI know which bricklayer to assign to each job?",
-      "a": "Sophiie qualifies each enquiry to determine the scope, required bricklayer skills, and site location before scheduling, ensuring the right bricklayer is matched to each job, similar to how [AI Scheduling Assistant for Carpentry](/industries-why-sophiies/smart-scheduling-for-carpenters) operates."
+      "a": "Sophiie qualifies each enquiry to determine the scope, required bricklayer skills, and site location before scheduling, ensuring the right bricklayer is matched to each job, similar to how [AI Scheduling Assistant for Carpentry](/trade/smart-scheduling-for-carpenters) operates."
     }
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/quoting-for-bricklayers",
+      "href": "/trade/quoting-for-bricklayers",
       "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
       "alt": "AI Quoting Software for Bricklaying",
       "title": "AI Quoting Software for Bricklaying",
       "description": "24/7 AI Office Manager for Bricklaying"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-bricklayers",
+      "href": "/trade/invoicing-for-bricklayers",
       "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
       "alt": "AI Invoice Generator for Bricklaying",
       "title": "AI Invoice Generator for Bricklaying",
       "description": "24/7 AI Office Manager for Bricklaying"
     },
     {
-      "href": "/industries-why-sophiies/smart-scheduling-for-builders",
+      "href": "/trade/smart-scheduling-for-builders",
       "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
       "alt": "AI Scheduling Assistant for Builders",
       "title": "AI Scheduling Assistant for Builders",
       "description": "24/7 AI Office Manager for Builders"
     },
     {
-      "href": "/industries-why-sophiies/smart-scheduling-for-carpenters",
+      "href": "/trade/smart-scheduling-for-carpenters",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
       "alt": "AI Scheduling Assistant for Carpentry",
       "title": "AI Scheduling Assistant for Carpentry",

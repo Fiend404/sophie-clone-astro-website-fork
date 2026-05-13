@@ -344,7 +344,7 @@ def crawl_link_graph() -> dict:
             ptype = "trade"
         elif url.startswith("/services/"):
             ptype = "service"
-        elif url.startswith("/industries-why-sophiies/"):
+        elif url.startswith("/trade/"):
             ptype = "industry-why"
         elif url.startswith("/industries/") and url != "/industries":
             ptype = "industry"

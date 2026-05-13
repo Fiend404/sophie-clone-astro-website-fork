@@ -1,33 +1,169 @@
 {
   "slug": "survey-and-insights",
-  "pageTitle": "AI for Survey & Insights Collection | Sophiie AI",
-  "metaDescription": "Collect valuable feedback and insights from customers using Sophiie AI's survey and analytics tools.",
+  "pageTitle": "AI for Survey & Insights Collection",
+  "metaDescription": "Collect valuable feedback and insights from customers using Sophiie AI’s survey and analytics tools.",
   "heroTitle": "AI Survey Analysis",
   "heroSubtitle": "An AI Survey Analysis Tool That Turns Responses Into Instant Insights",
+  "heroDescription": "Sophiie AI collects feedback, analyses trends, and delivers insights to improve customer experience",
+  "heroImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f7532225f9b4a434033c79_troubleshoot-hero-img.webp",
+  "heroButtonText": "Learn More",
+  "heroButtonHref": "/free-demo-alt",
   "meetTitle": "Collect Valuable Insights from Inbound Calls",
-  "meetDesc": "Every customer call is an opportunity to learn. Sophiie weaves short survey prompts into natural conversation, collecting feedback and insights without making the caller feel like they're filling out a form.",
+  "meetDesc": "With Sophiie’s Survey & Insights, you can gather customer feedback seamlessly during inbound calls. Whether customers want to share their thoughts or you want to follow up on their experiences, Sophiie handles surveys professionally, capturing valuable insights in real time. Learn more about Sophiie's phone answering services .",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef8b64b795c9b8e33d470f_ar-img0.png",
   "featuresTitle": "How Sophiie Handles Surveys During Calls",
+  "featuresSubtitle": "Here’s how Sophiie makes customer feedback collection simple and effective",
   "features": [
-    { "title": "Real-Time Survey Prompts", "desc": "Sophiie asks survey questions naturally during or after calls, capturing feedback while the experience is fresh." },
-    { "title": "Customised Questions", "desc": "Design your own survey questions or choose from templates — Sophiie adapts to your feedback goals." },
-    { "title": "Flexible Interaction", "desc": "Surveys can happen during the call, after the call via SMS, or through follow-up emails — whatever suits your customers." },
-    { "title": "Call Outcome Integration", "desc": "Survey responses are linked to the call record so you can correlate feedback with specific interactions." }
+    {
+      "title": "Real-Time Survey Prompts",
+      "desc": "When a customer calls, Sophiie can guide them through a feedback survey tailored to your business.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef8d1e1da2bd1eb354411f_ar-img3.png"
+    },
+    {
+      "title": "Customised Questions",
+      "desc": "Add specific questions to gather insights, such as satisfaction ratings, service feedback, or suggestions for improvement.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef9f680eb3a14cbc3b22d0_su-img1.png"
+    },
+    {
+      "title": "Flexible Interaction",
+      "desc": "Customers can respond to multiple-choice or open-ended questions during the call.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef9f9499968798f082a382_su-img2.png"
+    },
+    {
+      "title": "Call Outcome Integration",
+      "desc": "Sophiie logs survey responses alongside call summaries, ensuring everything is stored in one place.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef9fb470890e8ad4398eff_su-img4.png"
+    }
   ],
+  "darkCta": {
+    "title": "Enhance Customer Understanding During Calls",
+    "text": "With Sophiie’s Survey & Insights feature, you can turn inbound calls into opportunities to learn more about your customers. Whether it’s gathering feedback on a recent job or understanding their needs better, Sophiie makes every interaction count.",
+    "image": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ef7d9a44b040c82ab35055_cta.webp",
+    "buttonText": "Learn More",
+    "buttonHref": "/free-demo-alt"
+  },
   "whyChooseTitle": "Why Use Sophiie for Surveys?",
+  "whyChooseSubtitle": "Sophiie’s FAQ feature isn’t just about answering questions—it’s about improving your customer experience",
   "whyChoose": [
-    { "title": "Non-Intrusive Feedback", "desc": "Sophiie collects feedback naturally without disrupting the customer experience." },
-    { "title": "Customised Experience", "desc": "Tailor survey content, timing and delivery method to match your business goals." },
-    { "title": "Real-Time Insights", "desc": "See results as they come in — no waiting for batch reports or manual data entry." },
-    { "title": "Improved Engagement", "desc": "Higher response rates than traditional surveys because feedback is collected in context." }
+    {
+      "title": "Non-Intrusive Feedback",
+      "desc": "Customers can share their thoughts naturally during the conversation.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef9e795a68f09c24ce8d61_icon21.png"
+    },
+    {
+      "title": "Customised Experience",
+      "desc": "Tailor surveys to match your business goals and customer needs.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef9eb1c579e6494239bfd4_icon10.png"
+    },
+    {
+      "title": "Real-Time Insights",
+      "desc": "Access customer feedback instantly in your Sophiie dashboard.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef9ee874ad7a4af6857a14_icon11.png"
+    },
+    {
+      "title": "Improved Engagement",
+      "desc": "Customers feel heard and valued when they’re asked for their input.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef9f0b07f6537a19d6d3b9_icon12.png"
+    }
   ],
+  "blogTitle": "Latest Blog",
+  "blogPosts": [
+    {
+      "href": "/news/keep-autumn-cash-flow-steady-with-ai-hvac-invoice-reminders",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69e9cc953105f3a163ea0c87_outdoor%20hvac%20units.jpg",
+      "category": "Smart Business",
+      "title": "Keep Autumn Cash Flow Steady with AI HVAC Invoice Reminders",
+      "desc": "Late autumn is when unpaid summer invoices start catching up—but with AI invoice follow-up, chasing payments no longer has to eat into your day."
+    },
+    {
+      "href": "/news/secure-more-autumn-landscaping-work-by-sending-quotes-first",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69e828569427f8a561200122_pile%20of%20dry%20autumn%20leaves%20with%20leaf%20rake.jpg",
+      "category": "Smart Business",
+      "title": "Secure More Autumn Landscaping Work by Sending Quotes First",
+      "desc": "If you’re missing out on jobs during the autumn rush, AI job quote sending can help you win more work simply by being first to respond."
+    },
+    {
+      "href": "/news/ai-job-quotes-instant-estimates-for-landscaping-pros",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69df3edae511b373dbb75278_landscaper%20uses%20a%20leaf%20blower%20to%20clean%20fallen%20autumn%20leaves.jpg",
+      "category": "Smart Business",
+      "title": "AI Job Quotes: Instant Estimates for Landscaping Pros",
+      "desc": "Spending your evenings hunched over a laptop drafting emails instead of enjoying a cold one is a classic \"tradie tax,\" but AI job quote sending is the solution that lets you provide instant, professional estimates before you’ve even left the job site."
+    },
+    {
+      "href": "/news/how-ai-quote-sending-wins-commercial-electrical-jobs",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69df1b0584cda78bbcd712fc_electrician%20working%20on%20a%20switchboard.jpg",
+      "category": "Smart Business",
+      "title": "How AI Quote Sending Wins Commercial Electrical Jobs",
+      "desc": "In the competitive world of Australian commercial contracting, the difference between winning a massive fit-out and losing it to another sparky often comes down to speed—which is why AI quote sending is the ultimate tool for turning a site walkthrough into locking in the job before you’ve even left the driveway."
+    },
+    {
+      "href": "/news/send-plumbing-quotes-on-site-instantly-with-ai",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dda7b429f676d747154300_side-view-woman-working-as-plumb.jpg",
+      "category": "Smart Business",
+      "title": "Send Plumbing Quotes On-Site Instantly with AI",
+      "desc": "Stop losing jobs to the \"I'll get back to you\" limbo; use AI-powered quote sending to get professional pricing into your customer’s hands before you even leave the driveway."
+    },
+    {
+      "href": "/news/how-ai-speeds-up-hvac-quoting-during-the-autumn-rush",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dca778cd961e8fffb3fa25_hvac-technician-cleaning-a-split-type-aircon.jpg",
+      "category": "Smart Business",
+      "title": "How AI Speeds Up HVAC Quoting During the Autumn Rush",
+      "desc": "The autumn transition is the ultimate test for HVAC businesses: as customers flip their units from cooling to heating and find faults, AI-powered quote sending is the secret to clearing your backlog and locking in winter installs while your competitors are still stuck on paperwork."
+    },
+    {
+      "href": "/news/how-ai-helps-landscapers-create-detailed-job-quotes",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dca4bf85187a07e41f161a_professional-gardener-trimming-h.jpg",
+      "category": "Smart Business",
+      "title": "How AI Helps Landscapers Create Detailed Job Quotes",
+      "desc": "Quoting landscaping jobs can be time-consuming and inconsistent, but AI job quote creation makes it faster, clearer, and easier to win more work."
+    },
+    {
+      "href": "/news/build-trust-with-ai-job-quote-creation-for-electricians",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69c6009d247ed36db5b9e782_male%20electrician%20working%20on%20an%20electrical%20panel.jpg",
+      "category": "Smart Business",
+      "title": "Build Trust with AI Job Quote Creation for Electricians",
+      "desc": "Winning electrical work often comes down to speed and clarity—and AI job quote creation helps you deliver both without stepping away from the tools."
+    },
+    {
+      "href": "/news/how-plumbers-use-ai-to-quote-on-the-spot",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69c5ff01763cce8b6d55e5f5_plumber%20fixing%20pipe%20leak%20under%20the%20sink.jpg",
+      "category": "Smart Business",
+      "title": "Speed Wins the Work: How Plumbers Use AI to Quote on the Spot",
+      "desc": "In plumbing, the job often goes to whoever responds first—and AI job quote creation helps you send accurate quotes on the spot without slowing down your day."
+    }
+  ],
+  "faqTitle": "Frequently asked questions",
+  "faqSubtitle": "Find quick answers to common questions about how Sophiie AI works",
   "faqs": [
-    { "q": "How does Sophiie conduct surveys over the phone?", "a": "Sophiie asks brief, natural-sounding questions during or after the call. Responses are recorded and linked to the customer record automatically." },
-    { "q": "What types of phone surveys can Sophiie handle?", "a": "Customer satisfaction, service quality, NPS scores, feedback on specific interactions, and custom questions you define." },
-    { "q": "How does Sophiie analyse survey responses?", "a": "Responses are aggregated in your dashboard with trends, averages and flagged outliers so you can spot patterns instantly." },
-    { "q": "Can I customise the survey questions?", "a": "Yes. Write your own questions, set the order, choose rating scales, and decide when each question is triggered." },
-    { "q": "Can Sophiie direct customers based on their responses?", "a": "Yes. If a customer reports a negative experience, Sophiie can escalate immediately to a manager or log a priority follow-up." },
-    { "q": "What happens if a customer gives negative feedback?", "a": "Sophiie flags it in real time and can trigger an immediate escalation, callback request or follow-up email based on your rules." }
+    {
+      "q": "How does Sophiie conduct surveys over the phone?",
+      "a": "Sophiie asks customers survey questions during or after a call and records their responses."
+    },
+    {
+      "q": "What types of phone surveys can Sophiie handle?",
+      "a": "Sophiie conducts customer satisfaction surveys, service feedback, and Net Promoter Score (NPS) ratings."
+    },
+    {
+      "q": "How does Sophiie analyse survey responses?",
+      "a": "Sophiie categorises answers, identifies trends, and provides summaries for business insights."
+    },
+    {
+      "q": "Can I customise the survey questions?",
+      "a": "Yes, you can set specific questions based on your business needs."
+    },
+    {
+      "q": "Can Sophiie direct customers based on their responses?",
+      "a": "Yes, Sophiie can route customers to different departments or escalate concerns if needed."
+    },
+    {
+      "q": "What happens if a customer gives negative feedback?",
+      "a": "Sophiie flags the response for follow-up and can notify your team immediately."
+    }
   ],
-  "ctaTitle": "Ready to Gain Customer Insights?",
-  "ctaDesc": "Start collecting actionable feedback from every customer interaction. Book a free demo and see how Sophiie turns calls into insights."
+  "bottomCta": {
+    "title": "Ready to Gain Customer Insights?",
+    "text": "Let Sophiie capture valuable feedback from your inbound calls. Start building a better business today with real-time insights.",
+    "buttonText": "Learn More",
+    "buttonHref": "/free-demo-alt"
+  }
 }

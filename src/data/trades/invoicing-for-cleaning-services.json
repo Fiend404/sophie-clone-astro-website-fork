@@ -30,7 +30,7 @@
     },
     {
       "title": "Job Completion Auto-Invoicing",
-      "desc": "Sophiie integrates with your cleaning schedules to automatically generate invoices once jobs are marked complete, ensuring prompt billing without manual follow-up. For job coordination, [AI Scheduling Assistant for Cleaning Services](/industries-why-sophiies/smart-scheduling-for-cleaning-services) manages your cleaning appointments.",
+      "desc": "Sophiie integrates with your cleaning schedules to automatically generate invoices once jobs are marked complete, ensuring prompt billing without manual follow-up. For job coordination, [AI Scheduling Assistant for Cleaning Services](/trade/smart-scheduling-for-cleaning-services) manages your cleaning appointments.",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/improve-customer.jpg"
     }
   ],
@@ -67,11 +67,11 @@
     },
     {
       "q": "Can Sophiie send automated payment reminders to cleaning clients?",
-      "a": "Yes. You can set up automated invoice reminders that send SMS or email notifications to clients when payment is due, reducing time spent chasing overdue accounts. For integrated job tracking, [AI Jobs Manager for Tradies for Cleaning Services](/industries-why-sophiies/jobs-manager-for-cleaning-services) provides complete visibility of cleaning work completed."
+      "a": "Yes. You can set up automated invoice reminders that send SMS or email notifications to clients when payment is due, reducing time spent chasing overdue accounts. For integrated job tracking, [AI Jobs Manager for Tradies for Cleaning Services](/trade/jobs-manager-for-cleaning-services) provides complete visibility of cleaning work completed."
     },
     {
       "q": "Will the system automatically pull client details from my records?",
-      "a": "Yes. Sophiie automatically pulls client details and cleaning history from your customer records, eliminating manual data entry for repeat clients. For comprehensive client management, [AI CRM Management for Cleaning Services](/industries-why-sophiies/customer-crm-for-cleaning-services) maintains all customer interactions."
+      "a": "Yes. Sophiie automatically pulls client details and cleaning history from your customer records, eliminating manual data entry for repeat clients. For comprehensive client management, [AI CRM Management for Cleaning Services](/trade/customer-crm-for-cleaning-services) maintains all customer interactions."
     },
     {
       "q": "Can clients pay cleaning invoices online through the system?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/customer-crm-for-cleaning-services",
+      "href": "/trade/customer-crm-for-cleaning-services",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
       "alt": "AI CRM Management for Cleaning Services",
       "title": "AI CRM Management for Cleaning Services",
       "description": "24/7 AI Office Manager for Cleaning Services"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-cleaning-services",
+      "href": "/trade/jobs-manager-for-cleaning-services",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Cleaning Services",
       "title": "AI Jobs Manager for Tradies for Cleaning Services",
       "description": "24/7 AI Office Manager for Cleaning Services"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-concrete-paving",
+      "href": "/trade/invoicing-for-concrete-paving",
       "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
       "alt": "AI Invoice Generator for Concrete & Paving",
       "title": "AI Invoice Generator for Concrete & Paving",
       "description": "24/7 AI Office Manager for Concrete & Paving"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-electricians",
+      "href": "/trade/invoicing-for-electricians",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
       "alt": "AI Invoice Generator for Electrical",
       "title": "AI Invoice Generator for Electrical",

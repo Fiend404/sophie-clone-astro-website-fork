@@ -15,7 +15,7 @@
     },
     {
       "title": "Smart Trade Matching",
-      "desc": "Each job is matched to the right builder or subcontractor based on their trade specialisation, availability and location, just like [AI Jobs Manager for Tradies for Carpentry](/industries-why-sophiies/jobs-manager-for-carpenters) does for carpentry work.",
+      "desc": "Each job is matched to the right builder or subcontractor based on their trade specialisation, availability and location, just like [AI Jobs Manager for Tradies for Carpentry](/trade/jobs-manager-for-carpenters) does for carpentry work.",
       "img": "https://sophie-trade-images.b-cdn.net/builders/content-3.jpg"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "title": "Subcontractor Coordination",
-      "desc": "When jobs require multiple trades, Sophiie coordinates scheduling between bricklayers, plasterers and other specialists, similar to how [AI Jobs Manager for Tradies for Bricklaying](/industries-why-sophiies/jobs-manager-for-bricklayers) manages bricklaying workflows.",
+      "desc": "When jobs require multiple trades, Sophiie coordinates scheduling between bricklayers, plasterers and other specialists, similar to how [AI Jobs Manager for Tradies for Bricklaying](/trade/jobs-manager-for-bricklayers) manages bricklaying workflows.",
       "img": "https://sophie-trade-images.b-cdn.net/builders/improve-customer.jpg"
     }
   ],
@@ -71,7 +71,7 @@
     },
     {
       "q": "Will clients get updates about their building project?",
-      "a": "Yes. Clients receive automated SMS updates at key milestones — when your crew arrives on site, when work commences, and upon completion — reducing status calls. This works similarly across trades like [AI Jobs Manager for Tradies for Plumbing](/industries-why-sophiies/jobs-manager-for-plumbers)."
+      "a": "Yes. Clients receive automated SMS updates at key milestones — when your crew arrives on site, when work commences, and upon completion — reducing status calls. This works similarly across trades like [AI Jobs Manager for Tradies for Plumbing](/trade/jobs-manager-for-plumbers)."
     },
     {
       "q": "Can Sophiie coordinate multiple trades on one job?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/ai-phone-answering-for-builders",
+      "href": "/trade/ai-phone-answering-for-builders",
       "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
       "alt": "AI Phone Answering for Builders",
       "title": "AI Phone Answering for Builders",
       "description": "24/7 AI Office Manager for Builders"
     },
     {
-      "href": "/industries-why-sophiies/ai-text-messaging-for-builders",
+      "href": "/trade/ai-text-messaging-for-builders",
       "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
       "alt": "AI Text Messaging for Builders",
       "title": "AI Text Messaging for Builders",
       "description": "24/7 AI Office Manager for Builders"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-carpenters",
+      "href": "/trade/jobs-manager-for-carpenters",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Carpentry",
       "title": "AI Jobs Manager for Tradies for Carpentry",
       "description": "24/7 AI Office Manager for Carpentry"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-cleaning-services",
+      "href": "/trade/jobs-manager-for-cleaning-services",
       "img": "https://sophie-trade-images.b-cdn.net/cleaning-services/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Cleaning Services",
       "title": "AI Jobs Manager for Tradies for Cleaning Services",

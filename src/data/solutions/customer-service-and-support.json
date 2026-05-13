@@ -4,30 +4,166 @@
   "metaDescription": "Enhance customer service with Sophiie AI solutions that streamline support and improve response times.",
   "heroTitle": "AI Customer Service",
   "heroSubtitle": "AI-Powered Customer Service That Handles Support, Enquiries, and Responses Instantly",
+  "heroDescription": "Sophiie AI handles customer queries and questions , provides instant responses, and improves service efficiency 24/7",
+  "heroImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f7532225f9b4a434033c79_troubleshoot-hero-img.webp",
+  "heroButtonText": "Learn More",
+  "heroButtonHref": "/free-demo-alt",
   "meetTitle": "Sophiie, Your AI Customer Service Assistant",
-  "meetDesc": "Deliver exceptional customer service without growing your team. Sophiie handles enquiries across phone, email and chat — providing instant, accurate responses that keep customers happy and your workload manageable.",
+  "meetDesc": "Sophiie takes the pressure off your team by providing reliable, efficient, and tailored customer support across multiple channels. With her AI-powered capabilities, Sophiie chatbot support and voice call to ensure your customers get the answers they need, when they need them, all while maintaining your brand’s voice and professionalism.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef951c1de4ae895b914391_cu-img0.png",
   "featuresTitle": "How Sophiie Enhances Customer Support",
+  "featuresSubtitle": "Here’s how Sophiie transforms your customer service experience",
   "features": [
-    { "title": "Multi-Channel Assistance", "desc": "Sophiie handles customer enquiries across phone, email and chat from a single unified platform." },
-    { "title": "Knowledge Hub Integration", "desc": "Responses are pulled from your centralised knowledge base so answers are always accurate and up to date." },
-    { "title": "Personalised Replies", "desc": "Sophiie tailors responses based on customer history and context for a more personal experience." },
-    { "title": "Automated Follow-Ups", "desc": "Open tickets and unresolved enquiries get automatic follow-up messages until the customer is satisfied." }
+    {
+      "title": "Multi-Channel Assistance",
+      "desc": "Whether it's phone calls, emails, text messages, or web chat, Sophiie ensures consistent, high-quality interactions across all platforms.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef9799567896c2f9fe4d7c_cu-img1.png"
+    },
+    {
+      "title": "Knowledge Hub Integration",
+      "desc": "Sophiie uses your business's knowledge base to provide accurate and helpful responses to customer questions.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef97ba15c8a6a78a438412_cu-img2.png"
+    },
+    {
+      "title": "Personalised Replies",
+      "desc": "Every response is tailored to your brand's tone and values, creating a seamless customer experience.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef97d4b2a3f77a6fe921a8_cu-img3.png"
+    },
+    {
+      "title": "Automated Follow-Ups",
+      "desc": "Sophiie ensures no enquiry is left unanswered by setting reminders and sending follow-up messages.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef97eb440a53f22abbedfa_cu-img4.png"
+    }
   ],
+  "darkCta": {
+    "title": "Deliver Exceptional Support Every Time",
+    "text": "Your customers deserve more than just good service—they deserve Sophiie. From managing enquiries, responding to emails , to following up with customers, Sophiie ensures your business delivers a customer experience that stands out from the competition.",
+    "image": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ef7d9a44b040c82ab35055_cta.webp",
+    "buttonText": "Learn More",
+    "buttonHref": "/free-demo-alt"
+  },
   "whyChooseTitle": "Why Choose Sophiie for Customer Support?",
+  "whyChooseSubtitle": "Sophiie isn’t just another support tool—she’s designed to elevate your customer service to the next level",
   "whyChoose": [
-    { "title": "24/7 Availability", "desc": "Customers get support any time — not just during business hours." },
-    { "title": "Scalable Solution", "desc": "Handle spikes in enquiries without hiring additional staff." },
-    { "title": "Cost-Effective Support", "desc": "Reduce support costs while improving response times and customer satisfaction." },
-    { "title": "Proactive Problem Solving", "desc": "Sophiie identifies patterns in enquiries and flags recurring issues for your team to address." }
+    {
+      "title": "24/7 Availability",
+      "desc": "Sophiie never clocks out, ensuring your customers are always supported.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef8f09567896c2f9faf83d_icon1.png"
+    },
+    {
+      "title": "Scalable Solution",
+      "desc": "As your business grows, Sophiie grows with you, handling more enquiries without additional staff.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef9669952f3ea05f93a0c6_icon4.png"
+    },
+    {
+      "title": "Cost-Effective Support",
+      "desc": "Reduce overheads without compromising on quality service.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef8f6b440a53f22ab90988_icon3.png"
+    },
+    {
+      "title": "Proactive Problem Solving",
+      "desc": "With AI-driven insights, Sophiie anticipates customer needs and suggests solutions.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f1f6e6064244f05ac0eb17_icon5.png"
+    }
   ],
+  "blogTitle": "Latest Blog",
+  "blogPosts": [
+    {
+      "href": "/news/keep-autumn-cash-flow-steady-with-ai-hvac-invoice-reminders",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69e9cc953105f3a163ea0c87_outdoor%20hvac%20units.jpg",
+      "category": "Smart Business",
+      "title": "Keep Autumn Cash Flow Steady with AI HVAC Invoice Reminders",
+      "desc": "Late autumn is when unpaid summer invoices start catching up—but with AI invoice follow-up, chasing payments no longer has to eat into your day."
+    },
+    {
+      "href": "/news/secure-more-autumn-landscaping-work-by-sending-quotes-first",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69e828569427f8a561200122_pile%20of%20dry%20autumn%20leaves%20with%20leaf%20rake.jpg",
+      "category": "Smart Business",
+      "title": "Secure More Autumn Landscaping Work by Sending Quotes First",
+      "desc": "If you’re missing out on jobs during the autumn rush, AI job quote sending can help you win more work simply by being first to respond."
+    },
+    {
+      "href": "/news/ai-job-quotes-instant-estimates-for-landscaping-pros",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69df3edae511b373dbb75278_landscaper%20uses%20a%20leaf%20blower%20to%20clean%20fallen%20autumn%20leaves.jpg",
+      "category": "Smart Business",
+      "title": "AI Job Quotes: Instant Estimates for Landscaping Pros",
+      "desc": "Spending your evenings hunched over a laptop drafting emails instead of enjoying a cold one is a classic \"tradie tax,\" but AI job quote sending is the solution that lets you provide instant, professional estimates before you’ve even left the job site."
+    },
+    {
+      "href": "/news/how-ai-quote-sending-wins-commercial-electrical-jobs",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69df1b0584cda78bbcd712fc_electrician%20working%20on%20a%20switchboard.jpg",
+      "category": "Smart Business",
+      "title": "How AI Quote Sending Wins Commercial Electrical Jobs",
+      "desc": "In the competitive world of Australian commercial contracting, the difference between winning a massive fit-out and losing it to another sparky often comes down to speed—which is why AI quote sending is the ultimate tool for turning a site walkthrough into locking in the job before you’ve even left the driveway."
+    },
+    {
+      "href": "/news/send-plumbing-quotes-on-site-instantly-with-ai",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dda7b429f676d747154300_side-view-woman-working-as-plumb.jpg",
+      "category": "Smart Business",
+      "title": "Send Plumbing Quotes On-Site Instantly with AI",
+      "desc": "Stop losing jobs to the \"I'll get back to you\" limbo; use AI-powered quote sending to get professional pricing into your customer’s hands before you even leave the driveway."
+    },
+    {
+      "href": "/news/how-ai-speeds-up-hvac-quoting-during-the-autumn-rush",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dca778cd961e8fffb3fa25_hvac-technician-cleaning-a-split-type-aircon.jpg",
+      "category": "Smart Business",
+      "title": "How AI Speeds Up HVAC Quoting During the Autumn Rush",
+      "desc": "The autumn transition is the ultimate test for HVAC businesses: as customers flip their units from cooling to heating and find faults, AI-powered quote sending is the secret to clearing your backlog and locking in winter installs while your competitors are still stuck on paperwork."
+    },
+    {
+      "href": "/news/how-ai-helps-landscapers-create-detailed-job-quotes",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dca4bf85187a07e41f161a_professional-gardener-trimming-h.jpg",
+      "category": "Smart Business",
+      "title": "How AI Helps Landscapers Create Detailed Job Quotes",
+      "desc": "Quoting landscaping jobs can be time-consuming and inconsistent, but AI job quote creation makes it faster, clearer, and easier to win more work."
+    },
+    {
+      "href": "/news/build-trust-with-ai-job-quote-creation-for-electricians",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69c6009d247ed36db5b9e782_male%20electrician%20working%20on%20an%20electrical%20panel.jpg",
+      "category": "Smart Business",
+      "title": "Build Trust with AI Job Quote Creation for Electricians",
+      "desc": "Winning electrical work often comes down to speed and clarity—and AI job quote creation helps you deliver both without stepping away from the tools."
+    },
+    {
+      "href": "/news/how-plumbers-use-ai-to-quote-on-the-spot",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69c5ff01763cce8b6d55e5f5_plumber%20fixing%20pipe%20leak%20under%20the%20sink.jpg",
+      "category": "Smart Business",
+      "title": "Speed Wins the Work: How Plumbers Use AI to Quote on the Spot",
+      "desc": "In plumbing, the job often goes to whoever responds first—and AI job quote creation helps you send accurate quotes on the spot without slowing down your day."
+    }
+  ],
+  "faqTitle": "Frequently asked questions",
+  "faqSubtitle": "Find quick answers to common questions about how Sophiie AI works",
   "faqs": [
-    { "q": "How does Sophiie improve customer care?", "a": "Sophiie provides instant responses across all channels, reducing wait times and ensuring every enquiry gets a professional, accurate answer." },
-    { "q": "Can Sophiie handle customer enquiries?", "a": "Yes. Sophiie handles general enquiries, booking requests, complaints, status updates and FAQ answers automatically." },
-    { "q": "What if a customer has a complaint?", "a": "Sophiie logs the complaint with full context and escalates it to the appropriate team member for resolution." },
-    { "q": "How does Sophiie personalise customer interactions?", "a": "Sophiie uses customer history and previous interactions to tailor responses and provide relevant recommendations." },
-    { "q": "Can Sophiie assist in multiple languages?", "a": "Yes. Sophiie can be configured to handle enquiries in multiple languages based on your customer base." },
-    { "q": "What happens if Sophiie can't resolve a customer issue?", "a": "Sophiie escalates the issue to a human team member with full context and conversation history so they can pick up seamlessly." }
+    {
+      "q": "How does Sophiie improve customer care?",
+      "a": "Sophiie answers calls, provides helpful information, books appointments, and ensures customers get the support they need."
+    },
+    {
+      "q": "Can Sophiie handle customer enquiries?",
+      "a": "Yes, Sophiie answers common questions, provides service details, and directs customers to the right department."
+    },
+    {
+      "q": "What if a customer has a complaint?",
+      "a": "Sophiie listens, records details, and can escalate complaints to the right team for resolution."
+    },
+    {
+      "q": "How does Sophiie personalise customer interactions?",
+      "a": "Sophiie provides responses based on your business guidelines, ensuring a professional and consistent experience. She can also be integrated to learn the insights of your business models."
+    },
+    {
+      "q": "Can Sophiie assist in multiple languages?",
+      "a": "Yes, Sophiie can communicate in different languages, depending on your setup."
+    },
+    {
+      "q": "What happens if Sophiie can’t resolve a customer issue?",
+      "a": "Sophiie escalates the issue to the right team or takes a message for follow-up."
+    }
   ],
-  "ctaTitle": "Ready to Transform Your Customer Service?",
-  "ctaDesc": "Let Sophiie handle the front line so your team can focus on complex issues. Book a free demo to see how Sophiie delivers exceptional support."
+  "bottomCta": {
+    "title": "Ready to Transform Your Customer Service?",
+    "text": "Empower your business with AI-driven customer support. Let Sophiie handle the hard work while you focus on growing your business!",
+    "buttonText": "Learn More",
+    "buttonHref": "/free-demo-alt"
+  }
 }

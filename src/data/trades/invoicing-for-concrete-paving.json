@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Job-to-Invoice Automation",
-      "desc": "Completed paving and concrete jobs automatically generate invoices with materials, labour, and GST calculated — no manual data entry required. Works seamlessly with [AI Jobs Manager for Tradies for Concrete & Paving](/industries-why-sophiies/jobs-manager-for-concrete-paving) to track job completion.",
+      "desc": "Completed paving and concrete jobs automatically generate invoices with materials, labour, and GST calculated — no manual data entry required. Works seamlessly with [AI Jobs Manager for Tradies for Concrete & Paving](/trade/jobs-manager-for-concrete-paving) to track job completion.",
       "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/content-5.jpg"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "title": "Client-Specific Payment Terms",
-      "desc": "Store payment terms for each commercial client or residential customer, applying 7-day, 14-day, or 30-day terms automatically based on client history in [AI CRM Management for Concrete & Paving](/industries-why-sophiies/customer-crm-for-concrete-paving).",
+      "desc": "Store payment terms for each commercial client or residential customer, applying 7-day, 14-day, or 30-day terms automatically based on client history in [AI CRM Management for Concrete & Paving](/trade/customer-crm-for-concrete-paving).",
       "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/ai-msg.jpg"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "q": "How does Sophiie know what to charge for each job?",
-      "a": "Sophiie pulls materials, labour hours, and agreed rates from your completed job records, automatically calculating totals based on your pricing structure. For quoting new work, consider [AI Quoting Software for Concrete & Paving](/industries-why-sophiies/quoting-for-concrete-paving)."
+      "a": "Sophiie pulls materials, labour hours, and agreed rates from your completed job records, automatically calculating totals based on your pricing structure. For quoting new work, consider [AI Quoting Software for Concrete & Paving](/trade/quoting-for-concrete-paving)."
     },
     {
       "q": "Will clients receive payment reminders automatically?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/customer-crm-for-concrete-paving",
+      "href": "/trade/customer-crm-for-concrete-paving",
       "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
       "alt": "AI CRM Management for Concrete & Paving",
       "title": "AI CRM Management for Concrete & Paving",
       "description": "24/7 AI Office Manager for Concrete & Paving"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-concrete-paving",
+      "href": "/trade/jobs-manager-for-concrete-paving",
       "img": "https://sophie-trade-images.b-cdn.net/concrete-paving/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Concrete & Paving",
       "title": "AI Jobs Manager for Tradies for Concrete & Paving",
       "description": "24/7 AI Office Manager for Concrete & Paving"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-electricians",
+      "href": "/trade/invoicing-for-electricians",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
       "alt": "AI Invoice Generator for Electrical",
       "title": "AI Invoice Generator for Electrical",
       "description": "24/7 AI Office Manager for Electrical"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-fencing",
+      "href": "/trade/invoicing-for-fencing",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
       "alt": "AI Invoice Generator for Fencing",
       "title": "AI Invoice Generator for Fencing",

@@ -30,7 +30,7 @@
     },
     {
       "title": "End-to-End Job Tracking",
-      "desc": "Sophiie tracks job progress from enquiry to completion, providing real-time updates to customers. It handles multi-trade coordination for complex jobs, similar to [AI Jobs Manager for Tradies for Carpentry](/industries-why-sophiies/jobs-manager-for-carpenters) for carpentry businesses.",
+      "desc": "Sophiie tracks job progress from enquiry to completion, providing real-time updates to customers. It handles multi-trade coordination for complex jobs, similar to [AI Jobs Manager for Tradies for Carpentry](/trade/jobs-manager-for-carpenters) for carpentry businesses.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/improve-customer.jpg"
     }
   ],
@@ -63,7 +63,7 @@
   "faqs": [
     {
       "q": "Does Sophiie qualify handyman jobs before scheduling?",
-      "a": "Yes. Sophiie qualifies every enquiry 24/7 by asking about the job type, location, urgency, and customer details before scheduling it to the right handyman. This ensures no job slips through the cracks, just like with [AI Jobs Manager for Tradies for Plumbing](/industries-why-sophiies/jobs-manager-for-plumbers) for plumbing businesses."
+      "a": "Yes. Sophiie qualifies every enquiry 24/7 by asking about the job type, location, urgency, and customer details before scheduling it to the right handyman. This ensures no job slips through the cracks, just like with [AI Jobs Manager for Tradies for Plumbing](/trade/jobs-manager-for-plumbers) for plumbing businesses."
     },
     {
       "q": "Can the system match jobs to handymen with the right skills?",
@@ -75,33 +75,33 @@
     },
     {
       "q": "Can Sophiie handle urgent repairs or multi-trade jobs?",
-      "a": "Yes. Sophiie handles urgent call-outs by prioritising them in the schedule and notifying available handymen immediately. For complex multi-trade jobs, it can coordinate with specialists, similar to how [AI Jobs Manager for Tradies for Builders](/industries-why-sophiies/jobs-manager-for-builders) manages builder projects."
+      "a": "Yes. Sophiie handles urgent call-outs by prioritising them in the schedule and notifying available handymen immediately. For complex multi-trade jobs, it can coordinate with specialists, similar to how [AI Jobs Manager for Tradies for Builders](/trade/jobs-manager-for-builders) manages builder projects."
     }
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/ai-phone-answering-for-handyman",
+      "href": "/trade/ai-phone-answering-for-handyman",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
       "alt": "AI Phone Answering for Handyman",
       "title": "AI Phone Answering for Handyman",
       "description": "24/7 AI Office Manager for Handyman"
     },
     {
-      "href": "/industries-why-sophiies/ai-text-messaging-for-handyman",
+      "href": "/trade/ai-text-messaging-for-handyman",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
       "alt": "AI Text Messaging for Handyman",
       "title": "AI Text Messaging for Handyman",
       "description": "24/7 AI Office Manager for Handyman"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-junk-removal",
+      "href": "/trade/jobs-manager-for-junk-removal",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Junk Removal",
       "title": "AI Jobs Manager for Tradies for Junk Removal",
       "description": "24/7 AI Office Manager for Junk Removal"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-landscapers",
+      "href": "/trade/jobs-manager-for-landscapers",
       "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Landscaping",
       "title": "AI Jobs Manager for Tradies for Landscaping",

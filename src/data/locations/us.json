@@ -4,27 +4,266 @@
   "countryCode": "US",
   "flag": "/flags/us.svg",
   "pageTitle": "AI Virtual Receptionist for US Trade Businesses | 24/7 Call Answering & Booking",
-  "metaDescription": "Stop losing profitable jobs due to missed emergency calls, chaotic scheduling, and unqualified leads. Trusted by US trade businesses for 24/7 AI call answering.",
-  "heroTitle": "The US's Best AI Virtual Receptionist for Electricians, Plumbers & HVAC",
-  "heroSubtitle": "The AI office manager trusted by American trade businesses — answers calls 24/7, books jobs, sends quotes and manages your admin coast to coast.",
-  "workflowTitle": "What Sophiie Does for US Trade Businesses",
+  "metaDescription": "Stop losing profitable jobs due to missed emergency calls, chaotic scheduling, and unqualified leads. Trusted by US trade businesses to manage every customer call, message, and email 24/7.",
+  "heroH1": "The US’s Best AI Virtual Receptionist for Electricians, Plumbers & HVAC",
+  "heroSubtitle": "Stop losing profitable jobs due to missed emergency calls, chaotic scheduling, and unqualified leads.Trusted by US trade businesses to manage every customer call, message, and email 24/7.",
+  "heroBgImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692598d4eee32deac38c2d82_bg%20(2).webp",
+  "heroPhotoImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692d92d3db63e5f2feb90be1_Rectangle%20124%20(5).webp",
+  "heroChips": [
+    "Never Miss a Call",
+    "24/7 Availability",
+    "Handles up to 10,000 Calls at Once"
+  ],
+  "phoneFormTitle": "Receive a phone call from Sophiie",
+  "workflowTitle": "What Sophiie Does for the US Trade Businesses",
+  "workflowSubtitle": "",
   "workflowItems": [
-    { "title": "24/7 Call Answering", "desc": "Sophiie answers every call across all US time zones — from New York to LA, Chicago to Houston." },
-    { "title": "Instant Job Booking", "desc": "Jobs are booked into your calendar automatically based on crew availability and service areas." },
-    { "title": "Automated Quoting", "desc": "Quotes are generated and sent to customers instantly — before your competitors even call back." },
-    { "title": "Smart Scheduling", "desc": "Manages schedules across multiple crews and locations with travel time and priority factored in." }
+    {
+      "title": "24/7 call answering for US trade businesses",
+      "desc": "Never miss a callagain. Sophiie picks up 24/7, qualifies the job with trade-specific questions (e.g., if it’s a burst pipe or a no-cool call), and instantly captures every opportunity across the US.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6925a03157a982edfa0f4f01_Content%202.svg",
+      "ctaText": "Learn more",
+      "ctaHref": "/services/ai-phone-answering"
+    },
+    {
+      "title": "Automated job booking & smart scheduling",
+      "desc": "Sophiie auto-books the appointmentsfor your service calls and installs straight into your team's calendar. Automated confirmations and reminders drastically cut down no-shows, reduce administrative back-and-forth, and keep your technicians productive.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6925a004adb3beedfe906a56_Content%206.svg",
+      "ctaText": "Learn more",
+      "ctaHref": "/services/smart-scheduling"
+    },
+    {
+      "title": "Route calls to the right team or manager",
+      "desc": "Based on client requests (e.g., \"Request a new install quote\" or \"Emergency Leak\"), Sophiie will instantly transfer the call to the right team, technician, or manager.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/69259fec02375cb865849df1_Content%203.svg",
+      "ctaText": "Learn more",
+      "ctaHref": "/services/ai-phone-answering"
+    },
+    {
+      "title": "Centralized job communications",
+      "desc": "Keep all yourcommunications in one place. All calls, emails, and texts stay logged within the specific job file. Your team can get full context on every service history, and your customers stay informed 24/7.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6925a0a50edc68bffd3017d9_Content%206%20(1).svg",
+      "ctaText": "Learn more",
+      "ctaHref": "/services/ai-email-responder"
+    }
   ],
-  "coverageTitle": "Proudly Serving All of the US",
-  "coverageDesc": "From New York electricians to Texas plumbers, California HVAC techs to Florida landscapers — Sophiie supports trades across all 50 states.",
-  "solutionsTitle": "Easy AI-Powered Solutions for Trade Industry in the US",
-  "solutions": [
-    { "title": "AI Phone Answering", "desc": "Every call answered professionally, every time.", "href": "/services/ai-phone-answering" },
-    { "title": "Smart Scheduling", "desc": "Jobs booked and crews dispatched automatically.", "href": "/services/smart-scheduling" },
-    { "title": "Customer CRM", "desc": "Every customer interaction tracked in one place.", "href": "/services/customer-crm" },
-    { "title": "Jobs Manager", "desc": "Create, assign and track jobs from start to finish.", "href": "/services/jobs-manager" },
-    { "title": "Invoicing", "desc": "Generate invoices and sync with accounting software.", "href": "/services/invoicing" },
-    { "title": "Quoting", "desc": "Professional quotes sent in seconds, not days.", "href": "/services/quoting" }
+  "regionsTitle": "Proudly Serving All of the US",
+  "regionsSubtitle": "Sophiie AI is engineered to handle the high-stakes, high-volume communications required by Plumbers, Electricians, and HVAC contractors across the United States.",
+  "regions": [
+    {
+      "title": "Northeast & Mid-Atlantic Markets",
+      "desc": "Supporting high-density trade businesses from New York to Philadelphia and Boston with AI call answering, automated scheduling, and instant emergency transfers.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692d94d5e118ada4d1ad3fc8_Rectangle%20124%20(9).webp"
+    },
+    {
+      "title": "The West Coast & Southwest",
+      "desc": "From Los Angeles to Seattle and Phoenix, we help trade businesses manage calls, complex project bookings, and client updates with ease during peak season and high-growth periods across major Western cities.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692d94bddd7349da3aa9145f_Rectangle%20124%20(8).webp"
+    },
+    {
+      "title": "Southeast & Sunbelt Regions",
+      "desc": "Supporting rapid-growth markets from Florida to Texas and the Carolinas. Sophiie captures every trade enquiry and transfers jobs automatically, keeping HVAC and plumbing schedules full and customers informed in high-demand areas.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692d94a5f74e7078fd43fc16_Rectangle%20124%20(7).webp"
+    },
+    {
+      "title": "Midwest & National Coverage",
+      "desc": "From Chicago to the Plains States, Sophiie helps all trade businesses streamline call transfers and bookings with AI scheduling that can handle any volume, ensuring no electrical or mechanical job is ever missed, regardless of location.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692d948cf75bd5ea8bb8b41e_Rectangle%20124%20(6).webp"
+    }
   ],
-  "ctaTitle": "Are missed leads costing your business?",
-  "ctaDesc": "US trade businesses are booking more jobs and growing faster with Sophiie. Book a free demo and see why."
+  "stats": [
+    {
+      "value": "250,000+",
+      "label": "Calls Answered"
+    },
+    {
+      "value": "99.9%",
+      "label": "Uptime"
+    },
+    {
+      "value": "120,000+",
+      "label": "Leads Captured"
+    },
+    {
+      "value": "<1 sec",
+      "label": "Response Time"
+    }
+  ],
+  "pillarsTitle": "Easy AI-Powered Solutions for Trade Industry in the US",
+  "pillarsSubtitle": "",
+  "pillars": [
+    {
+      "title": "AI for Bricklaying Contractors",
+      "desc": "Boost your bricklaying business with AI that handles calls, scheduling, quotes, and job management to keep projects moving smoothly.",
+      "href": "/trade/bricklaying",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255ae4c797f749c232061f_image%20-%202025-11-25T125933.237.jpg"
+    },
+    {
+      "title": "AI Tools & Solutions for Arborists",
+      "desc": "AI tools that help arborists manage bookings, answer calls instantly, and schedule tree work faster for safer, more efficient operations.",
+      "href": "/trade/arborist",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925539e8029f84e594d70ad_image%20(91).jpg"
+    },
+    {
+      "title": "AI for Builders",
+      "desc": "AI-powered tools that help builders streamline calls, manage job schedules, and stay responsive to clients throughout every project stage.",
+      "href": "/trade/builders-job",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255e14f449e04a623a42c4_image%20-%202025-11-25T131242.057.jpg"
+    },
+    {
+      "title": "AI Tools for Electricians",
+      "desc": "AI solutions that help electricians respond instantly to urgent fault calls, automate scheduling, and capture more high-value jobs.",
+      "href": "/trade/electricians",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924501205a9a3c71accb77a_electri-img.jpg"
+    },
+    {
+      "title": "AI for Plumbers",
+      "desc": "AI for plumbers that captures emergency calls instantly, automates job scheduling, and helps you secure more high-value plumbing work.",
+      "href": "/trade/plumber",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69254715b77c21d1739f3e5e_image%20(82).jpg"
+    },
+    {
+      "title": "AI for HVAC Business​",
+      "desc": "AI tools that help HVAC and air-conditioning technicians answer calls instantly, manage bookings, and respond faster to urgent cooling and heating jobs.",
+      "href": "/trade/air-conditioning-hvac",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692466d89b4cc953fd32bdc3_air-conditionar-card.jpg"
+    },
+    {
+      "title": "AI Tools for Landscaping​",
+      "desc": "AI solutions that help landscapers secure more bookings, manage scheduling, and respond faster to client inquiries year-round.",
+      "href": "/trade/landscaping",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg"
+    },
+    {
+      "title": "AI Tools & Solutions for Carpenters",
+      "desc": "AI solutions designed to help carpenters automate calls, manage bookings, and stay organised while taking on more high-value jobs.",
+      "href": "/trade/carpenters",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692562bad17a7cc08013b320_image%20-%202025-11-25T133258.910.jpg"
+    },
+    {
+      "title": "AI for Cleaning Business",
+      "desc": "AI tools that help cleaning businesses secure more bookings, automate inquiries, and stay organised with faster job scheduling.",
+      "href": "/trade/cleaners",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925676781684d98b04b9155_image%20-%202025-11-25T135256.583.jpg"
+    },
+    {
+      "title": "AI Tools for Fire Service Ops",
+      "desc": "AI tools that support fire service contractors with instant call answering, job scheduling, and improved compliance workflows.",
+      "href": "/trade/fire-services",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925773f4abf5eccfa8847d9_image%20-%202025-11-25T150034.599.jpg"
+    },
+    {
+      "title": "AI Tools for Flooring Specialists",
+      "desc": "AI that helps flooring specialists manage client inquiries, book jobs faster, and streamline operations from quote to installation.",
+      "href": "/trade/flooring",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257a3d7078bc023ebebbab_image%20-%202025-11-25T151316.373.jpg"
+    },
+    {
+      "title": "AI for Painters",
+      "desc": "AI-powered solutions that help painters manage calls, schedule jobs faster, and stay fully booked with less admin.",
+      "href": "/trade/professional-painters",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258bd0c7a06d185eb6ad19_image%20-%202025-11-25T162819.191.jpg"
+    },
+    {
+      "title": "AI Receptionist for Handyman Services",
+      "desc": "AI tools for handymen and property maintenance pros to automate calls, capture more jobs, and simplify day-to-day scheduling.",
+      "href": "/trade/handyman-property-maintenance",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257df26e511284e6f82313_image%20-%202025-11-25T152908.832.jpg"
+    },
+    {
+      "title": "AI tools for Plasterers",
+      "desc": "AI tools for plasterers to handle calls, manage bookings, and keep jobs running smoothly without admin delays.",
+      "href": "/trade/plastering",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258504e86301a387ba48f6_image%20-%202025-11-25T155918.380.jpg"
+    },
+    {
+      "title": "AI Tools for Pool Cleaners",
+      "desc": "AI tools that help pool maintenance specialists automate client communication, streamline bookings, and manage recurring jobs with ease.",
+      "href": "/trade/pool-maintenance",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258905e5e2a020c6b73d46_image%20-%202025-11-25T161623.803.jpg"
+    },
+    {
+      "title": "AI Tools for Fencing Contractors",
+      "desc": "AI-powered tools that help fencing contractors handle inquiries faster, streamline quotes, and keep projects on schedule.",
+      "href": "/trade/fencing",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925744f7078bc023ebc9f07_image%20-%202025-11-25T144758.679.jpg"
+    },
+    {
+      "title": "AI Tools for Concrete Specialists",
+      "desc": "AI for concreters that automates calls, manages schedules, and helps you secure more jobs without the admin overload.",
+      "href": "/trade/concreting",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69256f29d72ae105a9d65797_image%20-%202025-11-25T142602.642.jpg"
+    },
+    {
+      "title": "AI Tools for Roofing Companies",
+      "desc": "AI tools that help roofing contractors capture urgent calls, book inspections faster, and streamline job management from start to finish.",
+      "href": "/trade/roofing",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692571b841fadfa837a80726_image%20-%202025-11-25T143658.887.jpg"
+    }
+  ],
+  "audioTitle": "Listen to Sophiie answer the phone live",
+  "audioSubtitle": "",
+  "audioSamples": [
+    {
+      "name": "Elite Electrical",
+      "role": "Electrician",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0f7d5b15eaecf0809ba3b_listen-img6.webp",
+      "audio": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1e2102c09de416cfbd90b_elite-electrical.mp3"
+    },
+    {
+      "name": "Imperial Painting",
+      "role": "Painter",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0f7d599a7c3d47c209afa_listen-img7.webp",
+      "audio": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1e2334fd072e75829b963_imperial-painting.mp3"
+    },
+    {
+      "name": "Master Plumbing",
+      "role": "Plumber",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0f7d622d1e3eccf150364_listen-img8.webp",
+      "audio": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1e25b6a7c6ab378b78fdd_master-plumbing.mp3"
+    },
+    {
+      "name": "Prime Building Projects",
+      "role": "Builder",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0f7d66c78a5cbf8b46c7d_listen-img9.webp",
+      "audio": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1e27d3b621db6589b903f_prime-building-projects.mp3"
+    }
+  ],
+  "darkCta": {
+    "title": "Are missed leads costing your business?",
+    "subtitle": "Stop loosing the clients. Don't let them go to your competitor."
+  },
+  "faqTitle": "Frequently asked questions",
+  "faqs": [
+    {
+      "q": "Will I need to change my current US business number?",
+      "a": "No, you keep your existing US business number. You simply route or forward calls to Sophiie by time of day or based on call conditions, so customers dial the same line."
+    },
+    {
+      "q": "What if someone asks for a human?",
+      "a": "Sophiie does a warm transfer. Offer a call-back option or direct escalation to your team during your support hours."
+    },
+    {
+      "q": "How do bookings reach my calendar?",
+      "a": "Sophiie connects to your calendar and sends branded confirmations with reminders that reduce no-shows."
+    },
+    {
+      "q": "Can I customise the intake questions?",
+      "a": "Yes. Use trade business prompts so you capture the right details first time."
+    },
+    {
+      "q": "Is our client data secure and private?",
+      "a": "Yes. Sophiie maintains robust security standards and ensures all client data and call transcripts are handled privately, giving you full audit control over your sensitive business information and call records."
+    },
+    {
+      "q": "Can Sophiie handle peak season demand and storm calls?",
+      "a": "Yes. Sophiie is built to handle volume. The system can handle up to 10,000 concurrent calls so your lines do not clog during peak periods, storm emergencies, or busy bid cycles."
+    }
+  ],
+  "bottomCta": {
+    "title": "Supporting the US's Essential Trade Services",
+    "subtitle": "Designed specifically for trade businesses, Sophiie is your complete AI Office Manager. It empowers electricians, plumbers, and HVAC specialists to delegate their entire administrative workload, ensuring reliability and precision in every task.",
+    "ctaText": "Test Sophiie for Free!",
+    "ctaHref": "/free-demo-alt"
+  }
 }

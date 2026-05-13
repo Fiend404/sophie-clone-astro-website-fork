@@ -14,11 +14,22 @@ export function getStaticPaths() {
 }
 
 const { location } = Astro.props;
-const { pageTitle, metaDescription, heroTitle, heroSubtitle, countryName, flag, workflowTitle, workflowItems, coverageTitle, coverageDesc, solutionsTitle, solutions, ctaTitle, ctaDesc } = location;
+const {
+    pageTitle, metaDescription,
+    countryName, countryCode, flag,
+    heroH1, heroSubtitle, heroBgImg, heroPhotoImg, heroChips,
+    phoneFormTitle,
+    workflowTitle, workflowSubtitle, workflowItems,
+    regionsTitle, regionsSubtitle, regions,
+    stats,
+    pillarsTitle, pillarsSubtitle, pillars,
+    audioTitle, audioSubtitle, audioSamples,
+    darkCta, faqTitle, faqs, bottomCta,
+} = location;
 ---
 
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -50,89 +61,291 @@ const { pageTitle, metaDescription, heroTitle, heroSubtitle, countryName, flag, 
         .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
         .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
         .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
+
+        /* Pillar card image with overlay gradient (mirrors live .hm-industry-sldr-card::after) */
+        .pillar-card { position: relative; }
+        .pillar-card::after {
+            content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: 49%;
+            background: linear-gradient(rgba(0,0,0,0) 0%, rgba(0,0,0,0.6) 100%);
+            pointer-events: none; border-radius: 0 0 12px 12px;
+        }
+        .pillar-card .pillar-bg { transition: transform 0.4s ease; }
+        .pillar-card:hover .pillar-bg { transform: scale(1.03); }
+
+        /* Phone form gradient frame (mirrors live .receive-ph-box-outer) */
+        .receive-ph-box-outer {
+            background: linear-gradient(40deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 40%, rgb(169,224,254) 50%, rgba(0,0,0,0) 60%, rgba(0,0,0,0) 100%) no-repeat rgb(87,172,229);
+        }
     </style>
 </head>
-<body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false }" @scroll.window="scrolled = (window.scrollY > 20)">
+<body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false, activeFaq: null }" @scroll.window="scrolled = (window.scrollY > 20)">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[9999] focus:bg-white focus:text-[#1f2937] focus:px-4 focus:py-2 focus:rounded focus:shadow-lg">Skip to main content</a>
 
 <Header />
 
-<!-- ============ HERO ============ -->
-<section style="padding: 140px 0 80px; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
-    <div class="max-w-[960px] mx-auto px-3 text-center">
-        <div class="flex items-center justify-center gap-3 mb-6">
-            <img src={flag} alt={`${countryName} flag`} width="32" height="32" class="w-8 h-8"/>
-            <span class="text-sm font-bold tracking-[0.12em] uppercase text-brand-light">{countryName}</span>
-        </div>
-        <h1 class="text-[44px] md:text-[52px] font-semibold text-white leading-[1.15] tracking-[-0.02em] mb-5" style="font-family: Geist, sans-serif;">{heroTitle}</h1>
-        <p class="text-xl text-gray-300 leading-[32px] max-w-2xl mx-auto mb-8">{heroSubtitle}</p>
-        <div class="flex gap-4 justify-center">
-            <a href="/free-demo-alt" class="inline-flex items-center px-6 py-3.5 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-[#206387] transition-all text-base">Book a free demo</a>
-            <a href="/contact-us" class="inline-flex items-center px-6 py-3.5 border border-white/20 text-white font-semibold rounded-[10px] hover:bg-white/10 transition-all text-base">Contact us</a>
+<main id="main">
+
+<!-- ============ HERO BANNER (centered text + chips, light gradient bg) ============ -->
+<section class="relative overflow-hidden" style="padding: 160px 0 80px; background: linear-gradient(180deg, #eef8ff 0%, #f6fbff 60%, #ffffff 100%);">
+    <div class="max-w-[1140px] mx-auto px-4 relative">
+        <div class="text-center max-w-[920px] mx-auto">
+            <h1 class="text-[40px] md:text-[55px] font-semibold text-[#1f2937] leading-[1.12] tracking-[-0.015em] mb-6" style="font-family: Geist, sans-serif;">{heroH1}</h1>
+            <p class="text-lg md:text-xl text-[#475467] leading-[30px] max-w-[820px] mx-auto mb-7">{heroSubtitle}</p>
+            {heroChips && heroChips.length > 0 && (
+                <ul class="flex flex-wrap justify-center gap-3 mb-7 list-none p-0">
+                    {heroChips.map((chip: string) => (
+                        <li class="inline-flex items-center gap-2 bg-white border border-[#d8e7f3] rounded-full px-4 py-2 text-sm font-medium text-[#1f2937] shadow-[0_1px_2px_rgba(15,25,51,0.04)]">
+                            <span class="w-2 h-2 rounded-full bg-[#36a5e1] inline-block"></span>
+                            {chip}
+                        </li>
+                    ))}
+                </ul>
+            )}
+            <div class="flex flex-wrap justify-center gap-3 mb-3">
+                <a href="/free-demo-alt" class="inline-flex items-center px-6 py-3.5 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-[#206387] transition-all text-base">Book a free demo</a>
+                <a href="/contact-us" class="inline-flex items-center px-6 py-3.5 border border-[#d1d5db] bg-white text-[#1f2937] font-semibold rounded-[10px] hover:bg-gray-50 transition-all text-base">Contact us</a>
+            </div>
+            <p class="text-xs text-gray-500 mt-2">No Credit Card Required &middot; No Obligation &middot; Get Sophiie for Free</p>
         </div>
     </div>
 </section>
 
-<!-- ============ WORKFLOW ============ -->
-<section style="padding: 96px 0;">
-    <div class="max-w-[1140px] mx-auto px-3">
-        <div class="text-center mb-12">
-            <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">How it works</span>
-            <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2]">{workflowTitle}</h2>
+<!-- ============ HERO PHOTO + PHONE FORM (2-col) ============ -->
+<section class="relative" style="padding: 0 0 80px; background: #ffffff;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-stretch gap-6">
+            {heroPhotoImg && (
+                <div class="lg:w-[52%] w-full">
+                    <div class="w-full h-full rounded-[28px] overflow-hidden" style="min-height: 420px;">
+                        <img src={heroPhotoImg} alt={`${countryName} Sophiie hero`} class="w-full h-full object-cover" style="aspect-ratio: 16/13;" loading="eager"/>
+                    </div>
+                </div>
+            )}
+            <div class={`${heroPhotoImg ? 'lg:w-[48%]' : 'lg:w-full max-w-[520px] mx-auto'} w-full`}>
+                <div class="receive-ph-box-outer rounded-[28px] p-[10px] h-full">
+                    <div class="bg-white rounded-[24px] p-7 h-full">
+                        <h2 class="text-[26px] font-semibold text-[#1f2937] leading-[32px] mb-5">{phoneFormTitle}</h2>
+                        <form class="space-y-3">
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-sm font-normal text-[#182230] mb-1">First Name<span class="text-red-500">*</span></label>
+                                    <input aria-label="First Name" type="text" class="w-full h-10 px-3 bg-gray-50 border border-[#d1d5db] rounded-md text-sm text-[#333] outline-none" required/>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-normal text-[#182230] mb-1">Last Name<span class="text-red-500">*</span></label>
+                                    <input aria-label="Last Name" type="text" class="w-full h-10 px-3 bg-gray-50 border border-[#d1d5db] rounded-md text-sm text-[#333] outline-none" required/>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-sm font-normal text-[#182230] mb-1">Email<span class="text-red-500">*</span></label>
+                                    <input aria-label="Email" type="email" placeholder="Enter your email" class="w-full h-10 px-3 bg-gray-50 border border-[#d1d5db] rounded-md text-sm text-[#333] outline-none" required/>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-normal text-[#182230] mb-1">Phone<span class="text-red-500">*</span></label>
+                                    <input aria-label="Phone" type="tel" placeholder={`+${countryCode === 'AU' ? '61' : countryCode === 'NZ' ? '64' : countryCode === 'UK' ? '44' : '1'}`} class="w-full h-10 px-3 bg-gray-50 border border-[#d1d5db] rounded-md text-sm text-[#333] outline-none" required/>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-normal text-[#182230] mb-1">Business Name<span class="text-red-500">*</span></label>
+                                <input aria-label="Business Name" type="text" placeholder="Your business" class="w-full h-10 px-3 bg-gray-50 border border-[#d1d5db] rounded-md text-sm text-[#333] outline-none" required/>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-normal text-[#182230] mb-1">Industry<span class="text-red-500">*</span></label>
+                                <select aria-label="Industry" class="w-full h-10 px-3 bg-gray-50 border border-[#d1d5db] rounded-md text-sm text-[#333] outline-none" required>
+                                    <option value="">Select your business industry</option>
+                                    <option>Plumbing</option>
+                                    <option>Electrical</option>
+                                    <option>HVAC</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="w-full py-3 px-5 bg-[#2b84b4] text-white text-sm font-semibold rounded-md hover:bg-[#206387] transition-all">Get Sophiie to Call Me</button>
+                            <p class="text-xs text-center text-gray-400">No credit card required. No obligation.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {workflowItems.map((item: any, idx: number) => (
-                <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04),0_1px_3px_rgba(15,25,51,0.06)]">
-                    <div class="w-10 h-10 rounded-full bg-brand text-white flex items-center justify-center font-bold text-lg mb-5">{idx + 1}</div>
-                    <h3 class="text-[18px] font-semibold text-[#1f2937] leading-[24px] mb-2">{item.title}</h3>
-                    <p class="text-sm text-[#4b5563] leading-[22px]">{item.desc}</p>
+    </div>
+</section>
+
+<!-- ============ WORKFLOW (illustration + text rows — pixel-exact to live) ============ -->
+<section class="electricians-how-it-sec loc" style="padding: 96px 0;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="text-center mb-14 max-w-[820px] mx-auto">
+            <h2 class="font-medium text-[#1f2937]" style="font-family: Geist, sans-serif; font-size: 36px; line-height: 43.92px; margin-bottom: 16px;">{workflowTitle}</h2>
+            {workflowSubtitle && <p class="text-base text-[#4b5563] leading-[26px]">{workflowSubtitle}</p>}
+        </div>
+        <div class="space-y-16">
+            {workflowItems.map((item: any) => (
+                <div class="flex flex-col md:flex-row items-center gap-8 md:gap-14 row electricians-how-it-row">
+                    <div class="md:w-[500px] flex-shrink-0 w-full elctrcns-hw-it-lft-img-wpr g-media" style="border-radius: 40px; overflow: hidden;">
+                        {item.img && (
+                            <img src={item.img} alt={item.title} class="w-full block" style="aspect-ratio: 499/279; object-fit: fill;" loading="lazy"/>
+                        )}
+                    </div>
+                    <div class="flex-1 elctrcns-hw-it-rgt-clm">
+                        <h3 class="font-medium text-[#1f2937] mb-4" style="font-family: Geist, sans-serif; font-size: 36px; line-height: 43.92px;">{item.title}</h3>
+                        <p class="mb-6" style="font-size: 16px; line-height: 24.96px; color: #4b5563;">{item.desc}</p>
+                        {item.ctaHref && (
+                            <a href={item.ctaHref} class="inline-flex items-center gap-2 text-[#2b84b4] hover:text-[#206387] font-semibold" style="font-size: 16px;">
+                                {item.ctaText || 'Learn more'}
+                                <span aria-hidden="true">&rarr;</span>
+                            </a>
+                        )}
+                    </div>
                 </div>
             ))}
         </div>
     </div>
 </section>
 
-<!-- ============ COVERAGE ============ -->
-<section style="padding: 80px 0; background: #f7fbff;">
-    <div class="max-w-[860px] mx-auto px-3 text-center">
-        <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Coverage</span>
-        <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2] mb-6">{coverageTitle}</h2>
-        <p class="text-lg text-[#4b5563] leading-[30px]">{coverageDesc}</p>
+<!-- ============ REGIONS (serving-area — pixel-exact to live) ============ -->
+<section class="serving-area" style="padding: 80px 0; background: #ffffff;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="text-center mb-12 max-w-[820px] mx-auto seco-rich-txt sm">
+            <h2 class="font-medium text-[#1f2937]" style="font-family: Geist, sans-serif; font-size: 36px; line-height: 43.92px; margin-bottom: 16px;">{regionsTitle}</h2>
+            {regionsSubtitle && <p class="text-[#4b5563]" style="font-size: 16px; line-height: 24.96px;">{regionsSubtitle}</p>}
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-10 serving-area-wrp-row">
+            {regions.map((r: any) => (
+                <div class="serving-area-wrp-box">
+                    {r.img && (
+                        <div class="w-full overflow-hidden mb-5 rounded-[16px] bg-gray-100" style="aspect-ratio: 538/253;">
+                            <img src={r.img} alt={r.title} class="w-full h-full object-cover block" loading="lazy"/>
+                        </div>
+                    )}
+                    <h3 style="font-family: Geist, sans-serif; font-size: 24px; font-weight: 600; line-height: 31.92px; color: #111827; margin-bottom: 8px;">{r.title}</h3>
+                    <p style="font-size: 18px; line-height: 23.94px; color: #1f2937;">{r.desc}</p>
+                </div>
+            ))}
+        </div>
     </div>
 </section>
 
-<!-- ============ SOLUTIONS GRID ============ -->
-<section style="padding: 96px 0;">
-    <div class="max-w-[1140px] mx-auto px-3">
-        <div class="text-center mb-12">
-            <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Features</span>
-            <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2]">{solutionsTitle}</h2>
+<!-- ============ STATS ============ -->
+<section style="padding: 64px 0;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+            {stats.map((s: any) => (
+                <div class="text-center">
+                    <div class="text-[44px] md:text-[52px] font-semibold text-[#1f2937] leading-none mb-2" style="font-family: Geist, sans-serif;">{s.value}</div>
+                    <div class="text-sm text-[#4b5563] leading-[20px]">{s.label}</div>
+                </div>
+            ))}
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {solutions.map((s: any) => (
-                <a href={s.href} class="group bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04)] hover:border-brand-light hover:shadow-[0_8px_24px_-8px_rgba(43,132,180,0.25)] transition-all">
-                    <div class="w-12 h-12 rounded-[10px] border border-gray-200 shadow-[inset_0_-2px_2px_rgba(0,0,0,0.08)] flex items-center justify-center mb-5 bg-white">
-                        <svg class="w-[22px] h-[22px] text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+    </div>
+</section>
+
+<!-- ============ PILLAR GRID ============ -->
+<section style="padding: 80px 0; background: #f7fbff;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="mb-10 lg:max-w-[700px]">
+            <h2 class="text-[36px] md:text-[40px] font-semibold text-[#1f2937] leading-[1.15] mb-4">{pillarsTitle}</h2>
+            {pillarsSubtitle && <p class="text-base text-[#4b5563] leading-[26px]">{pillarsSubtitle}</p>}
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {pillars.map((p: any) => (
+                <a href={p.href} class="pillar-card block overflow-hidden rounded-xl bg-gray-900" style="aspect-ratio: 16/11;">
+                    <img src={p.img} alt={p.title} loading="lazy" width="640" height="440" class="pillar-bg absolute inset-0 w-full h-full object-cover"/>
+                    <div class="relative h-full flex flex-col justify-end p-5 z-10">
+                        <h3 class="text-[20px] font-semibold text-white leading-[26px] mb-2">{p.title}</h3>
+                        <p class="text-sm text-white/85 leading-[20px] line-clamp-3">{p.desc}</p>
                     </div>
-                    <h3 class="text-[20px] font-semibold text-[#1f2937] leading-[26px] mb-2 group-hover:text-brand transition-colors">{s.title}</h3>
-                    <p class="text-sm text-[#4b5563] leading-[22px] mb-4">{s.desc}</p>
-                    <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#206387] group-hover:text-brand transition-colors">
-                        Learn more
-                        <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </span>
                 </a>
             ))}
         </div>
     </div>
 </section>
 
-<!-- ============ CTA ============ -->
-<section style="padding: 100px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
-    <div class="max-w-[860px] mx-auto px-3 text-center">
-        <h2 class="text-[40px] font-semibold text-white leading-[1.2] mb-5">{ctaTitle}</h2>
-        <p class="text-lg text-gray-300 leading-[28px] mb-8">{ctaDesc}</p>
-        <a href="/free-demo-alt" class="inline-flex items-center px-8 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Book your free demo</a>
+<!-- ============ LISTEN TO SOPHIIE (audio) ============ -->
+<section style="padding: 80px 0;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="text-center mb-10 max-w-[760px] mx-auto">
+            <h2 class="text-[36px] md:text-[40px] font-semibold text-[#1f2937] leading-[1.18] mb-4">{audioTitle}</h2>
+            {audioSubtitle && <p class="text-base text-[#4b5563] leading-[26px]">{audioSubtitle}</p>}
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {audioSamples.map((a: any) => (
+                <div class="bg-white rounded-2xl border border-gray-100 p-5 shadow-[0_1px_2px_rgba(15,25,51,0.04)] flex items-center gap-4">
+                    <img src={a.img} alt={a.name} width="56" height="56" class="w-14 h-14 rounded-full object-cover flex-shrink-0"/>
+                    <div class="flex-1 min-w-0">
+                        <div class="text-[16px] font-semibold text-[#1f2937] leading-[22px] truncate">{a.name}</div>
+                        <div class="text-sm text-[#6b7280] leading-[20px] mb-2">{a.role}</div>
+                        <audio controls preload="none" class="w-full h-9">
+                            <source src={a.audio} type="audio/mpeg"/>
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </div>
+            ))}
+        </div>
     </div>
 </section>
+
+<!-- ============ DARK CTA (mid-page) ============ -->
+<section style="padding: 80px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center gap-10">
+            <div class="lg:w-1/2">
+                <h2 class="text-[40px] md:text-[48px] font-semibold text-white leading-[1.15] mb-5">{darkCta.title}</h2>
+                <p class="text-lg text-gray-300 leading-[30px]">{darkCta.subtitle}</p>
+            </div>
+            <div class="lg:w-1/2 w-full">
+                <div class="bg-white rounded-[24px] p-7">
+                    <h3 class="text-[22px] font-semibold text-[#1f2937] leading-[28px] mb-4">{phoneFormTitle}</h3>
+                    <form class="space-y-3">
+                        <div class="grid grid-cols-2 gap-3">
+                            <input aria-label="First Name" type="text" placeholder="First name" class="h-10 px-3 bg-gray-50 border border-[#d1d5db] rounded-md text-sm outline-none"/>
+                            <input aria-label="Last Name" type="text" placeholder="Last name" class="h-10 px-3 bg-gray-50 border border-[#d1d5db] rounded-md text-sm outline-none"/>
+                        </div>
+                        <input aria-label="Email" type="email" placeholder="Email" class="w-full h-10 px-3 bg-gray-50 border border-[#d1d5db] rounded-md text-sm outline-none"/>
+                        <input aria-label="Phone" type="tel" placeholder="Phone" class="w-full h-10 px-3 bg-gray-50 border border-[#d1d5db] rounded-md text-sm outline-none"/>
+                        <button type="submit" class="w-full py-3 px-5 bg-[#2b84b4] text-white text-sm font-semibold rounded-md hover:bg-[#206387] transition-all">Get Sophiie to Call Me</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section style="padding: 96px 0;">
+    <div class="max-w-[1140px] mx-auto px-4">
+        <div class="flex flex-col lg:flex-row gap-10">
+            <div class="lg:w-[42%]">
+                <h2 class="text-[36px] md:text-[40px] font-semibold text-[#182230] leading-[1.18] mb-4">{faqTitle}</h2>
+                <p class="text-base text-[#4b5563] leading-[26px]">Find quick answers about how Sophiie works for {countryName} trade & service businesses.</p>
+            </div>
+            <div class="lg:w-[58%] space-y-3">
+                {faqs.map((f: any, idx: number) => (
+                    <div class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden">
+                        <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} class="w-full flex justify-between items-center p-5 text-left">
+                            <span class="font-medium text-[#111827] text-base md:text-lg leading-[24px] pr-4">{f.q}</span>
+                            <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="px-5 pb-5 text-[#4b5563] text-sm leading-[22px]">
+                            {f.a}
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ BOTTOM CTA ============ -->
+<section style="padding: 80px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
+    <div class="max-w-[920px] mx-auto px-4 text-center">
+        <h2 class="text-[40px] md:text-[48px] font-semibold text-white leading-[1.15] mb-5">{bottomCta.title}</h2>
+        <p class="text-lg text-gray-300 leading-[30px] mb-8 max-w-[720px] mx-auto">{bottomCta.subtitle}</p>
+        <a href={bottomCta.ctaHref} class="inline-flex items-center px-8 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-[#206387] transition-all text-base">{bottomCta.ctaText}</a>
+    </div>
+</section>
+
+</main>
 
 <Footer />
 </body>

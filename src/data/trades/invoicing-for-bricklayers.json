@@ -15,7 +15,7 @@
     },
     {
       "title": "Compliant Trade Invoicing",
-      "desc": "Every invoice automatically includes your ABN, GST calculations, payment terms, and trade licence details to ensure compliance with Australian tax requirements. Similar trade-specific invoicing is available for [AI Invoice Generator for Carpentry](/industries-why-sophiies/invoicing-for-carpenters).",
+      "desc": "Every invoice automatically includes your ABN, GST calculations, payment terms, and trade licence details to ensure compliance with Australian tax requirements. Similar trade-specific invoicing is available for [AI Invoice Generator for Carpentry](/trade/invoicing-for-carpenters).",
       "img": "https://sophie-trade-images.b-cdn.net/bricklayers/content-3.jpg"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "q": "Will customers receive invoices and payment reminders automatically?",
-      "a": "Yes. Sophiie sends invoices via SMS or email with a secure payment link, and sends automatic reminders for overdue accounts, just like [AI Invoice Generator for Builders](/industries-why-sophiies/invoicing-for-builders) does for construction clients."
+      "a": "Yes. Sophiie sends invoices via SMS or email with a secure payment link, and sends automatic reminders for overdue accounts, just like [AI Invoice Generator for Builders](/trade/invoicing-for-builders) does for construction clients."
     },
     {
       "q": "Can the invoice generator sync with my accounting software?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/customer-crm-for-bricklayers",
+      "href": "/trade/customer-crm-for-bricklayers",
       "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
       "alt": "AI CRM Management for Bricklaying",
       "title": "AI CRM Management for Bricklaying",
       "description": "24/7 AI Office Manager for Bricklaying"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-bricklayers",
+      "href": "/trade/jobs-manager-for-bricklayers",
       "img": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Bricklaying",
       "title": "AI Jobs Manager for Tradies for Bricklaying",
       "description": "24/7 AI Office Manager for Bricklaying"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-builders",
+      "href": "/trade/invoicing-for-builders",
       "img": "https://sophie-trade-images.b-cdn.net/builders/trade-banner.jpg",
       "alt": "AI Invoice Generator for Builders",
       "title": "AI Invoice Generator for Builders",
       "description": "24/7 AI Office Manager for Builders"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-carpenters",
+      "href": "/trade/invoicing-for-carpenters",
       "img": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
       "alt": "AI Invoice Generator for Carpentry",
       "title": "AI Invoice Generator for Carpentry",

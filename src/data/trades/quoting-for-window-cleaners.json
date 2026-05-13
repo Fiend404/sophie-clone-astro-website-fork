@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Property Size Detection",
-      "desc": "Sophiie automatically calculates window cleaning quotes based on property footage, storey count, and glass types using photos or address data. Works seamlessly with [AI Scheduling Assistant for Window Cleaning](/industries-why-sophiies/smart-scheduling-for-window-cleaners) to schedule jobs once quotes are accepted.",
+      "desc": "Sophiie automatically calculates window cleaning quotes based on property footage, storey count, and glass types using photos or address data. Works seamlessly with [AI Scheduling Assistant for Window Cleaning](/trade/smart-scheduling-for-window-cleaners) to schedule jobs once quotes are accepted.",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/content-5.jpg"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "title": "Historical Quote Library",
-      "desc": "Every quote is stored with customer details and property specifics, making repeat business quoting instant and consistent across seasons. Customer details sync with [AI CRM Management for Window Cleaning](/industries-why-sophiies/customer-crm-for-window-cleaners) for complete client history.",
+      "desc": "Every quote is stored with customer details and property specifics, making repeat business quoting instant and consistent across seasons. Customer details sync with [AI CRM Management for Window Cleaning](/trade/customer-crm-for-window-cleaners) for complete client history.",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/improve-customer.jpg"
     }
   ],
@@ -75,33 +75,33 @@
     },
     {
       "q": "What happens after I send a quote?",
-      "a": "Sophiie automatically follows up on sent quotes with gentle reminders and tracks acceptance, then seamlessly hands off accepted jobs to your [AI Jobs Manager for Tradies for Window Cleaning](/industries-why-sophiies/jobs-manager-for-window-cleaners) for scheduling."
+      "a": "Sophiie automatically follows up on sent quotes with gentle reminders and tracks acceptance, then seamlessly hands off accepted jobs to your [AI Jobs Manager for Tradies for Window Cleaning](/trade/jobs-manager-for-window-cleaners) for scheduling."
     }
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/invoicing-for-window-cleaners",
+      "href": "/trade/invoicing-for-window-cleaners",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
       "alt": "AI Invoice Generator for Window Cleaning",
       "title": "AI Invoice Generator for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     },
     {
-      "href": "/industries-why-sophiies/customer-crm-for-window-cleaners",
+      "href": "/trade/customer-crm-for-window-cleaners",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
       "alt": "AI CRM Management for Window Cleaning",
       "title": "AI CRM Management for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     },
     {
-      "href": "/industries-why-sophiies/quoting-for-hvac",
+      "href": "/trade/quoting-for-hvac",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
       "alt": "AI Quoting Software for HVAC",
       "title": "AI Quoting Software for HVAC",
       "description": "24/7 AI Office Manager for HVAC"
     },
     {
-      "href": "/industries-why-sophiies/quoting-for-appliance-repair",
+      "href": "/trade/quoting-for-appliance-repair",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
       "alt": "AI Quoting Software for Appliance Repair",
       "title": "AI Quoting Software for Appliance Repair",

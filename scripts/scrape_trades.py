@@ -2,9 +2,9 @@
 Generate trade landing-page JSON files for Sophiie AI using Kimi K2.5.
 
 Each trade slug gets a unique JSON with trade-specific content following
-the schema used by src/pages/industries-why-sophiies/[slug].astro.
+the schema used by src/pages/trade/[slug].astro.
 
-NOTE: The live Webflow site (www.sophiie.ai/industries-why-sophiies/{slug})
+NOTE: The live Webflow site (www.sophiie.ai/trade/{slug})
 renders identical electricians template content for all 48 slugs — the CMS
 fields were never populated per-trade. This script generates the unique
 content using AI, following the same approach as edit_trades_with_kimi.py.

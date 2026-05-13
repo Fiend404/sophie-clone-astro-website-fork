@@ -15,7 +15,7 @@
     },
     {
       "title": "Pest-Specific Call Qualification",
-      "desc": "The AI asks targeted questions about pest type, severity, affected areas, and previous treatments to properly triage each enquiry before routing to your team. This specialised approach works across trades like [AI Phone Answering for Plumbing](/industries-why-sophiies/ai-phone-answering-for-plumbers) and [AI Phone Answering for HVAC](/industries-why-sophiies/ai-phone-answering-for-hvac).",
+      "desc": "The AI asks targeted questions about pest type, severity, affected areas, and previous treatments to properly triage each enquiry before routing to your team. This specialised approach works across trades like [AI Phone Answering for Plumbing](/trade/ai-phone-answering-for-plumbers) and [AI Phone Answering for HVAC](/trade/ai-phone-answering-for-hvac).",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "q": "Does the AI understand different pest types and treatments?",
-      "a": "Yes. Sophiie is trained to ask specific questions about pest types (rodents, insects, termites), infestation severity, affected areas, and previous treatments, similar to how [AI Phone Answering for Roofing](/industries-why-sophiies/ai-phone-answering-for-roofers) handles roofing-specific enquiries."
+      "a": "Yes. Sophiie is trained to ask specific questions about pest types (rodents, insects, termites), infestation severity, affected areas, and previous treatments, similar to how [AI Phone Answering for Roofing](/trade/ai-phone-answering-for-roofers) handles roofing-specific enquiries."
     },
     {
       "q": "Will Sophiie book appointments directly into our calendar?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/ai-text-messaging-for-pest-control",
+      "href": "/trade/ai-text-messaging-for-pest-control",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
       "alt": "AI Text Messaging for Pest Control",
       "title": "AI Text Messaging for Pest Control",
       "description": "24/7 AI Office Manager for Pest Control"
     },
     {
-      "href": "/industries-why-sophiies/ai-chatbot-for-pest-control",
+      "href": "/trade/ai-chatbot-for-pest-control",
       "img": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
       "alt": "AI Chat Bot for Pest Control",
       "title": "AI Chat Bot for Pest Control",
       "description": "24/7 AI Office Manager for Pest Control"
     },
     {
-      "href": "/industries-why-sophiies/ai-phone-answering-for-plasterers",
+      "href": "/trade/ai-phone-answering-for-plasterers",
       "img": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
       "alt": "AI Phone Answering for Plastering",
       "title": "AI Phone Answering for Plastering",
       "description": "24/7 AI Office Manager for Plastering"
     },
     {
-      "href": "/industries-why-sophiies/ai-phone-answering-for-plumbers",
+      "href": "/trade/ai-phone-answering-for-plumbers",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
       "alt": "AI Phone Answering for Plumbing",
       "title": "AI Phone Answering for Plumbing",

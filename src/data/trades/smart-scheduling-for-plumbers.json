@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Automatic Job Matching",
-      "desc": "Every plumbing enquiry is matched to the right plumber based on trade specialisation, location, and availability — no manual diary juggling. This same intelligent matching works across other trades like [AI Scheduling Assistant for Handyman](/industries-why-sophiies/smart-scheduling-for-handyman) businesses.",
+      "desc": "Every plumbing enquiry is matched to the right plumber based on trade specialisation, location, and availability — no manual diary juggling. This same intelligent matching works across other trades like [AI Scheduling Assistant for Handyman](/trade/smart-scheduling-for-handyman) businesses.",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/content-5.jpg"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "title": "Smart Reschedule Handling",
-      "desc": "When a plumber runs over or a customer needs a new time, Sophiie automatically finds the next compatible slot and notifies both sides by SMS, similar to how [AI Scheduling Assistant for HVAC](/industries-why-sophiies/smart-scheduling-for-hvac) handles service adjustments.",
+      "desc": "When a plumber runs over or a customer needs a new time, Sophiie automatically finds the next compatible slot and notifies both sides by SMS, similar to how [AI Scheduling Assistant for HVAC](/trade/smart-scheduling-for-hvac) handles service adjustments.",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/improve-customer.jpg"
     }
   ],
@@ -75,33 +75,33 @@
     },
     {
       "q": "Can customers reschedule their plumbing appointments?",
-      "a": "Yes. Customers receive a self-service reschedule link with their confirmation SMS, allowing them to choose a new time that fits your plumbers' availability, just like [AI Scheduling Assistant for Electricians](/industries-why-sophiies/smart-scheduling-for-electricians) handles electrical appointments."
+      "a": "Yes. Customers receive a self-service reschedule link with their confirmation SMS, allowing them to choose a new time that fits your plumbers' availability, just like [AI Scheduling Assistant for Electricians](/trade/smart-scheduling-for-electricians) handles electrical appointments."
     }
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/quoting-for-plumbers",
+      "href": "/trade/quoting-for-plumbers",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
       "alt": "AI Quoting Software for Plumbing",
       "title": "AI Quoting Software for Plumbing",
       "description": "24/7 AI Office Manager for Plumbing"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-plumbers",
+      "href": "/trade/invoicing-for-plumbers",
       "img": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
       "alt": "AI Invoice Generator for Plumbing",
       "title": "AI Invoice Generator for Plumbing",
       "description": "24/7 AI Office Manager for Plumbing"
     },
     {
-      "href": "/industries-why-sophiies/smart-scheduling-for-pool-services",
+      "href": "/trade/smart-scheduling-for-pool-services",
       "img": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
       "alt": "AI Scheduling Assistant for Pool Service",
       "title": "AI Scheduling Assistant for Pool Service",
       "description": "24/7 AI Office Manager for Pool Service"
     },
     {
-      "href": "/industries-why-sophiies/smart-scheduling-for-pressure-washing",
+      "href": "/trade/smart-scheduling-for-pressure-washing",
       "img": "https://sophie-trade-images.b-cdn.net/pressure-washing/trade-banner.jpg",
       "alt": "AI Scheduling Assistant for Pressure Washing",
       "title": "AI Scheduling Assistant for Pressure Washing",

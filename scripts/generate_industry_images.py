@@ -2,7 +2,7 @@
 
 Creates 7 images per industry matching the electrician template compositions and
 exact dimensions, then uploads them to a single Bunny storage+pull zone so the
-resulting URLs can be dropped straight into industries-why-sophiies JSON files.
+resulting URLs can be dropped straight into trade JSON files.
 
 Usage:
   uv run --with curl_cffi --with pillow --with tqdm python3 generate_industry_images.py --all

@@ -136,7 +136,7 @@ def pick_other_trades(
         svc_title = svc.get("heroTitle", s)
         target_slug = make_slug(s, industry_token)
         entries.append({
-            "href": f"/industries-why-sophiies/{target_slug}",
+            "href": f"/trade/{target_slug}",
             "img": cdn(industry_token, OTHER_TRADES_SLOT),
             "alt": f"{svc_title} for {industry_label}",
             "title": f"{svc_title} for {industry_label}",
@@ -153,7 +153,7 @@ def pick_other_trades(
         ind_token = INDUSTRY_TOKEN_MAP[i]
         target_slug = make_slug(service_slug, ind_token)
         entries.append({
-            "href": f"/industries-why-sophiies/{target_slug}",
+            "href": f"/trade/{target_slug}",
             "img": cdn(ind_token, OTHER_TRADES_SLOT),
             "alt": f"{service_title} for {ind_label}",
             "title": f"{service_title} for {ind_label}",
@@ -162,7 +162,7 @@ def pick_other_trades(
 
     # 2 hero anchors — industry-landing slug + the service canonical
     entries.append({
-        "href": f"/industries-why-sophiies/{industry_slug}",
+        "href": f"/trade/{industry_slug}",
         "img": cdn(industry_token, OTHER_TRADES_SLOT),
         "alt": f"AI Office Manager for {industry_label}",
         "title": f"AI Office Manager for {industry_label}",

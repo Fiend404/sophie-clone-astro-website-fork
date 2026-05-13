@@ -25,7 +25,7 @@ from typing import List
 from openai import APIError, APITimeoutError, OpenAI, RateLimitError
 from pydantic import BaseModel, Field, ValidationError, field_validator
 
-ROUTE_PREFIX = "/industries-why-sophiies/"
+ROUTE_PREFIX = "/trade/"
 INDUSTRY_DIR = Path("/Users/jasper/Desktop/sophie/agents/expand_csv_agent/core_industries")
 MAX_INLINE_LINKS = 5
 MAX_OTHER_TRADES = 4

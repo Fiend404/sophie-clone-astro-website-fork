@@ -25,7 +25,7 @@
     },
     {
       "title": "Unified Handyman Dashboard",
-      "desc": "View all upcoming jobs, past work, and customer communications in one dashboard, giving handymen full visibility of their schedule and client relationships. Integration with specialised systems like [AI CRM Management for Carpentry](/industries-why-sophiies/customer-crm-for-carpenters) ensures trade-specific details are captured accurately.",
+      "desc": "View all upcoming jobs, past work, and customer communications in one dashboard, giving handymen full visibility of their schedule and client relationships. Integration with specialised systems like [AI CRM Management for Carpentry](/trade/customer-crm-for-carpenters) ensures trade-specific details are captured accurately.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/ai-msg.jpg"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "q": "Can the CRM help match customer jobs to the right handyman skills?",
-      "a": "Yes. Sophiie can be configured to match specific handyman skills (like plumbing, electrical, or carpentry) to customer job requirements, ensuring the right tradie is assigned to each task. This works alongside specialised systems like [AI CRM Management for Plumbing](/industries-why-sophiies/customer-crm-for-plumbers) for complex trade-specific workflows."
+      "a": "Yes. Sophiie can be configured to match specific handyman skills (like plumbing, electrical, or carpentry) to customer job requirements, ensuring the right tradie is assigned to each task. This works alongside specialised systems like [AI CRM Management for Plumbing](/trade/customer-crm-for-plumbers) for complex trade-specific workflows."
     },
     {
       "q": "Does the CRM track quotes and invoices for each customer?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-handyman",
+      "href": "/trade/jobs-manager-for-handyman",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Handyman",
       "title": "AI Jobs Manager for Tradies for Handyman",
       "description": "24/7 AI Office Manager for Handyman"
     },
     {
-      "href": "/industries-why-sophiies/ai-phone-answering-for-handyman",
+      "href": "/trade/ai-phone-answering-for-handyman",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
       "alt": "AI Phone Answering for Handyman",
       "title": "AI Phone Answering for Handyman",
       "description": "24/7 AI Office Manager for Handyman"
     },
     {
-      "href": "/industries-why-sophiies/customer-crm-for-junk-removal",
+      "href": "/trade/customer-crm-for-junk-removal",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
       "alt": "AI CRM Management for Junk Removal",
       "title": "AI CRM Management for Junk Removal",
       "description": "24/7 AI Office Manager for Junk Removal"
     },
     {
-      "href": "/industries-why-sophiies/customer-crm-for-landscapers",
+      "href": "/trade/customer-crm-for-landscapers",
       "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
       "alt": "AI CRM Management for Landscaping",
       "title": "AI CRM Management for Landscaping",

@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Site Assessment Scheduling",
-      "desc": "Sophiie automatically books solar site assessments based on surveyor availability, location, and required equipment, ensuring no double-bookings or travel conflicts. This specialised coordination works alongside [HVAC Scheduling Software](/industries-why-sophiies/hvac-scheduling-software) for similar trade scheduling needs.",
+      "desc": "Sophiie automatically books solar site assessments based on surveyor availability, location, and required equipment, ensuring no double-bookings or travel conflicts. This specialised coordination works alongside [HVAC Scheduling Software](/trade/hvac-scheduling-software) for similar trade scheduling needs.",
       "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692691645cf56ef6712b3d24_Content%205.jpg"
     },
     {
@@ -75,12 +75,12 @@
     },
     {
       "q": "Will the software work with our existing solar management tools?",
-      "a": "Yes. Sophiie integrates with popular solar software platforms via API or Zapier, ensuring scheduling data flows seamlessly into your existing [Software for Electricians](/industries-why-sophiies/software-for-electricians) and project management systems."
+      "a": "Yes. Sophiie integrates with popular solar software platforms via API or Zapier, ensuring scheduling data flows seamlessly into your existing [Software for Electricians](/trade/software-for-electricians) and project management systems."
     }
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/crm-for-solar-installers",
+      "href": "/trade/crm-for-solar-installers",
       "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
       "alt": "CRM for Solar Installers",
       "title": "CRM for Solar Installers",

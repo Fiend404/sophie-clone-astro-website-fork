@@ -4,30 +4,166 @@
   "metaDescription": "Sophiie AI serves as a virtual receptionist, managing calls, messages, and scheduling with intelligent automation.",
   "heroTitle": "AI Receptionist",
   "heroSubtitle": "Smart AI Phone Receptionist for Seamless Call Handling",
+  "heroDescription": "Sophiie AI answers calls, books appointments, and manages enquiries, ensuring you never miss a lead",
+  "heroImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f7532225f9b4a434033c79_troubleshoot-hero-img.webp",
+  "heroButtonText": "Learn More",
+  "heroButtonHref": "/free-demo-alt",
   "meetTitle": "Sophiie, the Receptionist That Never Misses a Call",
-  "meetDesc": "Sophiie answers every call professionally, takes messages, provides information and books appointments — all without you lifting a finger. Whether it's a first-time enquiry or a returning customer, Sophiie handles each interaction with care and precision.",
+  "meetDesc": "Managing incoming calls, text messages , and enquiries can be overwhelming, but with Sophiie as your receptionist, every customer interaction is handled with care and professionalism. Sophiie ensures your business is always available, delivering seamless support while you focus on growing your business.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f74c9284388969933d61d3_68ef8b64b795c9b8e33d470f_ar-img0.webp",
   "featuresTitle": "What Does Sophiie Do as Your Receptionist?",
+  "featuresSubtitle": "Sophiie takes care of the day-to-day reception tasks, making life easier for you and your team",
   "features": [
-    { "title": "Answering Calls with Ease", "desc": "Sophiie picks up every call instantly, greets callers professionally and handles their enquiry from start to finish." },
-    { "title": "Message Taking", "desc": "When you're unavailable, Sophiie takes detailed messages and sends them straight to your inbox or dashboard." },
-    { "title": "Call Summaries", "desc": "After every call, Sophiie provides a clear summary — caller details, reason for calling and any actions needed." },
-    { "title": "Information Provider", "desc": "Sophiie answers common questions about your services, pricing, hours and location using your knowledge base." }
+    {
+      "title": "Answering Calls with Ease",
+      "desc": "Sophiie greets every caller with a customised script that reflects your business’s tone and style.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f74ca74ccb0538ee4b6d52_68ef8c3af49a30f5afcd9e58_ar-img1.webp"
+    },
+    {
+      "title": "Message Taking",
+      "desc": "Can’t take a call? Sophiie collects names, contact information, and the reason for the call, ensuring you never miss important details.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f74cb1f80973b0624d76ed_68ef8ca00cdf6d2f1861f552_ar-img2.webp"
+    },
+    {
+      "title": "Call Summaries",
+      "desc": "Receive instant summaries of every interaction, neatly organised in your dashboard for quick review.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f74cbb5b431bcd043d3d9a_68ef8d1e1da2bd1eb354411f_ar-img3.webp"
+    },
+    {
+      "title": "Information Provider",
+      "desc": "Sophiie answers frequently asked questions and provides basic information about your services, saving you time.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f74cc50875b1be26badefe_68ef97621632b610f301460e_ar-img4.webp"
+    }
   ],
+  "darkCta": {
+    "title": "Elevate Your Business with Sophiie",
+    "text": "From greeting customers to managing messages, Sophiie ensures every interaction is handled efficiently and professionally. With her by your side, your business runs smoother, your customers stay happy, and you have more time to focus on what matters most.",
+    "image": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ef7d9a44b040c82ab35055_cta.webp",
+    "buttonText": "Learn More",
+    "buttonHref": "/free-demo-alt"
+  },
   "whyChooseTitle": "Why Sophiie is the Perfect Receptionist for Your Business",
+  "whyChooseSubtitle": "Sophiie isn’t just efficient—she’s an extension of your team, designed to deliver exceptional service",
   "whyChoose": [
-    { "title": "Always Available", "desc": "Sophiie works 24/7 — nights, weekends and holidays — so you never miss a call." },
-    { "title": "Consistent and Professional", "desc": "Every caller gets the same professional experience, no matter the time or volume of calls." },
-    { "title": "Cost-Effective", "desc": "Sophiie costs a fraction of a human receptionist and handles unlimited calls simultaneously." },
-    { "title": "Scalable", "desc": "As your business grows, Sophiie scales with you — no hiring, training or extra costs." }
+    {
+      "title": "Always Available",
+      "desc": "Sophiie works 24/7, so your business never misses a call, even after hours.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef8f09567896c2f9faf83d_icon1.png"
+    },
+    {
+      "title": "Consistent and Professional",
+      "desc": "Every customer gets the same high-quality experience , no matter when they call.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef8f4caea0cf2a2cb89028_icon2.png"
+    },
+    {
+      "title": "Cost-Effective",
+      "desc": "Enjoy all the benefits of a receptionist without the overhead costs.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef8f6b440a53f22ab90988_icon3.png"
+    },
+    {
+      "title": "Scalable",
+      "desc": "Whether you're handling a few calls a day or a packed schedule, Sophiie adapts to your needs.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef8f87bdc1438073d46787_icon22.png"
+    }
   ],
+  "blogTitle": "Latest Blog",
+  "blogPosts": [
+    {
+      "href": "/news/keep-autumn-cash-flow-steady-with-ai-hvac-invoice-reminders",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69e9cc953105f3a163ea0c87_outdoor%20hvac%20units.jpg",
+      "category": "Smart Business",
+      "title": "Keep Autumn Cash Flow Steady with AI HVAC Invoice Reminders",
+      "desc": "Late autumn is when unpaid summer invoices start catching up—but with AI invoice follow-up, chasing payments no longer has to eat into your day."
+    },
+    {
+      "href": "/news/secure-more-autumn-landscaping-work-by-sending-quotes-first",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69e828569427f8a561200122_pile%20of%20dry%20autumn%20leaves%20with%20leaf%20rake.jpg",
+      "category": "Smart Business",
+      "title": "Secure More Autumn Landscaping Work by Sending Quotes First",
+      "desc": "If you’re missing out on jobs during the autumn rush, AI job quote sending can help you win more work simply by being first to respond."
+    },
+    {
+      "href": "/news/ai-job-quotes-instant-estimates-for-landscaping-pros",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69df3edae511b373dbb75278_landscaper%20uses%20a%20leaf%20blower%20to%20clean%20fallen%20autumn%20leaves.jpg",
+      "category": "Smart Business",
+      "title": "AI Job Quotes: Instant Estimates for Landscaping Pros",
+      "desc": "Spending your evenings hunched over a laptop drafting emails instead of enjoying a cold one is a classic \"tradie tax,\" but AI job quote sending is the solution that lets you provide instant, professional estimates before you’ve even left the job site."
+    },
+    {
+      "href": "/news/how-ai-quote-sending-wins-commercial-electrical-jobs",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69df1b0584cda78bbcd712fc_electrician%20working%20on%20a%20switchboard.jpg",
+      "category": "Smart Business",
+      "title": "How AI Quote Sending Wins Commercial Electrical Jobs",
+      "desc": "In the competitive world of Australian commercial contracting, the difference between winning a massive fit-out and losing it to another sparky often comes down to speed—which is why AI quote sending is the ultimate tool for turning a site walkthrough into locking in the job before you’ve even left the driveway."
+    },
+    {
+      "href": "/news/send-plumbing-quotes-on-site-instantly-with-ai",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dda7b429f676d747154300_side-view-woman-working-as-plumb.jpg",
+      "category": "Smart Business",
+      "title": "Send Plumbing Quotes On-Site Instantly with AI",
+      "desc": "Stop losing jobs to the \"I'll get back to you\" limbo; use AI-powered quote sending to get professional pricing into your customer’s hands before you even leave the driveway."
+    },
+    {
+      "href": "/news/how-ai-speeds-up-hvac-quoting-during-the-autumn-rush",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dca778cd961e8fffb3fa25_hvac-technician-cleaning-a-split-type-aircon.jpg",
+      "category": "Smart Business",
+      "title": "How AI Speeds Up HVAC Quoting During the Autumn Rush",
+      "desc": "The autumn transition is the ultimate test for HVAC businesses: as customers flip their units from cooling to heating and find faults, AI-powered quote sending is the secret to clearing your backlog and locking in winter installs while your competitors are still stuck on paperwork."
+    },
+    {
+      "href": "/news/how-ai-helps-landscapers-create-detailed-job-quotes",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dca4bf85187a07e41f161a_professional-gardener-trimming-h.jpg",
+      "category": "Smart Business",
+      "title": "How AI Helps Landscapers Create Detailed Job Quotes",
+      "desc": "Quoting landscaping jobs can be time-consuming and inconsistent, but AI job quote creation makes it faster, clearer, and easier to win more work."
+    },
+    {
+      "href": "/news/build-trust-with-ai-job-quote-creation-for-electricians",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69c6009d247ed36db5b9e782_male%20electrician%20working%20on%20an%20electrical%20panel.jpg",
+      "category": "Smart Business",
+      "title": "Build Trust with AI Job Quote Creation for Electricians",
+      "desc": "Winning electrical work often comes down to speed and clarity—and AI job quote creation helps you deliver both without stepping away from the tools."
+    },
+    {
+      "href": "/news/how-plumbers-use-ai-to-quote-on-the-spot",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69c5ff01763cce8b6d55e5f5_plumber%20fixing%20pipe%20leak%20under%20the%20sink.jpg",
+      "category": "Smart Business",
+      "title": "Speed Wins the Work: How Plumbers Use AI to Quote on the Spot",
+      "desc": "In plumbing, the job often goes to whoever responds first—and AI job quote creation helps you send accurate quotes on the spot without slowing down your day."
+    }
+  ],
+  "faqTitle": "Frequently asked questions",
+  "faqSubtitle": "Find quick answers to common questions about how Sophiie AI works",
   "faqs": [
-    { "q": "How does Sophiie answer phone calls?", "a": "Sophiie uses AI to understand caller intent, answer questions from your knowledge base, take messages and route urgent calls to the right person." },
-    { "q": "Can Sophiie handle multiple calls at once?", "a": "Yes. Sophiie handles unlimited simultaneous calls — no caller ever hears a busy signal or gets sent to voicemail." },
-    { "q": "What types of calls can Sophiie manage?", "a": "General enquiries, appointment bookings, message taking, FAQ answering, call transfers and urgent escalations." },
-    { "q": "Does Sophiie work outside business hours?", "a": "Yes. Sophiie works 24/7 including nights, weekends and public holidays." },
-    { "q": "Can Sophiie take messages?", "a": "Yes. Sophiie takes detailed messages including caller name, contact details and reason for calling, then delivers them to your dashboard or email." },
-    { "q": "Can I customise Sophiie's responses?", "a": "Absolutely. Train Sophiie with your own scripts, FAQs and call handling rules to match your brand perfectly." }
+    {
+      "q": "How does Sophiie answer phone calls?",
+      "a": "Sophiie picks up instantly, greets callers, and follows set responses to assist customers. Get to know more about our phone answering service here: www.sophiie.ai/services/ai-phone-answering"
+    },
+    {
+      "q": "Can Sophiie handle multiple calls at once?",
+      "a": "Yes, Sophiie answers unlimited calls simultaneously, so no customer is left waiting."
+    },
+    {
+      "q": "What types of calls can Sophiie manage?",
+      "a": "Sophiie handles enquiries, appointment bookings, FAQs, and call routing."
+    },
+    {
+      "q": "Does Sophiie work outside business hours?",
+      "a": "Yes, Sophiie answers calls 24/7, even when your team is unavailable."
+    },
+    {
+      "q": "Can Sophiie take messages?",
+      "a": "Yes, Sophiie records messages and sends them to you for follow-up."
+    },
+    {
+      "q": "Can I customise Sophiie’s responses?",
+      "a": "Yes, you can set up responses to match your business needs."
+    }
   ],
-  "ctaTitle": "Ready to Let Sophiie Take the Calls?",
-  "ctaDesc": "Stop missing calls and losing leads. Let Sophiie handle your phones professionally, 24/7. Book a free demo and hear her in action."
+  "bottomCta": {
+    "title": "Ready to Let Sophiie Take the Calls?",
+    "text": "Transform your business with Sophiie’s AI-powered receptionist services. Never miss a call, and always make a great impression.",
+    "buttonText": "Learn More",
+    "buttonHref": "/free-demo-alt"
+  }
 }

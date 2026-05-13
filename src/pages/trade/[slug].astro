@@ -1,32 +1,69 @@
 ---
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import IndustryCard from '../../components/IndustryCard.astro';
 import SEO from '../../components/SEO.astro';
 import Tracking from '../../components/Tracking.astro';
 import { industryIconUrl } from '../../lib/industry-icons';
+import { SVC_TABS, buildSvcCards } from '../../lib/svc-category';
+import { resolveParentLandingSlug } from '../../lib/trade-suffix';
+import { getRelatedIndustryPillars } from '../../lib/industry-groups';
 
 export function getStaticPaths() {
     const landingFiles = import.meta.glob('../../data/industry-landing/*.json', { eager: true });
-    const landings = Object.values(landingFiles).map((m: any) => m.default);
-    return landings.map((l: any) => ({
-        params: { slug: l.slug },
-        props: { landing: l },
-    }));
+    const tradeFiles = import.meta.glob('../../data/trades/*.json', { eager: true });
+
+    const landingsBySlug: Record<string, any> = {};
+    for (const m of Object.values(landingFiles)) {
+        const l: any = (m as any).default;
+        if (l?.slug) landingsBySlug[l.slug] = l;
+    }
+
+    const tradesBySlug: Record<string, any> = {};
+    for (const m of Object.values(tradeFiles)) {
+        const t: any = (m as any).default;
+        if (t?.slug && !t.slug.includes('/')) tradesBySlug[t.slug] = t;
+    }
+
+    const slugs = new Set<string>([...Object.keys(landingsBySlug), ...Object.keys(tradesBySlug)]);
+
+    return [...slugs].map(slug => {
+        const landing = landingsBySlug[slug] ?? null;
+        const industry = tradesBySlug[slug] ?? null;
+        const kind = landing && industry ? 'merged' : landing ? 'pillar' : 'sub';
+        return {
+            params: { slug },
+            props: { kind, landing, industry, allTrades: tradesBySlug, allLandings: landingsBySlug },
+        };
+    });
 }
 
-const tradeFiles = import.meta.glob('../../data/trades/*.json', { eager: true });
-const tradeBySlug: Record<string, any> = {};
-for (const mod of Object.values(tradeFiles)) {
-    const t: any = (mod as any).default;
-    if (t?.slug && !t.slug.includes('/')) tradeBySlug[t.slug] = t;
-}
+const { kind, landing, industry, allTrades, allLandings } = Astro.props;
 
-const { landing } = Astro.props;
-const featured = (landing.featuredSubServices as string[])
-    .map(s => tradeBySlug[s])
+// Featured sub-service cards (pillar + merged)
+const featured = ((landing?.featuredSubServices as string[] | undefined) ?? [])
+    .map(s => allTrades[s])
     .filter(Boolean);
 
-const industryIcon = industryIconUrl(landing.slug);
+const industryIcon = landing ? industryIconUrl(landing.slug) : '';
+
+const parentLandingSlug = kind === 'sub' ? resolveParentLandingSlug(Astro.params.slug as string) : null;
+const effectiveLanding = landing ?? (parentLandingSlug ? allLandings[parentLandingSlug] ?? null : null);
+const { svcCards, presentCats } = effectiveLanding
+    ? buildSvcCards(effectiveLanding, allTrades)
+    : { svcCards: [], presentCats: new Set<string>() };
+
+// "Other Industries We Serve" — pillar pages of related-but-different industries only.
+// Each card links to /trade/{pillarSlug}; source content comes from src/data/industry-landing/.
+// Same-industry cross-links are already covered by the "All Sophiie services for X" section.
+const relatedAnchorSlug = (effectiveLanding?.slug as string | undefined) ?? (Astro.params.slug as string);
+const relatedTrades = getRelatedIndustryPillars(relatedAnchorSlug, allLandings);
+
+// SEO precedence: pillar wins for merged
+const seoTitle = landing?.pageTitle ?? industry?.pageTitle;
+const seoDesc = landing?.metaDescription ?? industry?.metaDescription;
+const seoImg = landing ? industryIcon : industry?.heroSideImg;
+const seoType = landing ? 'website' : 'article';
 ---
 
 <!DOCTYPE html>
@@ -34,7 +71,7 @@ const industryIcon = industryIconUrl(landing.slug);
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <SEO title={landing.pageTitle} description={landing.metaDescription} image={industryIcon}/>
+    <SEO title={seoTitle} description={seoDesc} image={seoImg} type={seoType}/>
     <Tracking />
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -55,8 +92,54 @@ const industryIcon = industryIconUrl(landing.slug);
         }
     </script>
 
+    {kind !== 'pillar' && (
+        <script is:inline src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    )}
+
     <style is:global>
         [x-cloak] { display: none !important; }
+
+        /* Services & Features filter (CSS-only via :has()) */
+        .svc-radio { position: absolute; opacity: 0; pointer-events: none; }
+        .svc-track { display: inline-flex; flex-wrap: wrap; gap: 6px; padding: 6px; background: #fff; border: 1px solid #e5e7eb; border-radius: 999px; }
+        .svc-tab { padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; color: #4b5563; cursor: pointer; transition: all 0.2s; user-select: none; }
+        .svc-tab:hover { background: #f3f4f6; }
+        .svc-filter:has(#svc-all:checked) label[for="svc-all"],
+        .svc-filter:has(#svc-ai-phone-answering:checked) label[for="svc-ai-phone-answering"],
+        .svc-filter:has(#svc-ai-email-responder:checked) label[for="svc-ai-email-responder"],
+        .svc-filter:has(#svc-ai-text-messaging:checked) label[for="svc-ai-text-messaging"],
+        .svc-filter:has(#svc-smart-scheduling:checked) label[for="svc-smart-scheduling"],
+        .svc-filter:has(#svc-ai-chatbot:checked) label[for="svc-ai-chatbot"],
+        .svc-filter:has(#svc-customer-crm:checked) label[for="svc-customer-crm"],
+        .svc-filter:has(#svc-jobs-manager:checked) label[for="svc-jobs-manager"],
+        .svc-filter:has(#svc-invoicing:checked) label[for="svc-invoicing"],
+        .svc-filter:has(#svc-quoting:checked) label[for="svc-quoting"],
+        .svc-filter:has(#svc-other:checked) label[for="svc-other"] { background: #2b84b4; color: #fff; }
+        .svc-filter:has(#svc-ai-phone-answering:checked) .svc-card:not([data-svc="ai-phone-answering"]) { display: none; }
+        .svc-filter:has(#svc-ai-email-responder:checked) .svc-card:not([data-svc="ai-email-responder"]) { display: none; }
+        .svc-filter:has(#svc-ai-text-messaging:checked) .svc-card:not([data-svc="ai-text-messaging"]) { display: none; }
+        .svc-filter:has(#svc-smart-scheduling:checked) .svc-card:not([data-svc="smart-scheduling"]) { display: none; }
+        .svc-filter:has(#svc-ai-chatbot:checked) .svc-card:not([data-svc="ai-chatbot"]) { display: none; }
+        .svc-filter:has(#svc-customer-crm:checked) .svc-card:not([data-svc="customer-crm"]) { display: none; }
+        .svc-filter:has(#svc-jobs-manager:checked) .svc-card:not([data-svc="jobs-manager"]) { display: none; }
+        .svc-filter:has(#svc-invoicing:checked) .svc-card:not([data-svc="invoicing"]) { display: none; }
+        .svc-filter:has(#svc-quoting:checked) .svc-card:not([data-svc="quoting"]) { display: none; }
+        .svc-filter:has(#svc-other:checked) .svc-card:not([data-svc="other"]) { display: none; }
+        /* Collapse: hide cards beyond the 9th of the active filter's subset (uses CSS Selectors L4 `nth-child(... of S)`) */
+        .svc-filter[data-collapsed]:has(#svc-all:checked) .svc-card:nth-child(n+10) { display: none; }
+        .svc-filter[data-collapsed]:has(#svc-ai-phone-answering:checked) .svc-card:nth-child(n+10 of [data-svc="ai-phone-answering"]) { display: none; }
+        .svc-filter[data-collapsed]:has(#svc-ai-email-responder:checked) .svc-card:nth-child(n+10 of [data-svc="ai-email-responder"]) { display: none; }
+        .svc-filter[data-collapsed]:has(#svc-ai-text-messaging:checked) .svc-card:nth-child(n+10 of [data-svc="ai-text-messaging"]) { display: none; }
+        .svc-filter[data-collapsed]:has(#svc-smart-scheduling:checked) .svc-card:nth-child(n+10 of [data-svc="smart-scheduling"]) { display: none; }
+        .svc-filter[data-collapsed]:has(#svc-ai-chatbot:checked) .svc-card:nth-child(n+10 of [data-svc="ai-chatbot"]) { display: none; }
+        .svc-filter[data-collapsed]:has(#svc-customer-crm:checked) .svc-card:nth-child(n+10 of [data-svc="customer-crm"]) { display: none; }
+        .svc-filter[data-collapsed]:has(#svc-jobs-manager:checked) .svc-card:nth-child(n+10 of [data-svc="jobs-manager"]) { display: none; }
+        .svc-filter[data-collapsed]:has(#svc-invoicing:checked) .svc-card:nth-child(n+10 of [data-svc="invoicing"]) { display: none; }
+        .svc-filter[data-collapsed]:has(#svc-quoting:checked) .svc-card:nth-child(n+10 of [data-svc="quoting"]) { display: none; }
+        .svc-filter[data-collapsed]:has(#svc-other:checked) .svc-card:nth-child(n+10 of [data-svc="other"]) { display: none; }
+        .svc-load-more { display: inline-flex; align-items: center; gap: 8px; padding: 12px 28px; border-radius: 999px; background: #fff; border: 1px solid #e5e7eb; font-size: 14px; font-weight: 600; color: #1f2937; cursor: pointer; transition: all 0.2s; }
+        .svc-load-more:hover { background: #f3f4f6; border-color: #d1d5db; }
+
         .nav-dropdown { position: static; }
         .nav-dropdown .nav-dropdown-menu { display: block; opacity: 0; visibility: hidden; pointer-events: none; transition: 0.3s; position: absolute; top: 100%; left: 0; right: 0; padding-top: 30px; }
         .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
@@ -70,7 +153,33 @@ const industryIcon = industryIconUrl(landing.slug);
         }
         .feature-desc a:hover, .faq-answer a:hover, .intro-body a:hover { color: #206387; text-decoration-color: #206387; }
 
-        /* Hero — lifted from the trade template */
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .industry-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 50%; background: linear-gradient(transparent 0%, rgba(0,0,0,0.6) 100%); pointer-events: none; }
+
+        /* Other Industries carousel — edge peek/fade gradients hint at scrollable content */
+        .carousel-edge-fade { position: relative; }
+        .carousel-edge-fade::before,
+        .carousel-edge-fade::after {
+            content: ""; position: absolute; top: 0; bottom: 0; width: 64px;
+            pointer-events: none; z-index: 2;
+            transition: opacity 0.2s ease;
+        }
+        .carousel-edge-fade::before {
+            left: 0;
+            background: linear-gradient(to right, #ffffff 0%, rgba(255,255,255,0) 100%);
+            opacity: 0;
+        }
+        .carousel-edge-fade::after {
+            right: 0;
+            background: linear-gradient(to left, #ffffff 0%, rgba(255,255,255,0) 100%);
+            opacity: 1;
+        }
+        .carousel-edge-fade[data-at-start="false"]::before { opacity: 1; }
+        .carousel-edge-fade[data-at-end="true"]::after { opacity: 0; }
+        .carousel-edge-fade:focus-visible { outline: 2px solid #2b84b4; outline-offset: 6px; border-radius: 8px; }
+
+        /* Pillar hero */
         .hero-section { padding: 120px 0 0; position: relative; overflow: hidden; }
         .hero-inner { max-width: 1200px; margin: 0 auto; padding: 0 16px; position: relative; z-index: 1; }
         .hero-row { display: flex; flex-wrap: wrap; align-items: center; }
@@ -108,6 +217,64 @@ const industryIcon = industryIconUrl(landing.slug);
             .hero-btn-wpr { gap: 20px; flex-direction: column; align-items: flex-start; }
             .hero-review { padding: 15px; }
         }
+
+        /* Sub-service hero (used for kind='sub' only) */
+        .sub-hero-section { padding: 120px 0 0 calc(50% - 480px); position: relative; }
+        .sub-hero-h1 { font-family: Geist, sans-serif; font-size: 40px; font-weight: 600; line-height: 1.2; color: #182230; letter-spacing: -0.02em; margin-bottom: 16px; margin-top: 0; }
+        .sub-hero-h2 { font-size: 32px; font-weight: 700; line-height: 36px; color: #475467; margin-bottom: 10px; }
+        @media screen and (min-width: 1280px) {
+            .sub-hero-section { padding-left: calc(50% - 570px); }
+            .sub-hero-h1 { font-size: 60px; }
+        }
+        @media screen and (min-width: 1440px) {
+            .sub-hero-section { padding-left: calc(50% - 652px); }
+        }
+        @media screen and (max-width: 991px) {
+            .sub-hero-section { padding-left: calc(50% - 360px); }
+        }
+        @media screen and (max-width: 767px) {
+            .sub-hero-h1 { font-size: 35px; }
+        }
+
+        /* How It Works */
+        .hiw-section { padding: 80px 0; }
+        .hiw-head { text-align: center; margin-bottom: 84px; }
+        .hiw-head h2 { font-size: 48px; font-weight: 600; line-height: 60px; color: #1f2937; }
+        .hiw-row { display: flex; flex-wrap: wrap; align-items: center; margin-bottom: 48px; }
+        .hiw-row:last-child { margin-bottom: 0; }
+        .hiw-lottie-col { width: 44.7%; }
+        .hiw-lottie-wpr { border-radius: 20px; width: 100%; overflow: hidden; }
+        .hiw-text-col { width: 55.3%; }
+        .hiw-text-wpr { max-width: 460px; margin-left: auto; padding-left: 20px; }
+        .hiw-step { color: #36a5e1; font-size: 24px; line-height: 36px; margin-bottom: 13px; }
+        .hiw-title { font-size: 36px; font-weight: 600; line-height: 1.2; color: #1f2937; margin-top: 0; margin-bottom: 20px; }
+        .hiw-desc { font-size: 18px; line-height: 27px; color: #4b5563; max-width: 440px; margin-bottom: 0; }
+
+        @media screen and (min-width: 1280px) {
+            .hiw-section { padding: 96px 0 120px; }
+            .hiw-text-wpr { max-width: 560px; }
+        }
+        @media screen and (min-width: 1440px) {
+            .hiw-text-wpr { max-width: 633px; }
+        }
+        @media screen and (max-width: 991px) {
+            .hiw-lottie-col { width: 100%; }
+            .hiw-lottie-wpr { max-width: 510px; margin-left: auto; margin-right: auto; }
+            .hiw-text-col { width: 100%; }
+            .hiw-text-wpr { max-width: 100%; padding-top: 30px; padding-left: 0; margin-left: 0; }
+            .hiw-step { margin-bottom: 8px; font-size: 22px; }
+            .hiw-title { margin-bottom: 15px; font-size: 28px; }
+            .hiw-desc { max-width: 100%; font-size: 16px; }
+        }
+        @media screen and (max-width: 767px) {
+            .hiw-step { font-size: 20px; }
+            .hiw-title { font-size: 26px; }
+        }
+        @media screen and (max-width: 479px) {
+            .hiw-section { padding: 50px 0; }
+            .hiw-step { font-size: 18px; }
+            .hiw-title { font-size: 24px; }
+        }
     </style>
 </head>
 <body class="font-sans text-[#475467] antialiased bg-white overflow-x-hidden" x-data="{ mobileMenuOpen: false, scrolled: false, activeFaq: null }" @scroll.window="scrolled = (window.scrollY > 20)">
@@ -117,163 +284,533 @@ const industryIcon = industryIconUrl(landing.slug);
 
 <main id="main">
 
-<!-- ============ HERO ============ -->
-<section class="hero-section">
-    <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692414d9dd1accbfa1411b52_trade-img-abs.png" alt="" role="presentation" width="1920" height="800" class="hero-bg-abs"/>
-    <div class="hero-inner">
-        <div class="hero-row">
-            <div class="hero-col-left">
-                <h1 class="hero-h1">{landing.heroTitle}</h1>
-                <h2 class="hero-h2">{landing.heroSubtitle}</h2>
-                <div class="hero-btn-wpr">
-                    <a href="/free-demo-alt" class="hero-btn-primary">Book a free demo</a>
-                    <a href="#services" class="hero-btn-text">Browse services →</a>
-                </div>
-                <div class="hero-review">
-                    <div class="hero-review-top">
-                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692413d6c7b7410f04e6bcef_google-star.svg" alt="Google stars" width="152" height="28" style="width: 152px; height: 28px;"/>
-                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6924141d7a971921abe4bdbf_google-review.svg" alt="Google reviews" width="143" height="28" style="width: 143px; height: 28px;"/>
+{(kind === 'pillar' || kind === 'merged') && landing && (
+    <>
+    <!-- ============ PILLAR HERO ============ -->
+    <section class="hero-section">
+        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692414d9dd1accbfa1411b52_trade-img-abs.png" alt="" role="presentation" width="1920" height="800" class="hero-bg-abs"/>
+        <div class="hero-inner">
+            <div class="hero-row">
+                <div class="hero-col-left">
+                    <h1 class="hero-h1">{landing.heroTitle}</h1>
+                    <h2 class="hero-h2">{landing.heroSubtitle}</h2>
+                    <div class="hero-btn-wpr">
+                        <a href="/free-demo-alt" class="hero-btn-primary">Book a free demo</a>
+                        <a href="#services" class="hero-btn-text">Browse services →</a>
                     </div>
-                    <p class="hero-review-para">"I have been nothing if not super impressed with everything about this. The product itself is amazing and really easy to set up, and the support is fantastic as well."</p>
+                    <div class="hero-review">
+                        <div class="hero-review-top">
+                            <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692413d6c7b7410f04e6bcef_google-star.svg" alt="Google stars" width="152" height="28" style="width: 152px; height: 28px;"/>
+                            <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6924141d7a971921abe4bdbf_google-review.svg" alt="Google reviews" width="143" height="28" style="width: 143px; height: 28px;"/>
+                        </div>
+                        <p class="hero-review-para">"I have been nothing if not super impressed with everything about this. The product itself is amazing and really easy to set up, and the support is fantastic as well."</p>
+                    </div>
+                </div>
+                <div class="hero-col-right">
+                    <div class="hero-fig">
+                        <img src={landing.heroImg} alt={landing.heroTitle} width="650" height="520"/>
+                    </div>
                 </div>
             </div>
-            <div class="hero-col-right">
-                <div class="hero-fig">
-                    <img src={landing.heroImg} alt={landing.heroTitle} width="650" height="520"/>
-                </div>
+        </div>
+    </section>
+
+    <!-- ============ INTRO ============ -->
+    <section style="padding: 64px 0;">
+        <div class="max-w-[1200px] mx-auto px-4 text-center">
+            <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2] mb-6 max-w-[840px] mx-auto">{landing.introHeading}</h2>
+            <p class="intro-body text-lg text-[#4b5563] leading-[30px] max-w-[680px] mx-auto" set:html={landing.introBody}></p>
+        </div>
+    </section>
+
+    <!-- ============ PAIN POINTS ============ -->
+    <section style="padding: 96px 0;">
+        <div class="max-w-[1200px] mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Industry challenges</span>
+                <h2 class="text-[32px] font-semibold text-[#1f2937] leading-[38.4px]">What {landing.industryLabel.toLowerCase()} operators tell us they're stuck on</h2>
             </div>
-        </div>
-    </div>
-</section>
-
-<!-- ============ INTRO ============ -->
-<section style="padding: 64px 0;">
-    <div class="max-w-[1200px] mx-auto px-4 text-center">
-        <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2] mb-6 max-w-[840px] mx-auto">{landing.introHeading}</h2>
-        <p class="intro-body text-lg text-[#4b5563] leading-[30px] max-w-[680px] mx-auto" set:html={landing.introBody}></p>
-    </div>
-</section>
-
-<!-- ============ PAIN POINTS ============ -->
-<section style="padding: 96px 0;">
-    <div class="max-w-[1200px] mx-auto px-4">
-        <div class="text-center mb-12">
-            <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Industry challenges</span>
-            <h2 class="text-[32px] font-semibold text-[#1f2937] leading-[38.4px]">What {landing.industryLabel.toLowerCase()} operators tell us they're stuck on</h2>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {landing.painPoints.map((p: any) => (
-                <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04),0_1px_3px_rgba(15,25,51,0.06)]">
-                    <div class="w-12 h-12 rounded-[10px] border border-gray-200 shadow-[inset_0_-2px_2px_rgba(0,0,0,0.08)] flex items-center justify-center mb-5 bg-white">
-                        <svg class="w-[22px] h-[22px] text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01M5 19h14a2 2 0 001.84-2.75L13.74 4a2 2 0 00-3.48 0L3.16 16.25A2 2 0 005 19z"/></svg>
-                    </div>
-                    <h3 class="text-[18px] font-semibold text-[#1f2937] leading-[24px] mb-2">{p.title}</h3>
-                    <p class="feature-desc text-sm text-[#4b5563] leading-5" set:html={p.desc}></p>
-                </div>
-            ))}
-        </div>
-    </div>
-</section>
-
-<!-- ============ BENEFITS ============ -->
-<section style="padding: 96px 0; background: #f7fbff;">
-    <div class="max-w-[1200px] mx-auto px-4">
-        <div class="text-center mb-12">
-            <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">What Sophiie delivers</span>
-            <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2]">Built for {landing.industryLabel.toLowerCase()} businesses</h2>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {landing.benefits.map((b: any) => (
-                <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04),0_1px_3px_rgba(15,25,51,0.06)]">
-                    <div class="w-12 h-12 rounded-[10px] border border-gray-200 shadow-[inset_0_-2px_2px_rgba(0,0,0,0.08)] flex items-center justify-center mb-5 bg-white">
-                        <svg class="w-[22px] h-[22px] text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-                    </div>
-                    <h3 class="text-[18px] font-semibold text-[#1f2937] leading-[24px] mb-2">{b.title}</h3>
-                    <p class="feature-desc text-sm text-[#4b5563] leading-5" set:html={b.desc}></p>
-                </div>
-            ))}
-        </div>
-    </div>
-</section>
-
-<!-- ============ STATS ============ -->
-<section style="padding: 64px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
-    <div class="max-w-[1200px] mx-auto px-4">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-            {landing.stats.map((s: any) => (
-                <div>
-                    <div class="text-[56px] font-semibold text-brand-light leading-[1] mb-3">{s.value}</div>
-                    <div class="text-base text-gray-300 leading-[24px]">{s.label}</div>
-                </div>
-            ))}
-        </div>
-    </div>
-</section>
-
-<!-- ============ FEATURED SUB-SERVICES (no featured image) ============ -->
-<section id="services" style="padding: 96px 0;">
-    <div class="max-w-[1200px] mx-auto px-4">
-        <div class="text-center mb-12">
-            <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Services &amp; features</span>
-            <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2] mb-4">Sophiie solutions for {landing.industryLabel.toLowerCase()}</h2>
-            <p class="text-base text-[#4b5563] max-w-2xl mx-auto">Pick the capability your business needs most — or combine them for a full AI office manager.</p>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {featured.map((t: any) => (
-                <a href={`/industries-why-sophiies/${t.slug}`} class="group bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04)] hover:border-brand-light hover:shadow-[0_8px_24px_-8px_rgba(43,132,180,0.25)] transition-all">
-                    <div class="w-12 h-12 rounded-[10px] border border-gray-200 shadow-[inset_0_-2px_2px_rgba(0,0,0,0.08)] flex items-center justify-center mb-5 bg-white">
-                        <img src={industryIcon} alt={`${landing.industryLabel} icon`} width="28" height="28" loading="lazy" class="w-[28px] h-[28px] object-contain"/>
-                    </div>
-                    <h3 class="text-[20px] font-semibold text-[#1f2937] leading-[26px] mb-2 group-hover:text-brand transition-colors">{t.heroTitle}</h3>
-                    <p class="text-sm text-[#4b5563] leading-[22px] line-clamp-3 mb-4">{t.metaDescription}</p>
-                    <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#206387] group-hover:text-brand transition-colors">
-                        Learn more
-                        <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </span>
-                </a>
-            ))}
-        </div>
-        <div class="text-center mt-12">
-            <a href="/industries" class="inline-flex items-center gap-2 px-6 py-3 border border-gray-200 rounded-[10px] text-sm font-semibold text-[#1f2937] hover:bg-gray-50 transition-colors">
-                Browse all {landing.industryLabel.toLowerCase()} services
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-            </a>
-        </div>
-    </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section style="padding: 96px 0; background: #f9fafb;" x-data="{ activeFaq: null }">
-    <div class="max-w-[1200px] mx-auto px-4">
-        <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
-            <div class="lg:w-[40%]">
-                <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">FAQ</span>
-                <h2 class="text-[36px] font-semibold text-[#182230] leading-[43.2px] mb-4">Frequently asked questions</h2>
-                <p class="text-base text-[#4b5563] leading-[24px]">{landing.industryLabel} operators ask us these all the time.</p>
-            </div>
-            <div class="lg:w-[60%] space-y-3">
-                {landing.faqs.map((faq: any, idx: number) => (
-                    <div class="bg-white border border-gray-100 rounded-xl overflow-hidden">
-                        <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} class="w-full flex justify-between items-center p-5 text-left">
-                            <span class="font-medium text-[#111827] text-lg leading-[28px] pr-4">{faq.q}</span>
-                            <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                        </button>
-                        <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="faq-answer px-5 pb-5 text-gray-500 text-sm leading-relaxed" set:html={faq.a}></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                {landing.painPoints.map((p: any) => (
+                    <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04),0_1px_3px_rgba(15,25,51,0.06)]">
+                        <div class="w-12 h-12 rounded-[10px] border border-gray-200 shadow-[inset_0_-2px_2px_rgba(0,0,0,0.08)] flex items-center justify-center mb-5 bg-white">
+                            <svg class="w-[22px] h-[22px] text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01M5 19h14a2 2 0 001.84-2.75L13.74 4a2 2 0 00-3.48 0L3.16 16.25A2 2 0 005 19z"/></svg>
+                        </div>
+                        <h3 class="text-[18px] font-semibold text-[#1f2937] leading-[24px] mb-2">{p.title}</h3>
+                        <p class="feature-desc text-sm text-[#4b5563] leading-5" set:html={p.desc}></p>
                     </div>
                 ))}
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- ============ CTA ============ -->
-<section style="padding: 100px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
-    <div class="max-w-[1200px] mx-auto px-4 text-center">
-        <h2 class="text-[40px] font-semibold text-white leading-[1.2] mb-5 max-w-[840px] mx-auto">{landing.ctaTitle}</h2>
-        <p class="text-lg text-gray-300 leading-[28px] mb-8 max-w-[680px] mx-auto" set:html={landing.ctaBody}></p>
-        <a href="/free-demo-alt" class="inline-flex items-center px-8 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Book your free demo</a>
+    <!-- ============ BENEFITS ============ -->
+    <section style="padding: 96px 0; background: #f7fbff;">
+        <div class="max-w-[1200px] mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">What Sophiie delivers</span>
+                <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[1.2]">Built for {landing.industryLabel.toLowerCase()} businesses</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                {landing.benefits.map((b: any) => (
+                    <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04),0_1px_3px_rgba(15,25,51,0.06)]">
+                        <div class="w-12 h-12 rounded-[10px] border border-gray-200 shadow-[inset_0_-2px_2px_rgba(0,0,0,0.08)] flex items-center justify-center mb-5 bg-white">
+                            <svg class="w-[22px] h-[22px] text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                        </div>
+                        <h3 class="text-[18px] font-semibold text-[#1f2937] leading-[24px] mb-2">{b.title}</h3>
+                        <p class="feature-desc text-sm text-[#4b5563] leading-5" set:html={b.desc}></p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section style="padding: 64px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
+        <div class="max-w-[1200px] mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                {landing.stats.map((s: any) => (
+                    <div>
+                        <div class="text-[56px] font-semibold text-brand-light leading-[1] mb-3">{s.value}</div>
+                        <div class="text-base text-gray-300 leading-[24px]">{s.label}</div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SERVICES & FEATURES (filterable) ============ -->
+    {svcCards.length > 0 && (
+    <section id="services" style="padding: 96px 0; background: #f9fafb;">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <div class="text-center mb-12">
+                <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Services &amp; Features</span>
+                <h2 class="text-[40px] font-semibold text-[#1f2937] leading-[1.2]">All Sophiie services for {effectiveLanding.industryLabel.toLowerCase()}</h2>
+                <p class="text-base text-[#4b5563] mt-4 max-w-2xl mx-auto">{svcCards.length} dedicated AI services tailored to {effectiveLanding.industryLabel.toLowerCase()} businesses.</p>
+            </div>
+            <div class="svc-filter" x-data="{ expanded: false }" :data-collapsed="expanded ? null : true">
+                {SVC_TABS.map(tab => (
+                    <input type="radio" name="svc-filter" id={tab.id === 'all' ? 'svc-all' : `svc-${tab.id}`} class="svc-radio" checked={tab.id === 'all'} @change="expanded = false"/>
+                ))}
+                <div class="flex flex-wrap justify-center mb-10" aria-label="Filter services by category">
+                    <div class="svc-track">
+                        {SVC_TABS.filter(tab => tab.id === 'all' || presentCats.has(tab.id as any)).map(tab => (
+                            <label for={tab.id === 'all' ? 'svc-all' : `svc-${tab.id}`} class="svc-tab">{tab.label}</label>
+                        ))}
+                    </div>
+                </div>
+                <div class="svc-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    {svcCards.map(c => (
+                        <a href={`/trade/${c.slug}`} data-svc={c.cat} class="svc-card group bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04)] hover:border-brand-light hover:shadow-[0_8px_24px_-8px_rgba(43,132,180,0.25)] transition-all">
+                            <h3 class="text-[18px] font-semibold text-[#1f2937] leading-[24px] mb-2 group-hover:text-brand transition-colors">{c.title}</h3>
+                            <p class="text-sm text-[#4b5563] leading-[22px] line-clamp-3 mb-4">{c.desc}</p>
+                            <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#206387] group-hover:text-brand transition-colors">
+                                Learn more
+                                <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                            </span>
+                        </a>
+                    ))}
+                </div>
+                {svcCards.length > 9 && (
+                    <div class="text-center mt-10" x-show="!expanded" x-cloak>
+                        <button type="button" class="svc-load-more" @click="expanded = true">Load More</button>
+                    </div>
+                )}
+            </div>
+        </div>
+    </section>
+    )}
+
+    <!-- ============ PILLAR FAQ ============ -->
+    <section style="padding: 96px 0; background: #f9fafb;" x-data="{ activeFaq: null }">
+        <div class="max-w-[1200px] mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
+                <div class="lg:w-[40%]">
+                    <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">FAQ</span>
+                    <h2 class="text-[36px] font-semibold text-[#182230] leading-[43.2px] mb-4">Frequently asked questions</h2>
+                    <p class="text-base text-[#4b5563] leading-[24px]">{landing.industryLabel} operators ask us these all the time.</p>
+                </div>
+                <div class="lg:w-[60%] space-y-3">
+                    {landing.faqs.map((faq: any, idx: number) => (
+                        <div class="bg-white border border-gray-100 rounded-xl overflow-hidden">
+                            <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} class="w-full flex justify-between items-center p-5 text-left">
+                                <span class="font-medium text-[#111827] text-lg leading-[28px] pr-4">{faq.q}</span>
+                                <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                            </button>
+                            <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="faq-answer px-5 pb-5 text-gray-500 text-sm leading-relaxed" set:html={faq.a}></div>
+                        </div>
+                    ))}
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PILLAR CTA ============ -->
+    <section style="padding: 100px 0; background: linear-gradient(135deg, #081245 0%, #0f1933 50%, #162447 100%);">
+        <div class="max-w-[1200px] mx-auto px-4 text-center">
+            <h2 class="text-[40px] font-semibold text-white leading-[1.2] mb-5 max-w-[840px] mx-auto">{landing.ctaTitle}</h2>
+            <p class="text-lg text-gray-300 leading-[28px] mb-8 max-w-[680px] mx-auto" set:html={landing.ctaBody}></p>
+            <a href="/free-demo-alt" class="inline-flex items-center px-8 py-4 bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Book your free demo</a>
+        </div>
+    </section>
+    </>
+)}
+
+{kind === 'merged' && industry && (
+    <!-- ============ MERGED DIVIDER ============ -->
+    <section style="padding: 32px 0 16px; background: #fff;">
+        <div class="max-w-[1200px] mx-auto px-4 text-center">
+            <div class="inline-flex items-center gap-3 text-xs font-bold tracking-[0.12em] uppercase text-brand">
+                <span class="h-px w-12 bg-brand/40"></span>
+                Job Management Software for {landing!.industryLabel}
+                <span class="h-px w-12 bg-brand/40"></span>
+            </div>
+        </div>
+    </section>
+)}
+
+{kind === 'sub' && industry && (
+    <!-- ============ SUB-SERVICE HERO (only when no pillar) ============ -->
+    <section class="sub-hero-section">
+        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692414d9dd1accbfa1411b52_trade-img-abs.png" alt="" role="presentation" width="1920" height="800" class="hero-bg-abs"/>
+        <div style="padding-left: 12px; position: relative; z-index: 1;">
+            <div class="hero-row">
+                <div class="hero-col-left">
+                    <div style="margin-bottom: 32px;">
+                        <h1 class="sub-hero-h1">{industry.heroTitle}</h1>
+                        <h2 class="sub-hero-h2">{industry.heroSubtitle}</h2>
+                        <p class="hero-p">{industry.metaDescription}</p>
+                    </div>
+                    <div class="hero-btn-wpr">
+                        <a href="https://app.sophiie.ai/onboarding" class="hero-btn-primary">Get Started Free</a>
+                        <a href="/about-us" class="hero-btn-text">Learn more</a>
+                    </div>
+                    <div class="hero-review">
+                        <div class="hero-review-top">
+                            <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692413d6c7b7410f04e6bcef_google-star.svg" alt="Google Stars" width="152" height="28" style="width: 152px; height: 28px;"/>
+                            <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6924141d7a971921abe4bdbf_google-review.svg" alt="Google Reviews" width="143" height="28" style="width: 143px; height: 28px;"/>
+                        </div>
+                        <p class="hero-review-para">"I have been nothing if not super impressed with everything about this. The product itself is amazing and really easy to set up, and the support is fantastic as well."</p>
+                    </div>
+                </div>
+                <div class="hero-col-right">
+                    <div class="hero-fig">
+                        <img src={industry.heroSideImg || "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692406e9bfecfe0a7c621479_trade-ele-bnr.jpg"} alt={industry.heroTitle} width="650" height="520"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+)}
+
+{(kind === 'sub' || kind === 'merged') && industry && (
+    <>
+    <!-- ============ RECEIVE A PHONE CALL ============ -->
+    <section style="padding: 80px 0;">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 flex justify-center">
+                    <img src={industry.phoneSectionImg || "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69240734eed6fa3dfa6704fc_ele-sec-image.jpg"} alt={`${industry.heroTitle} — worker`} width="538" height="400" loading="lazy" class="w-[538px] h-auto object-contain rounded-2xl"/>
+                </div>
+                <div class="lg:w-1/2 pl-0 lg:pl-4">
+                    <div class="rounded-[28px] p-[10px]" style="background-color: #57ace5;">
+                    <div class="bg-white rounded-[28px] p-8">
+                        <h2 class="text-[36px] font-semibold text-[#1f2937] leading-[39.6px] mb-6">Receive a phone call from <span class="text-brand">Sophiie</span></h2>
+                        <form class="space-y-4">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-base font-normal text-[#182230] mb-1.5">First Name<span class="text-red-500">*</span></label>
+                                    <input type="text" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                                </div>
+                                <div>
+                                    <label class="block text-base font-normal text-[#182230] mb-1.5">Last Name<span class="text-red-500">*</span></label>
+                                    <input type="text" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-base font-normal text-[#182230] mb-1.5">Email<span class="text-red-500">*</span></label>
+                                    <input type="email" placeholder="Enter your email" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                                </div>
+                                <div>
+                                    <label class="block text-base font-normal text-[#182230] mb-1.5">Phone Number<span class="text-red-500">*</span></label>
+                                    <input type="tel" placeholder="+61" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required/>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-base font-normal text-[#182230] mb-1.5">Business Name<span class="text-red-500">*</span></label>
+                                <input type="text" placeholder="Enter your business name" class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none"/>
+                            </div>
+                            <div>
+                                <label class="block text-base font-normal text-[#182230] mb-1.5">Industry<span class="text-red-500">*</span></label>
+                                <select class="w-full h-11 px-3 py-2 bg-gray-50 border border-[#d1d5db] rounded-lg text-sm text-[#333] outline-none" required>
+                                    <option value="">Select your business industry</option>
+                                    <option>Plumbing</option>
+                                    <option>Electrical</option>
+                                    <option>HVAC</option>
+                                    <option>Construction &amp; Trades</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="w-full py-[14.4px] px-5 bg-[#2b84b4] text-white text-sm font-semibold rounded-lg hover:bg-brand-dark transition-all">Get Sophiie to Call Me</button>
+                            <p class="text-xs text-center text-gray-400">No credit card required. No obligation. Just results.</p>
+                        </form>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SUB FEATURES ============ -->
+    <section style="padding: 96px 0 120px;">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <div class="text-center mb-16">
+                <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[60px]">{industry.featuresHeading || "Why choose an AI office manager?"}</h2>
+            </div>
+            <div class="space-y-20">
+                {industry.features.map((feature: any, idx: number) => (
+                    <div class={`flex flex-col lg:flex-row items-center gap-12 ${idx % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
+                        <div class="lg:w-1/2">
+                            {feature.lottie ? (
+                                <div class="w-full aspect-[560/400] rounded-[40px] overflow-hidden" data-lottie-path={feature.lottie}></div>
+                            ) : (
+                                <img src={feature.img} alt={feature.title} width="560" height="400" loading="lazy" class="w-full h-auto rounded-[40px]"/>
+                            )}
+                        </div>
+                        <div class="lg:w-1/2">
+                            <h3 class="text-[36px] font-semibold text-[#1f2937] leading-[43.2px] mb-4">{feature.title}</h3>
+                            <p class="text-base text-[#4b5563] leading-6">{feature.desc}</p>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="hiw-section">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <div class="hiw-head"><h2>How It Works</h2></div>
+            <div>
+                {industry.steps.map((step: any, idx: number) => (
+                    <div class="hiw-row">
+                        <div class="hiw-lottie-col">
+                            <div class="hiw-lottie-wpr" id={`step-lottie-${idx}`} data-lottie-path={step.lottie}></div>
+                        </div>
+                        <div class="hiw-text-col">
+                            <div class="hiw-text-wpr">
+                                <div class="hiw-step">STEP {idx + 1}</div>
+                                <h3 class="hiw-title">{step.title}</h3>
+                                <p class="hiw-desc">{step.desc}</p>
+                            </div>
+                        </div>
+                    </div>
+                ))}
+            </div>
+            <script is:inline>
+            document.addEventListener('DOMContentLoaded', function() {
+                document.querySelectorAll('[data-lottie-path]').forEach(function(el) {
+                    lottie.loadAnimation({ container: el, renderer: 'svg', loop: true, autoplay: true, path: el.getAttribute('data-lottie-path') });
+                });
+            });
+            </script>
+        </div>
+    </section>
+
+    <!-- ============ SERVICES & FEATURES (sub-trade, parent inherited) ============ -->
+    {kind === 'sub' && effectiveLanding && svcCards.length > 0 && (
+    <section id="services" style="padding: 96px 0; background: #f9fafb;">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <div class="text-center mb-12">
+                <span class="inline-block text-xs font-bold tracking-[0.12em] uppercase text-brand mb-3">Services &amp; Features</span>
+                <h2 class="text-[40px] font-semibold text-[#1f2937] leading-[1.2]">All Sophiie services for {effectiveLanding.industryLabel.toLowerCase()}</h2>
+                <p class="text-base text-[#4b5563] mt-4 max-w-2xl mx-auto">{svcCards.length} dedicated AI services tailored to {effectiveLanding.industryLabel.toLowerCase()} businesses.</p>
+            </div>
+            <div class="svc-filter" x-data="{ expanded: false }" :data-collapsed="expanded ? null : true">
+                {SVC_TABS.map(tab => (
+                    <input type="radio" name="svc-filter" id={tab.id === 'all' ? 'svc-all' : `svc-${tab.id}`} class="svc-radio" checked={tab.id === 'all'} @change="expanded = false"/>
+                ))}
+                <div class="flex flex-wrap justify-center mb-10" aria-label="Filter services by category">
+                    <div class="svc-track">
+                        {SVC_TABS.filter(tab => tab.id === 'all' || presentCats.has(tab.id as any)).map(tab => (
+                            <label for={tab.id === 'all' ? 'svc-all' : `svc-${tab.id}`} class="svc-tab">{tab.label}</label>
+                        ))}
+                    </div>
+                </div>
+                <div class="svc-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    {svcCards.map(c => (
+                        <a href={`/trade/${c.slug}`} data-svc={c.cat} class="svc-card group bg-white rounded-2xl border border-gray-100 p-6 shadow-[0_1px_2px_rgba(15,25,51,0.04)] hover:border-brand-light hover:shadow-[0_8px_24px_-8px_rgba(43,132,180,0.25)] transition-all">
+                            <h3 class="text-[18px] font-semibold text-[#1f2937] leading-[24px] mb-2 group-hover:text-brand transition-colors">{c.title}</h3>
+                            <p class="text-sm text-[#4b5563] leading-[22px] line-clamp-3 mb-4">{c.desc}</p>
+                            <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#206387] group-hover:text-brand transition-colors">
+                                Learn more
+                                <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                            </span>
+                        </a>
+                    ))}
+                </div>
+                {svcCards.length > 9 && (
+                    <div class="text-center mt-10" x-show="!expanded" x-cloak>
+                        <button type="button" class="svc-load-more" @click="expanded = true">Load More</button>
+                    </div>
+                )}
+            </div>
+        </div>
+    </section>
+    )}
+
+    <!-- ============ SUB FAQ ============ -->
+    <section style="padding: 80px 0;" x-data="{ activeFaq: null }">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <div class="flex flex-col lg:flex-row gap-0">
+                <div style="width: 603px; flex-shrink: 0;">
+                    <h2 class="text-[48px] font-semibold text-[#1f2937] leading-[60px] mb-4">Common Questions</h2>
+                    <p class="text-base text-[#4b5563] leading-6">Find quick answers to questions about how Sophiie AI works for your trade business.</p>
+                </div>
+                <div style="width: 513px; flex-shrink: 0;" class="space-y-3">
+                    {industry.faqs.map((faq: any, idx: number) => (
+                        <div class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden">
+                            <button @click={`activeFaq = activeFaq === ${idx} ? null : ${idx}`} class="w-full flex justify-between items-center p-5 text-left">
+                                <span class="font-medium text-[#111827] text-lg leading-[28px] pr-4">{faq.q}</span>
+                                <svg class="w-5 h-5 text-brand flex-shrink-0 transition-transform" :class={`{ 'rotate-180': activeFaq === ${idx} }`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                            </button>
+                            <div x-show={`activeFaq === ${idx}`} x-collapse x-cloak class="px-5 pb-5 text-gray-500 text-sm leading-relaxed">
+                                {faq.a}
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ WORK SMARTER CTA ============ -->
+    <section class="relative overflow-hidden" style="padding: 120px 0 88px; background: linear-gradient(to right, #36a5e1 0%, transparent 100%);">
+        <div class="max-w-[1140px] mx-auto px-3">
+            <div class="bg-white rounded-2xl" style="padding: 0 30px; height: 442px; overflow: visible;">
+                <div class="flex flex-col lg:flex-row items-center" style="height: 100%;">
+                    <div style="width: 634px; flex-shrink: 0; padding: 20px 20px 20px 0;">
+                        <h2 class="text-[36px] font-semibold text-brand leading-[39.6px] mb-4">Work Smarter, Not Harder with Sophiie</h2>
+                        <p class="text-base text-[#182230] leading-6 mb-6">Sophiie is built to support the trades industry, giving you the freedom to focus on your craft while she handles the admin.</p>
+                        <a href="/free-demo-alt" class="inline-flex items-center px-6 py-[14px] bg-[#2b84b4] text-white font-semibold rounded-[10px] hover:bg-brand-dark transition-all text-base">Chat to Sophiie</a>
+                    </div>
+                    <div style="width: 422px; flex-shrink: 0;" class="flex justify-center">
+                        <img src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68e51feb87670d73d9f71e47_phone.webp" alt="Sophiie on phone" width="347" height="725" loading="lazy" style="width: 347px; height: 725px; object-fit: contain;"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </>
+)}
+
+{relatedTrades.length > 0 && (
+<!-- ============ OTHER INDUSTRIES WE SERVE (pillar pages of related industries) ============ -->
+<section
+    style="padding: 96px 0;"
+    x-data="{
+        atStart: true,
+        atEnd: false,
+        page: 0,
+        pages: 1,
+        update() {
+            const el = this.$refs.tradeSlider;
+            if (!el) return;
+            const visible = el.clientWidth;
+            const total = el.scrollWidth;
+            const left = el.scrollLeft;
+            this.atStart = left < 4;
+            this.atEnd = left + visible >= total - 4;
+            this.pages = Math.max(1, Math.ceil(total / Math.max(1, visible)));
+            this.page = Math.min(this.pages - 1, Math.round(left / Math.max(1, visible)));
+        },
+        scrollDir(dir) {
+            const el = this.$refs.tradeSlider;
+            if (!el) return;
+            el.scrollBy({ left: dir * el.clientWidth * 0.9, behavior: 'smooth' });
+        },
+        goPage(i) {
+            const el = this.$refs.tradeSlider;
+            if (!el) return;
+            el.scrollTo({ left: i * el.clientWidth, behavior: 'smooth' });
+        },
+        init() {
+            const el = this.$refs.tradeSlider;
+            if (!el) return;
+            // Defer to allow layout + IndustryCard widths to settle.
+            requestAnimationFrame(() => this.update());
+            el.addEventListener('scroll', () => this.update(), { passive: true });
+            window.addEventListener('resize', () => this.update());
+        }
+    }"
+>
+    <div class="max-w-[1140px] mx-auto px-3">
+        <div class="mb-10 md:mb-12">
+            <h2 class="text-[32px] md:text-[48px] font-semibold text-[#1f2937] leading-[1.1]">Other Industries We Serve</h2>
+        </div>
+
+        <!-- Carousel with edge peek/fade gradients + side-overlay arrow controls -->
+        <div
+            class="relative carousel-edge-fade"
+            :data-at-start="atStart"
+            :data-at-end="atEnd"
+            tabindex="0"
+            role="region"
+            aria-label="Other industries carousel"
+            @keydown.left.prevent="scrollDir(-1)"
+            @keydown.right.prevent="scrollDir(1)"
+            @keydown.home.prevent="goPage(0)"
+            @keydown.end.prevent="goPage(pages - 1)"
+        >
+            <button
+                @click="scrollDir(-1)"
+                :disabled="atStart"
+                :aria-disabled="atStart"
+                aria-label="Previous industries"
+                class="carousel-arrow carousel-arrow--left absolute left-2 md:left-4 top-1/2 -translate-y-1/2 z-10 w-14 h-14 rounded-full bg-white border border-gray-200 shadow-[0_2px_8px_rgba(15,25,51,0.12)] flex items-center justify-center transition-all"
+                :class="atStart ? 'opacity-40 cursor-not-allowed' : 'hover:bg-gray-50 hover:border-gray-300 hover:shadow-[0_4px_12px_rgba(15,25,51,0.18)] active:bg-gray-100'"
+            >
+                <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <button
+                @click="scrollDir(1)"
+                :disabled="atEnd"
+                :aria-disabled="atEnd"
+                aria-label="Next industries"
+                class="carousel-arrow carousel-arrow--right absolute right-2 md:right-4 top-1/2 -translate-y-1/2 z-10 w-14 h-14 rounded-full bg-white border border-gray-200 shadow-[0_2px_8px_rgba(15,25,51,0.12)] flex items-center justify-center transition-all"
+                :class="atEnd ? 'opacity-40 cursor-not-allowed' : 'hover:bg-gray-50 hover:border-gray-300 hover:shadow-[0_4px_12px_rgba(15,25,51,0.18)] active:bg-gray-100'"
+            >
+                <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </button>
+
+            <div
+                x-ref="tradeSlider"
+                class="flex gap-8 overflow-x-auto hide-scrollbar pb-1 focus:outline-none"
+                style="scroll-snap-type: x mandatory; scroll-padding: 0 8px;"
+            >
+                {relatedTrades.map((t) => (
+                    <IndustryCard href={t.href} img={t.img} alt={t.alt} title={t.title} description={t.description} />
+                ))}
+            </div>
+        </div>
+
+        <!-- Page dot indicators (only when multiple pages) -->
+        <div class="flex justify-center gap-2 mt-8" x-show="pages > 1" x-cloak>
+            <template x-for="i in pages" :key="i">
+                <button
+                    type="button"
+                    @click="goPage(i - 1)"
+                    :aria-label="'Go to page ' + i"
+                    :aria-current="page === i - 1 ? 'true' : 'false'"
+                    class="h-2.5 rounded-full transition-all"
+                    :class="page === i - 1 ? 'w-8 bg-[#2b84b4]' : 'w-2.5 bg-gray-300 hover:bg-gray-400'"
+                ></button>
+            </template>
+        </div>
     </div>
 </section>
+)}
 
 </main>
 

@@ -15,7 +15,7 @@
     },
     {
       "title": "Client-Specific Invoice Templates",
-      "desc": "Sophiie remembers each client's billing preferences and automatically applies their preferred invoice format, just like [AI Invoice Generator for Builders](/industries-why-sophiies/invoicing-for-builders) does for construction clients.",
+      "desc": "Sophiie remembers each client's billing preferences and automatically applies their preferred invoice format, just like [AI Invoice Generator for Builders](/trade/invoicing-for-builders) does for construction clients.",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/content-3.jpg"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "q": "Does it automatically add GST to invoices?",
-      "a": "Yes. Sophiie calculates and adds GST automatically based on your ABN status and the job's taxable components, just like [AI Invoice Generator for Plumbers](/industries-why-sophiies/invoicing-for-plumbers) does for plumbing invoices."
+      "a": "Yes. Sophiie calculates and adds GST automatically based on your ABN status and the job's taxable components, just like [AI Invoice Generator for Plumbers](/trade/invoicing-for-plumbers) does for plumbing invoices."
     },
     {
       "q": "Can I invoice multiple jobs for the same client together?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/customer-crm-for-handyman",
+      "href": "/trade/customer-crm-for-handyman",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
       "alt": "AI CRM Management for Handyman",
       "title": "AI CRM Management for Handyman",
       "description": "24/7 AI Office Manager for Handyman"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-handyman",
+      "href": "/trade/jobs-manager-for-handyman",
       "img": "https://sophie-trade-images.b-cdn.net/handyman/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Handyman",
       "title": "AI Jobs Manager for Tradies for Handyman",
       "description": "24/7 AI Office Manager for Handyman"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-junk-removal",
+      "href": "/trade/invoicing-for-junk-removal",
       "img": "https://sophie-trade-images.b-cdn.net/junk-removal/trade-banner.jpg",
       "alt": "AI Invoice Generator for Junk Removal",
       "title": "AI Invoice Generator for Junk Removal",
       "description": "24/7 AI Office Manager for Junk Removal"
     },
     {
-      "href": "/industries-why-sophiies/invoicing-for-landscapers",
+      "href": "/trade/invoicing-for-landscapers",
       "img": "https://sophie-trade-images.b-cdn.net/landscapers/trade-banner.jpg",
       "alt": "AI Invoice Generator for Landscaping",
       "title": "AI Invoice Generator for Landscaping",

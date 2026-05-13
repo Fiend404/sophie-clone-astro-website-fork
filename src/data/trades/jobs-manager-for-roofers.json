@@ -10,7 +10,7 @@
   "features": [
     {
       "title": "Roof Type & Skill Matching",
-      "desc": "Sophiie automatically matches each roofing enquiry to the right roofer based on their specific skills — metal roofing, tile replacement, guttering, or flat roofs — just like it does for [AI Jobs Manager for Tradies for Builders](/industries-why-sophiies/jobs-manager-for-builders).",
+      "desc": "Sophiie automatically matches each roofing enquiry to the right roofer based on their specific skills — metal roofing, tile replacement, guttering, or flat roofs — just like it does for [AI Jobs Manager for Tradies for Builders](/trade/jobs-manager-for-builders).",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/content-5.jpg"
     },
     {
@@ -50,7 +50,7 @@
     {
       "num": "03",
       "title": "Match jobs to the right roofer",
-      "desc": "Sophiie assigns each job to the most suitable roofer based on skill match, location proximity, and current workload, just as it does for [AI Jobs Manager for Tradies for Carpenters](/industries-why-sophiies/jobs-manager-for-carpenters).",
+      "desc": "Sophiie assigns each job to the most suitable roofer based on skill match, location proximity, and current workload, just as it does for [AI Jobs Manager for Tradies for Carpenters](/trade/jobs-manager-for-carpenters).",
       "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "q": "Does it handle weather-related postponements?",
-      "a": "Yes. When rain or high winds force rescheduling, Sophiie automatically moves affected roofing jobs to the next suitable day and notifies customers via SMS, similar to how [AI Jobs Manager for Tradies for Painters](/industries-why-sophiies/jobs-manager-for-painters) manages weather delays."
+      "a": "Yes. When rain or high winds force rescheduling, Sophiie automatically moves affected roofing jobs to the next suitable day and notifies customers via SMS, similar to how [AI Jobs Manager for Tradies for Painters](/trade/jobs-manager-for-painters) manages weather delays."
     },
     {
       "q": "Will roofers get all the material details they need?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/ai-phone-answering-for-roofers",
+      "href": "/trade/ai-phone-answering-for-roofers",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
       "alt": "AI Phone Answering for Roofing",
       "title": "AI Phone Answering for Roofing",
       "description": "24/7 AI Office Manager for Roofing"
     },
     {
-      "href": "/industries-why-sophiies/ai-text-messaging-for-roofers",
+      "href": "/trade/ai-text-messaging-for-roofers",
       "img": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
       "alt": "AI Text Messaging for Roofing",
       "title": "AI Text Messaging for Roofing",
       "description": "24/7 AI Office Manager for Roofing"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-solar-installers",
+      "href": "/trade/jobs-manager-for-solar-installers",
       "img": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Solar",
       "title": "AI Jobs Manager for Tradies for Solar",
       "description": "24/7 AI Office Manager for Solar"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-window-cleaners",
+      "href": "/trade/jobs-manager-for-window-cleaners",
       "img": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Window Cleaning",
       "title": "AI Jobs Manager for Tradies for Window Cleaning",

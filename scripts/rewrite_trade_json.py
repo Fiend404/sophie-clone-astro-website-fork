@@ -36,7 +36,7 @@ Usage:
         --files-from /tmp/all-trade-paths.txt --workers 20 --top-k-related 15
 
 Internal links are embedded as MARKDOWN in features[].desc and faqs[].a:
-    [anchor text](/industries-why-sophiies/<slug>)
+    [anchor text](/trade/<slug>)
 The Astro template currently renders these as plain text. To make them
 clickable, add a markdown-to-html parse step (e.g. marked or remark) at
 render time or at build time before writing the JSON.
@@ -214,7 +214,7 @@ product.
 
 Internal linking rule: weave 2–4 markdown links across features[].desc and
 faqs[].a using:
-  [anchor text](/industries-why-sophiies/<related-slug>)
+  [anchor text](/trade/<related-slug>)
 Only link to slugs from the Related pages list above. Never fabricate slugs.
 Anchor text is the related page's product name (title case), not generic
 phrases like "click here" or "learn more". At most ONE internal link per
@@ -229,7 +229,7 @@ Expected output (exactly this shape, counts match input):
   "features": [
     {
       "title": "Automatic Job Scheduling",
-      "desc": "Every enquiry is slotted into the first available electrician's calendar based on location, licence class, and existing bookings — no manual diary juggling. Works hand-in-hand with [Electrician Dispatch Software](/industries-why-sophiies/electrician-dispatch-software) once jobs need to hit the road."
+      "desc": "Every enquiry is slotted into the first available electrician's calendar based on location, licence class, and existing bookings — no manual diary juggling. Works hand-in-hand with [Electrician Dispatch Software](/trade/electrician-dispatch-software) once jobs need to hit the road."
     },
     {
       "title": "Smart Reschedule Handling",
@@ -237,7 +237,7 @@ Expected output (exactly this shape, counts match input):
     },
     {
       "title": "Travel-Aware Time Blocks",
-      "desc": "Scheduled jobs include realistic travel buffers between suburbs so back-to-back electrical callouts never clash or leave your team stranded in traffic. Customer history from your [Electrician CRM](/industries-why-sophiies/electrician-crm) is pulled in automatically so repeat visits skip repeat questions."
+      "desc": "Scheduled jobs include realistic travel buffers between suburbs so back-to-back electrical callouts never clash or leave your team stranded in traffic. Customer history from your [Electrician CRM](/trade/electrician-crm) is pulled in automatically so repeat visits skip repeat questions."
     }
   ],
   "steps": [
@@ -265,7 +265,7 @@ Expected output (exactly this shape, counts match input):
     },
     {
       "q": "Will customers get confirmation of their scheduled time?",
-      "a": "Yes. As soon as Sophiie books the job, the customer receives an SMS with the electrician's name, scheduled time window, and a self-service link to reschedule — the same link used by [Electrician Booking Software](/industries-why-sophiies/electrician-booking-software)."
+      "a": "Yes. As soon as Sophiie books the job, the customer receives an SMS with the electrician's name, scheduled time window, and a self-service link to reschedule — the same link used by [Electrician Booking Software](/trade/electrician-booking-software)."
     }
   ]
 }
@@ -303,7 +303,7 @@ def build_prompt(
             + "\n"
             + "Internal linking rule:\n"
             "- Weave 2–4 markdown links across features[].desc and faqs[].a,\n"
-            "  using [anchor](/industries-why-sophiies/<slug>).\n"
+            "  using [anchor](/trade/<slug>).\n"
             "- Only link to slugs from the list above. Never fabricate slugs.\n"
             "- Anchor text should be the related page's product name (title case),\n"
             "  not generic phrases like \"click here\" or \"learn more\".\n"

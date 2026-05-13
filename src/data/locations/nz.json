@@ -4,27 +4,266 @@
   "countryCode": "NZ",
   "flag": "/flags/nz.svg",
   "pageTitle": "AI Virtual Receptionist for NZ Trade Businesses | 24/7 Call Answering & Booking",
-  "metaDescription": "Sophiie is New Zealand's leading AI virtual receptionist for trade businesses. Automate 24/7 call answering, job booking, scheduling and customer communication.",
-  "heroTitle": "New Zealand's Best AI Virtual Receptionist Built for Electricians, Plumbers & HVAC",
-  "heroSubtitle": "The AI office manager built for Kiwi trade businesses — answers calls 24/7, books jobs, sends quotes and manages your admin while you're on site.",
-  "workflowTitle": "How Sophiie Helps NZ Trade Businesses",
+  "metaDescription": "The essential job management software for NZ trades. Automate everything from 24/7 call answering and customer communications to intelligent scheduling and accurate lead qualification, ensuring peak operational efficiency.",
+  "heroH1": "The NZ’s Best AI Virtual Receptionist Built for Electricians, Plumbers & HVAC",
+  "heroSubtitle": "The essential job management software for NZ trades. Automate everything from 24/7 call answering and customer communications to intelligent scheduling and accurate lead qualification, ensuring peak operational efficiency.",
+  "heroBgImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692598d4eee32deac38c2d82_bg%20(2).webp",
+  "heroPhotoImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692d984dfdb00fc561f16491_Rectangle%20124%20(10).webp",
+  "heroChips": [
+    "Never Miss a Call",
+    "24/7 Availability",
+    "Handles up to 10,000 Calls at Once"
+  ],
+  "phoneFormTitle": "Receive a phone call from Sophiie",
+  "workflowTitle": "How Sophiie Helps the NZ Trade Businesses",
+  "workflowSubtitle": "",
   "workflowItems": [
-    { "title": "24/7 Call Answering", "desc": "Sophiie answers every call across NZ — no more missed enquiries from Auckland to Queenstown." },
-    { "title": "Instant Job Booking", "desc": "Jobs are booked into your calendar automatically based on availability and service regions." },
-    { "title": "Automated Quoting", "desc": "Quotes are generated and sent to customers on the spot — before your competitors even pick up." },
-    { "title": "Smart Scheduling", "desc": "Crew schedules managed intelligently with travel time, availability and job priority factored in." }
+    {
+      "title": "Round-the-clock lead triage",
+      "desc": "Never miss a callagain, even outside of business hours. Sophiie’s AI answers inquiries 24/7, qualifying each potential job with smart, trade-specific questions, and instantly captures every opportunity across New Zealand.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6925a03157a982edfa0f4f01_Content%202.svg",
+      "ctaText": "Learn more",
+      "ctaHref": "/services/ai-phone-answering"
+    },
+    {
+      "title": "Efficient scheduling and dispatch",
+      "desc": "Sophiie auto-books the appointmentsfor all your service calls and construction projects, placing them directly onto your team's digital calendar. The system sends immediate branded confirmations and proactive reminders, which reduce client no-shows, and significantly increase your NZ technicians' daily productivity.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6925a004adb3beedfe906a56_Content%206.svg",
+      "ctaText": "Learn more",
+      "ctaHref": "/services/smart-scheduling"
+    },
+    {
+      "title": "Sophiie’s intelligent call transfer",
+      "desc": "Every inbound inquiry is precisely filtered. Sophiie will instantly transfer the conversation to the optimal team member, technician, or manager even routing critical urgent calls to designated on-call staff set up within your central dashboard.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/69259fec02375cb865849df1_Content%203.svg",
+      "ctaText": "Learn more",
+      "ctaHref": "/services/ai-phone-answering"
+    },
+    {
+      "title": "One hub for job communications",
+      "desc": "Keep all yourcommunications in one placefor a comprehensive digital audit trail. All received calls, client emails, and text messages are logged within the specific job file. Your NZ business team gains full context on every service history and ongoing project, ensuring customers stay fully informed 24/7.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/6925a0a50edc68bffd3017d9_Content%206%20(1).svg",
+      "ctaText": "Learn more",
+      "ctaHref": "/services/ai-email-responder"
+    }
   ],
-  "coverageTitle": "Proudly Supporting Trade Businesses Across NZ",
-  "coverageDesc": "From Auckland sparkies to Christchurch plumbers, Wellington builders to Dunedin HVAC techs — Sophiie supports trades across both islands.",
-  "solutionsTitle": "Best AI-Powered Solutions for Trade Industry in NZ",
-  "solutions": [
-    { "title": "AI Phone Answering", "desc": "Every call answered professionally, every time.", "href": "/services/ai-phone-answering" },
-    { "title": "Smart Scheduling", "desc": "Jobs booked and crews dispatched automatically.", "href": "/services/smart-scheduling" },
-    { "title": "Customer CRM", "desc": "Every customer interaction tracked in one place.", "href": "/services/customer-crm" },
-    { "title": "Jobs Manager", "desc": "Create, assign and track jobs from start to finish.", "href": "/services/jobs-manager" },
-    { "title": "Invoicing", "desc": "Generate invoices and sync with Xero on autopilot.", "href": "/services/invoicing" },
-    { "title": "Quoting", "desc": "Professional quotes sent in seconds, not days.", "href": "/services/quoting" }
+  "regionsTitle": "Proudly Supporting TradeBusinesses Across NZ",
+  "regionsSubtitle": "Built for New Zealand's fast-moving trade industries, Sophiie AI handles high call volumes, communications, and seamless job transfers for local Plumbers, Electricians, and HVAC contractors.",
+  "regions": [
+    {
+      "title": "Auckland & Upper North Island",
+      "desc": "Supporting high-volume trade businesses from Auckland to Hamilton and Tauranga with AI call answering, automated scheduling, and seamless job transfers designed for local NZ tradies and operators.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692d997579458ca5fffc5c05_Rectangle%20124%20(14).webp"
+    },
+    {
+      "title": "Canterbury & The South Island",
+      "desc": "From Christchurch to Dunedin and Queenstown, we help trade businesses across the South Island manage calls, bookings, and client updates with ease during peak hours or after-hours demand.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692e80f6ec5b6777718f025a_Rectangle%20124%20(16).webp"
+    },
+    {
+      "title": "Wellington & Central North Island",
+      "desc": "Supporting trade businesses from the Capital (Wellington) across the Central Plateau. Sophiie captures every enquiry and transfers jobs automatically, keeping schedules full and customers informed throughout the region.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692d994970000f9da0ec656f_Rectangle%20124%20(12).webp"
+    },
+    {
+      "title": "All NZ Trades & Rural Service",
+      "desc": "From small towns to major commercial centers, Sophiie helps all NZ trade businesses streamline call transfers and bookings with AI scheduling that can handle any volume, ensuring no job is ever missed, regardless of location.",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/692d993344b0287c5b51bfc5_Rectangle%20124%20(11).webp"
+    }
   ],
-  "ctaTitle": "Keep losing customers?",
-  "ctaDesc": "Kiwi tradies are booking more jobs and growing faster with Sophiie. Book a free demo and see why."
+  "stats": [
+    {
+      "value": "250,000+",
+      "label": "Calls Answered"
+    },
+    {
+      "value": "99.9%",
+      "label": "Uptime"
+    },
+    {
+      "value": "120,000+",
+      "label": "Leads Captured"
+    },
+    {
+      "value": "<1 sec",
+      "label": "Response Time"
+    }
+  ],
+  "pillarsTitle": "Best AI-Powered Solutions for Trade Industry in NZ",
+  "pillarsSubtitle": "",
+  "pillars": [
+    {
+      "title": "AI for Bricklaying Contractors",
+      "desc": "Boost your bricklaying business with AI that handles calls, scheduling, quotes, and job management to keep projects moving smoothly.",
+      "href": "/trade/bricklaying",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255ae4c797f749c232061f_image%20-%202025-11-25T125933.237.jpg"
+    },
+    {
+      "title": "AI Tools & Solutions for Arborists",
+      "desc": "AI tools that help arborists manage bookings, answer calls instantly, and schedule tree work faster for safer, more efficient operations.",
+      "href": "/trade/arborist",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925539e8029f84e594d70ad_image%20(91).jpg"
+    },
+    {
+      "title": "AI for Builders",
+      "desc": "AI-powered tools that help builders streamline calls, manage job schedules, and stay responsive to clients throughout every project stage.",
+      "href": "/trade/builders-job",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255e14f449e04a623a42c4_image%20-%202025-11-25T131242.057.jpg"
+    },
+    {
+      "title": "AI Tools for Electricians",
+      "desc": "AI solutions that help electricians respond instantly to urgent fault calls, automate scheduling, and capture more high-value jobs.",
+      "href": "/trade/electricians",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6924501205a9a3c71accb77a_electri-img.jpg"
+    },
+    {
+      "title": "AI for Plumbers",
+      "desc": "AI for plumbers that captures emergency calls instantly, automates job scheduling, and helps you secure more high-value plumbing work.",
+      "href": "/trade/plumber",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69254715b77c21d1739f3e5e_image%20(82).jpg"
+    },
+    {
+      "title": "AI for HVAC Business​",
+      "desc": "AI tools that help HVAC and air-conditioning technicians answer calls instantly, manage bookings, and respond faster to urgent cooling and heating jobs.",
+      "href": "/trade/air-conditioning-hvac",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692466d89b4cc953fd32bdc3_air-conditionar-card.jpg"
+    },
+    {
+      "title": "AI Tools for Landscaping​",
+      "desc": "AI solutions that help landscapers secure more bookings, manage scheduling, and respond faster to client inquiries year-round.",
+      "href": "/trade/landscaping",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258289d9b6ad65ad8cca95_image%20-%202025-11-25T154843.501.jpg"
+    },
+    {
+      "title": "AI Tools & Solutions for Carpenters",
+      "desc": "AI solutions designed to help carpenters automate calls, manage bookings, and stay organised while taking on more high-value jobs.",
+      "href": "/trade/carpenters",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692562bad17a7cc08013b320_image%20-%202025-11-25T133258.910.jpg"
+    },
+    {
+      "title": "AI for Cleaning Business",
+      "desc": "AI tools that help cleaning businesses secure more bookings, automate inquiries, and stay organised with faster job scheduling.",
+      "href": "/trade/cleaners",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925676781684d98b04b9155_image%20-%202025-11-25T135256.583.jpg"
+    },
+    {
+      "title": "AI Tools for Fire Service Ops",
+      "desc": "AI tools that support fire service contractors with instant call answering, job scheduling, and improved compliance workflows.",
+      "href": "/trade/fire-services",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925773f4abf5eccfa8847d9_image%20-%202025-11-25T150034.599.jpg"
+    },
+    {
+      "title": "AI Tools for Flooring Specialists",
+      "desc": "AI that helps flooring specialists manage client inquiries, book jobs faster, and streamline operations from quote to installation.",
+      "href": "/trade/flooring",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257a3d7078bc023ebebbab_image%20-%202025-11-25T151316.373.jpg"
+    },
+    {
+      "title": "AI for Painters",
+      "desc": "AI-powered solutions that help painters manage calls, schedule jobs faster, and stay fully booked with less admin.",
+      "href": "/trade/professional-painters",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258bd0c7a06d185eb6ad19_image%20-%202025-11-25T162819.191.jpg"
+    },
+    {
+      "title": "AI Receptionist for Handyman Services",
+      "desc": "AI tools for handymen and property maintenance pros to automate calls, capture more jobs, and simplify day-to-day scheduling.",
+      "href": "/trade/handyman-property-maintenance",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69257df26e511284e6f82313_image%20-%202025-11-25T152908.832.jpg"
+    },
+    {
+      "title": "AI tools for Plasterers",
+      "desc": "AI tools for plasterers to handle calls, manage bookings, and keep jobs running smoothly without admin delays.",
+      "href": "/trade/plastering",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258504e86301a387ba48f6_image%20-%202025-11-25T155918.380.jpg"
+    },
+    {
+      "title": "AI Tools for Pool Cleaners",
+      "desc": "AI tools that help pool maintenance specialists automate client communication, streamline bookings, and manage recurring jobs with ease.",
+      "href": "/trade/pool-maintenance",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258905e5e2a020c6b73d46_image%20-%202025-11-25T161623.803.jpg"
+    },
+    {
+      "title": "AI Tools for Fencing Contractors",
+      "desc": "AI-powered tools that help fencing contractors handle inquiries faster, streamline quotes, and keep projects on schedule.",
+      "href": "/trade/fencing",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925744f7078bc023ebc9f07_image%20-%202025-11-25T144758.679.jpg"
+    },
+    {
+      "title": "AI Tools for Concrete Specialists",
+      "desc": "AI for concreters that automates calls, manages schedules, and helps you secure more jobs without the admin overload.",
+      "href": "/trade/concreting",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69256f29d72ae105a9d65797_image%20-%202025-11-25T142602.642.jpg"
+    },
+    {
+      "title": "AI Tools for Roofing Companies",
+      "desc": "AI tools that help roofing contractors capture urgent calls, book inspections faster, and streamline job management from start to finish.",
+      "href": "/trade/roofing",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/692571b841fadfa837a80726_image%20-%202025-11-25T143658.887.jpg"
+    }
+  ],
+  "audioTitle": "Listen to Sophiie answer the phone live",
+  "audioSubtitle": "",
+  "audioSamples": [
+    {
+      "name": "Elite Electrical",
+      "role": "Electrician",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0f7d5b15eaecf0809ba3b_listen-img6.webp",
+      "audio": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1e2102c09de416cfbd90b_elite-electrical.mp3"
+    },
+    {
+      "name": "Imperial Painting",
+      "role": "Painter",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0f7d599a7c3d47c209afa_listen-img7.webp",
+      "audio": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1e2334fd072e75829b963_imperial-painting.mp3"
+    },
+    {
+      "name": "Master Plumbing",
+      "role": "Plumber",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0f7d622d1e3eccf150364_listen-img8.webp",
+      "audio": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1e25b6a7c6ab378b78fdd_master-plumbing.mp3"
+    },
+    {
+      "name": "Prime Building Projects",
+      "role": "Builder",
+      "img": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f0f7d66c78a5cbf8b46c7d_listen-img9.webp",
+      "audio": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1e27d3b621db6589b903f_prime-building-projects.mp3"
+    }
+  ],
+  "darkCta": {
+    "title": "Keep losing customers?",
+    "subtitle": "Just stop it. Don't let them go to your competitor."
+  },
+  "faqTitle": "Frequently asked questions",
+  "faqs": [
+    {
+      "q": "Will I need to change my current NZ business number?",
+      "a": "No, you keep your existing NZ business number. You simply route or forward calls to Sophiie by time of day or based on call conditions, so customers dial the same line."
+    },
+    {
+      "q": "What if someone asks for a human?",
+      "a": "Sophiie does a warm transfer. Offer a call-back option or direct escalation to your team during your support hours. This ensures urgent NZ trade calls (like emergency plumbing or electrical issues) are transferred to a human when necessary."
+    },
+    {
+      "q": "How do bookings reach my calendar?",
+      "a": "Sophiie connects to your calendar and sends branded confirmations with reminders that reduce no-shows."
+    },
+    {
+      "q": "Can I customise the intake questions?",
+      "a": "Yes. Use trade business prompts so you capture the right details the first time whether it’s specific information about a heat pump fault, electrical job scope, or a quote request for a major NZ project."
+    },
+    {
+      "q": "Is our client data secure and private?",
+      "a": "Yes. Sophiie maintains robust security standards and ensures all client data and call transcripts are handled privately, giving you full audit control over your sensitive business information and call records."
+    },
+    {
+      "q": "Can Sophiie handle peak season demand and storm calls?",
+      "a": "Yes. Sophiie is built to handle volume. The system can handle up to 10,000 concurrent calls so your lines do not clog during peak periods, storm emergencies, or busy construction cycles."
+    }
+  ],
+  "bottomCta": {
+    "title": "AI Automation Built for NZ Businesses",
+    "subtitle": "Sophiie is the AI Office Manager for New Zealand trade businesses. It allows plumbers, electricians, and HVAC contractors to dedicate their time to skilled work while the system automates every step of their administration, ensuring smooth, efficient operations from start to finish.",
+    "ctaText": "Test Sophiie for Free!",
+    "ctaHref": "/free-demo-alt"
+  }
 }

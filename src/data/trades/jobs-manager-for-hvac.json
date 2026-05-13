@@ -15,7 +15,7 @@
     },
     {
       "title": "Smart Trade Matching",
-      "desc": "Sophiie matches each HVAC job to the right tradie based on licence class, service suburbs and availability, ensuring installs go to certified technicians. Similar matching logic powers [AI Jobs Manager for Tradies for Plumbing](/industries-why-sophiies/jobs-manager-for-plumbers) for other trades.",
+      "desc": "Sophiie matches each HVAC job to the right tradie based on licence class, service suburbs and availability, ensuring installs go to certified technicians. Similar matching logic powers [AI Jobs Manager for Tradies for Plumbing](/trade/jobs-manager-for-plumbers) for other trades.",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/content-3.jpg"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "q": "How does Sophiie match jobs to the right HVAC technician?",
-      "a": "Based on your team's loaded qualifications, service suburbs and availability, Sophiie ensures only certified technicians receive jobs they're licensed to perform. This specialised matching also benefits [AI Jobs Manager for Tradies for Electrical](/industries-why-sophiies/jobs-manager-for-electricians) businesses."
+      "a": "Based on your team's loaded qualifications, service suburbs and availability, Sophiie ensures only certified technicians receive jobs they're licensed to perform. This specialised matching also benefits [AI Jobs Manager for Tradies for Electrical](/trade/jobs-manager-for-electricians) businesses."
     },
     {
       "q": "Will customers get appointment confirmations?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/ai-phone-answering-for-hvac",
+      "href": "/trade/ai-phone-answering-for-hvac",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
       "alt": "AI Phone Answering for HVAC",
       "title": "AI Phone Answering for HVAC",
       "description": "24/7 AI Office Manager for HVAC"
     },
     {
-      "href": "/industries-why-sophiies/ai-text-messaging-for-hvac",
+      "href": "/trade/ai-text-messaging-for-hvac",
       "img": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
       "alt": "AI Text Messaging for HVAC",
       "title": "AI Text Messaging for HVAC",
       "description": "24/7 AI Office Manager for HVAC"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-appliance-repair",
+      "href": "/trade/jobs-manager-for-appliance-repair",
       "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Appliance Repair",
       "title": "AI Jobs Manager for Tradies for Appliance Repair",
       "description": "24/7 AI Office Manager for Appliance Repair"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-arborists",
+      "href": "/trade/jobs-manager-for-arborists",
       "img": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Arborist & Tree Services",
       "title": "AI Jobs Manager for Tradies for Arborist & Tree Services",

@@ -30,7 +30,7 @@
     },
     {
       "title": "Performance Analytics & Optimisation",
-      "desc": "Sophiie tracks job completion, customer feedback, and electrician performance to optimise future scheduling. It learns which sparkies excel at specific electrical work types, similar to how [AI Jobs Manager for Tradies for Plumbing](/industries-why-sophiies/jobs-manager-for-plumbers) refines plumber assignments.",
+      "desc": "Sophiie tracks job completion, customer feedback, and electrician performance to optimise future scheduling. It learns which sparkies excel at specific electrical work types, similar to how [AI Jobs Manager for Tradies for Plumbing](/trade/jobs-manager-for-plumbers) refines plumber assignments.",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/improve-customer.jpg"
     }
   ],
@@ -71,7 +71,7 @@
     },
     {
       "q": "Do customers get confirmation when a job is booked?",
-      "a": "Yes. Sophiie sends SMS confirmations with the electrician's name, scheduled time window, and a self-service reschedule link. It also reminds customers 24 hours before the appointment. For businesses managing multiple trades, the same functionality powers [AI Jobs Manager for Tradies for Builders](/industries-why-sophiies/jobs-manager-for-builders)."
+      "a": "Yes. Sophiie sends SMS confirmations with the electrician's name, scheduled time window, and a self-service reschedule link. It also reminds customers 24 hours before the appointment. For businesses managing multiple trades, the same functionality powers [AI Jobs Manager for Tradies for Builders](/trade/jobs-manager-for-builders)."
     },
     {
       "q": "Can I see and manage all my electricians' scheduled jobs in one place?",
@@ -80,28 +80,28 @@
   ],
   "otherTrades": [
     {
-      "href": "/industries-why-sophiies/ai-phone-answering-for-electricians",
+      "href": "/trade/ai-phone-answering-for-electricians",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
       "alt": "AI Phone Answering for Electrical",
       "title": "AI Phone Answering for Electrical",
       "description": "24/7 AI Office Manager for Electrical"
     },
     {
-      "href": "/industries-why-sophiies/ai-text-messaging-for-electricians",
+      "href": "/trade/ai-text-messaging-for-electricians",
       "img": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
       "alt": "AI Text Messaging for Electrical",
       "title": "AI Text Messaging for Electrical",
       "description": "24/7 AI Office Manager for Electrical"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-fencing",
+      "href": "/trade/jobs-manager-for-fencing",
       "img": "https://sophie-trade-images.b-cdn.net/fencing/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Fencing",
       "title": "AI Jobs Manager for Tradies for Fencing",
       "description": "24/7 AI Office Manager for Fencing"
     },
     {
-      "href": "/industries-why-sophiies/jobs-manager-for-fire-services",
+      "href": "/trade/jobs-manager-for-fire-services",
       "img": "https://sophie-trade-images.b-cdn.net/fire-services/trade-banner.jpg",
       "alt": "AI Jobs Manager for Tradies for Fire Services",
       "title": "AI Jobs Manager for Tradies for Fire Services",

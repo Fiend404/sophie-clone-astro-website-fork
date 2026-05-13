@@ -1,33 +1,169 @@
 {
   "slug": "troubleshooting",
   "pageTitle": "AI Troubleshooting Solutions | Sophiie AI",
-  "metaDescription": "Resolve common business issues quickly with Sophiie AI's automated troubleshooting solutions.",
+  "metaDescription": "Resolve common business issues quickly with Sophiie AI’s automated troubleshooting solutions.",
   "heroTitle": "AI Troubleshooter",
   "heroSubtitle": "AI-Driven Troubleshooting That Diagnoses Issues and Guides Customers Instantly",
+  "heroDescription": "Sophiie AI guides customers through troubleshooting steps, reducing support wait times and frustrations",
+  "heroImg": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f7532225f9b4a434033c79_troubleshoot-hero-img.webp",
+  "heroButtonText": "Learn More",
+  "heroButtonHref": "/free-demo-alt",
   "meetTitle": "Sophiie Handles Troubleshooting Like a Pro",
-  "meetDesc": "When customers call with problems, Sophiie walks them through solutions step by step — diagnosing issues, providing clear guidance and escalating to your team only when needed. Faster resolution, happier customers, less workload.",
+  "meetDesc": "Sophiie is equipped to make troubleshooting a breeze. From providing step-by-step guidance to escalating complex issues to your team, Sophiie ensures customers get the help they need quickly and professionally.",
+  "meetImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f74fd55a1fcbb7c426e23f_68efa16c676c571d24b7544c_tr-img0.webp",
   "featuresTitle": "How Sophiie Supports Troubleshooting",
+  "featuresSubtitle": "Sophiie simplifies troubleshooting for your business with features designed to resolve issues efficiently",
   "features": [
-    { "title": "Knowledge Hub Integration", "desc": "Sophiie accesses your troubleshooting guides and documentation to provide accurate, step-by-step solutions." },
-    { "title": "Clear Guidance", "desc": "Sophiie walks customers through fixes in plain language, adapting explanations to their level of understanding." },
-    { "title": "Channel Flexibility", "desc": "Troubleshooting support works across phone, chat and email — meeting customers wherever they are." },
-    { "title": "Efficient Escalation", "desc": "When an issue requires human expertise, Sophiie escalates with full diagnostic context so your team can resolve it faster." }
+    {
+      "title": "Knowledge Hub Integration",
+      "desc": "Sophiie uses your centralised knowledge base to provide accurate and reliable troubleshooting steps tailored to your business.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f75005e9aa19bfc03928ae_68efa34a0cea33ff7a8cb71a_tr-img1.webp"
+    },
+    {
+      "title": "Clear Guidance",
+      "desc": "She breaks down complex problems into easy-to-follow instructions for your customers.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f75015c8de0bcb4d736e69_68efa3724504daae9fc8e46f_tr-img2.webp"
+    },
+    {
+      "title": "Channel Flexibility",
+      "desc": "Customers can access support via phone, email, text, or chat, ensuring consistent help across all platforms.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f7501f913f931282ab8a78_68efa3991394e77624696a0c_tr-img3.webp"
+    },
+    {
+      "title": "Efficient Escalation",
+      "desc": "For issues requiring a human touch, Sophiie gathers all necessary details and forwards them to your team seamlessly.",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68f7502afda0ac1ba0e9960f_68efa3c17580bfe1b93542c0_tr-img4.webp"
+    }
   ],
+  "darkCta": {
+    "title": "Why Choose Sophiie for Troubleshooting?",
+    "text": "Sophiie ensures customers feel supported and confident when facing issues",
+    "image": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68ef7d9a44b040c82ab35055_cta.webp",
+    "buttonText": "Learn More",
+    "buttonHref": "/free-demo-alt"
+  },
   "whyChooseTitle": "Why Choose Sophiie for Troubleshooting?",
+  "whyChooseSubtitle": "Sophiie ensures customers feel supported and confident when facing issues",
   "whyChoose": [
-    { "title": "Quick Solutions", "desc": "Most common issues are resolved on the first interaction without needing a callback or ticket." },
-    { "title": "Consistency", "desc": "Every customer gets the same thorough, accurate troubleshooting process." },
-    { "title": "Enhanced Efficiency", "desc": "Your team only handles issues that truly need human expertise — everything else is automated." },
-    { "title": "Improved Customer Satisfaction", "desc": "Faster resolution times and clear communication keep customers happy and reduce churn." }
+    {
+      "title": "Quick Solutions",
+      "desc": "Minimise downtime by resolving problems faster.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68ef9afa9105ab1c9502cc1a_icon13.png"
+    },
+    {
+      "title": "Consistency",
+      "desc": "Deliver accurate, reliable guidance for every interaction.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68efa2a93de43d3b7ca263aa_icon18.png"
+    },
+    {
+      "title": "Enhanced Efficiency",
+      "desc": "Sophiie handles common troubleshooting tasks, freeing your team to focus on more complex cases.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68efa2d466de4f3d20437579_icon19.png"
+    },
+    {
+      "title": "Improved Customer Satisfaction",
+      "desc": "Clear, responsive support builds trust and loyalty.",
+      "icon": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68efa303d3a2f42434b5f346_icon20.png"
+    }
   ],
+  "blogTitle": "Latest Blog",
+  "blogPosts": [
+    {
+      "href": "/news/keep-autumn-cash-flow-steady-with-ai-hvac-invoice-reminders",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69e9cc953105f3a163ea0c87_outdoor%20hvac%20units.jpg",
+      "category": "Smart Business",
+      "title": "Keep Autumn Cash Flow Steady with AI HVAC Invoice Reminders",
+      "desc": "Late autumn is when unpaid summer invoices start catching up—but with AI invoice follow-up, chasing payments no longer has to eat into your day."
+    },
+    {
+      "href": "/news/secure-more-autumn-landscaping-work-by-sending-quotes-first",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69e828569427f8a561200122_pile%20of%20dry%20autumn%20leaves%20with%20leaf%20rake.jpg",
+      "category": "Smart Business",
+      "title": "Secure More Autumn Landscaping Work by Sending Quotes First",
+      "desc": "If you’re missing out on jobs during the autumn rush, AI job quote sending can help you win more work simply by being first to respond."
+    },
+    {
+      "href": "/news/ai-job-quotes-instant-estimates-for-landscaping-pros",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69df3edae511b373dbb75278_landscaper%20uses%20a%20leaf%20blower%20to%20clean%20fallen%20autumn%20leaves.jpg",
+      "category": "Smart Business",
+      "title": "AI Job Quotes: Instant Estimates for Landscaping Pros",
+      "desc": "Spending your evenings hunched over a laptop drafting emails instead of enjoying a cold one is a classic \"tradie tax,\" but AI job quote sending is the solution that lets you provide instant, professional estimates before you’ve even left the job site."
+    },
+    {
+      "href": "/news/how-ai-quote-sending-wins-commercial-electrical-jobs",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69df1b0584cda78bbcd712fc_electrician%20working%20on%20a%20switchboard.jpg",
+      "category": "Smart Business",
+      "title": "How AI Quote Sending Wins Commercial Electrical Jobs",
+      "desc": "In the competitive world of Australian commercial contracting, the difference between winning a massive fit-out and losing it to another sparky often comes down to speed—which is why AI quote sending is the ultimate tool for turning a site walkthrough into locking in the job before you’ve even left the driveway."
+    },
+    {
+      "href": "/news/send-plumbing-quotes-on-site-instantly-with-ai",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dda7b429f676d747154300_side-view-woman-working-as-plumb.jpg",
+      "category": "Smart Business",
+      "title": "Send Plumbing Quotes On-Site Instantly with AI",
+      "desc": "Stop losing jobs to the \"I'll get back to you\" limbo; use AI-powered quote sending to get professional pricing into your customer’s hands before you even leave the driveway."
+    },
+    {
+      "href": "/news/how-ai-speeds-up-hvac-quoting-during-the-autumn-rush",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dca778cd961e8fffb3fa25_hvac-technician-cleaning-a-split-type-aircon.jpg",
+      "category": "Smart Business",
+      "title": "How AI Speeds Up HVAC Quoting During the Autumn Rush",
+      "desc": "The autumn transition is the ultimate test for HVAC businesses: as customers flip their units from cooling to heating and find faults, AI-powered quote sending is the secret to clearing your backlog and locking in winter installs while your competitors are still stuck on paperwork."
+    },
+    {
+      "href": "/news/how-ai-helps-landscapers-create-detailed-job-quotes",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69dca4bf85187a07e41f161a_professional-gardener-trimming-h.jpg",
+      "category": "Smart Business",
+      "title": "How AI Helps Landscapers Create Detailed Job Quotes",
+      "desc": "Quoting landscaping jobs can be time-consuming and inconsistent, but AI job quote creation makes it faster, clearer, and easier to win more work."
+    },
+    {
+      "href": "/news/build-trust-with-ai-job-quote-creation-for-electricians",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69c6009d247ed36db5b9e782_male%20electrician%20working%20on%20an%20electrical%20panel.jpg",
+      "category": "Smart Business",
+      "title": "Build Trust with AI Job Quote Creation for Electricians",
+      "desc": "Winning electrical work often comes down to speed and clarity—and AI job quote creation helps you deliver both without stepping away from the tools."
+    },
+    {
+      "href": "/news/how-plumbers-use-ai-to-quote-on-the-spot",
+      "img": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69c5ff01763cce8b6d55e5f5_plumber%20fixing%20pipe%20leak%20under%20the%20sink.jpg",
+      "category": "Smart Business",
+      "title": "Speed Wins the Work: How Plumbers Use AI to Quote on the Spot",
+      "desc": "In plumbing, the job often goes to whoever responds first—and AI job quote creation helps you send accurate quotes on the spot without slowing down your day."
+    }
+  ],
+  "faqTitle": "Frequently asked questions",
+  "faqSubtitle": "Find quick answers to common questions about how Sophiie AI works",
   "faqs": [
-    { "q": "What types of troubleshooting can Sophiie handle?", "a": "Common product issues, service questions, setup guidance, connectivity problems, billing queries and any other issues documented in your knowledge base." },
-    { "q": "Can Sophiie provide customised troubleshooting solutions?", "a": "Yes. Sophiie uses your specific troubleshooting guides and adapts responses based on the customer's situation and history." },
-    { "q": "How does Sophiie reduce support workload?", "a": "By resolving common issues automatically, Sophiie reduces the number of tickets and calls your human support team needs to handle." },
-    { "q": "Can Sophiie troubleshoot both hardware and software issues?", "a": "Yes, provided the troubleshooting steps are documented in your knowledge base. Sophiie follows whatever guides you provide." },
-    { "q": "Is Sophiie available 24/7 for troubleshooting?", "a": "Yes. Customers can get troubleshooting help any time — nights, weekends and holidays included." },
-    { "q": "How does Sophiie ensure troubleshooting accuracy?", "a": "All troubleshooting steps come from your verified knowledge base. Sophiie follows the documented process exactly, ensuring consistent and accurate guidance." }
+    {
+      "q": "What types of troubleshooting can Sophiie handle?",
+      "a": "Sophiie provides step-by-step guidance for common issues, directs customers to solutions, and escalates complex cases."
+    },
+    {
+      "q": "Can Sophiie provide customised troubleshooting solutions?",
+      "a": "Yes, Sophiie follows predefined troubleshooting steps tailored to your business needs."
+    },
+    {
+      "q": "How does Sophiie reduce support workload?",
+      "a": "By answering FAQs, providing guided troubleshooting, and escalating only necessary cases, Sophiie saves time for your team."
+    },
+    {
+      "q": "Can Sophiie troubleshoot both hardware and software issues?",
+      "a": "Yes, as long as the troubleshooting steps are provided, Sophiie can guide customers through solutions."
+    },
+    {
+      "q": "Is Sophiie available 24/7 for troubleshooting?",
+      "a": "Yes, Sophiie provides instant troubleshooting assistance any time, day or night."
+    },
+    {
+      "q": "How does Sophiie ensure troubleshooting accuracy?",
+      "a": "Sophiie follows structured response flows set by your business to provide consistent and reliable solutions."
+    }
   ],
-  "ctaTitle": "Ready to Simplify Troubleshooting?",
-  "ctaDesc": "Let Sophiie handle first-line troubleshooting so your team can focus on complex issues. Book a free demo and see how Sophiie resolves problems in real time."
+  "bottomCta": {
+    "title": "Ready to Simplify Troubleshooting?",
+    "text": "Train Sophiie to troubleshoot like a pro and deliver the support your customers deserve. Let her handle the hard work while you focus on growing your business.",
+    "buttonText": "Learn More",
+    "buttonHref": "/free-demo-alt"
+  }
 }
