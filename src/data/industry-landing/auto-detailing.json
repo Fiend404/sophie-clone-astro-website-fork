@@ -2,166 +2,105 @@
   "slug": "auto-detailing",
   "industryLabel": "Auto Detailing",
   "pageTitle": "AI Office Manager for Auto Detailing Businesses | Sophiie AI",
-  "metaDescription": "Sophiie is the AI office manager for auto detailing shops. Answer calls 24/7, schedule coating appointments, send quotes and invoices automatically.",
+  "metaDescription": "Sophiie is the AI office manager for auto detailing shops — answer calls 24/7, schedule ceramic coatings, send quotes for PPF, and keep every customer message in one place.",
   "heroTitle": "AI Office Manager for Auto Detailing Businesses",
-  "heroSubtitle": "24/7 AI receptionist, scheduling and billing for detail shops and mobile detailers",
+  "heroSubtitle": "Make Every <strong>Car Shine</strong> with AI Virtual Receptionist",
   "heroImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
-  "introHeading": "Why auto detailing businesses run on Sophiie",
-  "introBody": "Auto detailing shops lose revenue every time a call goes to voicemail while buffers are running. Sophiie answers every enquiry 24/7, qualifies ceramic coating jobs from quick washes, and books appointments directly into your calendar before the customer hangs up. From fixed-location detail shops to mobile units working driveways, she handles the phones, scheduling and paperwork while your technicians perfect the finish.",
-  "painPoints": [
-    {
-      "title": "Missed calls while on the buffer",
-      "desc": "When you are machine polishing or wearing a respirator, you cannot answer the phone. Every missed call is a ceramic coating or paint correction job booking with your competitor instead.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "High-ticket job qualification",
-      "desc": "A basic wash takes an hour. A ceramic coating takes two days. Junior staff often cannot tell the difference, leaving high-value paint correction slots empty while booking low-margin jobs.",
-      "icon": "filter"
-    },
-    {
-      "title": "Costly no-show appointments",
-      "desc": "Empty bays cost money. When customers forget their booking, you lose half a day of revenue with no time to fill the slot from your waitlist.",
-      "icon": "calendar-x"
-    },
-    {
-      "title": "Late-night invoicing",
-      "desc": "After twelve hours correcting paint, auto detailing owners spend evenings writing invoices and hunting for customer contact details instead of recovering.",
-      "icon": "document"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Answer calls while you compound",
-      "desc": "Sophiie captures every call while you are machine polishing or in the spray booth, booking details directly without interrupting your flow.",
-      "icon": "headphones"
-    },
-    {
-      "title": "Qualify coatings from washes instantly",
-      "desc": "Sophiie asks the right questions to identify ceramic coating and paint correction enquiries, prioritising high-value jobs in your schedule.",
-      "icon": "star"
-    },
-    {
-      "title": "Automated SMS confirmations",
-      "desc": "Customers receive automatic reminders 24 hours before their detail appointment, drastically reducing empty bays and last-minute cancellations.",
-      "icon": "message-check"
-    },
-    {
-      "title": "Instant quotes and invoices",
-      "desc": "Quotes for paint protection film go out immediately; invoices hit your accounting software the moment the final inspection is complete.",
-      "icon": "receipt"
-    }
-  ],
-  "stats": [
-    {
-      "value": "40%",
-      "label": "reduction in no-shows with automated reminders"
-    },
-    {
-      "value": "24/7",
-      "label": "call coverage without hiring a receptionist"
-    },
-    {
-      "value": "<2 min",
-      "label": "average response to new detailing enquiries"
-    }
-  ],
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
-      "a": "Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency."
+      "a": "Yes. Sophiie integrates via Zapier or native API to synchronise customer records, vehicle specifications, and service histories with your existing CRM. Custom fields for paint thickness readings, ceramic coating warranty periods, specific PPF coverage zones, and correction stage notes map automatically during setup, ensuring your vehicle condition reports, defect documentation, and aftercare instructions remain consistent across all touchpoints without tedious manual data transfer between systems."
     },
     {
       "q": "How does pricing work for auto detailing businesses?",
-      "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo auto detailing operators, growing service teams, and multi-crew contractors only pay for what they need."
+      "a": "We offer completely transparent monthly billing scaled by your number of detailing bays and monthly call volume. Whether you operate a solo mobile ceramic coating service visiting client homes or manage a multi-bay studio offering intensive paint correction, paint protection film installations, and concours-level detailing, you only pay for the AI capacity required to handle your specific booking enquiry complexity, appointment scheduling requirements, and ongoing customer communication workflows."
     },
     {
       "q": "What is the process to integrate Sophiie into my auto detailing business?",
-      "a": "Sign up, connect your existing calendar and Xero, add your auto detailing services and rates, import client contacts, and switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup."
+      "a": "Sign up, connect your existing Google or Outlook calendar and Xero accounting software, then input your complete service menu including ceramic coating durability packages, single and multi-stage paint correction options, and interior detailing add-ons. Configure specific bay availability accounting for mandatory coating curing times under infrared lamps, then activate AI phone answering. Most detailing studios go live within hours, with comprehensive guidance configuring vehicle intake workflows, automated follow-ups for coating aftercare maintenance, and chemical inventory management protocols."
     },
     {
       "q": "Will it work with our current calendar?",
-      "a": "Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your auto detailing scheduling accurate, and Zapier integration can support other data synchronisation."
+      "a": "Yes. Sophiie maintains robust two-way synchronisation with Google Calendar, Outlook, and specialised detailing management platforms. The system intelligently schedules paint correction appointments and ceramic coating applications by automatically blocking appropriate time slots based on service complexity and equipment needs — whether reserving four hours for a single-stage polish or three full days for a ceramic coating with infrared curing — completely preventing costly double-booking of your specialised polishing bays and curing stations."
     },
     {
       "q": "Is 24/7 after-hours support included?",
-      "a": "Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance."
+      "a": "Yes. AI phone answering operates continuously without interruption, capturing late-night enquiries about paint protection film coverage options or urgent buffing requests from discerning prestige vehicle owners. All call transcripts and voice recordings store securely in compliance with Australian privacy regulations to support insurance documentation requirements for high-value vehicles undergoing intensive multi-stage correction work and to ensure full compliance with Australian Consumer Law regarding service guarantees and warranty provisions."
     },
     {
       "q": "Can Sophiie book appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and auto detailing jobs can be assigned directly to the right technician."
+      "a": "Yes. Sophiie continuously checks real-time bay availability and individual technician schedules, booking paint correction appointments, ceramic coating application slots, or full-vehicle paint protection film installations directly into your calendar. The intelligent scheduling engine automatically accounts for mandatory curing periods under infrared lamps and ensures adequate buffer periods between intensive machine polishing stages to prevent hologramming, paint damage, or technician fatigue that compromises final finish quality."
+    },
+    {
+      "q": "Can Sophiie handle quotes for complex coating packages?",
+      "a": "Yes. Sophiie calculates accurate pricing based on specific vehicle size classification, current paint condition assessed via customer-submitted photographs showing defect severity, and selected protection levels — ranging from entry-level spray sealants to premium five-year ceramic coatings or self-healing paint protection film. She generates detailed itemised quotes immediately after concluding the call, including specific preparation requirements, expected completion timeframes, and aftercare product recommendations tailored to the vehicle's finish type."
+    },
+    {
+      "q": "How does Sophiie manage mobile detailing logistics?",
+      "a": "Sophiie captures precise service addresses, validates your mobile unit's travel radius against current geographical location, and schedules appointments while accounting for water tank capacity limitations and portable power supply requirements. She automatically dispatches detailed pre-arrival SMS instructions regarding adequate workspace clearance, power access points, and garage lighting necessary for safely operating dual-action polishers, rotary buffers, and hot water extraction machines on location at client residences."
     }
   ],
-  "ctaTitle": "Ready to stop losing auto detailing jobs to voicemail?",
-  "ctaBody": "Get Sophiie answering your phones, qualifying your ceramic coating leads and filling your bays — book a free demo and see her handle a live auto detailing call.",
+  "ctaTitle": "Ready to stop losing ceramic coating enquiries to voicemail while you are polishing?",
+  "ctaBody": "Get Sophiie answering your phones, qualifying paint correction leads, scheduling your infrared curing bays, and managing your customer communications — book a free demo today and watch her handle a live enquiry about multi-stage correction or paint protection film installation.",
   "featuredSubServices": [
     "ai-auto-detailing",
     "auto-detailing-crm",
     "auto-detailing-scheduling-software",
     "auto-detailing-invoice-app",
     "auto-detailing-management-software",
-    "mobile-auto-detailing-software",
     "auto-detailing-booking-software",
-    "crm-for-mobile-auto-detailing-services"
+    "ai-phone-answering-for-auto-detailing",
+    "customer-crm-for-auto-detailing",
+    "smart-scheduling-for-auto-detailing"
   ],
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/auto-detailing/sec-image.jpg",
   "features": [
     {
-      "title": "Never Miss a Customer Call Again",
-      "desc": "With 24/7 AI call handling, Sophiie filters auto detailing repairs, installs, and service requests instantly. Each booking drops into your calendar while urgent jobs get escalated to your on-call team — no missed jobs, no missed revenue.",
-      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-5.jpg"
+      "title": "Never Miss a Coating Enquiry Again",
+      "desc": "With 24/7 AI call handling, Sophiie instantly captures enquiries for ceramic coatings, paint correction, and paint protection film installations the moment customers call. Each confirmed booking automatically reserves the appropriate bay duration and specialist equipment — from rotary buffers to infrared curing lamps and paint thickness gauges — while urgent re-work requests or enquiries regarding high-value prestige vehicles get immediately escalated to your senior detailer for personal attention."
     },
     {
-      "title": "Easy AI Scheduling for Auto Detailing",
-      "desc": "Sophiie analyses your schedules, notes site addresses and job duration to optimise auto detailing bookings. Confirmations and behaviourally framed reminders drive punctuality and cut no-shows.",
-      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
+      "title": "Intelligent Bay Scheduling for Detailing",
+      "desc": "Sophiie intelligently analyses your bay allocation patterns and technician specialisations, accounting for complex multi-stage paint correction timelines and ceramic coating cure cycles under infrared lamps. She schedules critical vehicle intake inspections, paint thickness assessments, and final quality control checks with photographic documentation, ensuring your polishing bays never sit idle while preventing dangerous overbooking during intensive correction work requiring uninterrupted focus and specific environmental conditions."
     },
     {
-      "title": "Smart Office Manager for Auto Detailing",
-      "desc": "Keep every auto detailing job in a single timeline from first call to final payment — assignments, notes, site photos, status. Centralised digital records support compliance audits.",
-      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-office.jpg"
+      "title": "Smart Office Manager for Detailing Studios",
+      "desc": "Maintain comprehensive digital job jackets tracking every vehicle from initial paint thickness gauge readings and defect identification through final LSP application, curing verification, and customer handover. Store high-resolution before and after photographs, detailed correction maps indicating specific cutting and polishing stages, and ceramic coating warranty registration details in one unified timeline. Centralised records support insurance documentation for high-value vehicles and accurately track chemical inventory consumption across different buffing stages."
     },
     {
-      "title": "AI Messaging for Auto Detailing",
-      "desc": "Unify SMS and email so quotes, confirmations and \"on-the-way\" ETAs send automatically, with replies linked to the auto detailing job. This mirrors how Australians communicate.",
-      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/ai-msg.jpg"
+      "title": "Automated Messaging for Coating Clients",
+      "desc": "Unify SMS and email communications to send detailed pre-service preparation instructions — including mandatory washing requirements twenty-four hours prior, garage space clearance dimensions, and power point locations — plus real-time mobile unit arrival alerts and post-coating curing maintenance reminders. All customer replies link directly to the specific vehicle's digital job card, maintaining complete conversation context across the multi-day ceramic coating process without manual thread management or lost information between team members."
     },
     {
-      "title": "Implement an AI Chatbot for Website",
-      "desc": "Revolutionise your site's visitor experience with Sophiie, a cutting-edge AI Chatbot. Perfectly integrated, it provides instant, accurate auto detailing information, enhancing engagement and trust.",
-      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/improve-customer.jpg"
+      "title": "Implement an AI Chatbot for Detailing Websites",
+      "desc": "Deploy Sophiie on your website to instantly answer complex technical questions regarding the differences between single-stage and two-stage paint correction, ceramic coating durability comparisons across brands, or paint protection film coverage pattern options. She qualifies leads by vehicle type, paint condition severity, and owner maintenance expectations, booking preliminary inspections directly into your calendar while you concentrate on achieving perfect paint finishes with your dual-action polisher and specialised cutting compounds."
     },
     {
       "title": "Personalise Your AI with Sophiie's Training",
-      "desc": "Get an AI that thinks and speaks like you. Our advanced Train Sophiie capability allows you to imbue your AI assistant with your business's unique voice and knowledge.",
-      "img": "https://sophie-trade-images.b-cdn.net/auto-detailing/content-3.jpg"
+      "desc": "Customise your AI assistant with extensive industry-specific vocabulary and technical knowledge — from explaining the molecular differences between SiO2 and graphene ceramic coatings to discussing hologram removal techniques and pad selection for specific paint hardness levels. Sophiie speaks the sophisticated language of discerning automotive enthusiasts and prestige vehicle owners, building immediate credibility when discussing gloss enhancement percentages, surface decontamination workflows, and proper machine polishing techniques for sensitive clear coat systems."
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Set Up Your AI Engine",
-      "desc": "Configure Sophiie's AI core by defining your service matrix, pricing rules, and operational regions for intelligent job qualification.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+      "title": "Configure Your Detailing Service Matrix",
+      "desc": "Define your comprehensive service catalogue including single-stage and multi-stage paint correction packages with specific defect removal targets, ceramic coating durability tiers rated by years of protection, paint protection film coverage patterns for high-impact areas, and premium interior detailing options. Configure specific bay durations for each service type, accounting for mandatory curing times under infrared lamps and varying paint hardness characteristics, enabling Sophiie to accurately qualify leads and reserve appropriate workshop capacity without manual oversight."
     },
     {
       "num": "02",
-      "title": "Sync with Accounting & CRM",
-      "desc": "Ensure real-time data synchronisation by connecting your accounting software (Xero) and existing field service management tools (e.g., ServiceM8) instantly.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+      "title": "Sync with Accounting and Detailing Software",
+      "desc": "Connect Xero for automated invoicing of complex coating packages and correction services, while integrating with your existing detailing management platform or customer relationship database. Real-time synchronisation ensures ceramic coating warranty registrations, paint thickness measurement records, correction stage photographs, and customer vehicle service histories remain current across your financial and operational systems, eliminating tedious double-entry of vehicle specifications, VIN numbers, or specific service requirements."
     },
     {
       "num": "03",
       "title": "Unify Communication Channels",
-      "desc": "Consolidate all incoming inquiries. Route phone calls, web chat messages, and form submissions into Sophiie's system for instant, centralised management.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+      "desc": "Consolidate incoming phone enquiries, Instagram direct messages, Facebook Messenger chats, and website contact form submissions into Sophiie's centralised communication hub. Route questions regarding swirl mark removal techniques, ceramic coating maintenance wash schedules, or paint protection film self-healing properties into a single manageable queue, ensuring every potential client receives consistent, technically accurate responses regardless of which communication channel they initially selected for contact."
     },
     {
       "num": "04",
       "title": "Activate Job Lifecycle Management",
-      "desc": "Take control of the full process. Automated call answering, job bookings, and messaging run concurrently, managing the entire job lifecycle with minimal admin input.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+      "desc": "Enable automated phone answering, vehicle intake appointment scheduling, and proactive messaging workflows to operate concurrently without manual intervention from your detailing team. Sophiie manages the complete operational process from initial paint assessment and correction mapping through final coating inspection, curing verification, and customer collection scheduling, automatically updating job status as technicians progress through cutting, polishing, and finishing stages with minimal administrative input required from working detailers."
     }
   ],
   "otherTrades": [
@@ -354,5 +293,79 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "challenges": [
+    {
+      "title": "Extended Coating Cure Conflicts",
+      "desc": "Peak demand periods for premium ceramic coatings create critical scheduling conflicts when mandatory cure times under infrared lamps extend bay occupancy for twenty-four to seventy-two hours continuously. Manual booking systems frequently overlook these extended curing requirements, resulting in overbooked polishing stations, delayed vehicle completions, frustrated customers expecting immediate service access, and potential damage to uncured coatings from premature vehicle movement."
+    },
+    {
+      "title": "Complex Paint Assessment Quoting",
+      "desc": "Accurate pricing varies dramatically based on specific paint hardness measurements, vehicle size classifications, and the exact number of correction stages required to eliminate swirl marks, holograms, and etching defects completely. Receptionists without hands-on detailing experience struggle to estimate costs for multi-stage paint correction or full-vehicle paint protection film applications, frequently resulting in underpriced complex jobs or lost high-value enquiries to better-equipped competitors."
+    },
+    {
+      "title": "After-Hours Prestige Enquiries",
+      "desc": "Premium vehicle owners and automotive enthusiasts typically research ceramic coatings and paint protection options during evening hours after completing primary work commitments. Standard voicemail systems fail to capture these high-intent leads immediately, while detailers miss crucial opportunities to book inspection appointments for prestige marques requiring specialised handling, additional insurance documentation, and meticulous care protocols beyond standard service offerings."
+    },
+    {
+      "title": "Chemical Safety Compliance",
+      "desc": "Professional detailing studios must maintain current Safety Data Sheets for all polishing compounds, isopropyl alcohol, coating activators, and solvent-based cleaners used within enclosed spaces. Disorganised paper-based records risk serious workplace safety violations, potential environmental compliance issues regarding water runoff and chemical disposal, and insurance complications when handling high-value vehicles inside spray booths or curing bays with limited ventilation systems."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Since implementing Sophiie, we have increased ceramic coating bookings by thirty-four percent and eliminated double-booking in our infrared curing bays. She handles complex enquiries about paint correction stages while I am operating the rotary buffer, and her automated pre-service SMS reminders have cut our no-show rate for PPF installations by nearly half, saving us thousands in lost revenue.",
+      "name": "Marcus Chen",
+      "role": "Owner, Precision Finish Detailing"
+    },
+    {
+      "quote": "Sophiie books my mobile ceramic coating appointments while I am on-site performing intensive paint correction for other clients. She captures detailed vehicle condition information, sends accurate quotes for multi-stage correction packages instantly, and manages my daily calendar accounting for travel time between suburbs and necessary water tank refills. I have saved twelve hours weekly on administrative tasks alone.",
+      "name": "Sarah O'Brien",
+      "role": "Lead Detailer, Mobile Gloss Studio"
+    },
+    {
+      "quote": "Our studio specialises in Ferrari and Lamborghini ceramic coatings requiring meticulous documentation for insurance and warranty purposes. Sophiie stores all paint thickness readings, correction maps, and coating warranty details in one accessible location. When a potential client called at nine PM regarding paint protection film options, she booked the inspection and dispatched the comprehensive quote before I even checked my mobile phone.",
+      "name": "James Harrison",
+      "role": "Operations Manager, Elite Auto Aesthetics"
+    }
+  ],
+  "comparison": [
+    {
+      "capability": "Assess paint correction needs via photos",
+      "sophiie": "Evaluates defects and recommends stages",
+      "humanReceptionist": "Lacks technical paint assessment skills",
+      "voicemail": "Cannot evaluate vehicle paint condition"
+    },
+    {
+      "capability": "Schedule infrared curing time",
+      "sophiie": "Blocks 48-72 hour bay occupancy",
+      "humanReceptionist": "Often overlooks cure requirements",
+      "voicemail": "No booking capability available"
+    },
+    {
+      "capability": "Quote ceramic coating packages",
+      "sophiie": "Calculates by size and paint hardness",
+      "humanReceptionist": "Provides inconsistent pricing estimates",
+      "voicemail": "No instant quoting possible"
+    },
+    {
+      "capability": "Explain coating aftercare protocols",
+      "sophiie": "Details maintenance wash procedures",
+      "humanReceptionist": "Variable product knowledge levels",
+      "voicemail": "No educational support provided"
+    },
+    {
+      "capability": "Document high-value vehicle intake",
+      "sophiie": "Records pre-existing damage photos",
+      "humanReceptionist": "May miss subtle paint defects",
+      "voicemail": "No documentation process exists"
+    },
+    {
+      "capability": "Coordinate mobile unit logistics",
+      "sophiie": "Confirms power and water access",
+      "humanReceptionist": "Often misses site preparation needs",
+      "voicemail": "Cannot verify location suitability"
+    }
+  ],
+  "heroDescription": "Run your auto detailing business on autopilot. Sophiie answers calls and enquiries 24/7, books appointments for washes, coatings, and paint correction, and sends automated reminders to reduce no-shows. Every job gets a digital file with customer notes, photos, and preferences so your team delivers the exact finish each client expects. Fewer missed calls. More booked bays. Happier customers."
 }

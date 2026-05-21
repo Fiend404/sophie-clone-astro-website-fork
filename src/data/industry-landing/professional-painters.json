@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for Painters | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager for painting contractors — answer calls 24/7, book consultations, send quotes and invoices, and keep every customer message in one place.",
   "heroTitle": "AI Office Manager for Painters",
-  "heroSubtitle": "24/7 AI receptionist, scheduling, estimating and invoicing for painting contractors",
-  "heroImg": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
-  "introHeading": "Why painting businesses run on Sophiie",
-  "introBody": "Painters lose quotes when they cannot answer calls while on the ladder. Sophiie answers every enquiry 24/7, books color consultations, qualifies interior versus exterior jobs, and sends estimates before the prospect calls your competitor. From solo operators to multi-crew contracting firms, she keeps the phones, scheduling and paperwork moving while your team focuses on the finish work.",
-  "painPoints": [
-    {
-      "title": "Missed calls while on the job",
-      "desc": "You cannot pick up the phone with a brush in your hand or while cutting in along a ceiling. Every missed call is a homeowner immediately booking the next available painter on Google, costing you thousands in lost interior and exterior work.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Interior vs exterior triage",
-      "desc": "Exterior repaint jobs require dry weather forecasts and scaffolding prep time, while interior rooms can start tomorrow. A general receptionist who does not understand paint systems cannot schedule the right crew with the correct sprayers, brushes and drop sheets for each job type.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Estimates eating evenings",
-      "desc": "Measuring rooms, calculating precise paint quantities for different sheen levels, and writing itemized quotes means painters spend hours every evening on spreadsheets and email instead of recovering for the next day or spending time with family.",
-      "icon": "document"
-    },
-    {
-      "title": "Follow-up fatigue",
-      "desc": "The prospect who requested a quote for three bedrooms and a hallway last Tuesday goes cold by Friday because nobody remembered to chase the approval, especially when the team is busy finishing existing residential and commercial painting contracts.",
-      "icon": "message"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "24/7 quote capture",
-      "desc": "Calls answered while you are cutting in or on the brush, with professional estimates sent automatically before you pack up the drop sheets, so prospects never wait until morning for pricing.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Weather-aware scheduling",
-      "desc": "Sophiie checks live weather forecasts and your crew calendar, only booking exterior painting work in suitable dry windows while filling rainy days with interior touch-ups and consultations.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Automated estimates",
-      "desc": "Room measurements convert to detailed line-item quotes instantly, complete with paint grades and labor hours, then sync directly to your accounting software for one-click invoicing upon completion.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Customer history on every call",
-      "desc": "Return clients get recognized immediately by caller ID, with their previous paint colors, preferred sheen levels and room history displayed so you can greet them like a regular without digging through old files.",
-      "icon": "archive"
-    }
-  ],
-  "stats": [
-    {
-      "value": "40%",
-      "label": "more quotes sent within 24 hours of first enquiry"
-    },
-    {
-      "value": "24/7",
-      "label": "availability without hiring after-hours staff"
-    },
-    {
-      "value": "50%",
-      "label": "reduction in evening admin and paperwork time"
-    }
-  ],
+  "heroSubtitle": "Win More <strong>Painting Jobs</strong> with AI Virtual Receptionist",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/professional-painters.png",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -103,7 +43,7 @@
     "software-for-painters",
     "tools-for-painters"
   ],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/painters/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/professional-painters.png",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/painters/sec-image.jpg",
   "features": [
     {
@@ -353,5 +293,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Turn more enquiries into booked work. Sophiie answers 24/7, books quotes into your calendar, and organises colours, finishes, photos, and client messages per job. Send detailed quotes for quick approval, keep multi-stage work on track with reminders, and close out with prompt invoicing."
 }

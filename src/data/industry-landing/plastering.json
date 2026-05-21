@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for Plasterers | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager built for plasterers — answer calls 24/7, schedule rendering and gyprock jobs, send quotes, and keep every customer interaction in one place.",
   "heroTitle": "AI Office Manager for Plasterers",
-  "heroSubtitle": "24/7 AI receptionist, job scheduling and quoting for plasterers and renderers",
-  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69258504e86301a387ba48f6_image%20-%202025-11-25T155918.380.jpg",
-  "introHeading": "Why plastering businesses run on Sophiie",
-  "introBody": "Plasterers spend most of their day on scaffolds or behind sheets of gyprock — not near a phone. Sophiie answers every call, qualifies the job scope, and books it into your schedule so you never lose work to a missed call. From small patch repairs to full commercial renders, she keeps the admin moving while your hands stay on the trowel.",
-  "painPoints": [
-    {
-      "title": "Calls missed on the tools",
-      "desc": "When you're mid-render or sanding a ceiling, you can't answer calls. Each missed call is a quote that goes to the plasterer who picked up.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Quoting takes too long",
-      "desc": "Driving to site for a measure-up, writing the quote, then chasing the customer takes days. Competitors who quote faster win the job.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Juggling multiple sites",
-      "desc": "Running two or three jobs at once means scheduling conflicts, forgotten call-backs and frustrated builders waiting on your crew.",
-      "icon": "document"
-    },
-    {
-      "title": "No follow-up system",
-      "desc": "That quote you sent last week? Without a reminder system, it sits in the customer's inbox unopened while they book someone else.",
-      "icon": "message"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Never miss a plastering lead",
-      "desc": "Sophiie answers calls day and night, captures job details and sends you a summary before the caller hangs up.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Jobs booked into your calendar",
-      "desc": "Sophiie checks your availability and books measure-ups and start dates directly into your schedule.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Faster quoting turnaround",
-      "desc": "Job details are captured on the call so you can price the work the same day without a wasted site visit.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Automated follow-ups",
-      "desc": "Quotes get chased automatically via SMS and email until the customer accepts, declines or requests changes.",
-      "icon": "archive"
-    }
-  ],
-  "stats": [
-    {
-      "value": "28%",
-      "label": "more quotes converted with same-day follow-up"
-    },
-    {
-      "value": "24/7",
-      "label": "call coverage without a receptionist"
-    },
-    {
-      "value": "<3 min",
-      "label": "average response to new enquiries"
-    }
-  ],
+  "heroSubtitle": "Finish<strong> Plastering Projects Faster </strong>with AI Office Manager",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/plastering.jpg",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -95,7 +35,7 @@
   "ctaTitle": "Ready to stop losing plastering jobs to voicemail?",
   "ctaBody": "Get Sophiie answering your phones, booking your jobs and chasing your quotes — book a free demo and see her handle a live plastering enquiry.",
   "featuredSubServices": [],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/plasterers/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/plastering.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/plasterers/sec-image.jpg",
   "features": [
     {
@@ -345,5 +285,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Deliver a flawless finish without admin drag. Sophiie captures leads, books site checks, and keeps scope, photos, and variations in one job file. Customers receive branded confirmations and updates; approved quotes move straight to scheduled work and invoice so projects flow stage to stage."
 }

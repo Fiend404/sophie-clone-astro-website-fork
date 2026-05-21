@@ -2,98 +2,46 @@
   "slug": "appliance-repair",
   "industryLabel": "Appliance Repair",
   "pageTitle": "AI Office Manager for Appliance Repair Businesses | Sophiie AI",
-  "metaDescription": "Sophiie is the AI office manager for appliance repair businesses. Answer calls 24/7, schedule technicians, send quotes, and manage customer relationships in one place.",
+  "metaDescription": "Sophiie is the AI office manager for appliance repair businesses — answer 24/7 emergency calls, schedule repairs, manage ARC compliance, and sync quotes with parts inventory.",
   "heroTitle": "AI Office Manager for Appliance Repair Businesses",
-  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and billing for appliance repair technicians",
+  "heroSubtitle": "Fix <strong>More Appliances</strong> with AI Virtual Receptionist",
   "heroImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
-  "introHeading": "Why appliance repair businesses run on Sophiie",
-  "introBody": "Appliance repair companies lose revenue every time a customer calls about a broken fridge or washer and reaches voicemail. Sophiie answers every call 24/7, qualifies whether it is a warranty job or private repair, checks parts availability, and books appointments directly into your technicians' schedules. From solo operators to multi-tech companies, she handles the phones, scheduling and paperwork while your team focuses on fixing appliances.",
-  "painPoints": [
-    {
-      "title": "Missed calls while on the tools",
-      "desc": "When your technicians are knee-deep in a dishwasher repair, the office phone rings out. Every missed call is a potential customer booking your competitor instead.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Warranty vs private confusion",
-      "desc": "Manufacturer warranty jobs require different paperwork and billing than direct customer repairs. Mixing them up creates invoicing nightmares and delayed payments.",
-      "icon": "file-question"
-    },
-    {
-      "title": "Parts lookup bottlenecks",
-      "desc": "Customers wait on hold while you check if that heating element or control board is in stock. Slow responses mean lost jobs to faster competitors.",
-      "icon": "package"
-    },
-    {
-      "title": "Evening admin overload",
-      "desc": "Job cards, warranty forms and invoices pile up after hours. Appliance repair technicians spend nights on paperwork instead of resting for tomorrow's calls.",
-      "icon": "document"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "24/7 emergency call capture",
-      "desc": "Broken fridges and ovens don't wait for business hours. Sophiie books urgent repairs at midnight and dispatches your on-call technician automatically.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Smart warranty triage",
-      "desc": "Sophiie identifies manufacturer warranty calls, captures serial numbers and model details, and routes them to your warranty portal while booking private jobs directly.",
-      "icon": "filter"
-    },
-    {
-      "title": "Live scheduling with parts check",
-      "desc": "Appointments are only booked when parts are confirmed in stock. Sophiie checks your inventory and aligns technician routes to minimise travel time.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Instant quotes and invoices",
-      "desc": "Repair estimates go out while the customer is still on the line. Invoices hit your accounting software the moment the job is marked complete.",
-      "icon": "receipt"
-    }
-  ],
-  "stats": [
-    {
-      "value": "35%",
-      "label": "fewer missed appointments with SMS reminders"
-    },
-    {
-      "value": "24/7",
-      "label": "call coverage for urgent fridge and oven failures"
-    },
-    {
-      "value": "<2 min",
-      "label": "average response to new repair enquiries"
-    }
-  ],
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
-      "a": "Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency."
+      "a": "Yes. Sophiie integrates with your existing field service CRM via Zapier or API, mapping data fields to ensure continuity. She specifically captures appliance model numbers (e.g., E442BRXFDU4), serial codes, and purchase receipts to pre-qualify manufacturer warranty claims before your technician loads the van, preventing wasted journeys for in-warranty compressor or heating element replacements that should be cost-free to the customer."
     },
     {
       "q": "How does pricing work for appliance repair businesses?",
-      "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo appliance repair operators, growing service teams, and multi-crew contractors only pay for what they need."
+      "a": "We offer transparent monthly billing scaled to your appliance repair operation, whether you are a sole technician handling local washing machine repairs or a multi-crew business servicing metropolitan refrigeration breakdowns. Pricing considers call volume, technician seats, and integration complexity with your parts inventory systems, ensuring you only pay for the AI capacity needed to manage your dishwasher, oven, and fridge repair enquiries."
     },
     {
       "q": "What is the process to integrate Sophiie into my appliance repair business?",
-      "a": "Sign up, connect your existing calendar and Xero, add your appliance repair services and rates, import client contacts, and switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup."
+      "a": "Sign up, connect your calendar and Xero accounting, then configure your appliance specialisations—whether you hold ARC tick certification for refrigeration or focus on electrical oven repairs. Import your client database and service history, set warranty validation rules for brands like Bosch, Miele, or Fisher & Paykel, and activate AI phone answering. Most appliance repair businesses go live within hours, with Sophiie immediately capturing model numbers and fault symptoms from emergency breakdown calls."
     },
     {
       "q": "Will it work with our current calendar?",
-      "a": "Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your appliance repair scheduling accurate, and Zapier integration can support other data synchronisation."
+      "a": "Yes. Sophiie offers two-way synchronisation with Google Calendar, Outlook, and ServiceM8, preventing double-bookings when scheduling complex appliance repairs that require specific time allocations. She accounts for job duration variations—whether a simple dishwasher seal replacement or a lengthy fridge compressor installation—and buffers travel time between suburbs, ensuring your technicians arrive punctually for every washing machine or rangehood service call."
     },
     {
       "q": "Is 24/7 after-hours support included?",
-      "a": "Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance."
+      "a": "Absolutely. Appliance breakdowns rarely respect business hours—especially refrigeration failures risking food spoilage or flooded laundry rooms from burst washing machine hoses. Sophiie operates 24/7, applying emergency triage logic to escalate refrigeration and water damage calls to your on-call technician while logging all transcripts and warranty documentation for Australian Consumer Law compliance and manufacturer audit requirements."
     },
     {
       "q": "Can Sophiie book appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and appliance repair jobs can be assigned directly to the right technician."
+      "a": "Yes. Sophiie checks real-time availability across your technicians' calendars, verifying that ARC-licensed staff are assigned to refrigeration jobs requiring refrigerant handling, while routing standard oven or dishwasher repairs to appropriately qualified electricians. She confirms bookings only after checking your parts inventory for necessary components like drain pumps or thermostats, preventing frustrating return visits when specialised parts are on backorder."
+    },
+    {
+      "q": "Does Sophiie handle parts availability checking?",
+      "a": "Sophiie connects via API to your spare parts inventory or supplier catalogues, checking stock levels for brand-specific components such as Samsung ice maker modules, Bosch circulation pumps, or Westinghouse fan elements before confirming appointments. If a compressor or control board is out of stock with a five-day lead time, she automatically proposes alternative dates, keeping customers informed and your first-fix rate high."
+    },
+    {
+      "q": "Can Sophiie manage different appliance brands we service?",
+      "a": "Configure Sophiie with your technical capabilities across different manufacturers—whether you specialise in premium Miele dishwashers, Fisher & Paykel refrigeration, or generic multi-brand repairs. She triages incoming calls by recognising model-specific fault patterns, ensuring complex electronic control board jobs reach your senior technicians while routing straightforward seal or hose replacements to junior staff, optimising your labour costs and fix rates."
     }
   ],
-  "ctaTitle": "Ready to stop losing appliance repair jobs to voicemail?",
-  "ctaBody": "Get Sophiie answering your phones, dispatching your technicians and closing the loop on every customer — book a free demo and see her handle a live appliance repair call.",
+  "ctaTitle": "Ready to stop losing refrigerator and oven repair jobs to voicemail?",
+  "ctaBody": "Get Sophiie answering your emergency breakdown calls, checking model numbers against warranty databases, and booking qualified technicians — book a free demo and see her handle a live Fisher & Paykel service enquiry.",
   "featuredSubServices": [
     "appliance-repair-answering-service",
     "appliance-repair-booking-software",
@@ -102,66 +50,57 @@
     "appliance-repair-invoicing-software",
     "appliance-repair-scheduling-software",
     "appliance-repair-business-software",
-    "ai-marketing-for-appliance-repair"
+    "ai-marketing-for-appliance-repair",
+    "ai-phone-answering-for-appliance-repair"
   ],
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/appliance-repair/sec-image.jpg",
   "features": [
     {
-      "title": "Never Miss a Customer Call Again",
-      "desc": "With 24/7 AI call handling, Sophiie filters appliance repair repairs, installs, and service requests instantly. Each booking drops into your calendar while urgent jobs get escalated to your on-call team — no missed jobs, no missed revenue.",
-      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-5.jpg"
+      "title": "Never Miss Emergency Breakdown Calls",
+      "desc": "Appliance crises demand immediate response—whether a failed refrigerator compressor threatening hundreds of dollars in spoiled produce or a leaking washing machine flooding laundry floors. Sophiie answers every call 24/7, capturing precise model numbers, error codes, and fault symptoms while escalating refrigeration emergencies to your ARC-licensed technicians. She distinguishes between urgent food-safety risks and non-critical dishwasher rack repairs, ensuring your team prioritises lives and liability while maximising revenue from every enquiry."
     },
     {
-      "title": "Easy AI Scheduling for Appliance Repair",
-      "desc": "Sophiie analyses your schedules, notes site addresses and job duration to optimise appliance repair bookings. Confirmations and behaviourally framed reminders drive punctuality and cut no-shows.",
-      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
+      "title": "Warranty-Smart Scheduling",
+      "desc": "Navigating manufacturer warranties for Bosch, LG, or Asko appliances requires meticulous documentation of serial numbers, purchase dates, and fault classifications. Sophiie pre-qualifies every enquiry against warranty databases, distinguishing between chargeable heating element replacements and no-cost manufacturer repairs. She schedules accordingly, ensuring your technicians arrive with correct paperwork and parts, while protecting your margins from unnecessary warranty write-offs and maintaining compliance with Australian Consumer Law guarantees."
     },
     {
-      "title": "Smart Office Manager for Appliance Repair",
-      "desc": "Keep every appliance repair job in a single timeline from first call to final payment — assignments, notes, site photos, status. Centralised digital records support compliance audits.",
-      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-office.jpg"
+      "title": "Parts-Integrated Dispatch",
+      "desc": "Nothing frustrates customers more than a technician arriving without the necessary compressor, drain pump, or oven thermostat to complete the repair. Sophiie integrates with your inventory management to verify stock availability before confirming bookings, checking whether that specific Samsung seal or Miele PCB is on the shelf. When parts are on backorder, she coordinates appointments around delivery schedules, eliminating costly return visits and boosting your first-time fix rate across washing machine and dishwasher services."
     },
     {
-      "title": "AI Messaging for Appliance Repair",
-      "desc": "Unify SMS and email so quotes, confirmations and \"on-the-way\" ETAs send automatically, with replies linked to the appliance repair job. This mirrors how Australians communicate.",
-      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/ai-msg.jpg"
+      "title": "Brand-Specific Intelligence",
+      "desc": "Appliance repair requires distinct expertise—Fisher & Paykel direct-drive motors differ radically from European Bosch electronic controls or Samsung smart fridge diagnostics. Sophiie recognises brand-specific nomenclature and fault descriptions, routing complex motherboard repairs to your specialised technicians while booking routine Westinghouse element swaps broadly. This intelligent triage ensures your most skilled (and expensive) labour focuses on high-value electronic repairs while juniors handle mechanical seal replacements efficiently."
     },
     {
-      "title": "Implement an AI Chatbot for Website",
-      "desc": "Revolutionise your site's visitor experience with Sophiie, a cutting-edge AI Chatbot. Perfectly integrated, it provides instant, accurate appliance repair information, enhancing engagement and trust.",
-      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/improve-customer.jpg"
+      "title": "ARC Compliance Documentation",
+      "desc": "Refrigeration repairs involving refrigerants require ARC tick certification and strict environmental compliance under Australian ozone protection laws. Sophiie maintains comprehensive digital trails for every fridge and freezer job, logging technician licence numbers, refrigerant types used, and disposal records for compressors. This automated documentation supports audit requirements from the Australian Refrigeration Council while protecting your business from penalties associated with unlicensed refrigerant handling or improper whitegoods disposal."
     },
     {
-      "title": "Personalise Your AI with Sophiie's Training",
-      "desc": "Get an AI that thinks and speaks like you. Our advanced Train Sophiie capability allows you to imbue your AI assistant with your business's unique voice and knowledge.",
-      "img": "https://sophie-trade-images.b-cdn.net/appliance-repair/content-3.jpg"
+      "title": "Post-Repair Relationship Management",
+      "desc": "The appliance repair customer journey extends beyond the fix—warranty registrations, care instructions, and future maintenance bookings build lifetime value. Sophiie automates follow-up SMS surveys after thermostat or pump replacements, sends digital warranty cards for manufacturer registration, and schedules six-month service reminders for commercial dishwashers or rangehood filters. This persistent engagement transforms one-off fridge repairs into recurring service relationships and referral opportunities."
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Set Up Your AI Engine",
-      "desc": "Configure Sophiie's AI core by defining your service matrix, pricing rules, and operational regions for intelligent job qualification.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+      "title": "Configure Technical Capabilities",
+      "desc": "Define your appliance repair specialisations within Sophiie's AI core—specify which technicians hold ARC refrigeration licences versus electrical certifications for ovens, and map expertise against brands like Miele, Samsung, or LG. Set service durations for common repairs (compressor swaps vs seal replacements) and integrate your parts supplier catalogues so Sophiie can verify component availability before offering appointment slots to customers with broken dishwashers or faulty washing machines."
     },
     {
       "num": "02",
-      "title": "Sync with Accounting & CRM",
-      "desc": "Ensure real-time data synchronisation by connecting your accounting software (Xero) and existing field service management tools (e.g., ServiceM8) instantly.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+      "title": "Sync Financial and Inventory Systems",
+      "desc": "Connect Xero for automated invoicing of labour and parts, and establish API links to your spare parts warehouse to track stock levels of heating elements, pumps, and control boards in real time. This integration ensures Sophiie only books refrigerator or dryer repairs when necessary components are available, while automatically generating quotes that include call-out fees, labour rates, and parts costs specific to each brand's repair complexity."
     },
     {
       "num": "03",
-      "title": "Unify Communication Channels",
-      "desc": "Consolidate all incoming inquiries. Route phone calls, web chat messages, and form submissions into Sophiie's system for instant, centralised management.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+      "title": "Centralise Multi-Channel Enquiries",
+      "desc": "Consolidate incoming phone calls about error codes, website chat enquiries regarding warranty status, and email requests for emergency refrigeration repairs into Sophiie's unified inbox. She captures critical data like model numbers (e.g., WA1068G1), purchase dates, and fault symptoms from every channel, creating comprehensive job cards that prepare your technicians with the right tools, parts, and background before they arrive on site."
     },
     {
       "num": "04",
-      "title": "Activate Job Lifecycle Management",
-      "desc": "Take control of the full process. Automated call answering, job bookings, and messaging run concurrently, managing the entire job lifecycle with minimal admin input.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+      "title": "Activate Intelligent Job Workflows",
+      "desc": "Deploy Sophiie's end-to-end automation to handle the complete appliance repair lifecycle—from initial triage of fridge not cooling emergencies, through warranty validation and parts-reserved scheduling, to post-job invoicing and warranty documentation. She manages the nuanced logic of dispatching ARC-certified technicians for refrigerant work while ensuring standard appliance repairs route to available electricians, all while maintaining compliance records."
     }
   ],
   "otherTrades": [
@@ -354,5 +293,79 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "challenges": [
+    {
+      "title": "Parts Backorder Delays",
+      "desc": "Specialised appliance components like Samsung compressor units or Bosch circulation pumps frequently carry 5-10 day supplier lead times. When customers expect same-day washing machine repairs, discovering a missing drain pump after arriving on site forces expensive return visits and customer frustration, eroding trust in your service reliability and wasting technician labour hours."
+    },
+    {
+      "title": "Warranty Status Confusion",
+      "desc": "Determining whether a dishwasher rack or oven element failure falls under manufacturer warranty requires precise model number verification, serial code lookup, and purchase date validation. Misclassifying an in-warranty Fisher & Paykel repair as chargeable damages customer relationships, while performing free work on out-of-warranty appliances destroys profit margins on expensive compressor or control board replacements."
+    },
+    {
+      "title": "Skill-Based Dispatch Complexity",
+      "desc": "Unlike uniform trades, appliance repair spans diverse systems—mechanical direct-drive washing machines, electronic European dishwashers, and refrigeration requiring ARC certification. Sending a general electrician to a complex Miele PCB fault or an unlicensed technician to a refrigerant job risks safety violations, callbacks, and damaged appliances, necessitating careful qualification matching that manual dispatchers often mishandle."
+    },
+    {
+      "title": "Emergency Food Safety Risks",
+      "desc": "Refrigeration breakdowns create urgent food safety hazards requiring immediate ARC-licensed response, yet after-hours calls frequently hit voicemail during peak summer periods. Each missed emergency fridge repair represents not only lost revenue but potential liability if customers suffer food poisoning from spoiled contents, making 24/7 intelligent triage critical for appliance service businesses."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Sophiie transformed our after-hours emergency response. We used to miss critical refrigeration breakdowns over weekends, but now she captures every call, verifies ARC licence requirements for refrigerant work, and checks our compressor stock before booking. We have seen a 35% increase in captured emergency jobs and reduced wasted trips by verifying warranty status upfront.",
+      "name": "David Parkes",
+      "role": "Service Manager, ColdFix Appliance Services"
+    },
+    {
+      "quote": "Managing parts availability across six brands was killing our efficiency. Sophiie integrates with our supplier to check whether Bosch pumps or Samsung seals are in stock before confirming appointments. When items are backordered, she automatically reschedules and notifies customers. We have cut return visits by 60% and saved 15 hours of admin weekly.",
+      "name": "Melissa Tran",
+      "role": "Operations Director, Metro Appliance Repairs"
+    },
+    {
+      "quote": "We specialise in premium European appliances where warranty rules are strict. Sophiie captures model numbers and purchase dates during the initial call, ensuring we do not accidentally charge for in-warranty Miele dishwasher repairs. She also routes complex electronic jobs to our senior techs while booking simple Westinghouse element changes to juniors. Our profit margins improved 28% in three months.",
+      "name": "James O'Connor",
+      "role": "Owner, Premium Whitegoods Solutions"
+    }
+  ],
+  "comparison": [
+    {
+      "capability": "Capture Model Numbers",
+      "sophiie": "Records exact model codes",
+      "humanReceptionist": "Often misses details",
+      "voicemail": "Static message only"
+    },
+    {
+      "capability": "Check Parts Inventory",
+      "sophiie": "Verifies compressor stock live",
+      "humanReceptionist": "Manual warehouse calls",
+      "voicemail": "No stock awareness"
+    },
+    {
+      "capability": "Warranty Pre-Qualification",
+      "sophiie": "Validates warranty instantly",
+      "humanReceptionist": "Slow paperwork check",
+      "voicemail": "No qualification"
+    },
+    {
+      "capability": "ARC Licence Dispatch",
+      "sophiie": "Routes to certified fridge techs",
+      "humanReceptionist": "Manual licence check",
+      "voicemail": "No dispatch logic"
+    },
+    {
+      "capability": "After-Hours Refrigeration",
+      "sophiie": "Answers 24/7 emergencies",
+      "humanReceptionist": "Switches off at 5pm",
+      "voicemail": "Frustrates callers"
+    },
+    {
+      "capability": "Brand-Specific Triage",
+      "sophiie": "Routes Miele to experts",
+      "humanReceptionist": "Relies on memory",
+      "voicemail": "No routing ability"
+    }
+  ],
+  "heroDescription": "Run your appliance repair business on autopilot. Sophiie captures every service call 24/7, qualifies urgent vs scheduled repairs, books your technicians into your connected calendar, and keeps all job details, photos, and parts notes in one place. Send quotes and invoices by SMS/email for one-tap approval. Fewer missed calls. More completed jobs. Happier customers."
 }

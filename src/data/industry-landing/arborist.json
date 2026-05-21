@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for Arborists | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager built for arborists — answer emergency calls 24/7, schedule tree crews, send quotes, manage council permits, and automate invoicing.",
   "heroTitle": "AI Office Manager for Arborists",
-  "heroSubtitle": "24/7 AI receptionist, crew scheduling and job management for tree care professionals",
-  "heroImg": "https://sophie-trade-images.b-cdn.net/arborists/trade-banner.jpg",
-  "introHeading": "Why tree care businesses run on Sophiie",
-  "introBody": "Arborists lose jobs when storm season hits and the phones will not stop ringing. Sophiie answers every call 24/7, qualifies emergency tree removals from routine pruning, and schedules crews with the right equipment before the customer hangs up. From solo climbers to multi-crew tree services, she handles the phones, quotes and paperwork while your team is up in the canopy.",
-  "painPoints": [
-    {
-      "title": "Storm season call floods",
-      "desc": "During severe weather, every missed call is a fallen tree blocking a driveway or power line. Most arborists miss forty percent of after-hours emergency enquiries while they are on existing jobs.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Complex job quoting delays",
-      "desc": "Tree removal quotes require photos, risk assessments and sometimes council checks. Slow response means customers call the next arborist while you are still climbing.",
-      "icon": "document"
-    },
-    {
-      "title": "Crew and equipment mismatches",
-      "desc": "Cranes, chippers and climbing crews need precise scheduling. Double-booked equipment or sending a pruning crew to a storm damage job wastes hours and fuel.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Permit paperwork pile-up",
-      "desc": "Council permits, risk assessments and insurance documentation pile up in winter. Without proper records, you face fines or liability issues when something goes wrong.",
-      "icon": "archive"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Emergency storm response",
-      "desc": "Fallen tree calls get flagged and dispatched immediately, with hazard details and GPS locations sent to your crew phones while they are still driving.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Intelligent crew booking",
-      "desc": "Sophiie checks climber availability, equipment allocation and travel time before booking pruning or removal jobs into your calendar.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Automated quotes and invoicing",
-      "desc": "Site visit reminders, quote follow-ups and invoices happen automatically, keeping cash flow steady through quiet winter months.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Complete compliance records",
-      "desc": "Every call, site photo and council permit is threaded to the job file — essential for insurance claims and council audits.",
-      "icon": "document"
-    }
-  ],
-  "stats": [
-    {
-      "value": "47%",
-      "label": "faster quote turnaround during storm season"
-    },
-    {
-      "value": "24/7",
-      "label": "emergency call capture without night staff"
-    },
-    {
-      "value": "3x",
-      "label": "more jobs booked from after-hours enquiries"
-    }
-  ],
+  "heroSubtitle": "Grow Your <strong>Tree Care</strong> Revenue with AI Virtual Receptionist",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/arborist.jpg",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -102,7 +42,7 @@
     "software-for-arborists",
     "software-for-arborists"
   ],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/arborist/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/arborist.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/arborist/sec-image.jpg",
   "features": [
     {
@@ -352,5 +292,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Run your tree care business on autopilot. Sophiie captures calls and enquiries, qualifies jobs, schedules crews and equipment, sends quotes and invoices, and keeps every communication in one place. Fewer admin hours. More profitable jobs. Safer crews."
 }

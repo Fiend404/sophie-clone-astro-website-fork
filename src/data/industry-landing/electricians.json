@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for Electricians | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager built for electricians — answer calls 24/7, dispatch emergency outages, send quotes and invoices, and keep every customer message in one place.",
   "heroTitle": "AI Office Manager for Electricians",
-  "heroSubtitle": "Manages incoming calls, job enquiries, and scheduling for electrical work.",
-  "heroImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
-  "introHeading": "Why electrical businesses run on Sophiie",
-  "introBody": "Electricians lose jobs every time a call rings out during a power outage or after hours. Sophiie answers every call 24/7, qualifies emergency faults from standard installations, and books the job into your calendar before the customer hangs up. From solo sparkies to multi-crew operations, she keeps the phones, scheduling and compliance paperwork moving while your team is on the tools.",
-  "painPoints": [
-    {
-      "title": "Missed after-hours calls",
-      "desc": "Power outages and switchboard faults do not wait for business hours. Every unanswered evening call is a customer ringing the next electrician on Google.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Emergency vs routine triage",
-      "desc": "A fallen power line needs a truck in twenty minutes. A new power point can wait until Thursday. Front desk staff often cannot tell the difference quickly enough.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Complex quoting drains time",
-      "desc": "Switchboard upgrades, solar installations and rewiring jobs require detailed quotes that steal hours from billable site work every evening.",
-      "icon": "document"
-    },
-    {
-      "title": "Compliance paperwork piles up",
-      "desc": "Electrical safety certificates, test reports and COES forms mean hours of admin after every job instead of moving to the next site.",
-      "icon": "clipboard"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Never miss an emergency",
-      "desc": "Power outage and fault calls get flagged and dispatched immediately, day or night, keeping your team first to the job.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Jobs booked while you work",
-      "desc": "Sophiie checks electrician availability and books directly into your calendar, filling gaps between emergency callouts.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Automatic quotes and certificates",
-      "desc": "Quotes for switchboards and solar go out the same day; safety certificates and invoices hit Xero the moment the job closes.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Every interaction on record",
-      "desc": "Every call, SMS and email threaded to the job with full transcripts for compliance audits and dispute resolution.",
-      "icon": "archive"
-    }
-  ],
-  "stats": [
-    {
-      "value": "40%",
-      "label": "fewer missed appointments with SMS reminders"
-    },
-    {
-      "value": "24/7",
-      "label": "call coverage without hiring night staff"
-    },
-    {
-      "value": "<2 min",
-      "label": "average response to after-hours enquiries"
-    }
-  ],
+  "heroSubtitle": "Best 24/7 AI Receptionist for <strong>Electricians</strong>",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/electricians.jpg",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -105,7 +45,7 @@
     "electrician-dispatch-software",
     "job-management-software-for-electricians"
   ],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/electricians.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
@@ -355,5 +295,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Join hundreds of electricians, AV technicians & electrical contractors who never miss calls and have their jobs auto-booked."
 }

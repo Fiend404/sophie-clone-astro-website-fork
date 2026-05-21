@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for HVAC Businesses | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager built for HVAC companies — answer calls 24/7, dispatch emergency jobs, send quotes and invoices, and keep every customer message in one place.",
   "heroTitle": "AI Office Manager for HVAC Businesses",
-  "heroSubtitle": "Handles heating and cooling enquiries, books services, and reduces no-shows.",
-  "heroImg": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
-  "introHeading": "Why HVAC businesses run on Sophiie",
-  "introBody": "HVAC companies lose jobs when emergency calls ring out during heatwaves and cold snaps. Sophiie answers every call 24/7, qualifies no-heat emergencies from routine tune-ups, and books the job into your field software before the customer hangs up. From residential service to commercial installations, she keeps your phones, scheduling and invoicing moving while your technicians are on the tools.",
-  "painPoints": [
-    {
-      "title": "Missed emergency calls",
-      "desc": "AC failures in summer and heating breakdowns in winter do not wait for business hours. Every unanswered after-hours call is a customer dialing the next HVAC contractor on Google.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Emergency vs maintenance mix-ups",
-      "desc": "A family with no heat in winter needs a technician today, not next Tuesday. Junior dispatchers often bury urgent calls behind routine filter changes, eroding trust and losing urgent revenue.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Seasonal volume spikes",
-      "desc": "First heatwave of summer floods the office with fifty calls an hour. Hold times stretch to ten minutes and leads hang up, choosing competitors who answer faster.",
-      "icon": "trending-up"
-    },
-    {
-      "title": "Complex quoting delays",
-      "desc": "System replacements and commercial load calculations require detailed estimates. Proposals take days to build and send, giving customers time to cool off or choose faster competitors.",
-      "icon": "document"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Capture every emergency",
-      "desc": "No-heat and AC failure calls get flagged and dispatched immediately, day or night, before the customer calls a competitor.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Jobs booked while you install",
-      "desc": "Sophiie checks technician availability and calendars maintenance calls directly into your field service software while crews are still on site.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Instant quotes for replacements",
-      "desc": "Load calculations and system estimates generated during the call, with branded proposals sent before the technician drives away.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Handle seasonal surges",
-      "desc": "AI scales to answer unlimited concurrent calls during heatwaves and cold snaps without hold times or temporary hires.",
-      "icon": "scale"
-    }
-  ],
-  "stats": [
-    {
-      "value": "40%",
-      "label": "fewer missed appointments with automated reminders"
-    },
-    {
-      "value": "24/7",
-      "label": "call coverage during after-hours breakdowns"
-    },
-    {
-      "value": "<2 min",
-      "label": "average response to emergency heating and cooling calls"
-    }
-  ],
+  "heroSubtitle": "24/7 AI Office Manager for <strong>HVAC Tradies</strong>",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/air-conditioning-hvac.jpg",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -105,7 +45,7 @@
     "hvac-virtual-receptionist",
     "hvac-booking-software"
   ],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hvac/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/air-conditioning-hvac.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/hvac/sec-image.jpg",
   "features": [
     {
@@ -355,5 +295,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Run your HVAC business on autopilot. Sophiie answers calls and enquiries, qualifies jobs, schedules technicians, and keeps every customer message in one place. Fewer admin hours. More billable jobs. Happier customers."
 }

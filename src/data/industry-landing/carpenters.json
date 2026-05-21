@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for Carpenters | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager built for carpentry businesses — answer calls 24/7, schedule site visits, send detailed quotes, and automate invoicing while you work on site.",
   "heroTitle": "AI Office Manager for Carpenters",
-  "heroSubtitle": "24/7 AI receptionist, scheduling, quoting and project management for carpenters",
-  "heroImg": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
-  "introHeading": "Why carpentry businesses run on Sophiie",
-  "introBody": "Carpenters lose jobs when they cannot answer the phone while cutting timber or working on site. Sophiie answers every call 24/7, qualifies custom kitchen enquiries from standard repairs, and books site visits directly into your calendar. From solo chippies to multi-crew framing operations, she handles the phones, detailed quoting and project coordination while you focus on the build.",
-  "painPoints": [
-    {
-      "title": "Missed calls while on the tools",
-      "desc": "Carpenters cannot answer phones while operating machinery, cutting joinery or working on site. Every missed call is a potential custom kitchen, deck build or renovation project going to the next carpenter on Google.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Evening quoting marathons",
-      "desc": "Detailed carpentry quotes require material calculations, labour estimates and specifications. Without support, carpenters spend every evening and weekend writing quotes instead of resting or spending time with family.",
-      "icon": "document"
-    },
-    {
-      "title": "Site visit scheduling chaos",
-      "desc": "Coordinating site visits between supplier runs, workshop hours and active construction creates scheduling conflicts. Double-bookings and missed appointments delay projects and frustrate potential clients.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Material takeoff delays",
-      "desc": "Customers requesting custom built-ins or architectural joinery wait days for quotes while carpenters find time for material takeoffs. Slow responses mean losing jobs to faster-responding competitors.",
-      "icon": "clock"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Never miss a custom job enquiry",
-      "desc": "Sophiie answers every call while you are cutting timber, installing frames or finishing joinery. She captures detailed specifications for kitchens, decks and renovations so you never lose a custom job to voicemail.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Automated detailed quotes",
-      "desc": "Sophiie generates professional quotes with material allowances, labour rates and project timelines based on your templates. Quotes go out within hours, not days, keeping you ahead of slower competitors.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Site visits booked automatically",
-      "desc": "Sophiie checks your calendar against workshop commitments and site hours, then books site visits directly into your schedule. Customers receive automatic confirmations with addresses and preparation details.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Project management while you build",
-      "desc": "Every call, email and change order is threaded to the specific job file. Sophiie tracks project progress, sends invoice reminders and maintains customer records from first enquiry to final payment.",
-      "icon": "archive"
-    }
-  ],
-  "stats": [
-    {
-      "value": "40%",
-      "label": "fewer quote delays with automated estimating"
-    },
-    {
-      "value": "24/7",
-      "label": "call coverage while you are on the tools"
-    },
-    {
-      "value": "<5 min",
-      "label": "average response time to new enquiries"
-    }
-  ],
+  "heroSubtitle": "Stay Booked and On Time with AI for <strong>Carpenters</strong>",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/carpenters.jpg",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -103,7 +43,7 @@
     "carpenter-invoicing-software",
     "carpentry-software"
   ],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/carpenters/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/carpenters.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/carpenters/sec-image.jpg",
   "features": [
     {
@@ -353,5 +293,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Build a better carpentry business. Sophiie is the all-in-one software that captures enquiries, helps you create accurate quotes, schedules your jobs, and manages client communication, so you can focus on your craft. Less time quoting. More time on the tools. Happier clients."
 }

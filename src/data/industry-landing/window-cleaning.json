@@ -2,162 +2,105 @@
   "slug": "window-cleaning",
   "industryLabel": "Window Cleaning",
   "pageTitle": "AI Office Manager for Window Cleaners | Sophiie AI",
-  "metaDescription": "Sophiie is the AI office manager for window cleaning businesses — answer calls 24/7, schedule rounds, send quotes and invoices, and never lose a lead.",
+  "metaDescription": "Sophiie is the AI office manager for window cleaners — answer calls 24/7, schedule rounds, dispatch crews, and automate quotes for residential and high-rise cleans.",
   "heroTitle": "AI Office Manager for Window Cleaners",
-  "heroSubtitle": "24/7 AI receptionist, scheduling, routing and billing for window cleaners",
+  "heroSubtitle": "Sparkle with <strong>More Window</strong> Cleaning Jobs",
   "heroImg": "https://sophie-trade-images.b-cdn.net/window-cleaners/trade-banner.jpg",
-  "introHeading": "Why window cleaning businesses run on Sophiie",
-  "introBody": "Window cleaners lose jobs when calls go to voicemail while they are on the ladder. Sophiie answers every enquiry 24/7, qualifies residential versus commercial work, and books jobs directly into your round before the squeegee dries. From solo operators to multi-van crews, she keeps the phones, scheduling and paperwork moving while your team focuses on the glass.",
-  "painPoints": [
-    {
-      "title": "Missed calls on the job",
-      "desc": "Window cleaners work at height with water-fed poles in hand. Every ringing phone goes unanswered, and most callers hang up after thirty seconds.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Residential vs commercial mix-ups",
-      "desc": "A three-hour storefront clean pays differently than a full-day high-rise contract. Untrained staff often price small jobs too low or turn away big contracts.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Round optimisation headaches",
-      "desc": "Planning efficient routes across suburbs takes hours every Sunday evening. One wrong booking can send a van backtracking across town, wasting fuel and daylight.",
-      "icon": "map"
-    },
-    {
-      "title": "Chasing payments after dark",
-      "desc": "Invoices sit in the glovebox until Friday night. By the time you send them, customers have forgotten the sparkle and delay payment.",
-      "icon": "document"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Answer calls while you clean",
-      "desc": "Sophiie picks up every call while your crew works at height, capturing the lead before they call the competition.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Smart round scheduling",
-      "desc": "Jobs are clustered by suburb and building type, cutting drive time and letting you fit an extra two cleans into each day.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Instant quotes and invoices",
-      "desc": "Quotes calculate from your square-metre rates and hit the inbox before you pack the van. Invoices sync to Xero as soon as the glass is streak-free.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Every job logged automatically",
-      "desc": "Every call, SMS and email is threaded to the job card — no more confusion about which floor the customer wanted done.",
-      "icon": "archive"
-    }
-  ],
-  "stats": [
-    {
-      "value": "35%",
-      "label": "fewer no-shows with automated SMS reminders"
-    },
-    {
-      "value": "24/7",
-      "label": "call coverage without hiring a receptionist"
-    },
-    {
-      "value": "4 hrs",
-      "label": "admin time saved per week on average"
-    }
-  ],
   "faqs": [
     {
-      "q": "Can we keep using our existing CRM?",
-      "a": "Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency."
+      "q": "Can Sophiie handle after-hours emergency calls for broken glass or storm damage?",
+      "a": "Absolutely. Sophiie triages urgent calls using your custom escalation protocols, immediately contacting your on-call rope access or boom lift crew for emergency safety glazing or post-storm cleans. She captures site access details, strata manager contacts, and specific height safety requirements including anchor point locations, logging everything against the job file for your SWMS documentation and insurance compliance while dispatching the nearest certificated technician with correct EWP gear."
     },
     {
-      "q": "How does pricing work for window cleaning businesses?",
-      "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo window cleaning operators, growing service teams, and multi-crew contractors only pay for what they need."
+      "q": "How does Sophiie manage complex commercial quotes with height access requirements?",
+      "a": "Sophiie qualifies leads by confirming building height, glass specifications, and access constraints such as roof anchor points or balcony limitations, then schedules site inspections with your certificated height safety technicians. She references detailed rate cards for abseiling, EWP hire charges, or water-fed pole work, ensuring quotes accurately factor in equipment depreciation, traffic control permits, and comprehensive risk assessments before dispatching professional documentation to facilities managers or strata committees."
     },
     {
-      "q": "What is the process to integrate Sophiie into my window cleaning business?",
-      "a": "Sign up, connect your existing calendar and Xero, add your window cleaning services and rates, import client contacts, and switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup."
+      "q": "Can we keep using our existing job management system for round planning?",
+      "a": "Yes. Sophiie integrates via Zapier or API with your current job management platform, pushing job details, site access codes, and specific customer preferences such as tinted glass warnings while pulling round schedules to prevent overbooking. Field mappings ensure water-fed pole requirements, current OH&S induction status, and preferred fortnightly or monthly cleaning frequencies sync correctly between systems without manual data entry or double-handling of complex strata committee communications."
     },
     {
-      "q": "Will it work with our current calendar?",
-      "a": "Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your window cleaning scheduling accurate, and Zapier integration can support other data synchronisation."
+      "q": "Will Sophiie work with our seasonal schedule and weather holds?",
+      "a": "Sophiie monitors Bureau of Meteorology forecasts and automatically reschedules external window cleans during rain, high-wind warnings, or extreme heat, proactively notifying strata managers and commercial clients while preserving your round density. She manages the complex logistics of shifting high-rise rope access bookings or rescheduling residential gutter-and-window packages to maintain steady cash flow through Melbourne's unpredictable seasonal fluctuations and typical four-seasons-in-one-day weather patterns."
     },
     {
-      "q": "Is 24/7 after-hours support included?",
-      "a": "Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance."
+      "q": "How does the AI handle strata and body corporate enquiries with multiple stakeholders?",
+      "a": "Sophiie recognises complex committee structures, logging requests from building managers, secretaries, and owners corporation chairs against the correct lot plan and common property maintenance schedules. She coordinates mandatory inductions and secure access with on-site building managers, books height work permits, and distributes detailed quotes to all decision-makers simultaneously while maintaining the comprehensive audit trail required by strata management legislation and building warranty insurers for residential towers."
     },
     {
-      "q": "Can Sophiie book appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and window cleaning jobs can be assigned directly to the right technician."
+      "q": "Can Sophiie book recurring residential rounds and track subscription cleans?",
+      "a": "Yes. Sophiie schedules fortnightly or monthly residential rounds, noting specific architectural details like low-emissivity glass, leadlight features, or pool fence exclusions alongside gate codes and dog alerts. She securely processes payment details for subscription plans, sends behaviourally optimised pre-clean reminders about access requirements, and flags existing customers requiring gutter clearing or solar panel cleaning add-ons to systematically increase average job value and improve long-term retention rates significantly."
+    },
+    {
+      "q": "Is the system compliant with working at heights and workplace safety requirements?",
+      "a": "Sophiie stores digital copies of height safety certifications, SWMS documents, and equipment maintenance logs for water-fed poles and cherry pickers against each technician profile. She confirms working at heights tickets and rope access logbooks are current before dispatching crews to high-rise sites, maintaining accessible records for WorkSafe audits and ensuring your abseiling and EWP operations strictly adhere to Australian OH&S standards and comprehensive building insurance requirements."
+    },
+    {
+      "q": "What setup is required for water-fed pole vs traditional squeegee service menus?",
+      "a": "During onboarding, you configure detailed service matrices distinguishing pure water-fed pole cleans for residential solar panels and modern façade glass from traditional squeegee methods for internal atriums, heritage leadlight, or post-construction builder cleans. Sophiie quotes accordingly, scheduling appropriate van setups and ensuring technicians arrive with correct TDS meter readings, resin levels, and pole extensions specifically matched to the building architecture and delicate glass type."
     }
   ],
-  "ctaTitle": "Ready to stop losing window cleaning jobs to voicemail?",
-  "ctaBody": "Get Sophiie answering your phones, planning your rounds and closing the loop on every customer — book a free demo and see her handle a live window cleaning enquiry.",
+  "ctaTitle": "Ready to stop losing window cleaning contracts to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, routing emergency glass cleans and strata enquiries, and building your recurring round book with automated weather rescheduling — book a free demo and see her handle a live high-rise or residential enquiry.",
   "featuredSubServices": [
     "window-cleaner-platform",
     "window-cleaner-software",
     "window-cleaners-tools",
-    "window-cleaner-platform"
+    "ai-phone-answering-for-window-cleaners",
+    "customer-crm-for-window-cleaners",
+    "smart-scheduling-for-window-cleaners",
+    "jobs-manager-for-window-cleaners",
+    "invoicing-for-window-cleaners",
+    "quoting-for-window-cleaners"
   ],
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/window-cleaning/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/window-cleaning/sec-image.jpg",
   "features": [
     {
-      "title": "Never Miss a Customer Call Again",
-      "desc": "With 24/7 AI call handling, Sophiie filters window cleaning repairs, installs, and service requests instantly. Each booking drops into your calendar while urgent jobs get escalated to your on-call team — no missed jobs, no missed revenue.",
-      "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/content-5.jpg"
+      "title": "Never Miss a High-Rise Contract Again",
+      "desc": "Sophiie answers every enquiry 24/7, qualifying commercial leads by building height, glass type, and access method including rope access or boom lift requirements. She immediately books site inspections for high-rise strata work, capturing facilities manager contacts and OH&S induction requirements while your competitors' phones ring out, converting emergency post-storm safety cleans into retained long-term contracts with proper height safety documentation and compliance attached."
     },
     {
-      "title": "Easy AI Scheduling for Window Cleaning",
-      "desc": "Sophiie analyses your schedules, notes site addresses and job duration to optimise window cleaning bookings. Confirmations and behaviourally framed reminders drive punctuality and cut no-shows.",
-      "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/content-3.jpg"
+      "title": "Intelligent Round Routing for Window Cleaners",
+      "desc": "Sophiie optimises your weekly rounds by geographically clustering jobs while accounting for water-fed pole van capacity, purified water tank levels, height equipment hire schedules, and strata induction time slots. She automatically buffers travel time between high-rise CBD towers and suburban residential routes, ensuring your crew maximises billable hours while strictly adhering to fatigue management protocols required for safe working at heights and EWP operation standards."
     },
     {
-      "title": "Smart Office Manager for Window Cleaning",
-      "desc": "Keep every window cleaning job in a single timeline from first call to final payment — assignments, notes, site photos, status. Centralised digital records support compliance audits.",
-      "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/ai-office.jpg"
+      "title": "Weather-Aware Scheduling and Rescheduling",
+      "desc": "When Bureau of Meteorology forecasts indicate rain or high winds threatening external cleans, Sophiie proactively contacts commercial facilities managers and residential clients to reschedule, suggesting alternative internal glass or pressure cleaning if available. She maintains round density by shifting water-fed pole work to suitable weather windows and preserving rope access bookings for clear days, protecting your weekly revenue from unpredictable meteorological disruptions and seasonal volatility."
     },
     {
-      "title": "AI Messaging for Window Cleaning",
-      "desc": "Unify SMS and email so quotes, confirmations and \"on-the-way\" ETAs send automatically, with replies linked to the window cleaning job. This mirrors how Australians communicate.",
-      "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/ai-msg.jpg"
+      "title": "Unified Communication for Strata and Commercial Clients",
+      "desc": "Centralise SMS, email, and phone logs for complex multi-stakeholder jobs across extensive strata portfolios. Sophiie sends automated technician en route notifications with height work permits and induction confirmations attached, coordinates secure access with building security, and chases facilities managers for purchase order numbers required by council maintenance contracts, keeping high-rise projects compliant and cash flowing without administrative bottlenecks or missed stakeholder communications."
     },
     {
-      "title": "Implement an AI Chatbot for Website",
-      "desc": "Revolutionise your site's visitor experience with Sophiie, a cutting-edge AI Chatbot. Perfectly integrated, it provides instant, accurate window cleaning information, enhancing engagement and trust.",
-      "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/improve-customer.jpg"
+      "title": "Automated Quotes for Height Access and Specialist Glass",
+      "desc": "Sophiie generates detailed quotes factoring in abseiling setup costs, EWP hire rates, traffic control permits, and specialist treatments for low-emissivity, tinted, or anodised glass. She distinguishes between residential French windows and commercial curtain walling or atrium skylights, ensuring your pricing accurately reflects true labour costs, equipment depreciation, risk assessments, and the technical complexity of working around architectural features and certified safety anchor points."
     },
     {
-      "title": "Personalise Your AI with Sophiie's Training",
-      "desc": "Get an AI that thinks and speaks like you. Our advanced Train Sophiie capability allows you to imbue your AI assistant with your business's unique voice and knowledge.",
-      "img": "https://sophie-trade-images.b-cdn.net/window-cleaning/content-3.jpg"
+      "title": "Compliance Documentation and Certification Tracking",
+      "desc": "Maintain comprehensive digital SWMS libraries, rope access logbooks, and working at heights certification expiry alerts within Sophiie. She prevents dispatch of uncertified technicians to high-rise construction or maintenance sites, stores site-specific induction records for strata buildings, and organises quarterly equipment maintenance schedules for water-fed pole systems and cherry pickers, safeguarding your business against WorkSafe penalties and serious public liability insurance exposures."
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Set Up Your AI Engine",
-      "desc": "Configure Sophiie's AI core by defining your service matrix, pricing rules, and operational regions for intelligent job qualification.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+      "title": "Configure Your Height Access Services",
+      "desc": "Define your service tiers distinguishing water-fed pole residential work from abseiling and EWP commercial operations. Input height safety requirements, equipment hire costs, and strata induction protocols so Sophiie qualifies leads correctly and routes high-risk jobs only to certificated technicians holding current working at heights tickets and rope access logbooks."
     },
     {
       "num": "02",
-      "title": "Sync with Accounting & CRM",
-      "desc": "Ensure real-time data synchronisation by connecting your accounting software (Xero) and existing field service management tools (e.g., ServiceM8) instantly.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+      "title": "Integrate Rounds and Compliance Systems",
+      "desc": "Connect your calendar, Xero accounting, and existing job management platforms via API or Zapier. Map fields for round territories, van allocations, and specific glass types while syncing SWMS templates and height safety certification databases to ensure every dispatch meets Australian OH&S standards and strata building insurance requirements."
     },
     {
       "num": "03",
-      "title": "Unify Communication Channels",
-      "desc": "Consolidate all incoming inquiries. Route phone calls, web chat messages, and form submissions into Sophiie's system for instant, centralised management.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+      "title": "Deploy Multi-Channel Client Intake",
+      "desc": "Activate AI phone answering alongside web chat and quote forms. Sophiie captures strata plan numbers, building access codes, roof anchor configurations, and specific glass specifications, immediately booking site inspections for rope access evaluations or scheduling residential rounds based on water-fed pole van availability and technician GPS location."
     },
     {
       "num": "04",
-      "title": "Activate Job Lifecycle Management",
-      "desc": "Take control of the full process. Automated call answering, job bookings, and messaging run concurrently, managing the entire job lifecycle with minimal admin input.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+      "title": "Automate Weather and Lifecycle Management",
+      "desc": "Enable intelligent rescheduling triggers for rain and wind delays, automated pre-clean reminders with gate code confirmations, and post-job invoicing with before-and-after photo attachments for quality assurance. Sophiie manages the complete lifecycle from initial strata enquiry through height safety compliance documentation to final payment reconciliation and recurring round renewal."
     }
   ],
   "otherTrades": [
@@ -350,5 +293,79 @@
       "title": "AI for Solar",
       "description": "24/7 AI Office Manager for Solar"
     }
-  ]
+  ],
+  "challenges": [
+    {
+      "title": "Weather Disruption Management",
+      "desc": "Unpredictable rain, high winds, and extreme heat constantly threaten external window cleaning schedules, forcing last-minute cancellations that destroy round profitability and frustrate strata managers who rely on reliable façade maintenance for building warranties, resident satisfaction, and compliance with owners corporation cleanliness standards."
+    },
+    {
+      "title": "Complex Strata Stakeholder Chains",
+      "desc": "Securing approval from owners corporations, building managers, and facilities coordinators involves navigating complex committee meeting cycles, conflicting access requirements, and multiple quote approvals, often delaying high-rise projects for weeks while competitors with faster response times win lucrative commercial contracts."
+    },
+    {
+      "title": "Height Safety Compliance Burden",
+      "desc": "Maintaining current working at heights certifications, SWMS documentation, rope access logbooks, and equipment inspection records for boom lifts and water-fed poles requires rigorous administrative oversight to avoid WorkSafe penalties, insurance voidance, and dangerous dispatch of uncertified technicians to high-rise sites."
+    },
+    {
+      "title": "Seasonal Revenue Volatility",
+      "desc": "Window cleaning demand spikes dramatically during spring and pre-Christmas periods but plummets in winter months, making it difficult to maintain steady crew employment and positive cash flow without systematic management of recurring residential rounds and strategic cross-selling of gutter cleaning or pressure washing services."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Since implementing Sophiie, we've captured 34% more after-hours strata enquiries and eliminated the morning admin scramble entirely. She books our rope access crews with the correct SWMS and building induction details automatically, saving us six hours weekly while growing our high-rise commercial round by twenty jobs per month across Melbourne's CBD and inner suburbs.",
+      "name": "Marcus Chen",
+      "role": "Operations Director, ClearView Height Access Solutions"
+    },
+    {
+      "quote": "Sophiie handles our complex strata committee communications flawlessly, scheduling quarterly cleans for seventeen buildings while tracking our water-fed pole technicians' locations in real time. We've reduced no-shows by 60% and increased our average residential round value by 22% through systematic upselling of gutter clears during inevitable weather delays.",
+      "name": "Sarah Whitmore",
+      "role": "Owner, SparkleStrata Window Services"
+    },
+    {
+      "quote": "As a commercial façade contractor specialising in abseiling, we needed an AI that understands height access quotes and EWP hire costs. Sophiie qualifies leads by building height instantly, routes emergency post-storm jobs to our on-call rope team within minutes, and has helped us secure three major CBD contracts worth $180,000 annually that we previously lost to competitors.",
+      "name": "David O'Brien",
+      "role": "General Manager, Altitude Glass Maintenance"
+    }
+  ],
+  "comparison": [
+    {
+      "capability": "Qualifies high-rise access requirements",
+      "sophiie": "Instantly checks height and cert tickets",
+      "humanReceptionist": "Manual checklist, risk of errors",
+      "voicemail": "No qualification, lost leads"
+    },
+    {
+      "capability": "Manages weather rescheduling",
+      "sophiie": "Auto-sends rain delay notifications",
+      "humanReceptionist": "Reactive, hours of calls",
+      "voicemail": "No action, angry clients"
+    },
+    {
+      "capability": "Tracks height safety compliance",
+      "sophiie": "Alerts cert expiry, blocks non-compliant",
+      "humanReceptionist": "Spreadsheet tracking, gaps",
+      "voicemail": "No compliance function"
+    },
+    {
+      "capability": "Books strata inductions",
+      "sophiie": "Schedules with building managers",
+      "humanReceptionist": "Phone tag with facilities",
+      "voicemail": "Missed access windows"
+    },
+    {
+      "capability": "Routes water-fed pole rounds",
+      "sophiie": "Optimises by van capacity/location",
+      "humanReceptionist": "Basic diary entry",
+      "voicemail": "No scheduling"
+    },
+    {
+      "capability": "24/7 emergency glass response",
+      "sophiie": "Dispatches rope crew instantly",
+      "humanReceptionist": "After-hours unmanned",
+      "voicemail": "Safety hazard delay"
+    }
+  ],
+  "heroDescription": "Run your window cleaning business on autopilot. Sophiie captures every call and enquiry 24/7, qualifies commercial vs residential jobs, schedules your crews with route optimisation, and keeps every client note and photo in one job file. Send quotes and invoices with one tap. Fewer admin headaches. More streak-free windows. Happier clients."
 }

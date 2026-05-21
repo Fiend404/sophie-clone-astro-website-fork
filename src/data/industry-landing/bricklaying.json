@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for Bricklayers | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager built for bricklayers — answer calls 24/7, schedule brickwork and blockwork jobs, send quotes, and manage every customer interaction automatically.",
   "heroTitle": "AI Office Manager for Bricklayers",
-  "heroSubtitle": "24/7 AI receptionist, scheduling and quoting for bricklayers and blocklayers",
-  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/69255ae4c797f749c232061f_image%20-%202025-11-25T125933.237.jpg",
-  "introHeading": "Why bricklaying businesses run on Sophiie",
-  "introBody": "Bricklayers are on site from dawn — mixing mortar, laying courses and coordinating with builders. There's no time to answer calls, chase quotes or juggle scheduling. Sophiie handles it all: every call answered, every job scoped, every quote followed up. Your phone stops ringing out and your calendar fills up.",
-  "painPoints": [
-    {
-      "title": "Calls missed on the scaffold",
-      "desc": "When you're three storeys up laying face brick, you can't stop to answer the phone. That missed call is a retaining wall job going to someone else.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Builders need fast responses",
-      "desc": "Builders and project managers expect quotes within hours, not days. Slow responses mean you miss the next stage of a multi-trade build.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Scheduling around weather",
-      "desc": "Rain delays, material deliveries and subcontractor clashes mean constant rescheduling. Manual diaries can't keep up.",
-      "icon": "document"
-    },
-    {
-      "title": "Quote follow-up is non-existent",
-      "desc": "You send a detailed quote, then forget to follow up. The homeowner goes with the bricklayer who called them back.",
-      "icon": "message"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Every call answered on site",
-      "desc": "Sophiie picks up while you're on the tools, captures the job brief and texts you a summary.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Jobs booked around your schedule",
-      "desc": "Sophiie checks your calendar and travel zones before committing to start dates.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Quotes sent faster",
-      "desc": "Job details are captured on the call so you can price brickwork the same evening without a wasted site visit.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Automated chase-ups",
-      "desc": "Outstanding quotes get automatic SMS and email follow-ups until the customer confirms or declines.",
-      "icon": "archive"
-    }
-  ],
-  "stats": [
-    {
-      "value": "35%",
-      "label": "more jobs booked with 24/7 call answering"
-    },
-    {
-      "value": "24/7",
-      "label": "phone coverage without hiring office staff"
-    },
-    {
-      "value": "<3 min",
-      "label": "average response to new bricklaying enquiries"
-    }
-  ],
+  "heroSubtitle": "Keep <strong>Your Jobs</strong> Moving with AI Agent Office Manager",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/bricklaying.jpg",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -95,7 +35,7 @@
   "ctaTitle": "Ready to stop losing bricklaying jobs to missed calls?",
   "ctaBody": "Get Sophiie answering your phones, booking your jobs and following up every quote — book a free demo and see her handle a live bricklaying enquiry.",
   "featuredSubServices": [],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/bricklayers/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/bricklaying.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/bricklayers/sec-image.jpg",
   "features": [
     {
@@ -345,5 +285,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Build a stronger business from the ground up. Sophiie captures calls from builders and clients, qualifies new projects, schedules your crews, helps generate accurate quotes, and keeps every job organised. Fewer hours on paperwork. More profitable projects. Happier clients."
 }

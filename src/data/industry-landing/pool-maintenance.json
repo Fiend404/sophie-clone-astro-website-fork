@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for Pool Service Businesses | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager built for pool service companies — answer calls 24/7, schedule routes, send quotes and invoices, and keep every customer message in one place.",
   "heroTitle": "AI Office Manager for Pool Service Businesses",
-  "heroSubtitle": "24/7 AI receptionist, route scheduling and billing for pool cleaners",
-  "heroImg": "https://sophie-trade-images.b-cdn.net/pool-services/trade-banner.jpg",
-  "introHeading": "Why pool service businesses run on Sophiie",
-  "introBody": "Pool service owners lose bookings every time a call rings out while they are balancing chemicals or running a vacuum. Sophiie answers every enquiry 24/7, qualifies green algae emergencies from standard weekly cleans, and books directly into your route calendar before the customer hangs up. From solo operators to multi-crew route businesses, she handles the phones, scheduling and billing while your technicians are on the pool deck.",
-  "painPoints": [
-    {
-      "title": "Missed calls during poolside work",
-      "desc": "Vacuuming, skimming and running pumps is loud, wet work. When your hands are in the water or you are hauling equipment, calls go to voicemail and the customer rings the next pool company on the list.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Emergency vs routine triage",
-      "desc": "A green algae bloom needs same-day shock treatment. A weekly chemical check can wait until Thursday. Without trained intake, urgent jobs get mixed into standard routes and customers churn.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Route chaos from last-minute changes",
-      "desc": "One cancellation in the morning throws off the whole day's efficiency. Re-juggling stops across suburbs while driving wastes fuel and pushes techs into overtime.",
-      "icon": "route"
-    },
-    {
-      "title": "Spring opening overwhelm",
-      "desc": "The seasonal rush in spring brings a flood of opening and closing requests. Without dedicated reception, pool service owners drown in enquiries and miss half the season's revenue.",
-      "icon": "calendar-busy"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Answer calls while you skim",
-      "desc": "Sophiie books enquiries 24/7, even when you are underwater vacuuming or backwashing filters.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Route-optimised scheduling",
-      "desc": "She checks crew locations and availability to book stops that minimise drive time and fuel costs.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Automatic recurring invoices",
-      "desc": "Weekly pool service contracts are billed automatically and synced to your accounting software without manual data entry.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Green pool emergency flagging",
-      "desc": "Algae outbreaks and equipment failures are escalated immediately for same-day response, protecting your reputation.",
-      "icon": "zap"
-    }
-  ],
-  "stats": [
-    {
-      "value": "40%",
-      "label": "fewer missed calls during peak route hours"
-    },
-    {
-      "value": "24/7",
-      "label": "booking for algae emergencies and new leads"
-    },
-    {
-      "value": "<2 min",
-      "label": "average response to after-hours enquiries"
-    }
-  ],
+  "heroSubtitle": "Keep <strong>Every Pool</strong> on Schedule with AI Virtual Receptionist",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/pool-maintenance.jpg",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -101,7 +41,7 @@
     "pool-service-invoice",
     "pool-service-accounting-software"
   ],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/electricians/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/pool-maintenance.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/electricians/sec-image.jpg",
   "features": [
     {
@@ -351,5 +291,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Make pool maintenance crystal clear. Sophiie captures calls 24/7, books recurring service runs and urgent callouts, and stores service history, photos, and reports in one place. Clients get appointment windows and ETAs by SMS/email, and completed visits roll into timely invoices."
 }

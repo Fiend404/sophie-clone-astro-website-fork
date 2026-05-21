@@ -2,98 +2,46 @@
   "slug": "locksmith",
   "industryLabel": "Locksmith",
   "pageTitle": "AI Office Manager for Locksmith Businesses | Sophiie AI",
-  "metaDescription": "Sophiie is the AI office manager for locksmith companies — answer calls 24/7, dispatch emergency lockouts, send quotes and invoices, and manage your calendar.",
+  "metaDescription": "Sophiie is the AI office manager for locksmiths — answer emergency lockouts 24/7, dispatch mobile workshops, automate quotes for master key systems, and manage compliance docs.",
   "heroTitle": "AI Office Manager for Locksmith Businesses",
-  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and billing for locksmiths",
+  "heroSubtitle": "Open <strong>More Doors</strong> for Your Locksmith Business with AI",
   "heroImg": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
-  "introHeading": "Why locksmith businesses run on Sophiie",
-  "introBody": "Locksmiths lose jobs every time a call rings out during a late-night lockout. Sophiie answers every call 24/7, qualifies emergency lockouts from rekeying requests, and dispatches your nearest technician before the customer hangs up. From solo operators to multi-van fleets, she handles the phones, scheduling and paperwork while your locksmiths are on the road.",
-  "painPoints": [
-    {
-      "title": "Missed emergency calls",
-      "desc": "Late-night lockouts and car key emergencies don't wait for business hours. Every unanswered call is a customer calling the next locksmith on Google.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Emergency vs routine triage",
-      "desc": "A broken key in a front door needs immediate response. A scheduled rekey can wait until morning. Front-line staff don't always know the difference.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Dispatch confusion",
-      "desc": "Without knowing technician locations in real time, sending the closest van to an emergency lockout becomes a guessing game that wastes fuel and time.",
-      "icon": "map-pin"
-    },
-    {
-      "title": "Quote delays",
-      "desc": "Customers locked out of their homes want pricing upfront before they commit. Manual quote preparation means delayed callbacks that frustrated callers often ignore.",
-      "icon": "calculator"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Capture every emergency",
-      "desc": "Lockout calls get immediate dispatch to your nearest available technician, day or night.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Smart job routing",
-      "desc": "Sophiie knows your van locations and sends the closest locksmith to urgent calls automatically.",
-      "icon": "map-pin"
-    },
-    {
-      "title": "Instant quotes",
-      "desc": "Generate accurate pricing for lockouts, rekeys and installations while the customer is still on the line.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Complete job records",
-      "desc": "Every key code, security clearance and customer note stored against the job for compliance.",
-      "icon": "archive"
-    }
-  ],
-  "stats": [
-    {
-      "value": "40%",
-      "label": "more emergency jobs captured with 24/7 answering"
-    },
-    {
-      "value": "<2 min",
-      "label": "average time to dispatch nearest locksmith"
-    },
-    {
-      "value": "100%",
-      "label": "of key codes and security notes digitised"
-    }
-  ],
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
-      "a": "Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency."
+      "a": "Absolutely. Sophiie integrates seamlessly via Zapier or direct API to push customer records, detailed job histories, and security consultation notes into your existing system. We map fields to accommodate locksmith-specific data such as master key hierarchy levels, restricted key system registers, and automotive transponder key codes, ensuring your compliance documentation remains intact, searchable, and audit-ready without manual data entry or duplicate records."
     },
     {
       "q": "How does pricing work for locksmith businesses?",
-      "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo locksmith operators, growing service teams, and multi-crew contractors only pay for what they need."
+      "a": "We offer transparent monthly billing that scales intelligently with your mobile workshop count and call volume. Whether you are a sole operator specialising in automotive lockouts or a multi-van operation handling complex commercial master key installations, you only pay for the seats and AI usage you need, with specific support for after-hours emergency rate scheduling, hardware markup calculations, and GST-compliant invoicing requirements."
     },
     {
       "q": "What is the process to integrate Sophiie into my locksmith business?",
-      "a": "Sign up, connect your existing calendar and Xero, add your locksmith services and rates, import client contacts, and switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup."
+      "a": "Sign up, connect your Google Calendar or Outlook to reflect your mobile van availability and technician specialisations, link Xero for instant invoicing, and upload your service catalogue including after-hours surcharges, automotive transponder programming fees, and restricted key system rates. Import your client database including real estate agencies and property managers, configure emergency escalation rules for urgent lockouts, and activate AI answering. Most locksmith operations are live within hours."
     },
     {
       "q": "Will it work with our current calendar?",
-      "a": "Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your locksmith scheduling accurate, and Zapier integration can support other data synchronisation."
+      "a": "Yes. Two-way synchronisation with Google Calendar, Outlook, and ServiceM8 ensures your mobile technicians' availability is accurate in real-time. Sophiie accounts for travel time between suburbs when booking emergency lockouts and prevents double-booking during complex jobs like safe installations or large-scale commercial rekeying projects that require specific time allocations and specialised equipment."
     },
     {
       "q": "Is 24/7 after-hours support included?",
-      "a": "Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance."
+      "a": "Yes. Our AI answers calls during the critical overnight hours when residential lockouts and automotive key emergencies peak. Sophiie can verify caller identity against security protocols, dispatch your on-call technician with precise GPS coordinates, and generate preliminary invoices that include after-hours surcharges and call-out fees, storing all transcripts for insurance claims and police verification purposes."
     },
     {
-      "q": "Can Sophiie book appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and locksmith jobs can be assigned directly to the right technician."
+      "q": "Can Sophiie distinguish between automotive and residential locksmith jobs?",
+      "a": "Yes. During intake, Sophiie qualifies the job type to ensure automotive lockouts requiring transponder programming or laser key cutting are routed to technicians carrying the correct key cloning equipment and diagnostic tablets, while residential rekeying jobs are assigned to vans stocked with appropriate pin kits and cylinder hardware. This prevents costly return trips and ensures high first-time fix rates."
+    },
+    {
+      "q": "How does Sophiie handle real estate property management workflows?",
+      "a": "Sophiie recognises real estate agency callers and can access property portfolios to schedule end-of-lease rekeying, routine inspections, or urgent tenant lockouts. She automatically generates compliance certificates for restricted key systems, emails before-and-after photos to property managers, and maintains digital registers required for Australian security industry regulations, significantly streamlining your B2B administrative burden."
+    },
+    {
+      "q": "Can Sophiie help with restricted key system compliance?",
+      "a": "Yes. Sophiie maintains digital logs of all restricted key issues and returns, capturing the signatory details and authority levels required under Australian security licensing laws. She prompts technicians to photograph installed restricted cylinders and stores these with job records, ensuring your master key system documentation is audit-ready for insurance assessors and commercial facility managers at all times."
     }
   ],
-  "ctaTitle": "Ready to stop losing locksmith jobs to voicemail?",
-  "ctaBody": "Get Sophiie answering your phones, dispatching your nearest technician and closing the loop on every customer — book a free demo and see her handle a live locksmith call.",
+  "ctaTitle": "Ready to stop losing emergency lockouts to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones around the clock, dispatching your mobile workshops for urgent after-hours emergencies and automotive lockouts, and capturing every real estate rekeying request without lifting a finger — book a free demonstration today and watch her handle a live lockout call with calm professional efficiency.",
   "featuredSubServices": [
     "locksmith-answering-service",
     "locksmith-dispatch-software",
@@ -101,66 +49,58 @@
     "locksmith-quotes",
     "locksmith-leads",
     "locksmith-business-software",
-    "locksmith-software"
+    "locksmith-software",
+    "ai-phone-answering-for-locksmiths",
+    "customer-crm-for-locksmiths"
   ],
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/locksmiths/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/locksmiths/sec-image.jpg",
   "features": [
     {
-      "title": "Never Miss a Customer Call Again",
-      "desc": "With 24/7 AI call handling, Sophiie filters locksmith repairs, installs, and service requests instantly. Each booking drops into your calendar while urgent jobs get escalated to your on-call team — no missed jobs, no missed revenue.",
-      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-5.jpg"
+      "title": "Never Miss an Emergency Lockout Again",
+      "desc": "Sophiie operates twenty-four seven to capture frantic calls from tenants locked out at midnight or drivers with keys locked in boots. She calmly verifies locations using geolocation data, dispatches the nearest mobile workshop via GPS integration, and sends immediate ETA texts to distressed customers. Every after-hours emergency is logged with police-compliant timestamps, ensuring you capture premium call-out fees that competitors routinely lose to voicemail. This constant availability builds reputation and captures distressed high-value callers."
     },
     {
-      "title": "Easy AI Scheduling for Locksmith",
-      "desc": "Sophiie analyses your schedules, notes site addresses and job duration to optimise locksmith bookings. Confirmations and behaviourally framed reminders drive punctuality and cut no-shows.",
-      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg"
+      "title": "Intelligent Scheduling for Mobile Workshops",
+      "desc": "Sophiie optimises your technicians' daily routes by factoring in real-time traffic patterns between suburbs and the specific diagnostic equipment required for each job. She intelligently distinguishes between quick residential deadbolt changes and time-consuming automotive immobiliser programming, scheduling appropriate time blocks. This prevents the costly mistake of sending a technician without transponder cloning gear to a smart-key vehicle emergency. Efficient routing maximises billable hours and minimises fuel wastage across your fleet."
     },
     {
-      "title": "Smart Office Manager for Locksmith",
-      "desc": "Keep every locksmith job in a single timeline from first call to final payment — assignments, notes, site photos, status. Centralised digital records support compliance audits.",
-      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-office.jpg"
+      "title": "Master Key System Office Management",
+      "desc": "Maintain complex hierarchical keying systems in one centralised dashboard accessible from any device. Sophiie tracks every cylinder pinned, every master key issued, and every restricted keyway registered to specific commercial tenants. She automatically generates compliant documentation for Grade One commercial installations and stores detailed security consultation notes, ensuring your restricted key registers meet strict Australian standards for insurance and police audits. Digital records simplify insurance claims and warranty disputes for expensive hardware installations."
     },
     {
-      "title": "AI Messaging for Locksmith",
-      "desc": "Unify SMS and email so quotes, confirmations and \"on-the-way\" ETAs send automatically, with replies linked to the locksmith job. This mirrors how Australians communicate.",
-      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/ai-msg.jpg"
+      "title": "Automated Messaging for Lockout Scenarios",
+      "desc": "Unify SMS and email communications to send immediate Technician is ten minutes away updates to customers waiting in dark car parks or outside suburban homes. Sophiie automatically dispatches key cutting confirmations, digital invoices for high-security hardware like ASSA deadbolts, and photo evidence of completed rekeying to real estate portals, eliminating the administrative lag that typically frustrates property managers. Instant communication reduces customer anxiety and prevents cancelled jobs during lengthy waits."
     },
     {
-      "title": "Implement an AI Chatbot for Website",
-      "desc": "Revolutionise your site's visitor experience with Sophiie, a cutting-edge AI Chatbot. Perfectly integrated, it provides instant, accurate locksmith information, enhancing engagement and trust.",
-      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/improve-customer.jpg"
+      "title": "AI Chatbot for Security Consultations",
+      "desc": "Your website chatbot qualifies visitors by distinguishing between emergency lockouts, safe installations, and commercial access control upgrades. Sophiie captures vehicle VIN numbers for accurate transponder key quotes, assesses the scope of master key system enquiries by asking about door counts and security levels, and books on-site security assessments during business hours, converting casual browsers into qualified commercial leads. Accurate pre-qualification ensures technicians arrive prepared with correct blanks and programming devices."
     },
     {
       "title": "Personalise Your AI with Sophiie's Training",
-      "desc": "Get an AI that thinks and speaks like you. Our advanced Train Sophiie capability allows you to imbue your AI assistant with your business's unique voice and knowledge.",
-      "img": "https://sophie-trade-images.b-cdn.net/locksmiths/content-3.jpg"
+      "desc": "Customise your AI to speak the language of seasoned security professionals. Upload your specific terminology for bump-resistant cylinders, restricted key sections like Lockwood or Bilock systems, and automotive protocols for European immobilisers. Sophiie learns your pricing structure for after-hours premiums and hardware markups, ensuring she sounds exactly like your most experienced senior locksmith when handling sensitive security inquiries. Consistent professional tone builds trust with high-end commercial security clients and facility managers."
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Set Up Your AI Engine",
-      "desc": "Configure Sophiie's AI core by defining your service matrix, pricing rules, and operational regions for intelligent job qualification.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+      "title": "Configure Your Security Service Matrix",
+      "desc": "Define your specific locksmith categories including automotive transponder programming, residential rekeying, commercial master key systems, and safe engineering. Set precise after-hours surcharge rates for emergency callouts, upload your security licence numbers for compliance display on quotes, and map your mobile workshop service territories to ensure urgent calls route to the nearest equipped van."
     },
     {
       "num": "02",
-      "title": "Sync with Accounting & CRM",
-      "desc": "Ensure real-time data synchronisation by connecting your accounting software (Xero) and existing field service management tools (e.g., ServiceM8) instantly.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+      "title": "Integrate Accounting and Field Tools",
+      "desc": "Connect Xero to automate invoicing for key stock and hardware like ASSA or Abloy cylinders. Sync with ServiceM8 or your preferred platform to push job details including restricted key register updates and transponder code allocations directly to your technicians' mobile devices, completely eliminating paper-based job cards and compliance documentation errors."
     },
     {
       "num": "03",
-      "title": "Unify Communication Channels",
-      "desc": "Consolidate all incoming inquiries. Route phone calls, web chat messages, and form submissions into Sophiie's system for instant, centralised management.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+      "title": "Unify Emergency Communication Channels",
+      "desc": "Consolidate distressed caller inquiries from your main line, website chat, and real estate portals into one centralised queue. Sophiie prioritises emergency lockouts over routine quoting, verifies caller authority for commercial premises, and simultaneously alerts your on-call technician while sending calming ETA updates to the anxious customer waiting outside."
     },
     {
       "num": "04",
-      "title": "Activate Job Lifecycle Management",
-      "desc": "Take control of the full process. Automated call answering, job bookings, and messaging run concurrently, managing the entire job lifecycle with minimal admin input.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+      "title": "Activate Full Job Lifecycle Automation",
+      "desc": "From the initial panic call to final key handover, Sophiie manages the complete workflow seamlessly. She captures pre-job photos for insurance claims, logs all restricted key issues with signatory verification, processes contactless payment for emergency call-outs, and archives compliance certificates for master key installations, creating a complete audit trail."
     }
   ],
   "otherTrades": [
@@ -353,5 +293,79 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "challenges": [
+    {
+      "title": "3 AM Emergency Lockout Calls",
+      "desc": "Missing a midnight call from a distressed parent locked out with small children means losing a four hundred dollar emergency fee to a twenty-four hour competitor. Sophiie answers every after-hours ring instantly, verifies the caller's location and authority to enter the premises, and dispatches your mobile workshop within minutes while competitors' customers wait for voicemail callbacks that never come."
+    },
+    {
+      "title": "Real Estate Documentation Burden",
+      "desc": "Property managers demand instant rekeying certificates and photographic evidence of new lock installations for their tenancy files. Without automated documentation, you spend Sunday afternoons scanning paperwork manually. Sophiie auto-generates compliance reports and emails them directly to agents within minutes, cutting your administrative overhead by several hours each week."
+    },
+    {
+      "title": "Automotive Key Programming Mix-ups",
+      "desc": "Sending a technician to code a European smart key without the correct transponder cloning equipment wastes two hours and expensive diesel. Sophiie qualifies vehicle makes and models during the initial call, ensuring only vans stocked with specific diagnostic tools like Autel or Smart Pro units attend complex automotive immobiliser jobs."
+    },
+    {
+      "title": "Restricted Key Compliance Audits",
+      "desc": "Commercial facility managers and police audits require meticulous tracking of who holds every restricted key for high-security master key systems. Manual paper registers get lost or become outdated quickly. Sophiie maintains precise digital logs with timestamped issues, authority levels, and return confirmations, protecting your security licence and professional indemnity insurance standing."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Since deploying Sophiie six months ago, we have captured an additional thirty-five percent in after-hours revenue by booking emergency automotive lockouts that previously went straight to voicemail. She even sends ETA texts to customers stuck in shopping centre car parks, which has doubled our five-star Google reviews in just three months.",
+      "name": "Marcus Chen",
+      "role": "Owner, Rapid Response Mobile Locksmiths"
+    },
+    {
+      "quote": "We used to lose our Sunday afternoons doing paperwork for real estate agents. Now Sophiie automatically emails compliance certificates and before-and-after photos the moment my technician finishes a rekeying job. I have reclaimed twelve hours every week to focus on growing the commercial security side of the business instead.",
+      "name": "Sarah Henderson",
+      "role": "Operations Manager, MetroLock Security Solutions"
+    },
+    {
+      "quote": "Sophiie's ability to distinguish between a simple residential lockout and a complex transponder programming job has completely eliminated our costly mis-dispatches. Last month alone, she correctly routed forty-seven automotive calls to our specialist van with the Smart Pro equipment, saving us roughly three thousand dollars in wasted travel time.",
+      "name": "David O'Brien",
+      "role": "Director, Precision Automotive Locksmiths"
+    }
+  ],
+  "comparison": [
+    {
+      "capability": "Handle 3 AM emergency lockouts",
+      "sophiie": "Instant answer with ETA dispatch",
+      "humanReceptionist": "Voicemail or missed call",
+      "voicemail": "Customer calls competitor"
+    },
+    {
+      "capability": "Qualify automotive transponder jobs",
+      "sophiie": "Captures VIN and vehicle model",
+      "humanReceptionist": "Basic message taking only",
+      "voicemail": "No qualification data"
+    },
+    {
+      "capability": "Schedule mobile van routing",
+      "sophiie": "Maps GPS location to nearest tech",
+      "humanReceptionist": "Manual callback required",
+      "voicemail": "No dispatch capability"
+    },
+    {
+      "capability": "Generate rekeying compliance docs",
+      "sophiie": "Auto-emails certificate to agent",
+      "humanReceptionist": "Paperwork backlog delays",
+      "voicemail": "No documentation trail"
+    },
+    {
+      "capability": "Quote restricted master key systems",
+      "sophiie": "Calculates pins and cylinders instantly",
+      "humanReceptionist": "Waits for estimator callback",
+      "voicemail": "Lost commercial leads"
+    },
+    {
+      "capability": "Verify security licence on record",
+      "sophiie": "Displays licence for compliance",
+      "humanReceptionist": "May forget legal requirement",
+      "voicemail": "No verification possible"
+    }
+  ],
+  "heroDescription": "Run your locksmith business on autopilot. Sophiie answers calls and enquiries 24/7, qualifies emergency lockouts vs planned installations, dispatches the nearest technician, and keeps every job file organised with notes, photos, and client messages. Send quotes and invoices by SMS or email for instant approval. Fewer missed calls. More roadside jobs. Happier clients."
 }

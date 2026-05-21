@@ -1,0 +1,172 @@
+---
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import SEO from '../../components/SEO.astro';
+import Tracking from '../../components/Tracking.astro';
+import body from '../../data/industries-clone/health-and-wellness-body.html?raw';
+import '../../styles/industries-clone.css';
+
+// SEO copied verbatim from live https://www.sophiie.ai/industries/health-and-wellness
+const TITLE    = 'AI Solutions in Health & Wellness Industry';
+const DESC     = 'See how health and wellness businesses benefit from Sophiie AI’s smart reception and administrative automation tools.';
+const HERO_IMG = 'https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/68edf939755a84572f821483_he-hero.png';
+---
+<!DOCTYPE html>
+<html lang="en" data-wf-page="68d290d293affc6bb3574aeb" data-wf-site="68d290d293affc6bb3574aeb">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <SEO title={TITLE} description={DESC} image={HERO_IMG}/>
+    <Tracking />
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css?family=Geist:300,400,500,600,700|Inter:300,400,500,600,700" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <!-- Slick CSS loaded AFTER industries-clone.css so `.slick-slider{display:block}` (0,1,0) wins by source order over webflow's `.hm-industry-sldr{display:flex}` (0,1,0). This mirrors the live page's stylesheet load order. -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"/>
+
+    <!-- Tailwind + Alpine for the local Header/Footer components -->
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Geist', 'Inter', 'sans-serif'] },
+                    colors: {
+                        brand: { 50: '#eef8ff', 100: '#d9efff', light: '#9adcff', DEFAULT: '#36a5e1', dark: '#2b84b4', navy: '#081245' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style is:global>
+        [x-cloak] { display: none !important; }
+        .nav-dropdown { position: static; }
+        .nav-dropdown .nav-dropdown-menu { display: block; opacity: 0; visibility: hidden; pointer-events: none; transition: 0.3s; position: absolute; top: 100%; left: 0; right: 0; padding-top: 30px; }
+        .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; pointer-events: auto; }
+        .nav-dropdown:hover .nav-dropdown-arrow { transform: rotate(180deg); }
+        .nav-dropdown-arrow { transition: transform 0.3s ease-in-out; }
+    </style>
+</head>
+<body class="font-sans text-[#475467] antialiased bg-white" x-data="{ mobileMenuOpen: false, scrolled: false }" @scroll.window="scrolled = (window.scrollY > 20)">
+<Header />
+
+<div class="sophiie-clone">
+    <Fragment set:html={body} />
+</div>
+
+<!-- jQuery first (required by Slick + Webflow runtime + lottie loader) -->
+<script is:inline src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js"></script>
+<script is:inline src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+<script is:inline src="https://unpkg.com/counterup2@2.0.2/dist/index.js"></script>
+<!-- Lottie runtime (industry hero/section animations driven by [data-frog] attributes) -->
+<script is:inline src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+<!-- Webflow runtime (animations, hovers, dropdowns) -->
+<script is:inline src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/js/webflow.schunk.572944b7474b15a5.js"></script>
+<script is:inline src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/js/webflow.schunk.2031f221ba763df7.js"></script>
+<script is:inline src="https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/js/webflow.94b339a6.f04e5a1a38e1c33c.js"></script>
+
+<script is:inline>
+    // Init order mirrors the live page: faq accordion + slick sliders + lottie animations, all kicked off
+    // after window 'load' so the Webflow runtime finishes first and doesn't tear our handlers down.
+    function initIndustryPage() {
+        if (!window.jQuery) return;
+        const $ = window.jQuery;
+
+        // FAQ: open the first item by default (matches the live page's onload behavior)
+        const $first = $('.faq-accordian-item:first-child');
+        if ($first.length && !$first.hasClass('active')) {
+            $first.addClass('active');
+            $first.find('.faq-accordian-head').addClass('active');
+            $first.find('.faq-accordian-body').show();
+        }
+
+        // FAQ accordion
+        $('.faq-accordian-head').off('click.industry').on('click.industry', function() {
+            const item = $(this).closest('.faq-accordian-item');
+            const body = item.find('.faq-accordian-body');
+            if (item.hasClass('active')) {
+                item.removeClass('active');
+                body.stop(true, true).slideUp(220);
+            } else {
+                $('.faq-accordian-item.active').removeClass('active').find('.faq-accordian-body').stop(true, true).slideUp(220);
+                item.addClass('active');
+                body.stop(true, true).slideDown(220);
+            }
+        });
+
+        // Industry sliders (used by why-indus-love-sec and similar)
+        ['.hm-industry-sldr', '.grow-team-sldr', '.testimonial-sldr', '.listen-sldr'].forEach(sel => {
+            const $sldr = $(sel);
+            if (!$sldr.length) return;
+            try { if ($sldr.hasClass('slick-initialized')) $sldr.slick('unslick'); } catch (e) {}
+            const opts = { slidesToShow: 1, slidesToScroll: 1, infinite: false, arrows: true };
+            if (sel === '.hm-industry-sldr') Object.assign(opts, {
+                slidesToShow: 3, infinite: true, prevArrow: '.indus-prev', nextArrow: '.indus-nxt',
+                responsive: [
+                    { breakpoint: 992, settings: { slidesToShow: 1.5 } },
+                    { breakpoint: 768, settings: { slidesToShow: 1.8 } },
+                    { breakpoint: 575, settings: { slidesToShow: 1 } },
+                ],
+            });
+            if (sel === '.testimonial-sldr') Object.assign(opts, { prevArrow: '.testimnl-prev', nextArrow: '.testimnl-next' });
+            $sldr.slick(opts);
+        });
+
+        // Lottie animations — verbatim port of the live site loader (selector: [data-frog])
+        if (window.lottie && $('[data-frog]').length) {
+            const lottieEl = document.querySelectorAll('[data-frog]');
+            lottieEl.forEach((el) => {
+                el.style.opacity = 0;
+                const pr_img = el.parentElement.querySelector('img');
+                if (pr_img) { pr_img.style.display = 'block'; pr_img.style.width = '100%'; }
+                const repeat_time = el.getAttribute('data-repeat');
+                if (!repeat_time || repeat_time === 'no') {
+                    const animation = window.lottie.loadAnimation({
+                        container: el, renderer: 'svg', loop: true, autoplay: true,
+                        path: el.getAttribute('data-frog'),
+                    });
+                    animation.addEventListener('DOMLoaded', function () {
+                        if (pr_img) pr_img.style.display = 'none';
+                        el.style.opacity = 1;
+                    });
+                } else {
+                    const [start, end] = repeat_time.split('/').map(Number);
+                    const getPos = el.getBoundingClientRect().top;
+                    const animation = window.lottie.loadAnimation({
+                        container: el, renderer: 'svg', loop: false,
+                        autoplay: getPos > window.innerHeight ? false : true,
+                        path: el.getAttribute('data-frog'),
+                    });
+                    if (getPos > window.innerHeight) {
+                        const observer = new IntersectionObserver((entries) => {
+                            entries.forEach((entry) => {
+                                if (entry.isIntersecting) {
+                                    if (pr_img) pr_img.style.opacity = 0;
+                                    el.style.opacity = 1;
+                                    animation.goToAndPlay(0, true);
+                                }
+                            });
+                        }, { threshold: 0.5 });
+                        observer.observe(el);
+                    } else {
+                        if (pr_img) pr_img.style.opacity = 0;
+                        el.style.opacity = 1;
+                    }
+                    animation.addEventListener('complete', function () {
+                        animation.playSegments([start, end], true);
+                    });
+                }
+            });
+        }
+    }
+    if (document.readyState === 'complete') initIndustryPage();
+    else window.addEventListener('load', initIndustryPage);
+</script>
+
+<Footer />
+</body>
+</html>

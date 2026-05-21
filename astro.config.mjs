@@ -8,7 +8,7 @@ import cmsSubdomain from './vite-plugin-cms.mjs';
 export default defineConfig({
     site: 'https://www.sophiie.ai',
     integrations: [
-        sitemap({ filter: (page) => !page.includes('/industries-why-sophiies/') }),
+        sitemap({ filter: (page) => !page.includes('/industries-why-sophiies/') && !page.endsWith('/industries/trades/') }),
         bunnyDeployIntegration(),
     ],
     server: { port: 4321 },

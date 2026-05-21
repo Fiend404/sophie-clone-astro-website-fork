@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for Plumbers | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager built for plumbing companies — answer calls 24/7, dispatch emergency jobs, send quotes and invoices, and keep every customer message in one place.",
   "heroTitle": "AI Office Manager for Plumbers",
-  "heroSubtitle": "Handles emergency calls, books services, and keeps job details organised.",
-  "heroImg": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
-  "introHeading": "Why plumbing businesses run on Sophiie",
-  "introBody": "Plumbers lose jobs every time a call rings out after hours. Sophiie <a href=\"/trade/ai-answering-service-for-plumbers\">answers every call 24/7</a>, qualifies emergency leaks from standard bookings, and <a href=\"/trade/plumber-scheduler\">drops the job into your calendar</a> before the customer hangs up. From one-person shops to multi-crew operations, she keeps the phones, scheduling and paperwork moving while your technicians are on the tools.",
-  "painPoints": [
-    {
-      "title": "Missed after-hours calls",
-      "desc": "One in three plumbing enquiries happens outside business hours. Every unanswered call is a customer phoning the next plumber on Google.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Emergency vs standard triage",
-      "desc": "Burst pipes need a truck in 30 minutes. Leaky taps can wait until Thursday. A junior answering calls can't always tell the difference.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Paperwork eats evenings",
-      "desc": "Quotes, invoices, job notes and compliance forms mean plumbers spend hours every week on admin instead of billable work.",
-      "icon": "document"
-    },
-    {
-      "title": "Customer follow-up slips",
-      "desc": "The lead who called last Tuesday gets forgotten unless someone remembers to chase them. Sophiie does the chasing.",
-      "icon": "message"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Never miss an emergency",
-      "desc": "Burst-pipe calls get flagged and dispatched immediately, day or night.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Jobs booked while you work",
-      "desc": "Sophiie <a href=\"/trade/ai-appointment-scheduling-for-plumbers\">checks crew availability and books directly</a> into your calendar.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Automatic quotes and invoices",
-      "desc": "Quotes go out the same day; <a href=\"/trade/plumber-invoicing\">invoices hit Xero the moment</a> the job closes.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Every customer interaction on record",
-      "desc": "Every call, SMS and email threaded to the job — no more he-said-she-said.",
-      "icon": "archive"
-    }
-  ],
-  "stats": [
-    {
-      "value": "32%",
-      "label": "fewer missed appointments with SMS reminders"
-    },
-    {
-      "value": "24/7",
-      "label": "call coverage without hiring a night receptionist"
-    },
-    {
-      "value": "<3 min",
-      "label": "average response to after-hours enquiries"
-    }
-  ],
+  "heroSubtitle": "Run Your <strong>Plumbing Business</strong> Smarter with Our AI Office Manager",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/plumber.jpg",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -103,7 +43,7 @@
     "dispatch-software-for-plumbers",
     "job-management-software-for-plumbers"
   ],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/plumbers/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/plumber.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/plumbers/sec-image.jpg",
   "features": [
     {
@@ -353,5 +293,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Sophiie is AI Office Manager for plumbers that captures calls and online enquiries, schedules jobs, and keeps all communication in one central hub. Fewer hours on admin. More time on the tools. Happier clients."
 }

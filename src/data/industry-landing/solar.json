@@ -2,164 +2,105 @@
   "slug": "solar",
   "industryLabel": "Solar",
   "pageTitle": "AI Office Manager for Solar Installers | Sophiie AI",
-  "metaDescription": "Sophiie is the AI office manager built for solar installation companies — qualify leads 24/7, schedule site assessments, send quotes and follow-ups, and keep your pipeline full.",
+  "metaDescription": "Sophiie is the AI office manager for solar installers — qualify leads 24/7, book site assessments, automate STC quotes, and track jobs from roof enquiry to grid connection.",
   "heroTitle": "AI Office Manager for Solar Installers",
-  "heroSubtitle": "24/7 AI receptionist, lead qualification and scheduling for solar installers",
+  "heroSubtitle": "Power <strong>More Solar</strong> Installations with AI Receptionist",
   "heroImg": "https://sophie-trade-images.b-cdn.net/solar-installers/trade-banner.jpg",
-  "introHeading": "Why solar installation businesses run on Sophiie",
-  "introBody": "Solar buyers expect instant answers when they are ready to compare quotes, often researching after hours. Sophiie captures every enquiry, qualifies residential and commercial prospects, books site assessments directly into your calendar, and nurtures leads until they are ready to sign. Whether you install residential rooftops or commercial arrays, she keeps your sales pipeline moving while your crew focuses on installations and commissioning.",
-  "painPoints": [
-    {
-      "title": "Lost evening and weekend leads",
-      "desc": "Most homeowners research solar outside business hours. Every missed call is a prospect calling the next installer on their list.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Site assessment scheduling delays",
-      "desc": "The back-and-forth to coordinate roof access and crew availability can stretch over days, cooling off hot leads.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Quote follow-ups forgotten",
-      "desc": "Proposals sent but never chased mean deals stall at the kitchen table while competitors stay in touch.",
-      "icon": "message"
-    },
-    {
-      "title": "Unqualified enquiries waste time",
-      "desc": "Spend hours on the phone with renters, shaded roofs or tiny systems instead of qualified buyers ready to install.",
-      "icon": "filter"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Qualify leads instantly",
-      "desc": "Sophiie screens for ownership, roof condition, budget and timeline before the appointment is booked.",
-      "icon": "check-shield"
-    },
-    {
-      "title": "Book site assessments automatically",
-      "desc": "Checks technician availability and schedules roof surveys without the phone tag.",
-      "icon": "calendar-check"
-    },
-    {
-      "title": "Nurture proposals until signed",
-      "desc": "Automated follow-ups keep your quote top-of-mind until the customer decides.",
-      "icon": "message-circle"
-    },
-    {
-      "title": "Sync with your solar CRM",
-      "desc": "Lead details, site notes and job status flow straight into your existing CRM or job management software.",
-      "icon": "sync"
-    }
-  ],
-  "stats": [
-    {
-      "value": "45%",
-      "label": "fewer lost leads with instant 24/7 response"
-    },
-    {
-      "value": "24/7",
-      "label": "lead qualification without hiring night staff"
-    },
-    {
-      "value": "<2 min",
-      "label": "average time to schedule a site assessment"
-    }
-  ],
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
-      "a": "Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency."
+      "a": "Yes. Sophiie integrates via Zapier or API to push solar leads, site assessment outcomes, and STC documentation into your existing CRM. Whether you use specialised solar platforms like OpenSolar or SolarCRM with CEC accreditation tracking, or generic systems like HubSpot, field mapping ensures your pipeline stages from initial roof qualification through to DNSP grid approval and final meter installation remain synchronised and fully compliant with Clean Energy Council audit requirements."
     },
     {
       "q": "How does pricing work for solar businesses?",
-      "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo solar operators, growing service teams, and multi-crew contractors only pay for what they need."
+      "a": "We offer simple, transparent monthly billing that scales with your installation volume and seasonality. Whether you are a solo CEC-accredited installer handling residential rooftop systems or a multi-crew operation managing commercial arrays and Tesla Powerwall battery installations, pricing adjusts dynamically for seats and call volume. This flexibility accommodates intense seasonal fluctuations during STC rush periods and end-of-financial-year rebate deadlines without locking you into rigid contracts during quieter winter months."
     },
     {
       "q": "What is the process to integrate Sophiie into my solar business?",
-      "a": "Sign up, connect your existing calendar and Xero, add your solar services and rates, import client contacts, and switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup."
+      "a": "Sign up, connect your calendar and accounting software like Xero or MYOB, import your CEC accreditation details and designer numbers, configure your STC zone pricing and equipment matrices including Fronius, Sungrow, or SMA inverter specifications, and activate AI phone answering. Sophiie can be trained on your specific roof qualification criteria, finance partner options such as Brighte or Plenti Green Loans, and DNSP requirements for Ausgrid or Endeavour Energy. Most solar companies go live within hours."
     },
     {
       "q": "Will it work with our current calendar?",
-      "a": "Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your solar scheduling accurate, and Zapier integration can support other data synchronisation."
+      "a": "Yes. Two-way synchronisation with Google Calendar and Outlook accounts for weather-dependent rescheduling and roof access constraints. Sophiie checks technician availability against site assessment durations, factoring in travel between suburbs, equipment load times for ladders and scaffolding, and specific requirements for two-storey or terracotta tile roofs. The system prevents double-booking your CEC-accredited designers during peak STC calculation periods and automatically buffers time for structural assessments."
     },
     {
       "q": "Is 24/7 after-hours support included?",
-      "a": "Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance."
+      "a": "Yes. AI phone answering operates continuously, essential for capturing emergency enquiries about Fronius inverter shutdowns, panel damage after severe hailstorms, or grid disconnection issues during blackout events. Urgent calls route immediately to your on-call technician with full context including system size, inverter model, and fault codes. All transcripts are stored securely for Clean Energy Council audit compliance, warranty claim documentation, and potential insurance disputes regarding equipment replacement."
     },
     {
       "q": "Can Sophiie book appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and solar jobs can be assigned directly to the right technician."
+      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8 to book site assessments directly, checking for conflicts with existing roof installations or electrical switchboard upgrades. The system captures roof pitch, orientation, shading from neighbouring properties, and asbestos identification during the booking conversation, automatically flagging two-storey or fragile tile roof jobs that require additional safety equipment, scaffolding hire, or specialised ladder configurations."
+    },
+    {
+      "q": "Can Sophiie calculate STCs and explain feed-in tariffs?",
+      "a": "Yes. Sophiie accesses your configured STC zone data and deeming period calculations to provide instant rebate estimates during calls, accounting for the 2030 phase-out trajectory. She explains feed-in tariff differences between retailers like AGL, Origin, and Red Energy, calculates payback periods based on system size, and can qualify customers for battery storage add-ons like LG Chem or Tesla Powerwall based on their evening usage patterns and export limiting requirements."
+    },
+    {
+      "q": "Does Sophiie integrate with solar monitoring platforms?",
+      "a": "Yes. Through API connections, Sophiie can reference live production data from Fronius Solar.web, SolarAnalytics, Sungrow iSolarCloud, or Enphase Enlighten when handling customer enquiries about underperformance. This allows her to triage warranty claims, schedule urgent inverter inspections, or escalate to your CEC-accredited designers when system yields drop below expected kWh generation targets, comparing actual output against PVWatts estimates."
     }
   ],
   "ctaTitle": "Ready to stop losing solar leads to competitors?",
-  "ctaBody": "Get Sophiie qualifying your enquiries, booking site assessments and following up on quotes — book a free demo and see her handle a live solar call.",
+  "ctaBody": "Get Sophiie qualifying your enquiries for roof orientation and shading, booking site assessments with your CEC-accredited designers, and following up on quotes before STC deadlines expire — book a free demo and see her handle a live solar call about inverter upgrades.",
   "featuredSubServices": [
     "crm-for-solar-installers",
     "solar-installer-software",
-    "crm-for-solar-installers",
-    "solar-installer-software",
-    "crm-for-solar-installers",
-    "solar-installer-software"
+    "ai-phone-answering-for-solar-installers",
+    "customer-crm-for-solar-installers",
+    "smart-scheduling-for-solar-installers",
+    "jobs-manager-for-solar-installers",
+    "invoicing-for-solar-installers",
+    "quoting-for-solar-installers",
+    "ai-text-messaging-for-solar-installers"
   ],
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/solar/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/solar/sec-image.jpg",
   "features": [
     {
-      "title": "Never Miss a Customer Call Again",
-      "desc": "With 24/7 AI call handling, Sophiie filters solar repairs, installs, and service requests instantly. Each booking drops into your calendar while urgent jobs get escalated to your on-call team — no missed jobs, no missed revenue.",
-      "img": "https://sophie-trade-images.b-cdn.net/solar/content-5.jpg"
+      "title": "Never Miss a Lead During STC Rush",
+      "desc": "Sophiie captures enquiries 24/7 during end-of-quarter STC deeming period reductions and post-summer energy bill shocks. She qualifies prospects instantly for roof suitability, shading issues, switchboard capacity, and three-phase power availability, booking site assessments before competitors respond. Every qualified lead feeds directly into your pipeline with precise roof orientation data, tilt angles, and estimated system sizes calculated for optimal panel configuration and inverter selection."
     },
     {
-      "title": "Easy AI Scheduling for Solar",
-      "desc": "Sophiie analyses your schedules, notes site addresses and job duration to optimise solar bookings. Confirmations and behaviourally framed reminders drive punctuality and cut no-shows.",
-      "img": "https://sophie-trade-images.b-cdn.net/solar/content-3.jpg"
+      "title": "Automate Site Assessment Scheduling",
+      "desc": "Sophiie books roof inspections with automatic safety briefings for ladder access, fragile tile protocols, and asbestos identification. She coordinates with homeowners to locate electrical switchboards, captures precise roof pitch measurements using satellite data integration, and schedules CEC-accredited designers according to equipment load availability including scaffolding requirements. Weather contingencies are built into scheduling logic to protect your crew and prevent dangerous roof work during wet conditions."
     },
     {
-      "title": "Smart Office Manager for Solar",
-      "desc": "Keep every solar job in a single timeline from first call to final payment — assignments, notes, site photos, status. Centralised digital records support compliance audits.",
-      "img": "https://sophie-trade-images.b-cdn.net/solar/ai-office.jpg"
+      "title": "Track CEC Compliance and Grid Applications",
+      "desc": "Maintain complete digital records from initial roof photos to final grid connection approval and meter coordinator sign-off. Sophiie logs CEC accreditation numbers for every installer, tracks DNSP application statuses with Ausgrid or SAPN, stores meter upgrade requests, and monitors export limit approvals. Centralised documentation ensures compliance with Clean Energy Council audit requirements and streamlines STC creation through the REC Registry without manual paperwork delays."
     },
     {
-      "title": "AI Messaging for Solar",
-      "desc": "Unify SMS and email so quotes, confirmations and \"on-the-way\" ETAs send automatically, with replies linked to the solar job. This mirrors how Australians communicate.",
-      "img": "https://sophie-trade-images.b-cdn.net/solar/ai-msg.jpg"
+      "title": "Manage Equipment and Warranty Workflows",
+      "desc": "Sophiie monitors your inventory of string inverters, power optimisers, microinverters, and panel specifications from manufacturers like LONGi, Jinko, or REC, flagging lead times for premium modules or Tesla Powerwall battery storage units. She initiates warranty claims automatically with serial numbers and installation dates, coordinating directly with Fronius or Sungrow service departments for replacement unit logistics while keeping customers informed of precise ETAs and temporary system workarounds."
     },
     {
-      "title": "Implement an AI Chatbot for Website",
-      "desc": "Revolutionise your site's visitor experience with Sophiie, a cutting-edge AI Chatbot. Perfectly integrated, it provides instant, accurate solar information, enhancing engagement and trust.",
-      "img": "https://sophie-trade-images.b-cdn.net/solar/improve-customer.jpg"
+      "title": "Qualify Roof Suitability Automatically",
+      "desc": "During initial calls, Sophiie assesses roof age, material integrity, and structural load capacity for solar arrays including battery storage weight. She identifies unsuitable asbestos roofs requiring specialist removal, captures orientation and tilt data for accurate PVWatts production estimates, and schedules drone shade analysis for properties with mature gum trees or neighbouring two-storey buildings. This prevents wasted site visits to non-viable installations and protects your assessment team."
     },
     {
-      "title": "Personalise Your AI with Sophiie's Training",
-      "desc": "Get an AI that thinks and speaks like you. Our advanced Train Sophiie capability allows you to imbue your AI assistant with your business's unique voice and knowledge.",
-      "img": "https://sophie-trade-images.b-cdn.net/solar/content-3.jpg"
+      "title": "Personalise Your AI with Solar Expertise",
+      "desc": "Train Sophiie on your specific installation methodologies, preferred panel and inverter combinations such as SolarEdge optimisers or Enphase microinverters, and finance partner offerings including Green Loans. She learns to explain complex concepts like export limiting, three-phase power requirements, voltage rise calculations, and battery backup capabilities during grid outages in your company voice. This specialised technical knowledge builds homeowner confidence during high-consideration purchases."
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Set Up Your AI Engine",
-      "desc": "Configure Sophiie's AI core by defining your service matrix, pricing rules, and operational regions for intelligent job qualification.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+      "title": "Configure Your Solar Sales Engine",
+      "desc": "Define your STC zone pricing tiers across Australia, equipment matrices for inverters and panels including efficiency ratings, and comprehensive roof qualification criteria covering pitch limits and structural loads. Import your CEC accreditation details and configure finance partner options such as Brighte or Humm to enable instant rebate calculations and loan pre-qualification during customer conversations."
     },
     {
       "num": "02",
-      "title": "Sync with Accounting & CRM",
-      "desc": "Ensure real-time data synchronisation by connecting your accounting software (Xero) and existing field service management tools (e.g., ServiceM8) instantly.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+      "title": "Sync with Accounting and DNSP Portals",
+      "desc": "Connect Xero for invoicing and integrate with your Distribution Network Service Provider portals to track grid connection applications and export limit approvals. Link monitoring platform APIs to access live production data when handling performance enquiries or warranty claims for specific inverter models."
     },
     {
       "num": "03",
-      "title": "Unify Communication Channels",
-      "desc": "Consolidate all incoming inquiries. Route phone calls, web chat messages, and form submissions into Sophiie's system for instant, centralised management.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+      "title": "Unify Solar Lead Channels",
+      "desc": "Consolidate enquiries from SolarQuotes, Energy Matters, Google Ads, Facebook campaigns, website chat, and emergency outage calls into one centralised system. Sophiie qualifies each lead for roof viability, shading analysis, switchboard capacity, and asbestos presence before booking site assessments with your CEC-accredited assessment team."
     },
     {
       "num": "04",
-      "title": "Activate Job Lifecycle Management",
-      "desc": "Take control of the full process. Automated call answering, job bookings, and messaging run concurrently, managing the entire job lifecycle with minimal admin input.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+      "title": "Activate Installation Pipeline Management",
+      "desc": "Automate the full project lifecycle from site assessment to metering coordinator booking and final inspection. Sophiie handles STC documentation, schedules installation crews with crane hire for two-storey jobs where needed, and manages post-install monitoring handovers while you focus on mounting panels and electrical connections."
     }
   ],
   "otherTrades": [
@@ -352,5 +293,79 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "challenges": [
+    {
+      "title": "STC Deadline Pressure",
+      "desc": "Solar installers face intense demand surges before quarterly STC deeming period reductions and the 2030 phase-out deadline. Sophiie captures every after-hours enquiry during these rush periods, ensuring no qualified lead misses the window for maximum government incentives and helping you capitalise on end-of-financial-year rebate urgency."
+    },
+    {
+      "title": "Complex Roof Access",
+      "desc": "Two-storey heights, fragile terracotta tiles, and steep pitches exceeding thirty degrees require specialised safety equipment and additional labour. Sophiie pre-qualifies roof types during initial calls, flagging jobs that need scaffolds, elevated work platforms, or tile replacement before your CEC-accredited designers arrive on site."
+    },
+    {
+      "title": "DNSP Approval Bottlenecks",
+      "desc": "Grid connection applications to Distribution Network Service Providers like Endeavour Energy or Powercor can delay installations for weeks due to transformer capacity constraints. Sophiie tracks application statuses automatically, follows up on export limit approvals, and keeps customers informed while your electricians wait for meter upgrade authorisations."
+    },
+    {
+      "title": "Seasonal Demand Volatility",
+      "desc": "Solar enquiries peak during summer energy bill shocks but drop significantly in winter, creating serious cash flow challenges for installation crews. Sophiie maintains consistent lead nurturing and booking rates year-round, capturing off-season battery storage enquiries and pre-summer assessment bookings to stabilise your pipeline."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Since deploying Sophiie, we have increased our site assessment bookings by forty percent during the last STC rush. She qualifies roof orientation, shading from neighbouring properties, and switchboard capacity instantly, so our CEC-accredited designers only visit viable properties with suitable structural integrity and three-phase availability.",
+      "name": "Sarah Chen",
+      "role": "Operations Manager, SunState Solar Co"
+    },
+    {
+      "quote": "Sophiie handles the complexity of explaining feed-in tariffs, export limiting, and voltage rise calculations to homeowners while I am on the roof installing. We have saved twenty-five hours of admin weekly, and she never misses an emergency inverter fault call, capturing the serial number and fault code for Fronius warranty claims immediately.",
+      "name": "Marcus Thompson",
+      "role": "Director, Apex PV Solutions"
+    },
+    {
+      "quote": "During the post-hailstorm period when every homeowner wanted damage assessments and insurance reports, Sophiie managed the surge without a single missed call. She books site visits with automatic safety briefings for our ladder work and tracks our DNSP grid applications with Ausgrid so nothing falls through the cracks.",
+      "name": "Jennifer Walsh",
+      "role": "Office Manager, Bright Roof Energy"
+    }
+  ],
+  "comparison": [
+    {
+      "capability": "Qualify roof suitability instantly",
+      "sophiie": "Checks pitch, orientation, shading",
+      "humanReceptionist": "Takes messages only",
+      "voicemail": "Misses technical details"
+    },
+    {
+      "capability": "Calculate STC rebates accurately",
+      "sophiie": "Quotes zones and deeming periods",
+      "humanReceptionist": "Requires manual lookup",
+      "voicemail": "No calculation possible"
+    },
+    {
+      "capability": "Book site assessments safely",
+      "sophiie": "Flags ladder and tile risks",
+      "humanReceptionist": "Basic scheduling only",
+      "voicemail": "No booking capability"
+    },
+    {
+      "capability": "Track DNSP grid applications",
+      "sophiie": "Monitors approval statuses",
+      "humanReceptionist": "Spreadsheet tracking",
+      "voicemail": "No tracking function"
+    },
+    {
+      "capability": "Handle inverter fault emergencies",
+      "sophiie": "Captures fault codes 24/7",
+      "humanReceptionist": "After-hours unavailable",
+      "voicemail": "Delayed response only"
+    },
+    {
+      "capability": "Explain feed-in tariff options",
+      "sophiie": "Compares retailer rates instantly",
+      "humanReceptionist": "Generic information",
+      "voicemail": "No explanation provided"
+    }
+  ],
+  "heroDescription": "Run your solar installation business on autopilot. Sophiie captures calls and enquiries 24/7, qualifies leads by roof type and project size, schedules site surveys into your connected calendar, and handles permit follow-ups. Send custom quotes by SMS or email for instant approval and track every job from panel to power-on. Fewer missed calls. More installed systems. Happier homeowners."
 }

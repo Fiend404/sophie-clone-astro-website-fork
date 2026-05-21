@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for Roofers | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager for roofing companies — answer calls 24/7, qualify leads, schedule inspections, and automate quotes and invoices.",
   "heroTitle": "AI Office Manager for Roofers",
-  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and billing for roofers",
-  "heroImg": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
-  "introHeading": "Why roofing businesses run on Sophiie",
-  "introBody": "Roofing contractors lose jobs every time a call rings out during a storm. Sophiie answers every call 24/7, qualifies emergency leaks from standard inspections, and books the job while your crews are on the roof. From storm-chasing operations to residential replacement specialists, she keeps the phones, scheduling and paperwork moving while your team handles the ladders and shingles.",
-  "painPoints": [
-    {
-      "title": "Missed storm season calls",
-      "desc": "When hail hits town, phones ring off the hook. Every missed call is a desperate homeowner dialing the next roofing company on Google instead of booking your crew. Storm season revenue disappears into voicemail while you are tied up on ladders or driving between jobs.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Emergency leak triage errors",
-      "desc": "Active leaks need emergency tarps today to prevent interior damage. Full replacements can wait weeks for estimates. Front desk staff without roofing experience often book urgent leaks three weeks out, causing water damage and angry customers.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Midnight paperwork marathons",
-      "desc": "Climbing roofs and measuring all day means quotes get written at midnight or forgotten entirely. Delayed proposals mean lost jobs to faster competitors who send estimates while you are still unloading ladders.",
-      "icon": "document"
-    },
-    {
-      "title": "Follow-up falls through cracks",
-      "desc": "Following up on inspections from last week slips through the cracks when you are managing multiple crews. Without systematic follow-up, qualified leads cool off and hire the competitor who called back first.",
-      "icon": "message"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Storm season coverage",
-      "desc": "When hailstorms strike, Sophiie captures every frantic homeowner call and books emergency tarping appointments before your competitors even wake up. She handles the panic so you can focus on repairs.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Instant job qualification",
-      "desc": "Sophiie separates active emergency leaks requiring immediate truck dispatch from standard replacement quotes. Urgent calls route to your storm team instantly while maintenance jobs fill slower calendar slots appropriately.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Same-day quote delivery",
-      "desc": "Inspection details captured by Sophiie turn into professional quotes automatically, hitting the customer's inbox while you are still packing up ladders and harnesses. Speed wins roofing contracts during busy seasons.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Complete job documentation",
-      "desc": "Every text message, email thread and phone call gets logged to the job file automatically. When insurance disputes arise months later, you have the complete communication record instantly available for defense.",
-      "icon": "archive"
-    }
-  ],
-  "stats": [
-    {
-      "value": "40%",
-      "label": "faster quote turnaround with automated follow-up"
-    },
-    {
-      "value": "24/7",
-      "label": "storm emergency coverage without night staff"
-    },
-    {
-      "value": "<2 min",
-      "label": "average response to hail damage enquiries"
-    }
-  ],
+  "heroSubtitle": "Grow Your <strong>Roofing Business</strong> with Smart AI Office Manager",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/roofing.jpg",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -104,7 +44,7 @@
     "roofers-software",
     "tools-for-roofers"
   ],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/roofers/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/roofing.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/roofers/sec-image.jpg",
   "features": [
     {
@@ -354,5 +294,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Run your roofing business from the cloud. Sophiie captures calls and enquiries, helps you create quotes faster, schedules your crews and materials, and keeps every project organised from start to finish. Fewer missed leads. Faster quotes. More profitable jobs."
 }

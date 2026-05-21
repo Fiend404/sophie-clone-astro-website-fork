@@ -4,68 +4,8 @@
   "pageTitle": "AI Office Manager for Fire Service Businesses | Sophiie AI",
   "metaDescription": "Sophiie is the AI office manager built for fire protection and fire service businesses — answer compliance calls 24/7, schedule inspections, manage certifications and keep every job documented.",
   "heroTitle": "AI Office Manager for Fire Service Businesses",
-  "heroSubtitle": "24/7 AI receptionist, inspection scheduling and compliance tracking for fire protection businesses",
-  "heroImg": "https://cdn.prod.website-files.com/68d51ee2af6bb683f056e8cd/6925773f4abf5eccfa8847d9_image%20-%202025-11-25T150034.599.jpg",
-  "introHeading": "Why fire service businesses run on Sophiie",
-  "introBody": "Fire protection businesses juggle urgent callouts, scheduled inspections, compliance deadlines and certification paperwork. Sophiie answers every call, books inspections into your calendar and tracks certification expiry dates so nothing slips through the cracks while your technicians are on site.",
-  "painPoints": [
-    {
-      "title": "Missed compliance calls",
-      "desc": "Building managers call about overdue inspections at all hours. Every missed call risks losing the contract to a competitor who picks up.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Complex scheduling",
-      "desc": "Annual inspections, quarterly tests and emergency callouts all compete for the same crews. Double-bookings waste drive time and frustrate clients.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Certification paperwork",
-      "desc": "Every inspection needs a signed compliance certificate. Paper-based workflows mean certificates get lost, delayed or filed incorrectly.",
-      "icon": "document"
-    },
-    {
-      "title": "Follow-up falls behind",
-      "desc": "Defect notices need remediation quotes within days. Without automated follow-up, revenue leaks and compliance lapses.",
-      "icon": "message"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Never miss an inspection call",
-      "desc": "Sophiie answers 24/7, captures property details, urgency and access requirements before booking the job.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Inspections scheduled automatically",
-      "desc": "Sophiie checks crew availability, travel zones and certification type to slot inspections into the right diary.",
-      "icon": "calendar"
-    },
-    {
-      "title": "Compliance reminders on autopilot",
-      "desc": "Automated SMS and email reminders go out before inspection due dates, keeping your clients compliant and your pipeline full.",
-      "icon": "receipt"
-    },
-    {
-      "title": "Every job fully documented",
-      "desc": "Call transcripts, inspection notes and defect reports are threaded to each site — audit-ready at any time.",
-      "icon": "archive"
-    }
-  ],
-  "stats": [
-    {
-      "value": "40%",
-      "label": "fewer missed inspection bookings with automated reminders"
-    },
-    {
-      "value": "24/7",
-      "label": "emergency and compliance call coverage"
-    },
-    {
-      "value": "<2 min",
-      "label": "average response to after-hours callouts"
-    }
-  ],
+  "heroSubtitle": "24/7 AI Virtual Receptionist for <strong>Fire Protection</strong>",
+  "heroImg": "https://sophie-trade-images.b-cdn.net/hero-images/fire-services.jpg",
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
@@ -95,7 +35,7 @@
   "ctaTitle": "Ready to stop losing fire service contracts to voicemail?",
   "ctaBody": "Get Sophiie answering your phones, scheduling your inspections and keeping every compliance deadline on track — book a free demo today.",
   "featuredSubServices": [],
-  "heroSideImg": "https://sophie-trade-images.b-cdn.net/fire-services/trade-banner.jpg",
+  "heroSideImg": "https://sophie-trade-images.b-cdn.net/hero-images/fire-services.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/fire-services/sec-image.jpg",
   "features": [
     {
@@ -345,5 +285,6 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "heroDescription": "Run fire protection operations with confidence. Sophiie answers day and night, routes urgent faults to on-call techs, books inspections and service windows, and keeps client/site details and conversations in one place. Customers get branded confirmations and reminders, helping you stay responsive while maintaining clear, audit-ready records."
 }

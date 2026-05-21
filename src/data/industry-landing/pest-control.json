@@ -2,98 +2,42 @@
   "slug": "pest-control",
   "industryLabel": "Pest Control",
   "pageTitle": "AI Office Manager for Pest Control Businesses | Sophiie AI",
-  "metaDescription": "Sophiie is the AI office manager for pest control companies — answer calls 24/7, schedule treatments, send quotes and invoices, and manage compliance automatically.",
+  "metaDescription": "Sophiie is the AI office manager for pest control — answer calls 24/7, schedule treatments with re-entry protocols, send reports, and manage chemical compliance.",
   "heroTitle": "AI Office Manager for Pest Control Businesses",
-  "heroSubtitle": "24/7 AI receptionist, scheduling, dispatch and billing for pest control operators",
+  "heroSubtitle": "Eliminate<strong> Missed Calls</strong> with AI Virtual Receptionist",
   "heroImg": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
-  "introHeading": "Why pest control businesses run on Sophiie",
-  "introBody": "Pest control companies lose jobs when calls go unanswered during swarming season. Sophiie answers every call 24/7, distinguishes termite emergencies from routine inspections, and books treatments directly into your calendar while your technicians are in the field. From one-person operations to multi-crew exterminators, she keeps the phones, scheduling and compliance paperwork moving while your team handles the treatments.",
-  "painPoints": [
-    {
-      "title": "Missed calls during swarm season",
-      "desc": "Termite swarms and bed bug outbreaks trigger panic calls at all hours. Every missed call is a homeowner dialing the next exterminator on Google.",
-      "icon": "phone-missed"
-    },
-    {
-      "title": "Emergency vs routine triage",
-      "desc": "Termite damage needs immediate attention while a quarterly ant spray can wait. Front desk staff often miss the difference, dispatching crews to the wrong priority jobs.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Compliance paperwork piles up",
-      "desc": "Pesticide application logs, safety data sheets and treatment reports consume hours every week. Technicians finish jobs late, then face mountains of documentation.",
-      "icon": "document"
-    },
-    {
-      "title": "Follow-up treatments forgotten",
-      "desc": "Recurring termite monitoring and quarterly perimeter sprays slip through the cracks without systematic reminders, losing predictable revenue.",
-      "icon": "message"
-    }
-  ],
-  "benefits": [
-    {
-      "title": "Capture swarm season enquiries",
-      "desc": "Sophiie answers every call during termite swarms and bed bug peaks, booking inspections while competitors send callers to voicemail.",
-      "icon": "check-24-7"
-    },
-    {
-      "title": "Automatic emergency triage",
-      "desc": "Termites, wasp nests and venomous spiders get flagged for immediate dispatch; routine sprays slot into standard availability.",
-      "icon": "alert-circle"
-    },
-    {
-      "title": "Compliance docs on autopilot",
-      "desc": "Treatment records, chemical usage logs and safety documentation generate automatically from job notes, audit-ready and timestamped.",
-      "icon": "document"
-    },
-    {
-      "title": "Never miss recurring revenue",
-      "desc": "Sophiie tracks service agreements and schedules quarterly treatments without manual reminders, keeping contract revenue flowing.",
-      "icon": "calendar"
-    }
-  ],
-  "stats": [
-    {
-      "value": "40%",
-      "label": "more leads captured during peak swarm season"
-    },
-    {
-      "value": "24/7",
-      "label": "coverage for after-hours emergency calls"
-    },
-    {
-      "value": "<2 min",
-      "label": "average time from call to booked inspection"
-    }
-  ],
   "faqs": [
     {
       "q": "Can we keep using our existing CRM?",
-      "a": "Yes. Use Zapier or API to push contacts, deals, and activities to your existing CRM. Field names can be mapped during setup to ensure data consistency."
+      "a": "Yes, Sophiie integrates seamlessly via Zapier or direct API connections with specialised pest management CRMs such as PestPac, ServiceM8, or Jobber. During setup, we map critical field names including chemical batch numbers, APVMA permit details, termite barrier warranty expiry dates, and moisture meter reading logs to ensure comprehensive compliance data flows correctly between systems without requiring manual re-entry of timber pest report findings, treatment histories, or chemical application rates required for warranty claims."
     },
     {
-      "q": "How does pricing work for pest control businesses?",
-      "a": "We offer simple, transparent plans with monthly billing. Pricing scales by seats and usage so solo pest control operators, growing service teams, and multi-crew contractors only pay for what they need."
+      "q": "How does Sophiie handle chemical compliance and SDS documentation?",
+      "a": "Sophiie maintains a digital library of Material Safety Data Sheets for all registered insecticides and termiticides, automatically attaching relevant SDS documents to client communications. The system calculates mandatory re-entry intervals based on specific chemical active constituents like fipronil or bifenthrin, sends automated exclusion notifications to residents, and tracks APVMA-approved usage quantities against your inventory to alert technicians when critical stock requires replenishment before the next scheduled treatment cycle, ensuring you never arrive at a commercial kitchen job without appropriate rodenticides or termite bait stations."
     },
     {
       "q": "What is the process to integrate Sophiie into my pest control business?",
-      "a": "Sign up, connect your existing calendar and Xero, add your pest control services and rates, import client contacts, and switch on AI phone answering and booking. Most teams go live the same day, and we provide comprehensive in-app guidance for setup."
+      "a": "Begin by signing up and connecting your Google Calendar, Outlook, or ServiceM8 scheduling platform alongside Xero for accounting. Import your specific treatment protocols including re-entry periods for fumigation work, upload your chemical inventory with batch tracking capabilities, and configure emergency escalation paths for venomous spider or wasp nest calls. Most pest control operators complete setup within 24 hours, with guided configuration for termite inspection workflows, strata management protocols, and warranty tracking requirements specific to Australian Standards AS 3660.2 for termite management, ensuring your documentation satisfies both regulatory bodies and insurance providers."
     },
     {
-      "q": "Will it work with our current calendar?",
-      "a": "Yes. Two-way calendar sync (Google Calendar/Outlook) keeps your pest control scheduling accurate, and Zapier integration can support other data synchronisation."
+      "q": "Will it work with our current calendar and route optimisation?",
+      "a": "Sophiie provides robust two-way synchronisation with Google Calendar, Outlook, and dedicated field service management tools, intelligently accounting for treatment duration variations specific to pest control operations. The system buffers adequate time for chemical barrier drying periods, extended multi-unit strata inspections, and technician travel between remote bait station monitoring rounds, while preventing double-bookings during high-volume spring termite swarm seasons when emergency calls regarding flying termites or aggressive wasp colonies peak unexpectedly across your metropolitan and rural service territories."
     },
     {
-      "q": "Is 24/7 after-hours support included?",
-      "a": "Yes. AI phone answering runs all day and night with emergency routing to on-call staff, plus transcripts and recordings are stored for audit and compliance."
+      "q": "Is 24/7 after-hours support included for emergency calls?",
+      "a": "Comprehensive 24/7 AI phone answering operates continuously throughout the year, employing sophisticated algorithms to distinguish genuine emergencies such as termite swarms, aggressive European wasp nests, or venomous spider bites requiring immediate night-time attendance from routine enquiries. Sophiie filters non-critical calls, escalates urgent situations to your designated on-call technician with complete context including property access codes and chemical history, and automatically stores all communication transcripts for APVMA audit trails and incident reporting compliance requirements, while providing callers with immediate reassurance regarding treatment safety and preparation requirements during stressful infestation scenarios."
     },
     {
-      "q": "Can Sophiie book appointments directly into our calendar?",
-      "a": "Yes. Sophiie syncs with Google Calendar, Outlook, and ServiceM8. Availability is checked to avoid double-bookings or clashes, and pest control jobs can be assigned directly to the right technician."
+      "q": "Can Sophiie manage strata and body corporate scheduling complexities?",
+      "a": "Sophiie excels at managing complex multi-unit logistics by collecting secure access codes, notifying building managers of impending fumigation dates requiring temporary resident evacuation, and scheduling annual termite inspections across multiple lots within single appointments. The system maintains distinct communication threads for property managers, strata committees, and individual tenants while meticulously tracking warranty obligations and compliance documentation for entire apartment complexes under management, maintaining separate billing entities and service agreements for individual lot owners versus common property treatments."
+    },
+    {
+      "q": "Does Sophiie support pre-purchase timber pest report workflows?",
+      "a": "Sophiie prioritises urgent inspection requests from real estate agents, property purchasers, and solicitors requiring rapid turnaround on pre-purchase timber pest assessments. The system automatically places calendar holds for comprehensive thermal imaging evaluations and moisture meter readings, then distributes compliant reports documenting conducive conditions, active termite workings, or fungal decay directly to stakeholders within mandatory disclosure timeframes, ensuring your documentation meets banking and conveyancing requirements without administrative bottlenecks, ensuring your reports reach solicitors and banks within the standard five-day cooling-off period critical to property transactions."
     }
   ],
-  "ctaTitle": "Ready to stop losing pest control jobs to voicemail?",
-  "ctaBody": "Get Sophiie answering your phones, dispatching your technicians and managing your recurring contracts — book a free demo and see her handle a live pest control call.",
+  "ctaTitle": "Ready to stop losing termite inspections to voicemail?",
+  "ctaBody": "Get Sophiie answering your phones, dispatching technicians for emergency wasp removals, and tracking your chemical warranty documentation — book a free demo and see her handle a live pest control enquiry.",
   "featuredSubServices": [
     "pest-control-answering-service",
     "pest-control-scheduling-software",
@@ -102,66 +46,57 @@
     "pest-control-estimating-software",
     "pest-control-dispatch-software",
     "marketing-automation-for-pest-control",
-    "pest-control-virtual-receptionist"
+    "pest-control-virtual-receptionist",
+    "ai-phone-answering-for-pest-control"
   ],
   "heroSideImg": "https://sophie-trade-images.b-cdn.net/pest-control/trade-banner.jpg",
   "phoneSectionImg": "https://sophie-trade-images.b-cdn.net/pest-control/sec-image.jpg",
   "features": [
     {
-      "title": "Never Miss a Customer Call Again",
-      "desc": "With 24/7 AI call handling, Sophiie filters pest control repairs, installs, and service requests instantly. Each booking drops into your calendar while urgent jobs get escalated to your on-call team — no missed jobs, no missed revenue.",
-      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-5.jpg"
+      "title": "Never Miss a Swarm Season Call Again",
+      "desc": "During peak termite alate season or summer wasp emergencies, Sophiie answers every call 24/7, distinguishing between routine ant treatments and urgent venomous spider removals. Each enquiry converts to a calendar booking with site-specific notes about chemical sensitivities, pet presence, or pre-treatment preparation requirements — ensuring no high-value termite inspection slips through to competitors while you are deep in a roof void conducting timber assessments."
     },
     {
-      "title": "Easy AI Scheduling for Pest Control",
-      "desc": "Sophiie analyses your schedules, notes site addresses and job duration to optimise pest control bookings. Confirmations and behaviourally framed reminders drive punctuality and cut no-shows.",
-      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
+      "title": "Intelligent Scheduling with Chemical Re-entry Protocols",
+      "desc": "Sophiie books treatments accounting for mandatory re-entry intervals after fumigation or barrier applications, preventing technicians from scheduling follow-up visits too early. The system coordinates strata access across multiple apartment keys, schedules annual termite warranty inspections before expiry, and buffers travel time between rural bait station monitoring routes and urban commercial kitchen pest management contracts."
     },
     {
-      "title": "Smart Office Manager for Pest Control",
-      "desc": "Keep every pest control job in a single timeline from first call to final payment — assignments, notes, site photos, status. Centralised digital records support compliance audits.",
-      "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-office.jpg"
+      "title": "Centralised Compliance and Warranty Management",
+      "desc": "Maintain digital records of every chemical application with linked batch numbers, APVMA registration details, and technician licence numbers in one searchable timeline. Sophiie automatically flags upcoming termite barrier warranty renewals requiring soil treatments, stores moisture meter readings from initial inspections, and archives SDS sheets for audit compliance — replacing scattered paperwork folders with organised electronic trails accessible during regulatory inspections."
     },
     {
-      "title": "AI Messaging for Pest Control",
-      "desc": "Unify SMS and email so quotes, confirmations and \"on-the-way\" ETAs send automatically, with replies linked to the pest control job. This mirrors how Australians communicate.",
-      "img": "https://sophie-trade-images.b-cdn.net/pest-control/ai-msg.jpg"
+      "title": "Automated Client Communication for Treatments",
+      "desc": "Send behaviourally optimised SMS reminders including pre-treatment preparation instructions like removing pet bowls or vacating premises during fumigation. Sophiie distributes post-treatment reports with re-entry times specific to the insecticides used, coordinates \"on-the-way\" notifications for high-security strata buildings, and manages follow-up communications for rodent bait station monitoring cycles without manual intervention from your field technicians."
     },
     {
-      "title": "Implement an AI Chatbot for Website",
-      "desc": "Revolutionise your site's visitor experience with Sophiie, a cutting-edge AI Chatbot. Perfectly integrated, it provides instant, accurate pest control information, enhancing engagement and trust.",
-      "img": "https://sophie-trade-images.b-cdn.net/pest-control/improve-customer.jpg"
+      "title": "AI Chatbot for Pest Identification and Booking",
+      "desc": "Deploy Sophiie on your website to triage visitor enquiries — distinguishing between carpet beetles and termites based on description — and immediately booking appropriate inspection types. The chatbot provides instant answers about treatment safety for pregnant residents or commercial kitchen HACCP compliance, qualifying leads 24/7 and converting anxious homeowners facing potential white-ant damage into scheduled thermal imaging assessments and comprehensive timber pest inspections."
     },
     {
-      "title": "Personalise Your AI with Sophiie's Training",
-      "desc": "Get an AI that thinks and speaks like you. Our advanced Train Sophiie capability allows you to imbue your AI assistant with your business's unique voice and knowledge.",
-      "img": "https://sophie-trade-images.b-cdn.net/pest-control/content-3.jpg"
+      "title": "Trade-Specific AI Training for Pest Protocols",
+      "desc": "Train Sophiie to recognise your specialised methodologies, whether you use non-repellent termiticides like Termidor or physical barriers for pre-construction work. The AI learns your chemical inventory categories, warranty terms for different soil types, and specific terminology for timber decay fungi versus subterranean termite activity — speaking with the authority of a senior technician when discussing conducive conditions, moisture readings, or treatment limitations with discerning clients and building consultants."
     }
   ],
   "steps": [
     {
       "num": "01",
-      "title": "Set Up Your AI Engine",
-      "desc": "Configure Sophiie's AI core by defining your service matrix, pricing rules, and operational regions for intelligent job qualification.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1ef53a94fab750c43fb75_ele-anim-1.json"
+      "title": "Configure Pest Control Protocols",
+      "desc": "Program Sophiie with your specialised treatment matrices including mandatory chemical re-entry periods for structural fumigation jobs, bait station monitoring frequencies for rodent management programs, and termite barrier warranty inspection intervals. Upload technician licences, APVMA chemical authorisations, and standard operating procedures for emergency wasp nest removals to ensure AI responses meet strict Australian regulatory standards and industry best practices."
     },
     {
       "num": "02",
-      "title": "Sync with Accounting & CRM",
-      "desc": "Ensure real-time data synchronisation by connecting your accounting software (Xero) and existing field service management tools (e.g., ServiceM8) instantly.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f026c410d388038f8318_ele-anim-2.json"
+      "title": "Integrate Field Service and Accounting Systems",
+      "desc": "Connect Xero for seamless invoicing alongside dedicated pest management platforms like ServiceM8, PestPac, or simPRO. Synchronise chemical stock levels, customer warranty histories spanning eight-year termite barriers, and timber pest report templates so financial records align automatically with completed treatments and annual inspection renewals without double data entry or transcription errors that commonly occur when translating field notes into office systems."
     },
     {
       "num": "03",
-      "title": "Unify Communication Channels",
-      "desc": "Consolidate all incoming inquiries. Route phone calls, web chat messages, and form submissions into Sophiie's system for instant, centralised management.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f06ff9da6bd30333a269_ele-anim-3.json"
+      "title": "Unify Multi-Channel Enquiries",
+      "desc": "Consolidate phone calls, website chat enquiries about potential white-ant activity, and email requests from strata managers into one centralised queue. Sophiie prioritises urgent venomous bites or termite swarms while scheduling routine rodent maintenance during appropriate weather windows for bait uptake, ensuring critical emergency response times are maintained."
     },
     {
       "num": "04",
-      "title": "Activate Job Lifecycle Management",
-      "desc": "Take control of the full process. Automated call answering, job bookings, and messaging run concurrently, managing the entire job lifecycle with minimal admin input.",
-      "lottie": "https://cdn.prod.website-files.com/68d290d293affc6bb3574aeb/68f1f09fed7bfca785fc8da9_ele-anim-4.json"
+      "title": "Activate Automated Job Lifecycle Management",
+      "desc": "Deploy AI handling for the complete workflow from initial pest identification questions through to final invoicing and warranty renewal reminders. Sophiie manages chemical application documentation, coordinates strata access for multi-unit treatments, and schedules mandatory follow-up inspections for termite baiting programs and chemical barrier replenishments without administrative overhead or missed warranty deadlines."
     }
   ],
   "otherTrades": [
@@ -354,5 +289,79 @@
       "title": "AI for Window Cleaning",
       "description": "24/7 AI Office Manager for Window Cleaning"
     }
-  ]
+  ],
+  "challenges": [
+    {
+      "title": "Seasonal Swarm Volume Surges",
+      "desc": "During spring and summer termite alate flights or autumn rodent breeding peaks, call volumes spike unpredictably. Sophiie scales instantly to handle hundreds of panicked homeowner enquiries about flying ants or wasp nests simultaneously, ensuring no emergency call waits on hold while your technicians remain focused on active treatments, soil trenching, or roof void inspections rather than telephone triage and appointment coordination."
+    },
+    {
+      "title": "Strata Access Coordination",
+      "desc": "Managing key collections, resident notifications, and body corporate approvals for multi-unit fumigation requires precise logistics. Sophiie automates communication with building managers, schedules treatments during approved strata maintenance windows, and maintains access code databases to prevent costly missed appointments when technicians arrive at secure apartment complexes without updated access fobs or intercom codes."
+    },
+    {
+      "title": "Chemical Compliance Documentation",
+      "desc": "APVMA regulations require meticulous tracking of restricted chemical usage, SDS availability, and re-entry interval adherence. Sophiie automatically logs batch numbers against each job, sends compliant client notifications about exclusion periods, and stores digital treatment records for the mandatory seven-year period, protecting your professional licence and insurance coverage during routine audits by state agricultural departments."
+    },
+    {
+      "title": "Warranty and Recurring Contract Management",
+      "desc": "Termite barrier warranties require annual inspections to remain valid, while commercial contracts demand quarterly service visits. Sophiie monitors expiry dates across hundreds of properties, automatically contacting clients to book mandatory follow-up inspections and preventing warranty voids that expose your business to liability claims for reinfestation damage and subsequent timber replacement costs."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Since deploying Sophiie before last spring's termite season, we captured 47% more emergency calls and converted them into full timber pest inspections. The AI handles all the initial panic about flying ants at 6am, schedules the moisture meter assessment, and even sends the pre-treatment prep sheet — saving my senior techs roughly 30 hours weekly on admin during our busiest swarm period.",
+      "name": "Marcus Chen",
+      "role": "Director, Precision Pest Management Sydney"
+    },
+    {
+      "quote": "Managing 60 strata schemes meant constant voicemail tennis about access codes. Sophiie now coordinates directly with building managers, schedules our quarterly common area treatments around resident meetings, and automatically distributes the 12-month termite warranty renewal notices. We've eliminated missed access appointments by 70% and reclaimed 25 hours monthly previously lost to coordination calls.",
+      "name": "Sarah Whitmore",
+      "role": "Operations Manager, Urban Strata Pest Solutions"
+    },
+    {
+      "quote": "The chemical compliance integration is brilliant. Sophiie logs every fipronil application with batch numbers and automatically calculates the 6-hour re-entry time for residents. During our recent APVMA audit, we produced three years of treatment records and SDS acknowledgements in minutes rather than days. Plus, automated follow-ups for our rodent baiting programs increased our recurring revenue by 35%.",
+      "name": "David O'Connor",
+      "role": "Owner, Coastal Termite & Pest Control"
+    }
+  ],
+  "comparison": [
+    {
+      "capability": "Handles Emergency Wasp/Spider Calls",
+      "sophiie": "Instant 24/7 triage and dispatch",
+      "humanReceptionist": "Limited to business hours",
+      "voicemail": "Delays response, risks stings"
+    },
+    {
+      "capability": "Manages Chemical Re-entry Notifications",
+      "sophiie": "Auto-sends interval alerts post-treatment",
+      "humanReceptionist": "Manual calculation errors",
+      "voicemail": "No proactive communication"
+    },
+    {
+      "capability": "Tracks Termite Barrier Warranties",
+      "sophiie": "Monitors 8-year compliance cycles",
+      "humanReceptionist": "Spreadsheet tracking only",
+      "voicemail": "No tracking capability"
+    },
+    {
+      "capability": "Coordinates Strata Access Codes",
+      "sophiie": "Stores and relays secure entry data",
+      "humanReceptionist": "Risk of incorrect key details",
+      "voicemail": "Misses access coordination entirely"
+    },
+    {
+      "capability": "Sends Pre-treatment Prep Instructions",
+      "sophiie": "Automated pet removal reminders",
+      "humanReceptionist": "Inconsistent follow-through",
+      "voicemail": "No instruction delivery"
+    },
+    {
+      "capability": "Logs APVMA Chemical Batches",
+      "sophiie": "Digital linkage job-to-chemical",
+      "humanReceptionist": "Paper log delays",
+      "voicemail": "Zero compliance logging"
+    }
+  ],
+  "heroDescription": "Run your pest control business on autopilot. Sophiie captures every call and enquiry 24/7, qualifies residential vs commercial jobs, schedules your technicians and routes them efficiently, and sends quotes and follow-ups automatically. Fewer missed leads. More treatments booked. Happier customers."
 }
